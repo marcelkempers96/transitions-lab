@@ -729,7 +729,7 @@ META: dict[str, dict[str, str]] = {
         "description": "Every figure on the Mineral Flows Map, its primary public source, the year of the underlying data, the confidence marker, and when the Lab last refreshed it. Refresh cadence and a version-2 backlog included.",
     },
     "strata": {
-        "title": "Strata — satellite baselines for Europe's critical raw materials sites | Transitions Lab",
+        "title": "Strata: satellite baselines for Europe's critical raw materials sites | Transitions Lab",
         "description": "Strata records what happens on the ground at Europe's critical raw materials Strategic Projects, from a pre-construction satellite baseline through every year of operation, using open Copernicus data and one method for every site.",
     },
     "strata-method": {
@@ -2389,7 +2389,7 @@ def build_home() -> str:
         <img class="what-flag" src="/assets/icons/icon-entering-context.png" alt="" aria-hidden="true">
         <span class="what-tag">Client question 01</span>
         <h3>Entering a new context</h3>
-        <p>An independent understanding of a new context — who really adopts, at what price, and where the plan will break.</p>
+        <p>An independent understanding of a new context: who really adopts, at what price, and where the plan will break.</p>
         <span class="what-more">Read more →</span>
       </a>
       <a class="what-card c-coral" href="/measuring-change">
@@ -2798,7 +2798,7 @@ def build_strata_demo_shell() -> str:
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
-  <title>Strata — satellite lifecycle cards for closed mine waste sites (demo)</title>
+  <title>Strata: satellite lifecycle cards for closed mine waste sites (demo)</title>
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="description" content="Strata gives each closed mine waste site a satellite lifecycle card: what it looks like now, how it has changed over ten years, how big the heap is, who lives nearby, and what the three pathways (leave and monitor, rehabilitate, reprocess) would involve.">
