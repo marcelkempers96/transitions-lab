@@ -2389,7 +2389,7 @@ def build_home() -> str:
         <img class="what-flag" src="/assets/icons/icon-entering-context.png" alt="" aria-hidden="true">
         <span class="what-tag">Client question 01</span>
         <h3>Entering a new context</h3>
-        <p>Before you commit capital, we tell you who really adopts, at what price, and where the plan will break.</p>
+        <p>An independent understanding of a new context — who really adopts, at what price, and where the plan will break.</p>
         <span class="what-more">Read more →</span>
       </a>
       <a class="what-card c-coral" href="/measuring-change">
