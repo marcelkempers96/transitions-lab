@@ -451,6 +451,7 @@ HERO_COLOR: dict[str, str] = {
     "insight-salad-lying-about-its-age": "butter",
     "insight-nothing-to-fix": "butter",
     "insight-the-saving-is-agreed": "butter",
+    "insight-values-in-the-niche": "forest",
     "for-funders": "cobalt",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
@@ -600,6 +601,7 @@ NO_BYLINE_SLUGS: set[str] = {
     "insight-four-hours-at-the-hub",
     "insight-hands-never-still",
     "insight-hidden-energy-economy",
+    "insight-values-in-the-niche",
     "strata",
     "strata-method",
     "strata-paper",
@@ -1079,6 +1081,10 @@ META: dict[str, dict[str, str]] = {
     "insight-the-saving-is-agreed": {
         "title": "The Saving Is Agreed | Transitions Lab",
         "description": "Twenty-three interviews with riders, mechanics, a lender's agent, a manufacturer and a policy advocate in Nairobi. Nobody disputes that an electric motorcycle is cheaper to run - and very little else about the transition is settled.",
+    },
+    "insight-values-in-the-niche": {
+        "title": "Values in the Niche: Dutch Waste Pyrolysis at Moerdijk | Transitions Lab",
+        "description": "Whether pyrolysis is being developed responsibly in the Netherlands turns less on its chemistry than on whether the actors around it share a value system strong enough to carry an immature technology to market. A case study of the Pyrolyse Proeftuin Zuid-Nederland.",
     },
     "insight-scheduled-not-summoned": {
         "title": "Scheduled, Not Summoned | Transitions Lab",
@@ -2243,6 +2249,9 @@ def _build_home_insight_pool() -> str:
         ("insight-the-saving-is-agreed", "E-Mobility &middot; Africa",
          "Twenty-three interviews with riders, mechanics, a lender's agent, a manufacturer and a policy advocate in Nairobi. Nobody disputes that an electric motorcycle is cheaper to run - and very little else about the transition is settled.",
          "Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk, a KFC storefront in the background. Transitions Lab field research, 2026."),
+        ("insight-values-in-the-niche", "Circular Economy &middot; Europe",
+         "Whether waste pyrolysis is being developed responsibly in the Netherlands turns less on its chemistry than on whether the actors around it share a value system strong enough to carry an immature technology to market. A case study of the Pyrolyse Proeftuin Zuid-Nederland at Moerdijk, with a working paper behind it.",
+         "Pyrolysis process plant at dusk against a deep blue sky: tall vertical distillation column with white access ladders and platforms, an orange flare stack burning on the right, horizontal and vertical process piping threading through the structure."),
         ("insight-when-is-a-mine-green", "Finance &middot; Global",
          "Europe is deciding how sustainable finance frameworks should treat critical minerals mining. It sounds like a classification question. It is really a distributional one.",
          "Line-art scene: a set of old balance scales, with a wind turbine, a battery and a power line stacked on one pan, and on the other pan a river, a small settlement and a hillside, the two pans hanging almost level, with a label plate on the central column that has been left blank."),
