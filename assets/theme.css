@@ -6473,3 +6473,89 @@ section.statement{
   line-height:1.5 !important;
 }
 .prose .case-grid .case-card p{font-size:14.5px !important;}
+
+/* ──────────────────────────────────────────────────────────── */
+/* Finding cards — flat category shades + legend                  */
+/*                                                                */
+/* Each card carries data-cat="costs|reliability|institutions".   */
+/* Backgrounds are three low-saturation shades in the same tonal  */
+/* family (warm beige, pale slate, pale sage). No gradient, no    */
+/* heavy border, tight interior spacing. A one-line legend above  */
+/* the cards keys the colour.                                     */
+/* ──────────────────────────────────────────────────────────── */
+
+:root{
+  --find-costs:#F2EBD8;
+  --find-reliability:#E4EAEF;
+  --find-institutions:#E4EBE2;
+}
+
+/* Legend row */
+.prose div.finding-legend{
+  display:flex;flex-wrap:wrap;gap:16px 20px;
+  margin:4px 0 20px;padding:0;
+  font-family:'Hanken Grotesk',sans-serif;
+  font-size:12px;font-weight:700;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--ink);opacity:.78;
+}
+.prose .finding-legend-item{
+  display:inline-flex;align-items:center;gap:8px;
+}
+.prose .finding-legend-swatch{
+  display:inline-block;width:14px;height:14px;border-radius:3px;
+  border:1px solid rgba(10,10,10,0.12);
+}
+.prose .finding-legend-item[data-cat="costs"] .finding-legend-swatch{background:#E6D4A2;border-color:rgba(10,10,10,0.18);}
+.prose .finding-legend-item[data-cat="reliability"] .finding-legend-swatch{background:#B5C6D7;border-color:rgba(10,10,10,0.18);}
+.prose .finding-legend-item[data-cat="institutions"] .finding-legend-swatch{background:#B9CFBB;border-color:rgba(10,10,10,0.18);}
+
+/* Container: stack with a modest gap instead of flush hairlines.
+   Explicitly strip the shadow/border/background the earlier safety-
+   net wildcard applies to anything whose class contains
+   "finding-card" (finding-cards matches it too). */
+.prose .finding-cards{
+  display:flex !important;flex-direction:column !important;gap:10px !important;
+  margin:4px 0 32px !important;
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  border-radius:0 !important;
+  padding:0 !important;
+}
+
+/* Each card: flat shaded panel, no gradient, no heavy border */
+.prose .finding-card{
+  border:1px solid rgba(10,10,10,0.08) !important;
+  border-radius:5px !important;
+  background:var(--card-paper, #F5EDDD) !important;
+  box-shadow:none !important;
+  padding:2px 20px !important;
+  margin:0 !important;
+}
+.prose .finding-card[data-cat="costs"]{background:var(--find-costs) !important;}
+.prose .finding-card[data-cat="reliability"]{background:var(--find-reliability) !important;}
+.prose .finding-card[data-cat="institutions"]{background:var(--find-institutions) !important;}
+.prose .finding-card:last-child{border-bottom:1px solid rgba(10,10,10,0.08) !important;}
+
+/* Summary row — tightened padding, no hairline top */
+.prose .finding-card summary{
+  padding:16px 44px 16px 0 !important;
+  border-top:0 !important;
+}
+.prose .finding-card .finding-n{opacity:.55 !important;padding-top:3px !important;}
+.prose .finding-card .finding-h{font-size:19px !important;line-height:1.3 !important;}
+
+/* Opened paragraph — tighter top gap, same side padding as summary */
+.prose .finding-card > p{
+  padding:0 8px 18px 44px !important;
+  font-size:15.5px !important;line-height:1.6 !important;
+  opacity:0.92 !important;
+}
+
+@media (max-width:640px){
+  .prose .finding-card{padding:2px 16px !important;}
+  .prose .finding-card summary{padding:14px 36px 14px 0 !important;}
+  .prose .finding-card .finding-h{font-size:16.5px !important;line-height:1.32 !important;}
+  .prose .finding-card > p{padding:0 4px 16px 36px !important;font-size:15px !important;}
+  .prose .finding-legend{gap:10px 16px;font-size:11px;}
+}
