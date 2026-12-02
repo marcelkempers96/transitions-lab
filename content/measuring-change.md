@@ -19,15 +19,18 @@ Two linked disciplines: **field research** (primary contact) and **impact measur
 Every study sits inside the same frame, so a result in one context can be read against another.
 
 <div class="callout c-coral">
-  <p><strong>01 · Reach.</strong> Who is actually being reached, and who is being missed. The most flattering programme can be reaching the wrong people, or the same people repeatedly, or leaving the hardest-to-reach unmoved.</p>
+  <h3>01 · Reach</h3>
+  <p>Who is actually being reached, and who is being missed. The most flattering programme can be reaching the wrong people, or the same people repeatedly, or leaving the hardest-to-reach unmoved.</p>
 </div>
 
 <div class="callout c-cobalt">
-  <p><strong>02 · Depth.</strong> How much things actually change for those reached. Income, time, health, opportunity - measured in the units respondents actually use, not the funder's logframe.</p>
+  <h3>02 · Depth</h3>
+  <p>How much things actually change for those reached. Income, time, health, opportunity, measured in the units respondents actually use, not the funder's logframe.</p>
 </div>
 
 <div class="callout c-butter">
-  <p><strong>03 · Experience.</strong> What it is like to be on the receiving end. Friction, unintended effects, and the qualitative texture that numbers cannot carry. Usually where the useful insight lives.</p>
+  <h3>03 · Experience</h3>
+  <p>What it is like to be on the receiving end. Friction, unintended effects, and the qualitative texture that numbers cannot carry. Usually where the useful insight lives.</p>
 </div>
 
 Reach, depth and experience read together give a picture that a self-report or an output count cannot.
