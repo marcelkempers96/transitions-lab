@@ -2,7 +2,7 @@
 
 # The BReW Framework
 
-*Bypass, Repurpose, Weaken: a mechanism-based typology of the strategies a niche actor uses to engage an entrenched regime, classified by how each strategy acts on a specific lock-in barrier.*
+*<em>Bypass, Repurpose, Weaken</em>: a mechanism-based typology of the strategies a niche actor uses to engage an entrenched regime, classified by how each strategy acts on a specific lock-in barrier.*
 
 <p class="article-meta"><span class="article-date">July 2026</span> · <span class="article-reading-time">3 min read</span></p>
 

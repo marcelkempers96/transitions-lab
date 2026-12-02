@@ -2,7 +2,7 @@
 
 # Entering a New Context
 
-*Field evidence for the decision to enter a new market, launch a new product line, or extend a working model into a new geography.*
+*<em>Field evidence</em> for the decision to enter a new market, launch a new product line, or extend a working model into a new geography.*
 
 The cost of being wrong is a scaling budget. The cost of being right is a scoping conversation. Stated demand is a poor guide before capital is committed, so this service reaches the people whose behaviour will decide the outcome and reports what they actually do, want and can afford.
 

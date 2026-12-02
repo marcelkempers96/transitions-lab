@@ -2,7 +2,7 @@
 
 # The Human Side of Technology
 
-*Social science and human behaviour: why people adopt, resist, trust, and abandon technologies, and why none of it shows up in the specification, each idea tied to the literature and, where we have one, a case.*
+*<em>Social science and human behaviour</em>: why people adopt, resist, trust, and abandon technologies, and why none of it shows up in the specification, each idea tied to the literature and, where we have one, a case.*
 
 <figure>
 <img src="/assets/img/human-side-of-technology-hero.jpg" alt="Illustrated title card: a woman in the centre looks thoughtfully at her phone. Around her sit five small icons of the forces the page maps, a green tick for adoption, a shield for trust, a family cooking for practice, a sync arrow for habit, two people talking for social influence, and doors for legitimacy, each connected to her by a dashed line." class="diagram">

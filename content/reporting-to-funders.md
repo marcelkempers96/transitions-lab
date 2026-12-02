@@ -2,7 +2,7 @@
 
 # Reporting to Funders
 
-*Turning a project's evidence into a defensible account of what changed, for whom, and through what pathway. Set up at the start, run throughout, closed with proof.*
+*Turning a project's evidence into a <em>defensible account</em> of what changed, for whom, and through what pathway. Set up at the start, run throughout, closed with proof.*
 
 Most projects can tell a funder what they did. Fewer can show what changed because of it, for whom, and whether it will last. The Lab runs the discipline as an independent partner, on commissioned work and on European projects with a Grant Agreement to satisfy.
 

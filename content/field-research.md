@@ -2,7 +2,7 @@
 
 # Field Research
 
-*Primary research in the settings where it is hardest to do well.*
+*<em>Primary research</em> in the settings where it is hardest to do well.*
 
 ---
 

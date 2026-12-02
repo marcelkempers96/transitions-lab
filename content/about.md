@@ -2,7 +2,7 @@
 
 # About the Lab
 
-*An independent research team that studies how technologies meet real people, and turns what it finds into evidence institutions and innovators can act on.*
+*An independent research team that studies <em>how technologies meet real people</em>, and turns what it finds into evidence institutions and innovators can act on.*
 
 <div class="callout c-coral callout--serif">
   <span class="kicker">What we believe</span>

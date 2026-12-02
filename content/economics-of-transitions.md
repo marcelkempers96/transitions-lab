@@ -2,7 +2,7 @@
 
 # The Economics of Transitions
 
-*A working glossary of the economic ideas behind how technologies actually land, each tied to a case we have written about.*
+*A <em>working glossary</em> of the economic ideas behind how technologies actually land, each tied to a case we have written about.*
 
 <figure>
 <img src="/assets/img/economics-of-transitions-hero.jpg" alt="Illustrated title card: an industrial landscape on the left with a wind turbine, factory and solar array, a bridge arching across with money flowing over it, a small city on the right with houses, shops and residents. Underneath the bridge, people on the ground use an EV, a bicycle and a laptop. A funding-bar sits along the bottom edge." class="diagram">

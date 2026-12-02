@@ -2,7 +2,7 @@
 
 # Technology & Innovation Dynamics
 
-*Management of technology: how technologies and the firms behind them actually evolve, compete, and win, each idea tied to the literature and, where we have one, a case.*
+*<em>Management of technology</em>: how technologies and the firms behind them actually evolve, compete, and win, each idea tied to the literature and, where we have one, a case.*
 
 <figure>
 <img src="/assets/img/innovation-dynamics-hero.jpg" alt="Illustrated title card: on the left an inventor at a workbench works on a prototype device with tools and a schematic; three early product experiments (a radio, a smart speaker, a smartwatch) feed by arrows into a central phone with a learning curve and puzzle pieces below it; on the right a network of connected users, a factory, a shop and an institution show the innovation spreading through the world." class="diagram">

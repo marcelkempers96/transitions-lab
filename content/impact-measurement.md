@@ -2,7 +2,7 @@
 
 # Impact Measurement
 
-*What a technology, service, or programme actually changes, for whom, and through what pathway. Measured directly with the people it is meant to serve.*
+*What a technology, service, or programme <em>actually changes</em>, for whom, and through what pathway. Measured directly with the people it is meant to serve.*
 
 ---
 

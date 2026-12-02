@@ -2,7 +2,7 @@
 
 # Programmes
 
-*Six transitions the Lab knows in depth. Each is a place where a technology is meeting people at scale, and the human questions are as hard as the technical ones.*
+*<em>Six transitions</em> the Lab knows in depth. Each is a place where a technology is meeting people at scale, and the human questions are as hard as the technical ones.*
 
 Every transition is also a question of **who is served and who is left out**.
 

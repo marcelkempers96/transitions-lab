@@ -2,7 +2,7 @@
 
 # Measuring Change
 
-*What a technology, service or programme actually changes, for whom, and through what pathway. Measured with the people it is meant to serve, and reported honestly.*
+*What a technology, service or programme <em>actually changes</em>, for whom, and through what pathway. Measured with the people it is meant to serve, and reported honestly.*
 
 Two linked disciplines: **field research** (primary contact) and **impact measurement** (the frame that turns the contact into a defensible reading of what changed).
 
