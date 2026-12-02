@@ -6523,13 +6523,15 @@ section.statement{
   padding:0 !important;
 }
 
-/* Each card: flat shaded panel, no gradient, no heavy border */
+/* Each card: flat shaded panel, no gradient, no heavy border.
+   Outer padding handles the horizontal gutter; summary and body
+   share the same left-anchor so the body sits under the heading. */
 .prose .finding-card{
   border:1px solid rgba(10,10,10,0.08) !important;
-  border-radius:5px !important;
+  border-radius:6px !important;
   background:var(--card-paper, #F5EDDD) !important;
   box-shadow:none !important;
-  padding:2px 20px !important;
+  padding:0 26px !important;
   margin:0 !important;
 }
 .prose .finding-card[data-cat="costs"]{background:var(--find-costs) !important;}
@@ -6537,25 +6539,65 @@ section.statement{
 .prose .finding-card[data-cat="institutions"]{background:var(--find-institutions) !important;}
 .prose .finding-card:last-child{border-bottom:1px solid rgba(10,10,10,0.08) !important;}
 
-/* Summary row — tightened padding, no hairline top */
+/* Summary row — comfortable vertical spacing, room for the +/− icon */
 .prose .finding-card summary{
-  padding:16px 44px 16px 0 !important;
+  padding:22px 52px 22px 0 !important;
   border-top:0 !important;
+  gap:18px !important;
 }
-.prose .finding-card .finding-n{opacity:.55 !important;padding-top:3px !important;}
-.prose .finding-card .finding-h{font-size:19px !important;line-height:1.3 !important;}
+.prose .finding-card summary::after{
+  right:0 !important;
+}
+.prose .finding-card .finding-n{
+  opacity:.55 !important;
+  padding-top:5px !important;
+  flex:0 0 28px !important;
+}
+.prose .finding-card .finding-h{
+  font-size:19px !important;
+  line-height:1.34 !important;
+  letter-spacing:-.002em !important;
+}
 
-/* Opened paragraph — tighter top gap, same side padding as summary */
+/* Opened paragraph — breathing room on all four sides, body sits
+   under the heading via the shared 46px (28+18) left indent. */
 .prose .finding-card > p{
-  padding:0 8px 18px 44px !important;
-  font-size:15.5px !important;line-height:1.6 !important;
+  padding:4px 4px 26px 46px !important;
+  margin:0 !important;
+  font-size:15.5px !important;
+  line-height:1.65 !important;
   opacity:0.92 !important;
 }
 
+/* A soft hairline divider between the summary and the opened body,
+   only when the card is open. Keeps the title from touching the
+   paragraph when the + is tapped. */
+.prose .finding-card[open] summary{
+  padding-bottom:16px !important;
+  border-bottom:1px solid rgba(10,10,10,0.08) !important;
+}
+.prose .finding-card[open] > p{
+  padding-top:14px !important;
+}
+
+/* Inline links inside the body */
+.prose .finding-card > p a{
+  color:var(--ink);
+  text-decoration:underline;
+  text-decoration-color:rgba(10,10,10,0.35);
+  text-underline-offset:3px;
+}
+.prose .finding-card > p a:hover{
+  text-decoration-color:var(--coral);
+}
+
 @media (max-width:640px){
-  .prose .finding-card{padding:2px 16px !important;}
-  .prose .finding-card summary{padding:14px 36px 14px 0 !important;}
-  .prose .finding-card .finding-h{font-size:16.5px !important;line-height:1.32 !important;}
-  .prose .finding-card > p{padding:0 4px 16px 36px !important;font-size:15px !important;}
-  .prose .finding-legend{gap:10px 16px;font-size:11px;}
+  .prose .finding-card{padding:0 20px !important;}
+  .prose .finding-card summary{padding:20px 44px 20px 0 !important;gap:14px !important;}
+  .prose .finding-card .finding-n{flex:0 0 24px !important;padding-top:4px !important;}
+  .prose .finding-card .finding-h{font-size:17px !important;line-height:1.34 !important;}
+  .prose .finding-card > p{padding:4px 2px 22px 38px !important;font-size:15px !important;line-height:1.62 !important;}
+  .prose .finding-card[open] summary{padding-bottom:14px !important;}
+  .prose .finding-card[open] > p{padding-top:12px !important;}
+  .prose div.finding-legend{gap:10px 16px;font-size:11px;}
 }
