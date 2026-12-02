@@ -77,10 +77,6 @@ At close we deliver the endline measurement and the before-and-after comparison:
 
 ---
 
-<blockquote class="pull-quote">
-  <p>"This workbook was the thing that let us track our satellite monitoring project in Indonesia end-to-end for an international funder. It carried the KPIs the funder wanted, the use of funds, and the bill of materials, all in one place, with the before and after measured by the same instrument. The reviewer saw the evidence by the sheet it was on, and the parts we were less sure about were on the page as well."</p>
-  <footer>Marcel Kempers, Director, Transitions Lab</footer>
-</blockquote>
 
 ---
 

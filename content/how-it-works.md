@@ -4,11 +4,6 @@
 
 *From decision to <em>actionable evidence</em>, in weeks. Every engagement runs the same five stages.*
 
-<blockquote class="pull-quote">
-  <p>"Start from a decision. Work from the human side. Report what the evidence says, including the inconvenient parts. That is the value of an <a href="/about">independent research team</a>."</p>
-  <footer>Marcel Kempers, Director</footer>
-</blockquote>
-
 <div class="stage">
  <div class="stage-num">01</div>
  <span class="stage-eyebrow">Scope</span>

@@ -381,7 +381,7 @@ Strata is led by Transitions Lab in Delft. Strata is an ongoing project; the reg
   </a>
 </div>
 
-Partners: Pyropower (materials-and-energy side, processing-stage experience); Social Innovation Europe (community reach across Member States and the Western Balkans). To join Strata as a flagship site provider or domain partner, [talk to Marcel](/contact).
+Partners: Pyropower (materials-and-energy side, processing-stage experience); Social Innovation Europe (community reach across Member States and the Western Balkans). To join Strata as a flagship site provider or domain partner, [talk to the Lab](/contact).
 
 <!--
 EU FUNDING ACKNOWLEDGEMENT: activate ONLY if and when a sub-grant agreement is signed. Keep this block commented until then.

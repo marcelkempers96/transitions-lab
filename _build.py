@@ -567,13 +567,13 @@ def render_nav(current_slug: str) -> str:
 # Per-page metadata: description, and any category label to show as eyebrow
 # ────────────────────────────────────────────────────────────────────────────
 
-# Article authorship. Default is Marcel Kempers; add per-slug overrides
+# Article authorship. Default is Transitions Lab; add per-slug overrides
 # here when a piece has a different author or a co-author group.
 # The byline appears on the article page (under the date + reading-time
 # row) and on the /articles listing card. Slugs that never render an
 # `<p class="article-meta">` block (index, expertise pages, resources)
 # never see a byline - the injector is a no-op there.
-DEFAULT_AUTHOR = "Marcel Kempers"
+DEFAULT_AUTHOR = "Transitions Lab"
 # Slugs where the article-meta paragraph exists but no byline should be
 # rendered. Used for house-authored data pieces (research papers, data
 # attributions, tool guides) where the Lab is the collective author.
@@ -2242,7 +2242,7 @@ def _build_home_insight_pool() -> str:
          "Line-art scene: a large steelworks with cooling towers and a blast furnace drawn in outline at the top of the frame, and beneath it, connected by fine radiating lines, a dense town of small buildings so that the works and the town read as one structure."),
         ("insight-the-saving-is-agreed", "E-Mobility &middot; Africa",
          "Twenty-three interviews with riders, mechanics, a lender's agent, a manufacturer and a policy advocate in Nairobi. Nobody disputes that an electric motorcycle is cheaper to run - and very little else about the transition is settled.",
-         "Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk, a KFC storefront in the background. Photograph by Marcel Kempers, field research 2026."),
+         "Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk, a KFC storefront in the background. Transitions Lab field research, 2026."),
         ("insight-when-is-a-mine-green", "Finance &middot; Global",
          "Europe is deciding how sustainable finance frameworks should treat critical minerals mining. It sounds like a classification question. It is really a distributional one.",
          "Line-art scene: a set of old balance scales, with a wind turbine, a battery and a power line stacked on one pan, and on the other pan a river, a small settlement and a hillside, the two pans hanging almost level, with a label plate on the central column that has been left blank."),
