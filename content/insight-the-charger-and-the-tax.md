@@ -81,5 +81,5 @@ Finance Bill 2026 VAT proposal from the trade press summary of the bill text; du
 - [Who Holds the Pen on the Standard](/insight-who-holds-the-pen): open battery-swapping is the technical answer to charger fragmentation; the governance question is separate.
 - [Who Absorbs the Gap](/insight-absorbing-the-gap): in markets where the grid cannot be assumed, charging architecture is a bet on who absorbs the volatility.
 - [Mineral Flows Map](/mineral-flows): the mineral chain behind every Kenyan EV sits in East Asia; see the [research paper](/mineral-flows-research#fact-14) for the LFP concentration.
-- [BReW framework](/brw) and [Economics of Transitions](/economics-of-transitions) for the frameworks the Lab uses to read these transitions.
+- [BRW framework](/brw) and [Economics of Transitions](/economics-of-transitions) for the frameworks the Lab uses to read these transitions.
 - To discuss a commissioned study on Kenyan e-mobility, see [Contact](/contact).

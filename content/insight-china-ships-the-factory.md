@@ -140,7 +140,7 @@ For the full bibliography across every study behind the chain, see the companion
 - [Seven Findings on the Transition-Mineral Chain research paper](/mineral-flows-research) walks through the methodological strands that back the numbers above.
 - [The Permit Is Not the Project](/insight-permit-is-not-the-project) frames the European side of the industrial-policy argument the Hungarian and Spanish plants reopen.
 - [The Factory Cannot Transition Without the Town](/insight-factory-and-the-town) is the Lab's standing argument about why factory openings are read correctly only against the labour and institutional context they land in.
-- For the frameworks the Lab uses to read these transitions, see the [BReW framework](/brw) and the [Economics of Transitions](/economics-of-transitions). To discuss a commissioned study of a specific chain, see [Contact](/contact).
+- For the frameworks the Lab uses to read these transitions, see the [BRW framework](/brw) and the [Economics of Transitions](/economics-of-transitions). To discuss a commissioned study of a specific chain, see [Contact](/contact).
 
 ---
 
