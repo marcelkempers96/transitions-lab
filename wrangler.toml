@@ -7,6 +7,5 @@
 name = "transitions-lab"
 compatibility_date = "2026-11-15"
 pages_build_output_dir = "."
-
-[build]
-command = "python3 _build.py"
+# Build command is set at the Pages project level, not here: Pages rejects
+# a [build] block in wrangler.toml.
