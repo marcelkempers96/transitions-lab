@@ -1,0 +1,13 @@
+# Cloudflare Pages redirects. Mirrors the redirects block in vercel.json.
+# One rule per line: /from /to [status]
+
+/applied-research              /impact-measurement       301
+/applied-research.html         /impact-measurement       301
+/expertise-water               /expertise-energy         301
+/expertise-water.html          /expertise-energy         301
+/expertise-climate             /expertise-agriculture    301
+/expertise-climate.html        /expertise-agriculture    301
+/strata-app                    /strata-guide             301
+/strata-app.html               /strata-guide             301
+/strata-data-sources           /strata-method            301
+/strata-data-sources.html      /strata-method            301

@@ -137,14 +137,14 @@
 <h2>The short version</h2>
 <ul>
 <li><strong>We use no cookies by default.</strong></li>
-<li>If you accept on the banner, we load a small <strong>analytics script</strong> served by our host, Vercel. It records aggregate page views and no personal identifiers.</li>
+<li>If you accept on the banner, we load a small <strong>analytics script</strong> served by our host, Cloudflare. It records aggregate page views and no personal identifiers.</li>
 <li>If you reject, nothing loads. Your choice is stored in your browser (in <code>localStorage</code>) so we do not ask again.</li>
 <li>You can change your mind any time via the <strong>Cookie preferences</strong> link in the footer.</li>
 </ul>
 <p>That is it. The rest of this page is the detail behind those four sentences.</p>
 <hr>
 <h2>What we store in your browser</h2>
-<div class="table-wrap"><table class="tbl"><thead><tr><th>Name</th><th>Type</th><th>Set by</th><th>Purpose</th><th>Duration</th></tr></thead><tbody><tr><td><code>tl_consent_v1</code></td><td>localStorage</td><td>This site</td><td>Remembers your cookie choice so the banner does not reappear on every visit</td><td>Until you clear your browser storage or reset it via <em>Cookie preferences</em></td></tr><tr><td>Vercel Web Analytics session key</td><td>localStorage</td><td>Vercel (only if you accept)</td><td>Aggregates page views without identifying you</td><td>Per your browser's storage policy; not sent to any third-party ad network</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="tbl"><thead><tr><th>Name</th><th>Type</th><th>Set by</th><th>Purpose</th><th>Duration</th></tr></thead><tbody><tr><td><code>tl_consent_v1</code></td><td>localStorage</td><td>This site</td><td>Remembers your cookie choice so the banner does not reappear on every visit</td><td>Until you clear your browser storage or reset it via <em>Cookie preferences</em></td></tr><tr><td>Cloudflare Web Analytics beacon</td><td>localStorage</td><td>Cloudflare (only if you accept)</td><td>Aggregates page views without identifying you</td><td>Per your browser's storage policy; not sent to any third-party ad network</td></tr></tbody></table></div>
 <p>We do <strong>not</strong> set any advertising, marketing or cross-site tracking cookies.</p>
 <p>We do <strong>not</strong> use pixels, fingerprinting, session replay, heat-mapping or third-party embeds that set cookies.</p>
 <hr>
@@ -167,7 +167,7 @@
 <h2>Third-party services</h2>
 <p>The site relies on two third-party services. Neither sets marketing cookies.</p>
 <ul>
-<li><strong>Vercel</strong> hosts the site and serves the optional analytics script. Their <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">privacy notice</a> covers their side.</li>
+<li><strong>Cloudflare</strong> hosts the site and serves the optional analytics script. Their <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">privacy notice</a> covers their side.</li>
 <li><strong>FormSubmit</strong> relays the <a href="/contact">contact form</a> submissions to our inbox. It does not set cookies on our behalf.</li>
 </ul>
 <p>External links in articles (to journals, statistical sources, open datasets, other organisations) may set their own cookies once you click through, under their own rules. We do not control those.</p>
@@ -179,7 +179,7 @@
 <li>Clear your browser's storage for this site to reset everything to first-visit.</li>
 <li>Set your browser to reject storage on this site; the site will still work, and no analytics will load.</li>
 </ul>
-<p>If you switch from Accept to Reject, we stop loading the analytics script on your next visit. The Vercel storage key associated with the previous session will expire on its own; we do not have a way to reach into your browser and delete it.</p>
+<p>If you switch from Accept to Reject, we stop loading the analytics script on your next visit. The Cloudflare storage key associated with the previous session will expire on its own; we do not have a way to reach into your browser and delete it.</p>
 <hr>
 <h2>What happens if you do nothing</h2>
 <p>If you close the banner without picking, no consent is recorded and no analytics load. The banner re-appears next visit. This is deliberate: no click, no consent, no tracking.</p>

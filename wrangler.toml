@@ -1,0 +1,12 @@
+# wrangler.toml
+#
+# Pinned here only so `wrangler pages dev` picks up the right compat date
+# and so the project name is explicit for anyone running wrangler locally.
+# The real production build is driven by the Cloudflare Pages dashboard.
+
+name = "transitions-lab"
+compatibility_date = "2026-11-15"
+pages_build_output_dir = "."
+
+[build]
+command = "python3 _build.py"

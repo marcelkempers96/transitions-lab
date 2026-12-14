@@ -18,11 +18,11 @@ For any question about this policy, or to exercise any of the rights below, writ
 
 The Lab's website is deliberately light-touch. There are three categories of data we may handle, and none of them without you triggering it.
 
-**Analytics, only if you consent.** If you accept cookies on the banner, we load a privacy-respecting analytics script served by our hosting provider, Vercel. It tells us which pages are read and how many people read them, so we can decide what to write next. It does not identify you, does not follow you across other sites, and does not use advertising cookies. If you reject, none of it loads. You can revisit that decision any time via the *Cookie preferences* link in the footer.
+**Analytics, only if you consent.** If you accept cookies on the banner, we load a privacy-respecting analytics script served by our hosting provider, Cloudflare. It tells us which pages are read and how many people read them, so we can decide what to write next. It does not identify you, does not follow you across other sites, and does not use advertising cookies. If you reject, none of it loads. You can revisit that decision any time via the *Cookie preferences* link in the footer.
 
 **Contact form submissions.** When you write to us using the [contact form](/contact), your message, name and email address are relayed to us by a third-party service (FormSubmit) and land in our inbox. We use them to reply to you and to keep an ordinary record of correspondence. Nothing more.
 
-**Server logs.** Our host, Vercel, keeps short-term server logs for security and reliability (rough things like time of request and IP address). We do not query, download or combine those logs with anything else.
+**Server logs.** Our host, Cloudflare, keeps short-term server logs for security and reliability (rough things like time of request and IP address). We do not query, download or combine those logs with anything else.
 
 We do **not** run advertising trackers, do **not** sell any data, do **not** share correspondence with third parties, and do **not** rent our mailing list because we do not have one.
 
@@ -40,9 +40,9 @@ We rely on:
 
 ## How long we keep things
 
-- **Analytics**: aggregate views only, retained by Vercel per their default retention. No individual visitor is identifiable in them.
+- **Analytics**: aggregate views only, retained by Cloudflare per their default retention. No individual visitor is identifiable in them.
 - **Contact-form messages**: kept while a conversation is active and for a reasonable follow-up window afterwards, then archived or deleted on request.
-- **Server logs**: kept by Vercel per their own policy; we do not extend or copy them.
+- **Server logs**: kept by Cloudflare per their own policy; we do not extend or copy them.
 
 ---
 
@@ -63,7 +63,7 @@ Write to us via the [contact page](/contact) and we will respond within a reason
 
 ## Third parties we rely on
 
-- **Vercel** hosts the site and serves the analytics script. Their privacy statement covers their side of that arrangement.
+- **Cloudflare** hosts the site and serves the analytics script. Their [privacy notice](https://www.cloudflare.com/privacypolicy/) covers their side.
 - **FormSubmit** relays contact-form submissions to our email inbox. Their privacy statement covers their side.
 
 We picked these because they do the specific job we needed and stay out of the way otherwise. If we ever change host or form provider, we will update this page and re-request consent where the framework requires it.
