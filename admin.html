@@ -95,9 +95,16 @@
   .bar{display:block;position:relative;height:6px;background:rgba(217,209,190,.5);margin-top:4px}
   .bar>span{display:block;height:100%;background:var(--butter)}
 
-  svg.chart{width:100%;height:160px;display:block}
+  svg.chart{width:100%;height:170px;display:block}
   svg.chart rect{fill:var(--butter)}
   svg.chart text{font-family:'Inter',sans-serif;font-size:10px;fill:var(--mute)}
+  svg.chart path.area{fill:var(--butter);fill-opacity:.32;stroke:none}
+  svg.chart path.line{fill:none;stroke:var(--butter-ink);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+  svg.chart circle.endpoint{fill:var(--butter-ink)}
+  svg.chart line.grid{stroke:var(--rule);stroke-width:1;stroke-dasharray:2 3;opacity:.7}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:22px 0 10px}
+  .section-head h2{font-size:17px;margin:0}
+  .section-head .sub{font-family:'Inter',sans-serif;font-weight:400;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
 
   .heatmap{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;margin-top:4px}
   .heatmap .cell{aspect-ratio:1/1;background:rgba(217,209,190,.5)}
@@ -164,34 +171,49 @@
     <div class="kpi"><div class="n" id="k-subs">—</div><div class="k">Subscribers</div></div>
   </section>
 
-  <div class="card">
-    <h2>Daily visits <span class="sub" id="daily-sub">Last 30 days</span></h2>
-    <svg class="chart" id="chart-daily" viewBox="0 0 600 160" preserveAspectRatio="none"></svg>
-  </div>
-
+  <div class="section-head"><h2>Visits</h2><span class="sub">Line trends</span></div>
   <div class="grid-2">
     <div class="card">
-      <h2>Top pages <span class="sub" id="pages-sub">All time</span></h2>
+      <h2>Daily visits <span class="sub" id="daily-sub">Last 30 days</span></h2>
+      <svg class="chart" id="chart-daily" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+    </div>
+    <div class="card">
+      <h2>Subscriber growth <span class="sub" id="subs-growth-sub">Cumulative</span></h2>
+      <svg class="chart" id="chart-subs" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+    </div>
+  </div>
+
+  <div class="section-head"><h2>Content performance <span style="font-family:'Inter',sans-serif;font-size:13px;font-weight:400;color:var(--mute);margin-left:6px">which pages are earning their keep</span></h2><span class="sub">SEO signal</span></div>
+  <div class="grid-2">
+    <div class="card">
+      <h2>Top pages <span class="sub" id="pages-sub">All pages, all time</span></h2>
       <div id="t-pages"></div>
     </div>
+    <div class="card">
+      <h2>Top articles &amp; cases <span class="sub" id="articles-sub">Insights and case studies only</span></h2>
+      <div id="t-articles"></div>
+    </div>
+  </div>
+
+  <div class="section-head"><h2>Audience &amp; sources</h2><span class="sub">Where traffic comes from</span></div>
+  <div class="grid-2">
     <div class="card">
       <h2>Traffic sources <span class="sub" id="sources-sub">Where visitors came from</span></h2>
       <div id="t-sources"></div>
     </div>
-  </div>
-
-  <div class="grid-2">
     <div class="card">
       <h2>Countries <span class="sub">By visit count</span></h2>
       <div id="t-countries"></div>
     </div>
-    <div class="card">
-      <h2>Hour of day (UTC) <span class="sub">When they arrive</span></h2>
-      <div class="heatmap" id="heatmap"></div>
-      <div class="heatmap labels" id="heatmap-labels"></div>
-    </div>
   </div>
 
+  <div class="card">
+    <h2>Hour of day (UTC) <span class="sub">When they arrive</span></h2>
+    <div class="heatmap" id="heatmap"></div>
+    <div class="heatmap labels" id="heatmap-labels"></div>
+  </div>
+
+  <div class="section-head"><h2>Sign-ups</h2><span class="sub" id="subs-head-sub">Members on the list</span></div>
   <div class="card">
     <h2>Subscribers <span class="sub" id="subs-sub">Newest first</span></h2>
     <div id="t-subs"></div>
@@ -224,9 +246,13 @@
     kSubs:       document.getElementById('k-subs'),
     dailySub:    document.getElementById('daily-sub'),
     chartDaily:  document.getElementById('chart-daily'),
+    chartSubs:   document.getElementById('chart-subs'),
+    subsGrowthSub: document.getElementById('subs-growth-sub'),
     pagesSub:    document.getElementById('pages-sub'),
     sourcesSub:  document.getElementById('sources-sub'),
+    articlesSub: document.getElementById('articles-sub'),
     tPages:      document.getElementById('t-pages'),
+    tArticles:   document.getElementById('t-articles'),
     tSources:    document.getElementById('t-sources'),
     tCountries:  document.getElementById('t-countries'),
     heatmap:     document.getElementById('heatmap'),
@@ -318,38 +344,124 @@
     el.sourcesSub.textContent = 'All time · ' + (v.sources ? v.sources.length : 0) + ' sources';
     el.subsSub.textContent  = fmt(subs.length) + ' total';
 
-    renderDaily(v.daily || []);
+    renderLineSeries(el.chartDaily, v.daily || [], { tooltip: 'visits' });
+    renderSubsGrowth(subs);
     renderTable(el.tPages,     v.pages     || [], 'Page',    'Visits', { linkify: true });
+    renderTable(el.tArticles,  articlesOnly(v.pages || []), 'Article or case', 'Visits', { linkify: true });
     renderTable(el.tSources,   v.sources   || [], 'Source',  'Visits', { withBar: true });
     renderTable(el.tCountries, v.countries || [], 'Country', 'Visits', { withBar: true, countryLabel: true });
     renderHeatmap(v.hours || new Array(24).fill(0));
     renderSubs(subs);
+
+    // Content-performance subheader: how many of the top pages are articles.
+    var arts = articlesOnly(v.pages || []);
+    var artSum = 0; for (var ai = 0; ai < arts.length; ai++) artSum += (arts[ai][1]|0);
+    el.articlesSub.innerHTML = fmt(arts.length) + ' articles &middot; ' + fmt(artSum) + ' visits';
   }
 
-  function renderDaily(daily){
-    var w = 600, h = 160, pad = 10;
+  // Keep only page paths that look like editorial content: /insight-*, /case-*,
+  // /strata*, and /articles. Drop homepage, resource and navigation pages.
+  function articlesOnly(pages){
+    var out = [];
+    for (var i = 0; i < pages.length; i++){
+      var p = pages[i] && pages[i][0] || '';
+      if (/^\/(insight|case)-/.test(p) || p === '/articles' || /^\/strata/.test(p)){
+        out.push(pages[i]);
+      }
+    }
+    return out;
+  }
+
+  // Generic line chart with soft area fill. Accepts a series of [label, n]
+  // pairs (same shape as v.daily). Draws a smooth polyline, a lower area,
+  // a horizontal mid-grid line, and three axis-date labels.
+  function renderLineSeries(host, series, opts){
+    opts = opts || {};
+    var w = 600, h = 170, padL = 10, padR = 10, padT = 12, padB = 22;
+    if (!series.length){ host.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No data yet.</text>'; return; }
     var max = 0;
-    for (var i = 0; i < daily.length; i++) if ((daily[i][1]|0) > max) max = daily[i][1]|0;
+    for (var i = 0; i < series.length; i++) if ((series[i][1]|0) > max) max = series[i][1]|0;
     if (max === 0) max = 1;
-    var bw = (w - pad * 2) / Math.max(daily.length, 1);
-    var bars = '';
-    for (var j = 0; j < daily.length; j++){
-      var val = daily[j][1]|0;
-      var bh  = Math.round(((h - pad * 2 - 18) * val) / max);
-      var x   = Math.round(pad + j * bw) + 1;
-      var y   = h - pad - 18 - bh;
-      bars += '<rect x="'+x+'" y="'+y+'" width="'+Math.max(1, Math.floor(bw)-2)+'" height="'+bh+'"><title>'+esc(daily[j][0])+': '+val+'</title></rect>';
+    var n = series.length;
+    var dx = (n > 1) ? (w - padL - padR) / (n - 1) : 0;
+    var yScale = function(v){ return padT + (h - padT - padB) * (1 - (v / max)); };
+    var pts = [];
+    for (var j = 0; j < n; j++){
+      var x = padL + dx * j;
+      var y = yScale(series[j][1]|0);
+      pts.push([x, y]);
     }
-    // light axis labels: first, mid, last date
-    var labs = '';
-    if (daily.length){
-      labs += '<text x="'+pad+'" y="'+(h - 2)+'">'+esc(daily[0][0])+'</text>';
-      var midI = Math.floor(daily.length / 2);
-      var midX = Math.round(pad + midI * bw);
-      labs += '<text x="'+midX+'" y="'+(h - 2)+'" text-anchor="middle">'+esc(daily[midI][0])+'</text>';
-      labs += '<text x="'+(w - pad)+'" y="'+(h - 2)+'" text-anchor="end">'+esc(daily[daily.length - 1][0])+'</text>';
+    // Build smooth path using midpoint smoothing.
+    var line = 'M ' + pts[0][0].toFixed(1) + ' ' + pts[0][1].toFixed(1);
+    for (var k = 1; k < pts.length; k++){
+      var mx = (pts[k-1][0] + pts[k][0]) / 2;
+      var my = (pts[k-1][1] + pts[k][1]) / 2;
+      line += ' Q ' + pts[k-1][0].toFixed(1) + ' ' + pts[k-1][1].toFixed(1)
+           + ' ' + mx.toFixed(1) + ' ' + my.toFixed(1);
     }
-    el.chartDaily.innerHTML = bars + labs;
+    // Pin the last point.
+    line += ' L ' + pts[n-1][0].toFixed(1) + ' ' + pts[n-1][1].toFixed(1);
+    var baselineY = (h - padB).toFixed(1);
+    var area = line
+      + ' L ' + pts[n-1][0].toFixed(1) + ' ' + baselineY
+      + ' L ' + pts[0][0].toFixed(1)   + ' ' + baselineY + ' Z';
+    var midY = yScale(max / 2).toFixed(1);
+    var svg = '';
+    svg += '<line class="grid" x1="'+padL+'" y1="'+midY+'" x2="'+(w-padR)+'" y2="'+midY+'"></line>';
+    svg += '<path class="area" d="'+area+'"></path>';
+    svg += '<path class="line" d="'+line+'"></path>';
+    svg += '<circle class="endpoint" cx="'+pts[n-1][0].toFixed(1)+'" cy="'+pts[n-1][1].toFixed(1)+'" r="3"></circle>';
+    // Hover tooltips via <title>: one tiny invisible rect per datapoint.
+    for (var t = 0; t < n; t++){
+      var rx = (pts[t][0] - Math.max(dx/2, 4)).toFixed(1);
+      var rw = Math.max(dx, 8).toFixed(1);
+      svg += '<rect x="'+rx+'" y="'+padT+'" width="'+rw+'" height="'+(h - padT - padB)+'" fill="transparent"><title>'
+          + esc(series[t][0]) + ': ' + (series[t][1]|0) + ' ' + esc(opts.tooltip || 'value') + '</title></rect>';
+    }
+    // Axis labels.
+    svg += '<text x="'+padL+'" y="'+(h - 4)+'">'+esc(series[0][0])+'</text>';
+    if (n > 2){
+      var midI = Math.floor(n / 2);
+      var midX = (padL + dx * midI).toFixed(1);
+      svg += '<text x="'+midX+'" y="'+(h - 4)+'" text-anchor="middle">'+esc(series[midI][0])+'</text>';
+    }
+    svg += '<text x="'+(w - padR)+'" y="'+(h - 4)+'" text-anchor="end">'+esc(series[n-1][0])+'</text>';
+    // Max-value tag.
+    svg += '<text x="'+(w - padR)+'" y="'+(padT + 2)+'" text-anchor="end" style="fill:var(--butter-ink);font-weight:500">peak '+max+'</text>';
+    host.innerHTML = svg;
+  }
+
+  // Build a cumulative series from a subscriber list and draw it.
+  function renderSubsGrowth(subs){
+    if (!subs || !subs.length){
+      el.chartSubs.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No sign-ups yet.</text>';
+      el.subsGrowthSub.textContent = 'Cumulative';
+      return;
+    }
+    var byDay = {};
+    for (var i = 0; i < subs.length; i++){
+      var at = (subs[i] && subs[i].at) || '';
+      var d  = at ? at.slice(0, 10) : '';
+      if (!d) continue;
+      byDay[d] = (byDay[d] || 0) + 1;
+    }
+    var days = Object.keys(byDay).sort();
+    if (!days.length){
+      el.chartSubs.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No dated sign-ups.</text>';
+      return;
+    }
+    // Fill missing days between first and last so the line reads as calendar time.
+    var out = [];
+    var start = new Date(days[0] + 'T00:00:00Z');
+    var end   = new Date(days[days.length - 1] + 'T00:00:00Z');
+    var running = 0;
+    for (var t = new Date(start); t <= end; t.setUTCDate(t.getUTCDate() + 1)){
+      var iso = t.toISOString().slice(0, 10);
+      running += (byDay[iso] || 0);
+      out.push([iso, running]);
+    }
+    renderLineSeries(el.chartSubs, out, { tooltip: 'subscribers' });
+    el.subsGrowthSub.innerHTML = running + ' total &middot; ' + out.length + ' days';
   }
 
   function renderTable(host, rows, headL, headR, opts){
