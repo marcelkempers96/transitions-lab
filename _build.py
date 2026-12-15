@@ -1610,6 +1610,83 @@ FONT_LINKS = (
 )
 
 
+# ────────────────────────────────────────────────────────────────────────────
+# Structured data (JSON-LD)
+# ────────────────────────────────────────────────────────────────────────────
+
+def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str:
+    """Per-page JSON-LD. Emits BreadcrumbList + a page-type-specific schema
+    (Article for insight-*, Report for case-*, WebPage for the rest)."""
+    if slug == "index":
+        # Home already carries a fuller WebSite + Organization graph injected
+        # by build_home(); avoid duplicating it here.
+        return ""
+    # Breadcrumb
+    crumbs = [("Home", f"{SITE_URL}/")]
+    section_parent = SECTION_NAV_PARENT.get(slug) if "SECTION_NAV_PARENT" in globals() else None
+    # Pick a section anchor by slug prefix for common families
+    if slug.startswith("insight-"):
+        crumbs.append(("Articles", f"{SITE_URL}/articles"))
+    elif slug.startswith("case-"):
+        crumbs.append(("Case studies", f"{SITE_URL}/case-studies"))
+    elif slug.startswith("expertise-"):
+        crumbs.append(("What we do", f"{SITE_URL}/what-we-do"))
+    elif slug in {"about","contact","who-we-serve","for-funders","for-consortia",
+                   "capability-statement","researchers","how-it-works"}:
+        crumbs.append(("About the Lab", f"{SITE_URL}/about"))
+    crumbs.append((title, canonical))
+    breadcrumb = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type":"ListItem","position":i+1,"name":name,"item":url}
+            for i,(name,url) in enumerate(crumbs)
+        ],
+    }
+    # Page-type schema
+    if slug.startswith("insight-"):
+        page = {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": title,
+            "description": description,
+            "url": canonical,
+            "mainEntityOfPage": canonical,
+            "inLanguage": "en-GB",
+            "author": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab","logo":{"@type":"ImageObject","url":f"{SITE_URL}/assets/logo-dark.png"}},
+            "image": f"{SITE_URL}/assets/og/{slug}.png",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+        }
+    elif slug.startswith("case-"):
+        page = {
+            "@context": "https://schema.org",
+            "@type": "Report",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "author": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+        }
+    else:
+        page = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+        }
+    return (
+        '<script type="application/ld+json">' + json.dumps(breadcrumb, separators=(',',':')) + '</script>'
+        '<script type="application/ld+json">' + json.dumps(page,       separators=(',',':')) + '</script>'
+    )
+
+
 def page_shell(*, slug: str, title: str, description: str, body: str,
                noindex: bool = False, extra_head: str = "") -> str:
     """Wrap body content in the shared page shell."""
@@ -1650,6 +1727,8 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <meta name="description" content="{htmllib.escape(description, quote=True)}">
 <meta name="author" content="Transitions Lab">
 <meta name="robots" content="{robots}">
+<meta name="googlebot" content="{robots}, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="google-site-verification" content="REPLACE_WITH_GSC_TOKEN">
 <meta name="theme-color" content="#F5EDDD">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
@@ -1681,6 +1760,7 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <meta name="twitter:image:alt" content="{htmllib.escape(full_title, quote=True)}">
 {FONT_LINKS}
 <link rel="stylesheet" href="/assets/theme.css?v={ASSET_CSS_V}">
+{_page_jsonld(slug, title, description, canonical)}
 {extra_head}
 </head>
 <body data-page="{slug}">
@@ -2721,7 +2801,8 @@ def build_home() -> str:
         '"alternateName":"transitionslab.org",'
         '"description":' + json.dumps(description) + ','
         '"inLanguage":"en-GB",'
-        '"publisher":{"@id":"' + SITE_URL + '/#org"}'
+        '"publisher":{"@id":"' + SITE_URL + '/#org"},'
+        '"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"' + SITE_URL + '/articles?q={search_term_string}"},"query-input":"required name=search_term_string"}'
         '},'
         '{'
         '"@type":"Organization",'
