@@ -282,6 +282,7 @@ FINAL_CTA_PAGES: set[str] = {
     "who-we-serve",
     "what-we-do",
     "for-funders",
+    "for-consortia",
     "esf-social-innovation",
 }
 
@@ -453,6 +454,7 @@ HERO_COLOR: dict[str, str] = {
     "insight-the-saving-is-agreed": "butter",
     "insight-values-in-the-niche": "forest",
     "for-funders": "cobalt",
+    "for-consortia": "cobalt",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
     # Method / framework pages (deep cobalt)
@@ -475,6 +477,7 @@ ABOUT = [
     ("about", "About the Lab"),
     ("who-we-serve", "Who we serve"),
     ("for-funders", "For Funders"),
+    ("for-consortia", "For Consortia"),
     ("how-it-works", "How It Works"),
 ]
 
@@ -882,6 +885,10 @@ META: dict[str, dict[str, str]] = {
         "title": "For Funders | Portfolio Verification, SROI & the Funder Dashboard | Transitions Lab",
         "description": "Independent, field-verified evidence of what a grant portfolio is actually achieving. SROI to standard, portfolio benchmarking, and a dashboard behind which every figure has been checked.",
     },
+    "for-consortia": {
+        "title": "For Horizon Europe Consortia | Impact, Evaluation & Engagement Work Packages | Transitions Lab",
+        "description": "A non-academic partner for the impact, socio-economic evaluation, stakeholder engagement and exploitation work packages in Horizon Europe, MSCA Staff Exchanges, Erasmus+ and WIDERA consortia. Four standard WPs ready to paste into Part B.",
+    },
     "capability-statement": {
         "title": "Capability Statement | Transitions Lab",
         "description": "The Lab's field-research capabilities, methods, programme reach and engagement types. Independent, evidence-first work designed for decisions that cannot be settled from a desk.",
@@ -1196,6 +1203,7 @@ STUB_TITLES: dict[str, str] = {
     "insight-incumbents-second-life": "The Incumbent's Second Life",
     "qualitative-vs-quantitative": "Qualitative vs Quantitative",
     "for-funders": "For Funders",
+    "for-consortia": "For Consortia",
     "insight-the-reporting-loop": "The Reporting Loop",
     "expertise-energy": "Energy & Water Systems",
     "expertise-agriculture": "Agriculture & Ecosystems",
@@ -1907,6 +1915,7 @@ CRUMB_PARENT: dict[str, str | None] = {
     # The Lab tree (About is the section landing)
     "who-we-serve":             "about",
     "for-funders":              "about",
+    "for-consortia":            "about",
     "capability-statement":     "about",
     "contact":                  "about",
     "researchers":              "about",
@@ -2952,7 +2961,7 @@ def build_search_index() -> tuple[str, int]:
         if slug.startswith("insight-"): return "Article"
         if slug.startswith("expertise-"): return "Programme"
         if slug == "expertise": return "Programme"
-        if slug in {"about", "contact", "who-we-serve", "for-funders",
+        if slug in {"about", "contact", "who-we-serve", "for-funders", "for-consortia",
                     "capability-statement", "researchers"}: return "The Lab"
         if slug in {"field-research", "impact-measurement", "interview-guide",
                     "qualitative-vs-quantitative", "impact-tracking-template",
