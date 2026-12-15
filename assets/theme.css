@@ -6612,3 +6612,106 @@ section.statement{
   .prose .finding-card[open] > p{padding-top:12px !important;}
   .prose div.finding-legend{gap:10px 16px;font-size:11px;}
 }
+
+/* ─────────────────────────────────────────────────────────────
+   For Consortia page: EU strip banner, responsive track-record
+   table, softened programme pills.
+   ───────────────────────────────────────────────────────────── */
+
+.eu-strip{
+  display:flex;align-items:center;gap:14px;
+  padding:14px 18px;margin:10px 0 24px;
+  background:var(--card-bg-grad);
+  border:1px solid var(--card-border);
+  border-radius:var(--card-radius);
+  box-shadow:var(--card-shadow);
+}
+.eu-strip .eu-flag{
+  flex:0 0 auto;width:56px;height:38px;
+  border-radius:2px;display:block;
+  box-shadow:0 1px 2px rgba(10,10,10,.1);
+}
+.eu-strip-text{
+  font-family:'Hanken Grotesk',sans-serif;
+  font-size:13.5px;line-height:1.5;color:var(--ink);
+}
+.eu-strip-text strong{font-weight:600;}
+@media(max-width:640px){
+  .eu-strip{gap:12px;padding:12px 14px;}
+  .eu-strip .eu-flag{width:48px;height:32px;}
+  .eu-strip-text{font-size:12.5px;}
+}
+
+/* Programme pill-row: soften the brutalist chrome so it matches the
+   soft-card refresh used elsewhere. The pills keep their colour
+   coding but drop the heavy drop shadow and ink border. */
+.pill-row.pill-row--soft .pill{
+  box-shadow:0 1px 2px rgba(10,10,10,.06), 0 4px 10px rgba(10,10,10,.05) !important;
+  border:1px solid rgba(10,10,10,.1) !important;
+  font-weight:500 !important;
+  letter-spacing:.08em !important;
+}
+.pill-row.pill-row--soft .pill:hover{
+  transform:translateY(-1px) !important;
+  box-shadow:0 2px 4px rgba(10,10,10,.08), 0 8px 18px rgba(10,10,10,.08) !important;
+}
+/* Mini EU flag badge on a pill to signal a European programme. */
+.pill .eu-mark{
+  display:inline-block;width:14px;height:10px;
+  background-image:url("/assets/img/eu-flag.svg");
+  background-size:cover;background-position:center;
+  border-radius:1px;vertical-align:middle;margin-right:7px;
+  box-shadow:0 1px 1px rgba(10,10,10,.2);
+}
+
+/* Responsive track-record table. Desktop renders a conventional
+   four-column table. Mobile stacks each row as a labelled card
+   using data-label attributes on every <td>. */
+.prose .work-table{
+  width:100%;border-collapse:collapse;margin:8px 0 18px;
+  font-size:14.5px;
+}
+.prose .work-table thead th{
+  text-align:left;font-weight:600;color:var(--ink);
+  font-family:'Hanken Grotesk',sans-serif;
+  font-size:12px;letter-spacing:.09em;text-transform:uppercase;
+  padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);
+}
+.prose .work-table tbody td{
+  padding:14px 12px 14px 0;
+  border-bottom:1px solid rgba(10,10,10,.08);
+  vertical-align:top;
+}
+.prose .work-table tbody td:last-child{padding-right:0;}
+.prose .work-table .tbl-sub{
+  display:block;color:var(--mute);font-size:12.5px;
+  font-weight:400;margin-top:2px;
+}
+@media(max-width:860px){
+  .prose .work-table thead{
+    position:absolute;left:-9999px;top:-9999px;
+  }
+  .prose .work-table,
+  .prose .work-table tbody,
+  .prose .work-table tr,
+  .prose .work-table td{display:block;width:100%;}
+  .prose .work-table tr{
+    background:var(--card-bg-grad);
+    border:1px solid var(--card-border);
+    border-radius:var(--card-radius);
+    box-shadow:var(--card-shadow);
+    padding:14px 16px;margin-bottom:12px;
+  }
+  .prose .work-table tbody td{
+    border-bottom:0;padding:8px 0 10px;
+    padding-left:0;
+  }
+  .prose .work-table tbody td:last-child{padding-bottom:0;}
+  .prose .work-table tbody td::before{
+    content:attr(data-label);
+    display:block;
+    font-family:'Hanken Grotesk',sans-serif;
+    font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;
+    color:var(--mute);margin-bottom:4px;
+  }
+}
