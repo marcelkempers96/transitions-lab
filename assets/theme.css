@@ -5976,15 +5976,25 @@ body,
 .what-card,
 .article-nav,
 .finding-card,
-.contact-cta-block,
-.flash-banner,
-.flash-banner--ink{
+.contact-cta-block{
   border:1px solid var(--card-border) !important;
   background:var(--card-bg-grad) !important;
   box-shadow:var(--card-shadow) !important;
   border-radius:var(--card-radius) !important;
   transition:transform .18s ease, box-shadow .2s ease, background .2s ease !important;
 }
+/* Flash banner is an announcement strip, not a card: it keeps its
+   loud dark/coloured plate with white text so the contrast reads. */
+.flash-banner,
+.flash-banner--ink,
+.flash-banner--cobalt{
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+.flash-banner{ background:var(--coral) !important; }
+.flash-banner--ink{ background:var(--ink) !important; }
+.flash-banner--cobalt{ background:var(--cobalt) !important; }
 .prose .whatwedo-card:hover,
 .prose .target-card:hover,
 .theory-map-card:hover,
