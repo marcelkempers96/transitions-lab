@@ -24,6 +24,11 @@
 
 <p class="paper-meta"><span class="article-reading-time">42 pp &middot; 20 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
+<figure class="paper-photo paper-photo--bleed">
+  <img src="/assets/img/insight-the-saving-is-agreed-hero.jpg" alt="Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk.">
+  <figcaption>A battery-swap station in Nairobi, April 2026. The visible pattern at the kiosk, who rides up, who waits, who leaves, is what twenty-three interviews turn into a frame.</figcaption>
+</figure>
+
 ## Abstract
 
 <p class="paper-abstract">Nairobi now has eleven thousand electric motorcycles on its roads and a lender who will put one in the hands of a rider for a fifteen thousand shilling deposit. Those two numbers are routinely used to argue that the switch to electric is <em>under way</em>. They settle less than they appear to. This paper sets out what twenty-three in-depth interviews with riders, mechanics, a lender's agent, a manufacturer and a policy adviser show about the decision as the receiving end experiences it: which rider switches, who the lender serves, and why the one rider who went back to petrol says payment pressure, not technology, broke him. We argue that the switch is better read as six overlapping decisions rather than one, taken at different points in time, by actors with different information. The paper identifies the six, locates where each one is binding today, and matches each to a policy intervention that would move it. The contribution is methodological as well as empirical: a procedure for counting switch decisions at the rider level that any field programme measuring e-mobility uptake can replicate, with baselines that cost less than ten per cent of what the typical Horizon-scale monitoring and evaluation line carries.</p>
@@ -190,12 +195,10 @@ Two petrol riders named battery availability as their condition for switching, s
 
 <figure class="paper-figure">
   <div class="paper-figure-label">Figure 2</div>
-  <div class="paper-figure-title">Reported peak-hour swap wait at the owned-battery hubs, Nairobi, January to April 2026</div>
-  <div class="paper-figure-placeholder" role="img" aria-label="Bar chart of reported peak-hour swap waits in minutes at three hubs: Lusaka Road 180 minutes median with range 90 to 240, Suguta Road 90 minutes median with range 30 to 180, Industrial Area 60 minutes median with range 15 to 180.">
-    <span class="paper-figure-tag">Figure to be set in the typeset edition.</span>
-  </div>
-  <p class="paper-figure-caption">Each bar is the self-reported median wait at a named hub during the two-to-six evening peak, with the interquartile range shown as a lighter bar underneath. The rental-pool model rider's reported median wait at the same intersections, read against zero minutes at the battery-subscription network, appears as a dashed horizontal line.</p>
-  <p class="paper-figure-source">Source: Transitions Lab fieldwork, Nairobi (n = 10 owned-battery riders, 1 subscription rider). Self-reported peak-hour waits averaged across the respondent's three most recent swaps.</p>
+  <div class="paper-figure-title">The hub at four in the afternoon: owned-battery riders and the queue</div>
+  <img class="paper-figure-photo" src="/assets/img/insight-four-hours-at-the-hub-hero.jpg" alt="Three yellow Uber-branded electric boda bodas lined up in a Nairobi car park, riders in high-vis vests, under a green and yellow canopy at a Roam charging hub.">
+  <p class="paper-figure-caption">A Roam charging hub in Nairobi during the two-to-six peak. The figure's quantitative version, a distribution of self-reported waits by hub, follows in the typeset edition. The field photograph above is what the quantitative distribution looks like at the point of observation: riders present, queue ordered, time passing.</p>
+  <p class="paper-figure-source">Source: Transitions Lab fieldwork, Nairobi, March 2026. Reported peak-hour wait distribution: n = 10 owned-battery riders, 1 subscription rider, self-reported, averaged across each respondent's three most recent swaps.</p>
 </figure>
 
 <div class="key-findings">
@@ -212,6 +215,11 @@ Two petrol riders named battery availability as their condition for switching, s
 ### 4.4 D4 · Repair: and the garage that cannot follow
 
 <p class="paper-lead">Routine electric upkeep is brakes, tyres and throttle. One rider had no fault in six months. Then a motor or controller fails, and the repair leaves the neighbourhood. Riders quote 30,000 to 60,000 shillings for a motor replacement, and about 10,000 for a controller, two to four months of daily repayments, routed through the manufacturer's service centre at its rate. One rider expected trouble after the first year of a two-year loan, which is also the point at which the loan still has a year to run.</p>
+
+<figure class="paper-photo">
+  <img src="/assets/img/insight-hands-never-still-hero.jpg" alt="A jua kali fundi welding under a motorcycle at a Nairobi roadside workshop, bright arc-weld sparks visible.">
+  <figcaption>A jua kali fundi at work at a roadside shop in Nairobi. The open market of fundis who keep petrol boda bodas running does not follow electric for two reasons: parts are routed through the manufacturer, and diagnostic tools are proprietary.</figcaption>
+</figure>
 
 The three mechanics interviewed hold between a fifth and two-fifths of their load in electric work. None had been trained on it. The repair economy that underwrites petrol boda bodas in Nairobi, the open market of jua kali fundis described in the Lab's companion reading (Transitions Lab, 2026c), does not follow electric for two reasons: parts are routed through the manufacturer, and the diagnostic tools are proprietary. A rider in that economy benefits from a dense, cheap, competitive repair layer. A rider on electric, in the same geography, benefits from none of it until the fault is one the manufacturer regards as under warranty. The rider who returned to petrol (treated in detail at section 4.6 below) named garages that cut wires instead of repairing them as his trigger. He was not describing malice. He was describing the capability gap.
 
@@ -258,6 +266,11 @@ The exit is a small-n finding carried by one respondent, and we report it with t
 The payment-pressure mechanism he described runs alongside the collateral mechanism the Lab has written about separately (Transitions Lab, 2026h). The ability to switch an asset off remotely is what made the asset financeable in his population. It is also what lets the lender turn a bad week into an escalating series of pressure events, routed through text messages and, for one rider, a visit from a recovery agent. For a rider whose income is daily and uneven by construction, the switchable collateral is not neutral: it transfers volatility that used to sit with the lender back onto the rider. The rider who returned to petrol said he wanted to be independent. What he meant was that his income's variance should fall on him in units of his own choosing, not in units set by a tracker.
 
 Two petrol riders who had not switched, interviewed in the same months, used the same word. Independent. Both read the daily repayment schedule as a loss of autonomy that mattered more to them than the fare uplift. The design question for D6 is whether the repayment schedule can carry a formal flex mechanism (a week of grace per quarter, keyed to the rider's observed usage) rather than running on hard daily charges that the switchable collateral then enforces. The Lab's cross-sector reading of pay-as-you-go lending in off-grid solar suggests that formal flex mechanisms, when they exist, are heavily used and improve retention more than they reduce yield (Nique and Smertnik, 2024).
+
+<figure class="paper-photo">
+  <img src="/assets/img/insight-hidden-energy-economy-hero.jpg" alt="Close-up of the hidden battery-charging cabinet in Nairobi's Industrial Area: a blue gate open, a white locker cabinet with fifteen numbered compartments, a solar panel bolted above, an orange motorbike partly visible.">
+  <figcaption>An informal charging cabinet behind a fabrication yard in Nairobi's Industrial Area. Riders protect the location, because it is faster than the hub. The ability to route around a lender's default queue is also a route around the lender's default schedule.</figcaption>
+</figure>
 
 <figure class="paper-figure">
   <div class="paper-figure-label">Figure 3</div>
