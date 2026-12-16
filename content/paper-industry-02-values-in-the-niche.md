@@ -24,6 +24,8 @@
 
 <p class="paper-meta"><span class="article-reading-time">44 pp &middot; 22 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-02-values-in-the-niche.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.2 MB</span></p>
+
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/insight-values-niche-hero.jpg" alt="Pyrolysis process plant at dusk against a deep blue sky: tall vertical distillation column with white access ladders and platforms, an orange flare stack burning on the right, horizontal and vertical process piping threading through the structure.">
   <figcaption>A pyrolysis process plant at dusk on the Port of Moerdijk. The <em>chemistry</em> works. Whether the technology scales depends less on the chemistry than on whether the actors around it share a value system strong enough to carry it.</figcaption>

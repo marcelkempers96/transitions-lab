@@ -7002,3 +7002,24 @@ body[data-page^="paper-"] section.light{padding-top:28px;}
   border:1px solid rgba(10,10,10,.08);
   box-shadow:0 1px 2px rgba(10,10,10,.04), 0 10px 26px rgba(10,10,10,.07);
 }
+
+/* Paper page: Download PDF button row sitting right under the
+   paper-meta line, and a quieter per-card download link on the
+   research catalogue. */
+.prose .paper-download{
+  margin:-10px 0 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;
+}
+.prose .paper-download .btn{font-size:14px;padding:9px 14px;}
+.prose .paper-download .pdf-size{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);
+}
+.research-catalog .paper-card-download{
+  display:inline-flex;align-items:center;gap:6px;
+  margin:4px 0 20px 2px;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--butter-ink);text-decoration:none;
+  border-bottom:1px solid var(--butter-ink);padding-bottom:1px;
+}
+.research-catalog .paper-card-download:hover{color:var(--ink);border-bottom-color:var(--ink);}

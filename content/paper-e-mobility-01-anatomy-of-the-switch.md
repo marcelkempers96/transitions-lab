@@ -24,6 +24,8 @@
 
 <p class="paper-meta"><span class="article-reading-time">42 pp &middot; 20 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-01-anatomy-of-a-switch.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 3.7 MB</span></p>
+
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/insight-the-saving-is-agreed-hero.jpg" alt="Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk.">
   <figcaption>A battery-swap station in Nairobi, April 2026. The visible pattern at the kiosk, who rides up, who waits, who leaves, is what twenty-three interviews turn into a frame.</figcaption>

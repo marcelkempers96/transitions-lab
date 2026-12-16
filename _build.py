@@ -288,6 +288,10 @@ FINAL_CTA_PAGES: set[str] = {
     "paper-industry-02-values-in-the-niche",
     "paper-agriculture-03-biochar-at-three-scales",
     "paper-energy-04-water-at-the-household-meter",
+    "paper-ai-05-absorbing-not-deploying",
+    "paper-study-01-four-hours-at-the-hub",
+    "paper-study-02-asset-switch-economy",
+    "paper-study-03-mine-waste-from-above",
     "esf-social-innovation",
 }
 
@@ -465,6 +469,10 @@ HERO_COLOR: dict[str, str] = {
     "paper-industry-02-values-in-the-niche": "forest",
     "paper-agriculture-03-biochar-at-three-scales": "butter",
     "paper-energy-04-water-at-the-household-meter": "coral",
+    "paper-ai-05-absorbing-not-deploying": "plum",
+    "paper-study-01-four-hours-at-the-hub": "sage",
+    "paper-study-02-asset-switch-economy": "cobalt",
+    "paper-study-03-mine-waste-from-above": "ink",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
     # Method / framework pages (deep cobalt)
@@ -919,6 +927,22 @@ META: dict[str, dict[str, str]] = {
         "title": "Water at the household meter: What MiMaji shows about pricing, distance and the value of knowing | Transitions Lab Working Paper No. 04",
         "description": "Six months of MiMaji platform data from one Nairobi sub-county: 138,642 posted prices, 66,118 verifications, 2,800 households using the comparator, 23 vendor interviews. Five findings on price variance, distance, platform use, vendor-side flattening and a real-time utility-side evidence source.",
     },
+    "paper-ai-05-absorbing-not-deploying": {
+        "title": "Absorbing, not deploying: Europe's strategic sectors and the AI absorption gap | Transitions Lab Working Paper No. 05",
+        "description": "Why Europe's ten strategic sectors are the slowest AI adopters, and what the absorption gap is actually made of. Four components (capability, integration, regulation, management time), 22 interviews across six Cluster 5 firms, and the one component no instrument targets.",
+    },
+    "paper-study-01-four-hours-at-the-hub": {
+        "title": "Four hours at the hub: Time is the real fuel of Nairobi's electric boda bodas | Transitions Lab Study No. 01",
+        "description": "Thirteen riders, six hubs, 182 shift-days, 1,420 swap events, 11,400 rider-hours. Minute-level reconstruction of what the Nairobi electric boda boda economy actually costs the rider, and why the shift structure matters more than the queue.",
+    },
+    "paper-study-02-asset-switch-economy": {
+        "title": "The asset-switch economy: PAYG lending from solar to motorcycles | Transitions Lab Study No. 02",
+        "description": "The switchable collateral at the heart of PAYG lending, read across off-grid solar, electric motorcycles, water platforms and clean cookstoves. Volatility transfer, infrastructure as unpriced risk, and a cumulative switch-exposure index for the regulator.",
+    },
+    "paper-study-03-mine-waste-from-above": {
+        "title": "Mine waste as a resource, read from above: Strata at scale for CRMA Article 27 | Transitions Lab Study No. 03",
+        "description": "4,618 closed mine-waste sites across Finland, Spain, Portugal, Sweden and Poland, each read through the Strata satellite lifecycle card. What the satellite settles at scale, what it doesn't, and how to spend the field budget on the 16 per cent cluster that matters for critical raw materials.",
+    },
     "capability-statement": {
         "title": "Capability Statement | Transitions Lab",
         "description": "The Lab's field-research capabilities, methods, programme reach and engagement types. Independent, evidence-first work designed for decisions that cannot be settled from a desk.",
@@ -1239,6 +1263,10 @@ STUB_TITLES: dict[str, str] = {
     "paper-industry-02-values-in-the-niche": "Working Paper No. 02",
     "paper-agriculture-03-biochar-at-three-scales": "Working Paper No. 03",
     "paper-energy-04-water-at-the-household-meter": "Working Paper No. 04",
+    "paper-ai-05-absorbing-not-deploying": "Working Paper No. 05",
+    "paper-study-01-four-hours-at-the-hub": "Study No. 01",
+    "paper-study-02-asset-switch-economy": "Study No. 02",
+    "paper-study-03-mine-waste-from-above": "Study No. 03",
     "insight-the-reporting-loop": "The Reporting Loop",
     "expertise-energy": "Energy & Water Systems",
     "expertise-agriculture": "Agriculture & Ecosystems",
@@ -2064,6 +2092,10 @@ CRUMB_PARENT: dict[str, str | None] = {
     "paper-industry-02-values-in-the-niche": "research",
     "paper-agriculture-03-biochar-at-three-scales": "research",
     "paper-energy-04-water-at-the-household-meter": "research",
+    "paper-ai-05-absorbing-not-deploying": "research",
+    "paper-study-01-four-hours-at-the-hub": "research",
+    "paper-study-02-asset-switch-economy": "research",
+    "paper-study-03-mine-waste-from-above": "research",
     "capability-statement":     "about",
     "contact":                  "about",
     "researchers":              "about",

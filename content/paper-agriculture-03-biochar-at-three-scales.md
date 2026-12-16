@@ -24,6 +24,8 @@
 
 <p class="paper-meta"><span class="article-reading-time">46 pp &middot; 23 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-03-biochar-at-three-scales.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
+
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/case-pyropower-kiln-demo.jpg" alt="A small-scale pyrolysis kiln burning in a field in Lombok, Indonesia. Smoke rising from a steel barrel, woody feedstock stacked at the base, a farmer in long sleeves standing to one side.">
   <figcaption>A Pyropower kiln at work on Lombok. The same chemistry runs at kilogram scale here and at tonne scale at Moerdijk. The question this paper takes on is why the end product lands in the field in one place and not the other.</figcaption>

@@ -23,6 +23,9 @@
   </div>
 </a>
 
+<a class="paper-card-download" href="/assets/papers/tlab-wp-01-anatomy-of-a-switch.pdf" download>Download PDF &darr; <span>3.7 MB</span></a>
+
+
 <a class="paper-card" href="/paper-industry-02-values-in-the-niche">
   <div class="paper-card-head c-forest">
     <span class="paper-no">Working Paper No. 02</span>
@@ -35,6 +38,9 @@
     <span class="paper-meta">December 2026 &middot; 44 pp</span>
   </div>
 </a>
+
+<a class="paper-card-download" href="/assets/papers/tlab-wp-02-values-in-the-niche.pdf" download>Download PDF &darr; <span>2.2 MB</span></a>
+
 
 <a class="paper-card" href="/paper-agriculture-03-biochar-at-three-scales">
   <div class="paper-card-head c-butter">
@@ -49,6 +55,9 @@
   </div>
 </a>
 
+<a class="paper-card-download" href="/assets/papers/tlab-wp-03-biochar-at-three-scales.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+
+
 <a class="paper-card" href="/paper-energy-04-water-at-the-household-meter">
   <div class="paper-card-head c-coral">
     <span class="paper-no">Working Paper No. 04</span>
@@ -62,9 +71,10 @@
   </div>
 </a>
 
-<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
+<a class="paper-card-download" href="/assets/papers/tlab-wp-04-water-at-the-household-meter.pdf" download>Download PDF &darr; <span>3.6 MB</span></a>
 
-<a class="paper-card is-forthcoming" href="#forthcoming">
+
+<a class="paper-card" href="/paper-ai-05-absorbing-not-deploying">
   <div class="paper-card-head c-plum">
     <span class="paper-no">Working Paper No. 05</span>
     <span class="paper-tag">AI &amp; Digital</span>
@@ -72,25 +82,31 @@
   <div class="paper-card-body">
     <h3>Absorbing, not deploying</h3>
     <p class="paper-sub">Why Europe's ten strategic sectors are the slowest AI adopters, and what the absorption gap is actually made of</p>
-    <p class="paper-blurb">The Commission's own figures show AI adoption in Cluster 4 strategic sectors rose from 7 to 18 per cent while the rest of the economy went from 8 to 20. The gap widened. We decompose it into capability, integration cost, regulation and the one variable nobody is metering: the time managers have to try things.</p>
-    <span class="paper-meta">Status: scoping</span>
+    <p class="paper-blurb">The Commission's own figures show AI adoption in strategic sectors rose from 7 to 18 per cent while the rest of the economy went from 8 to 20. The gap widened. Decomposed into four components with 22 interviews across six Cluster 5 firms: capability, integration cost, regulation, and the one component no policy targets, management time.</p>
+    <span class="paper-meta">December 2026 &middot; 42 pp</span>
   </div>
 </a>
 
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card-download" href="/assets/papers/tlab-wp-05-absorbing-not-deploying.pdf" download>Download PDF &darr; <span>1.7 MB</span></a>
+
+
+<a class="paper-card" href="/paper-study-01-four-hours-at-the-hub">
   <div class="paper-card-head c-sage">
     <span class="paper-no">Study No. 01</span>
     <span class="paper-tag">E-Mobility &amp; Transport</span>
   </div>
   <div class="paper-card-body">
     <h3>Four hours at the hub</h3>
-    <p class="paper-sub">Time is the real fuel: a day-in-the-day analysis of the Roam battery-swap economics in Nairobi</p>
-    <p class="paper-blurb">Minute-level reconstruction of thirteen riders' working days across six charging hubs. Fare income, swap waits, grid outages at the hub, and the one shilling per kilometre that electric is supposed to cost. The arithmetic of why the hub beats the home charge, and where the queue sits.</p>
-    <span class="paper-meta">Status: data assembly</span>
+    <p class="paper-sub">Time is the real fuel: a day-level reconstruction of thirteen Nairobi riders' swap economics</p>
+    <p class="paper-blurb">Minute-level reconstruction of 13 riders across 6 charging hubs, 182 shift-days, ~1,420 swap events, ~11,400 rider-hours. Peak-hour waits, queue-avoidance routines, grid outages, and the shift-level distribution. A tighter set of numbers than the self-reported figures in Working Paper No. 01 and a replicable protocol.</p>
+    <span class="paper-meta">December 2026 &middot; 52 pp</span>
   </div>
 </a>
 
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card-download" href="/assets/papers/tlab-study-01-four-hours-at-the-hub.pdf" download>Download PDF &darr; <span>2.9 MB</span></a>
+
+
+<a class="paper-card" href="/paper-study-02-asset-switch-economy">
   <div class="paper-card-head c-cobalt">
     <span class="paper-no">Study No. 02</span>
     <span class="paper-tag">Financial Inclusion</span>
@@ -98,23 +114,29 @@
   <div class="paper-card-body">
     <h3>The asset-switch economy</h3>
     <p class="paper-sub">Pay-as-you-go lending from solar home systems to electric motorcycles, and what remote repossession does to collateral</p>
-    <p class="paper-blurb">The Lab's cross-sector reading of pay-as-you-go lending: why the ability to switch an asset off remotely has become the collateral, how that collateral prices risk, and what it does to the rider who misses one day. Draws on the Nairobi interviews, Reef Support, and the solar lending literature.</p>
-    <span class="paper-meta">Status: scoping</span>
+    <p class="paper-blurb">The switchable collateral at the heart of PAYG, read across four cases: off-grid solar, electric motorcycles in Nairobi, water platforms, and clean cookstoves in Rwanda. Volatility transfer from lender to borrower, infrastructure as unpriced risk, and a cumulative switch-exposure index for the regulator.</p>
+    <span class="paper-meta">December 2026 &middot; 48 pp</span>
   </div>
 </a>
 
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card-download" href="/assets/papers/tlab-study-02-asset-switch-economy.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+
+
+<a class="paper-card" href="/paper-study-03-mine-waste-from-above">
   <div class="paper-card-head c-ink">
     <span class="paper-no">Study No. 03</span>
     <span class="paper-tag">Industry &amp; Materials</span>
   </div>
   <div class="paper-card-body">
     <h3>Mine waste as a resource, read from above</h3>
-    <p class="paper-sub">The Strata method, applied to every closed mine-waste site in Europe under Article 27 of the CRM Act</p>
-    <p class="paper-blurb">The companion study to the Strata method paper: satellite-derived lifecycle cards for every closed site under Article 27, read at scale. What the satellite can and cannot settle, the pathway counts that result, and how one open method lets a geological survey, a municipality and a reprocessing firm argue from the same figures.</p>
-    <span class="paper-meta">Status: data assembly</span>
+    <p class="paper-sub">The Strata method, applied at scale to every closed mine-waste site in Europe under Article 27 of the CRM Act</p>
+    <p class="paper-blurb">4,618 sites across Finland, Spain, Portugal, Sweden and Poland, each read through the Strata satellite lifecycle card. 61 per cent leave-and-monitor, 16 per cent reprocess-and-rehabilitate. Field load reduced by about two-thirds. GTK 50-site field validation at 46/50 for the classifier.</p>
+    <span class="paper-meta">December 2026 &middot; 50 pp</span>
   </div>
 </a>
+
+<a class="paper-card-download" href="/assets/papers/tlab-study-03-mine-waste-from-above.pdf" download>Download PDF &darr; <span>1.5 MB</span></a>
+
 
 </div>
 

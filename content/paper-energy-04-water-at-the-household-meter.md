@@ -24,6 +24,8 @@
 
 <p class="paper-meta"><span class="article-reading-time">44 pp &middot; 22 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-04-water-at-the-household-meter.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 3.6 MB</span></p>
+
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/case-mimaji-comparator-kiosk.jpg" alt="A water kiosk in a Nairobi informal settlement: steel drums, jerrycans stacked, a vendor seated at the window, hand-painted price in Kenyan shillings visible on the wall behind.">
   <figcaption>A water kiosk in Nairobi, April 2026. Every price the household pays is set at a window like this one, and every price reaches the next street through word of mouth. MiMaji replaces the word-of-mouth channel with a comparator that a buyer can open on a phone.</figcaption>

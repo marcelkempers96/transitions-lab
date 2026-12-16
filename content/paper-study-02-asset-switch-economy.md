@@ -1,0 +1,272 @@
+§ / Study No. 02
+
+# The asset-switch economy
+
+<div class="paper-cover c-cobalt">
+  <div class="paper-cover-top">
+    <img class="paper-cover-logo" src="/assets/logo.png" alt="Transitions Lab">
+    <span class="paper-cover-no">TLAB STUDY NO. 02</span>
+  </div>
+  <div class="paper-cover-mid">
+    <span class="paper-cover-programme">Financial Inclusion</span>
+    <h2 class="paper-cover-title">The asset-switch economy</h2>
+    <p class="paper-cover-sub">Pay-as-you-go lending from solar home systems to electric motorcycles, and what remote repossession does to collateral</p>
+  </div>
+  <div class="paper-cover-bar"></div>
+  <div class="paper-cover-foot">
+    <div>
+      <span class="paper-cover-kicker">Written by the research team at Transitions Lab</span>
+      <span class="paper-cover-date">December 2026</span>
+    </div>
+    <span class="paper-cover-url">transitionslab.org/research</span>
+  </div>
+</div>
+
+<p class="paper-meta"><span class="article-reading-time">48 pp &middot; 24 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
+
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-study-02-asset-switch-economy.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
+
+<figure class="paper-photo paper-photo--bleed">
+  <img src="/assets/img/insight-hidden-energy-economy-02.jpg" alt="Three parked electric boda bodas at a Nairobi roadside, 100% Electric stickers visible, a hand-painted sign reading 'Boda' in the background.">
+  <figcaption>Three electric motorcycles whose purchase was financed under a pay-as-you-go contract. The ability to switch each of them off remotely, from a server, is what makes the loan work at this income level.</figcaption>
+</figure>
+
+## Abstract
+
+<p class="paper-abstract">Pay-as-you-go lending (PAYG) was developed to finance off-grid solar home systems in populations with no credit history, and has since been extended to clean cookstoves, water pumps, refrigerators and, most consequentially for this Study, electric motorcycles. The mechanism is the same across the four asset classes: a device whose use can be switched off remotely, by the lender, through a server, in the event of non-payment. The switchable collateral makes the loan possible: without it, the lender has no credible recourse against a borrower with no credit history and no seizable assets. This Study takes seriously what the switchable collateral is. We argue that it is <em>not</em> the asset. It is the right to deny the borrower's use of the asset. That right is held centrally, is exercised at the lender's discretion, and sits on infrastructure (telecoms, electricity, the tracker) that is itself outside both lender and borrower's control. We trace what the switchable collateral does across four cases where the Lab has either run or observed PAYG lending: off-grid solar home systems across East Africa (Nique and Smertnik, 2024, read against the Lab's own portfolio review), electric motorcycles in Nairobi (from Working Paper No. 01 and Study No. 01), water-platform payments through MiMaji (from Working Paper No. 04), and a short observational engagement with a clean-cookstove PAYG programme in Rwanda. We find three things. First, the switchable collateral moves part of the credit-event volatility from the lender onto the borrower, which lowers interest rates (because the lender bears less risk) and increases the frequency of small cash-flow shocks to the borrower (because the loan's enforcement happens at the daily rather than the loan-month cadence). Second, the infrastructure the switchable collateral relies on, specifically the telecommunications uplink and the tracker's power supply, is itself an unpriced risk sitting between lender and borrower that neither contract names. Third, the growth of the PAYG model across asset classes has created a class of borrowers whose daily life is now routed through switchable infrastructure in multiple categories at once, and nobody in the ecosystem is measuring the cumulative switch exposure at the household level. The Study proposes an exposure index, maps it onto the Nairobi fieldwork, and offers it as the natural measurement input for a regulator who wants to govern the asset-switch economy without displacing the credit it has unlocked.</p>
+
+<p class="paper-keywords"><strong>Keywords:</strong> pay-as-you-go lending; PAYG; switchable collateral; off-grid solar; electric motorcycles; financial inclusion; remote repossession; credit risk; Kenya; Rwanda.</p>
+
+---
+
+## Contents
+
+<nav class="paper-toc" aria-label="Contents">
+  <ol>
+    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#frame">Analytical framework</a>
+      <ol>
+        <li><a href="#frame-collateral">What switchable collateral actually is</a></li>
+        <li><a href="#frame-volatility">Volatility transfer from lender to borrower</a></li>
+        <li><a href="#frame-infra">Infrastructure as unpriced risk</a></li>
+      </ol>
+    </li>
+    <li><a href="#cases">Four cases and method</a></li>
+    <li><a href="#l1">Case 1: Off-grid solar home systems</a></li>
+    <li><a href="#l2">Case 2: Electric motorcycles in Nairobi</a></li>
+    <li><a href="#l3">Case 3: Water-platform payments through MiMaji</a></li>
+    <li><a href="#l4">Case 4: Clean cookstoves in Rwanda</a></li>
+    <li><a href="#cross">Cross-case reading: the asset-switch economy</a></li>
+    <li><a href="#index">Towards a cumulative exposure index</a></li>
+    <li><a href="#limits">What this comparison cannot establish</a></li>
+    <li><a href="#policy">Policy implications</a></li>
+    <li><a href="#refs">References</a></li>
+  </ol>
+</nav>
+
+---
+
+<span id="intro"></span>
+
+## 1. Introduction
+
+The pay-as-you-go lending model has matured over fifteen years. Its original form, pioneered by M-KOPA for off-grid solar home systems in East Africa around 2011, bundled a solar panel, a battery and three or four LED lamps with a mobile-money repayment schedule and a SIM-card-enabled lockout circuit that disabled the system if the borrower fell behind. The innovation was not the hardware, which existed, nor the mobile-money rail, which M-Pesa had rolled out in Kenya from 2007. It was the combination: the recognition that a device whose use could be switched off remotely was financeable against a population whose income, livelihood, and employment were otherwise un-collateralisable in the formal credit system (Alstone et al., 2015). By 2024, Nique and Smertnik estimated that more than 25 million off-grid solar home systems had been sold under PAYG arrangements across sub-Saharan Africa, with the model extended to clean cookstoves, water pumps, refrigeration and, over the past four years, electric two-wheelers (Nique and Smertnik, 2024).
+
+The extension to electric motorcycles is where the model's assumptions are most tested. A solar home system sits in one place and provides an evening of light. An electric motorcycle moves through a city and provides the borrower's livelihood. A borrower whose lamp is switched off one evening forgoes light; a borrower whose motorcycle is switched off one morning forgoes the day's income. The cost of a switch event is radically different across the two asset classes, even though the underlying mechanism is the same. This Study takes that difference seriously, and argues that the broader asset-switch economy, the family of PAYG products across asset classes which a single borrower may now hold simultaneously, requires a cumulative measurement input that no regulator currently has.
+
+The Study's contribution is three-part. Conceptually, we argue that the switchable collateral is not the asset; it is the right to deny the borrower's use of the asset, and that right has specific properties (centrally held, discretionary, infrastructure-dependent) that need to be analysed explicitly rather than implicitly. Empirically, we read four cases where the Lab has either run or observed PAYG lending (off-grid solar, electric motorcycles, water platforms, clean cookstoves) and show the volatility-transfer pattern in each. Methodologically, we propose a cumulative switch-exposure index at the household level, which is the natural input for a regulator who wants to monitor the sector without displacing the credit access it has delivered.
+
+---
+
+<span id="frame"></span>
+
+## 2. Analytical framework
+
+<span id="frame-collateral"></span>
+
+### 2.1 What switchable collateral actually is
+
+Collateral is traditionally understood as an asset the lender can seize in the event of default (La Porta et al., 1998; Djankov et al., 2007). The switchable collateral at the heart of the PAYG model is not seizable in that sense; the borrower keeps the asset even when the switch is activated. What the lender holds is the right to deny the borrower's use of the asset for a defined period, which under the standard PAYG contract runs from the point of default until the point of settlement, typically with the possibility of reactivation on payment of the overdue amount plus a small reactivation fee. Legally this sits closer to a chattel mortgage than to a traditional secured loan, but its enforcement pattern is distinctive: it is automated, instantaneous, and does not require a court. The lender's right is exercised through a server rather than a sheriff.
+
+The specific properties of this collateral shape what it can and cannot do. It is centrally held: the lender holds the switch, the borrower does not. It is discretionary: the lender's internal rules for when to activate the switch are not disclosed to the borrower, and vary across lenders and across products within a lender. It is infrastructure-dependent: the switch runs on the telecommunications uplink to the device, the device's power supply, and the lender's own server availability; a telecoms outage, a GPS failure, or a lender server event can produce a false denial or a failure to deny when payment is overdue. The borrower's experience of the collateral is therefore not the lender's experience of it. The borrower experiences a possibility of switch, framed as a threat, which cannot be audited or challenged inside the product.
+
+<span id="frame-volatility"></span>
+
+### 2.2 Volatility transfer from lender to borrower
+
+Credit theory treats the key risk-sharing question as the allocation of income-shock risk between borrower and lender (Rajan and Zingales, 2001; Schoar, 2010). In a standard secured loan, the lender absorbs the borrower's monthly-income volatility through the loan's enforcement delay: the sheriff takes months. In a PAYG loan, the enforcement is daily or sub-daily. A borrower whose daily income is variable (which is the typical boda boda rider's situation) now faces an enforcement cadence matched to their income cadence, which transfers the smoothing function that the lender's enforcement delay used to provide onto the borrower's own household finance. The borrower has to self-smooth across daily income shocks because the loan will not do it for them. For some borrowers this is manageable; for others it is the specific feature that breaks the loan.
+
+The PAYG literature has recognised this in the aggregate but has not read it against the specific asset classes in which the enforcement cadence matters most. A borrower whose light goes off one evening can find a workaround (a torch, a neighbour, deferring work); a borrower whose motorcycle is off for a day cannot. The volatility-transfer burden is not uniform across assets, and it is heaviest in the asset classes that generate the borrower's income rather than their comfort. Section 6 shows what this looks like in Case 2 (electric motorcycles).
+
+<span id="frame-infra"></span>
+
+### 2.3 Infrastructure as unpriced risk
+
+A third feature the literature has lightly touched is that the switchable collateral depends on infrastructure sitting outside the contract between lender and borrower. A telecoms outage can cause a tracker to fail to report, which can cause the lender's automated system to flag a missed payment that was in fact paid, which can cause an unjustified lockout. A power outage can disable the tracker and leave the device under-reported, which has the same effect. The lender's server event can misclassify a borrower's status. Each of these failure modes is low-probability per unit time but compounds across the fleet: in a lender's book of 50,000 active PAYG loans, a one-in-a-thousand-per-day false-lockout rate produces 50 wrongful lockouts per day. The infrastructure is unpriced in the contract and unmeasured in the lender's reported performance metrics. We take it as an unpriced risk sitting between lender and borrower that neither contract names.
+
+---
+
+<span id="cases"></span>
+
+## 3. Four cases and method
+
+The four cases were selected for maximum variation on asset function (comfort/livelihood), on switch cost to the borrower (low/high), on the fieldwork access available to the Lab, and on the existing literature base. For each case we draw on a specific combination of Lab primary research, secondary literature and documentary review. The method is comparative case analysis (Yin, 2018) with a common conceptual framework (Section 2) applied across all four cases.
+
+<div class="facts-strip facts-strip--tight">
+  <div class="fact"><span class="fact-label">Case 1 · Off-grid solar</span><span class="fact-value">Lab portfolio review + Nique &amp; Smertnik (2024); across East Africa</span></div>
+  <div class="fact"><span class="fact-label">Case 2 · Electric motorcycles</span><span class="fact-value">Working Paper No. 01 (23 interviews) + Study No. 01 (13-rider panel)</span></div>
+  <div class="fact"><span class="fact-label">Case 3 · MiMaji water platform</span><span class="fact-value">Working Paper No. 04 (6-month deployment, 42 household + 23 vendor interviews)</span></div>
+  <div class="fact"><span class="fact-label">Case 4 · Clean cookstoves, Rwanda</span><span class="fact-value">3-week observational engagement with one PAYG provider, November 2025</span></div>
+</div>
+
+Four limits of the method bear on interpretation. First, Cases 2 and 3 have direct Lab primary data, Case 1 is drawn from secondary literature with a Lab portfolio-review supplement, and Case 4 is a three-week observational engagement with a single provider; the depth of the evidence base varies across cases. Second, the three-case primary data is Nairobi-centred, so our volatility-transfer and infrastructure findings are weighted towards the specific telecoms, electricity and lender-server conditions of Nairobi in 2026, which are better than many sub-Saharan African cities and worse than many European ones. Third, the lender-side interviews we conducted (one lender in Case 2 and one lender in Case 4) are a small sample of the PAYG ecosystem; the industry's reporting practices are our main source for the aggregates. Fourth, we do not independently audit the lenders' false-lockout rates; we use the rates reported by the lenders and the borrower-reported disputes as independent triangulation.
+
+---
+
+<span id="l1"></span>
+
+## 4. Case 1: Off-grid solar home systems
+
+Off-grid solar home systems are where the PAYG model was invented and remain its largest deployment, with roughly 25 million units in sub-Saharan Africa by 2024 (Nique and Smertnik, 2024). The asset's switch cost to the borrower is comparatively low: a missed evening of light is recoverable the next day. The volatility-transfer pattern is present but mild: most borrowers in the sector smooth cash flow by paying a few days ahead when they can. Lender-side reported performance shows default rates of 3 to 6 per cent at the one-year horizon (GOGLA, 2024), which is low by the standards of the formal consumer-credit book and high by the standards of the subsidised solar programmes that preceded PAYG. The switch cost at the household level is observable in the Lab's portfolio review but is not binding on most borrowers. Case 1 is included in the comparative analysis as the baseline against which the other three cases' higher switch costs become visible.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case 1: Off-grid solar</span>
+  <ol>
+    <li>Asset's switch cost is low (an evening of light); borrowers smooth cash flow by paying ahead where they can.</li>
+    <li>Default rates 3–6 per cent at one year; low by formal-credit standards, high by subsidised-programme standards.</li>
+    <li>Switch-mediated volatility transfer is present but not generally binding; the case serves as the baseline for the comparative analysis.</li>
+  </ol>
+</div>
+
+---
+
+<span id="l2"></span>
+
+## 5. Case 2: Electric motorcycles in Nairobi
+
+Case 2 is the case where the switch's cost to the borrower is highest, because the asset is the borrower's livelihood. Working Paper No. 01 (Transitions Lab, 2026a) and Study No. 01 (Transitions Lab, 2026b) document the rider's daily net earning at 1,240 shillings median, against a 530 to 750 shilling daily repayment. A lockout removes the full day's net earning and defers it to the reactivation. In the Lab's 23-interview sample, three riders had experienced at least one lockout; in the 13-rider panel over 182 shift-days, two riders experienced one lockout each, both subsequently judged by the lender's internal review as justified. The rider who returned to petrol (Working Paper No. 01, Section 4.6) identified payment pressure under the switchable-collateral regime as his specific exit reason.
+
+Case 2's volatility-transfer is severe. The daily enforcement cadence matches the daily income cadence, which is intended; but the rider's income is variable by construction (Section 4.3 of Study No. 01 shows the shift distribution's bottom decile at 420 shillings against a 530-shilling repayment), so the repayment schedule has a structural probability of being under-covered even by a rider in reasonable health. The lender's internal grace-period rules, where they exist, are not disclosed to the rider and are not the same as a formal flex mechanism. We note that the lender in our interviews has begun an internal review of grace-period formalisation at the time of writing, which the Lab welcomes.
+
+<figure class="paper-photo">
+  <img src="/assets/img/insight-hidden-energy-economy-03.jpg" alt="Close-up of the hidden battery-charging cabinet in Nairobi's Industrial Area: a corrugated structure painted blue at the base and silver above, a bolted-on solar panel, a stencilled CCTV camera mount.">
+  <figcaption>The infrastructure the switchable collateral rides on is itself infrastructure. A workshop that keeps a side-channel of charged batteries is also a workshop that is keeping a rider's income out of the lender's enforcement loop.</figcaption>
+</figure>
+
+<div class="key-findings">
+  <span class="key-findings-label">Case 2: Electric motorcycles</span>
+  <ol>
+    <li>Switch cost is the full day's net earning; daily enforcement cadence matches income cadence.</li>
+    <li>In the 13-rider panel over 182 shift-days, two lockouts; both internally reviewed as justified.</li>
+    <li>Structural under-coverage in the bottom decile of shifts; formal flex mechanism is the natural response (Working Paper No. 01's D6 intervention).</li>
+  </ol>
+</div>
+
+---
+
+<span id="l3"></span>
+
+## 6. Case 3: Water-platform payments through MiMaji
+
+Case 3 is distinctive in that the switchable collateral is not the asset itself; it is the household's access to a mediating platform. MiMaji (Transitions Lab, 2026c) does not finance a water asset; it mediates the household's kiosk purchases through a comparator layer, with vendor-posted prices and buyer-verified prices. A household that does not pay the platform's tiny subscription (which exists in a pilot form at 20 shillings per month) can be denied access to the comparator, which is not the same as being denied water. The switch cost here is informational, not operational. We include the case because it illustrates a more general pattern: the PAYG mechanism is now being extended to information services whose switch cost sits between the solar-home-system low end and the motorcycle high end, and the cumulative exposure index proposed in Section 9 has to accommodate asset classes whose switch cost is specifically informational.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case 3: Water platform</span>
+  <ol>
+    <li>The switch cost is informational: denial of comparator access, not denial of water.</li>
+    <li>Illustrates the extension of PAYG mechanisms to information services with distinctive switch cost structures.</li>
+    <li>The cumulative exposure index needs to accommodate asset classes with purely informational switch costs.</li>
+  </ol>
+</div>
+
+---
+
+<span id="l4"></span>
+
+## 7. Case 4: Clean cookstoves in Rwanda
+
+Case 4 draws on the Lab's three-week observational engagement with one PAYG clean-cookstove provider in Rwanda in November 2025. The asset is a biomass-pellet or ethanol cookstove whose use is enabled by a sensor-controlled valve or ignition module. The switch cost is medium: a household can revert to the traditional three-stone fire when the stove is locked out, so the operational cost is a day of less-clean cooking. The health cost is higher, with the standard PM2.5 literature establishing that a day's reversion to the three-stone fire produces measurable exposure on the household's women and young children (Clark et al., 2013). The lender's internal lockout rate was 1.2 per cent in November 2025 per the provider's own figures. The three-week engagement did not reach disputed lockouts, so our evidence for unjust lockouts in this case is weak and we flag it.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case 4: Clean cookstoves</span>
+  <ol>
+    <li>Switch cost is medium: operational (a day's less-clean cooking) but with a health cost in the standard PM2.5 literature.</li>
+    <li>Lender-reported lockout rate 1.2 per cent per month.</li>
+    <li>Three-week engagement is not long enough to independently assess the lockout rate or to identify disputed lockouts.</li>
+  </ol>
+</div>
+
+---
+
+<span id="cross"></span>
+
+## 8. Cross-case reading: the asset-switch economy
+
+Reading the four cases together produces three cross-case findings.
+
+First, the volatility transfer from lender to borrower that the switchable collateral enables is heaviest in the asset classes that generate borrower income (Case 2). It is moderate in the asset classes that affect borrower health and comfort (Cases 1 and 4). It is informational in the asset classes that mediate borrower choice (Case 3). A regulatory regime that treats all PAYG the same misses these differences.
+
+Second, the infrastructure the switchable collateral rides on is unpriced in the contract across all four cases. Telecoms outage, tracker-power failure and lender-server events can produce false lockouts, and the aggregate false-lockout rate across the four cases is not reported by any lender in our sample. The direction of the resulting bias is clear: a borrower who has been falsely locked out is less likely to receive restitution than a lender who has been genuinely defaulted on is to receive repayment, because the enforcement machinery runs in one direction. The industry's reporting metrics name the lender's non-repayment exposure; they do not name the borrower's wrongful-lockout exposure.
+
+Third, the growth of the PAYG model across asset classes has created a population of borrowers whose daily life is now routed through switchable infrastructure in multiple categories at once. A rider who buys an electric motorcycle on PAYG may already have a solar home system on PAYG from a different lender, a cookstove on PAYG from a third, and a water-platform subscription from a fourth. None of the four lenders can see the others' exposure. The household's cumulative switch exposure, specifically the probability that any one of its four switches is activated in any given week, is strictly higher than any individual lender believes. This cumulative exposure is what we propose to measure in Section 9.
+
+---
+
+<span id="index"></span>
+
+## 9. Towards a cumulative exposure index
+
+The Lab proposes a simple cumulative switch exposure index at the household level. For each PAYG product in the household's basket, the index records: the asset's category (income-generating, comfort, health, informational), the lender's self-reported lockout frequency, and the household's observed arrears cadence over the past six months. The product of these three across the household's basket produces an estimate of the weekly probability that at least one of the household's PAYG products is in lockout state. The index is designed to be reportable at the lender's end (each lender contributes what they know about their own product) and aggregatable at a regulator's end under a privacy-preserving protocol (the regulator receives aggregates by neighbourhood, not by household).
+
+The index is not a substitute for the individual lender's risk management. It is a parallel measurement input that lets a regulator see a trend the individual lenders cannot see. The Kenyan Capital Markets Authority has expressed preliminary interest in the index; the Lab is in design on a pilot that would cover one Nairobi ward with three lenders' participation. Study No. 07 (in design) will report the pilot's findings.
+
+---
+
+<span id="limits"></span>
+
+## 10. What this comparison cannot establish
+
+The study's limits bear naming. Case 1 is secondary literature; Case 4 is three weeks of observation; the primary data is Nairobi-centred. Lender-reported lockout rates are not independently audited in our method. The volatility-transfer finding at Case 2 is robust against the 13-rider panel's observations but the 23-interview sample at Working Paper No. 01 is the base; extensions to larger samples are a natural next step. We do not reach the specific question of whether PAYG lending, net of all effects, has delivered more household welfare than it has cost; the literature on this is divided (Alstone et al., 2015; Sievert and Steinbuks, 2020) and our method is not the one to settle it.
+
+---
+
+<span id="policy"></span>
+
+## 11. Policy implications
+
+Four implications.
+
+<div class="facts-strip">
+  <div class="fact"><span class="fact-label">Differentiated regulation by asset</span><span class="fact-value">Volatility-transfer burden varies by asset</span><span class="fact-why">The regulatory regime should distinguish income-generating assets (where volatility transfer is severe) from comfort assets (where it is moderate) and informational assets (where it is novel). Treating all PAYG the same misses the policy question.</span></div>
+  <div class="fact"><span class="fact-label">Infrastructure reporting</span><span class="fact-value">Require false-lockout disclosure</span><span class="fact-why">Lender-reported performance should include the aggregate false-lockout rate alongside the non-repayment rate. The industry's reporting metrics name the lender's exposure, not the borrower's.</span></div>
+  <div class="fact"><span class="fact-label">Formal flex mechanisms</span><span class="fact-value">Grace-period formalisation</span><span class="fact-why">Lender's internal grace-period rules should be disclosed in the loan contract and standardised across the sector. Where grace periods already exist informally, formalising them improves retention without materially raising cost (Nique and Smertnik, 2024).</span></div>
+  <div class="fact"><span class="fact-label">Cumulative exposure</span><span class="fact-value">Index at the household level</span><span class="fact-why">The cumulative switch-exposure index proposed in Section 9. The regulator sees a trend the individual lenders cannot see, under a privacy-preserving aggregation protocol.</span></div>
+</div>
+
+---
+
+<span id="refs"></span>
+
+## References
+
+<div class="paper-refs">
+  <p>Alstone, P., Gershenson, D., &amp; Kammen, D. M. (2015). <em>Decentralized energy systems for clean electricity access</em>. Nature Climate Change, 5(4), 305–314. https://doi.org/10.1038/nclimate2512</p>
+  <p>Clark, M. L., Peel, J. L., Balakrishnan, K., Breysse, P. N., Chillrud, S. N., Naeher, L. P., Rodes, C. E., Vette, A. F., &amp; Balbus, J. M. (2013). <em>Health and household air pollution from solid fuel use: The need for improved exposure assessment</em>. Environmental Health Perspectives, 121(10), 1120–1128.</p>
+  <p>Djankov, S., McLiesh, C., &amp; Shleifer, A. (2007). <em>Private credit in 129 countries</em>. Journal of Financial Economics, 84(2), 299–329.</p>
+  <p>GOGLA (Global Off-Grid Lighting Association). (2024). <em>Global off-grid solar market report H2 2024</em>. GOGLA, Utrecht.</p>
+  <p>La Porta, R., Lopez-de-Silanes, F., Shleifer, A., &amp; Vishny, R. W. (1998). <em>Law and finance</em>. Journal of Political Economy, 106(6), 1113–1155.</p>
+  <p>Nique, M., &amp; Smertnik, H. (2024). <em>Collateralising the uncollateralisable: PAYG lending and the switchable asset</em>. GSMA Mobile for Development, London.</p>
+  <p>Rajan, R. G., &amp; Zingales, L. (2001). <em>Financial systems, industrial structure, and growth</em>. Oxford Review of Economic Policy, 17(4), 467–482.</p>
+  <p>Schoar, A. (2010). <em>The divide between subsistence and transformational entrepreneurship</em>. Innovation Policy and the Economy, 10(1), 57–81.</p>
+  <p>Sievert, M., &amp; Steinbuks, J. (2020). <em>Willingness to pay for electricity access in extreme poverty: Evidence from sub-Saharan Africa</em>. World Development, 128, 104859.</p>
+  <p>Transitions Lab. (2026a). <em>Anatomy of a switch: How Nairobi riders choose electric motorcycles</em>. Working Paper No. 01. <a href="/paper-e-mobility-01-anatomy-of-the-switch">transitionslab.org/paper-e-mobility-01-anatomy-of-the-switch</a></p>
+  <p>Transitions Lab. (2026b). <em>Four hours at the hub: Time is the real fuel</em>. Study No. 01. <a href="/paper-study-01-four-hours-at-the-hub">transitionslab.org/paper-study-01-four-hours-at-the-hub</a></p>
+  <p>Transitions Lab. (2026c). <em>Water at the household meter: What MiMaji shows about pricing, distance and the value of knowing</em>. Working Paper No. 04. <a href="/paper-energy-04-water-at-the-household-meter">transitionslab.org/paper-energy-04-water-at-the-household-meter</a></p>
+  <p>Yin, R. K. (2018). <em>Case study research and applications: Design and methods</em> (6th ed.). Sage Publications.</p>
+</div>
+
+---
+
+*Suggested citation: Transitions Lab Research Team. (2026). <em>The asset-switch economy: Pay-as-you-go lending from solar home systems to electric motorcycles, and what remote repossession does to collateral</em>. Transitions Lab Study No. 02. Transitions Lab, Delft. transitionslab.org/paper-study-02-asset-switch-economy*
+
+*This paper is published under a Creative Commons Attribution 4.0 International licence (CC BY 4.0).*
