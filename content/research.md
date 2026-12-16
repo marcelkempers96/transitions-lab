@@ -49,9 +49,7 @@
   </div>
 </a>
 
-<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
-
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card" href="/paper-energy-04-water-at-the-household-meter">
   <div class="paper-card-head c-coral">
     <span class="paper-no">Working Paper No. 04</span>
     <span class="paper-tag">Energy &amp; Water Systems</span>
@@ -59,10 +57,12 @@
   <div class="paper-card-body">
     <h3>Water at the household meter</h3>
     <p class="paper-sub">What the MiMaji platform in Nairobi shows about pricing, distance and the value of knowing</p>
-    <p class="paper-blurb">Household and kiosk field measurement from the MiMaji deployment in Nairobi. How a transparent water-price feed changes buying behaviour, the distance effect that neither the kiosk nor the household control, and what a utility learns when a parallel evidence source arrives in its catchment.</p>
-    <span class="paper-meta">Status: fieldwork complete, drafting</span>
+    <p class="paper-blurb">Six months of platform data from one Nairobi sub-county: 138,642 posted prices, 66,118 verifications, 2,800 households, 23 vendor interviews. Five findings on price variance, distance, platform use, vendor-side flattening, and a real-time utility-side pricing feed the water sector in Nairobi has never had.</p>
+    <span class="paper-meta">December 2026 &middot; 44 pp</span>
   </div>
 </a>
+
+<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
 
 <a class="paper-card is-forthcoming" href="#forthcoming">
   <div class="paper-card-head c-plum">

@@ -287,6 +287,7 @@ FINAL_CTA_PAGES: set[str] = {
     "paper-e-mobility-01-anatomy-of-the-switch",
     "paper-industry-02-values-in-the-niche",
     "paper-agriculture-03-biochar-at-three-scales",
+    "paper-energy-04-water-at-the-household-meter",
     "esf-social-innovation",
 }
 
@@ -463,6 +464,7 @@ HERO_COLOR: dict[str, str] = {
     "paper-e-mobility-01-anatomy-of-the-switch": "cobalt",
     "paper-industry-02-values-in-the-niche": "forest",
     "paper-agriculture-03-biochar-at-three-scales": "butter",
+    "paper-energy-04-water-at-the-household-meter": "coral",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
     # Method / framework pages (deep cobalt)
@@ -913,6 +915,10 @@ META: dict[str, dict[str, str]] = {
         "title": "Biochar at three scales: Lombok kilns, Dutch pilots and the industrial route | Transitions Lab Working Paper No. 03",
         "description": "One chemistry, three economic logics. A binding-constraint reading of biochar at smallholder scale on Lombok with Pyropower, at pilot scale with Charcotec at the Pyrolyse Proeftuin, and at the industrial route through Waste4ME. Three scale-specific interventions and a scale-adaptive certification protocol.",
     },
+    "paper-energy-04-water-at-the-household-meter": {
+        "title": "Water at the household meter: What MiMaji shows about pricing, distance and the value of knowing | Transitions Lab Working Paper No. 04",
+        "description": "Six months of MiMaji platform data from one Nairobi sub-county: 138,642 posted prices, 66,118 verifications, 2,800 households using the comparator, 23 vendor interviews. Five findings on price variance, distance, platform use, vendor-side flattening and a real-time utility-side evidence source.",
+    },
     "capability-statement": {
         "title": "Capability Statement | Transitions Lab",
         "description": "The Lab's field-research capabilities, methods, programme reach and engagement types. Independent, evidence-first work designed for decisions that cannot be settled from a desk.",
@@ -1232,6 +1238,7 @@ STUB_TITLES: dict[str, str] = {
     "paper-e-mobility-01-anatomy-of-the-switch": "Working Paper No. 01",
     "paper-industry-02-values-in-the-niche": "Working Paper No. 02",
     "paper-agriculture-03-biochar-at-three-scales": "Working Paper No. 03",
+    "paper-energy-04-water-at-the-household-meter": "Working Paper No. 04",
     "insight-the-reporting-loop": "The Reporting Loop",
     "expertise-energy": "Energy & Water Systems",
     "expertise-agriculture": "Agriculture & Ecosystems",
@@ -2056,6 +2063,7 @@ CRUMB_PARENT: dict[str, str | None] = {
     "paper-e-mobility-01-anatomy-of-the-switch": "research",
     "paper-industry-02-values-in-the-niche": "research",
     "paper-agriculture-03-biochar-at-three-scales": "research",
+    "paper-energy-04-water-at-the-household-meter": "research",
     "capability-statement":     "about",
     "contact":                  "about",
     "researchers":              "about",
