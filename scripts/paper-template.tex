@@ -1,0 +1,238 @@
+\documentclass[11pt,a4paper]{article}
+
+% ── Layout ─────────────────────────────────────────────────────────────
+\usepackage[a4paper,inner=2.4cm,outer=2.4cm,top=2.6cm,bottom=2.6cm,headsep=14pt,footskip=24pt]{geometry}
+
+% ── Fonts: IBM Plex Sans + Plex Mono + Newsreader serif for titles ─────
+\usepackage{fontspec}
+\setmainfont{IBMPlexSans}[
+  Path            = /usr/share/fonts/truetype/ibm-plex/,
+  Extension       = .ttf,
+  UprightFont     = *-Regular,
+  BoldFont        = *-Bold,
+  ItalicFont      = *-Italic,
+  BoldItalicFont  = *-BoldItalic,
+]
+\setsansfont{IBMPlexSans}[
+  Path            = /usr/share/fonts/truetype/ibm-plex/,
+  Extension       = .ttf,
+  UprightFont     = *-Regular,
+  BoldFont        = *-Bold,
+  ItalicFont      = *-Italic,
+  BoldItalicFont  = *-BoldItalic,
+]
+\setmonofont{IBMPlexMono}[
+  Path       = /usr/share/fonts/truetype/ibm-plex/,
+  Extension  = .ttf,
+  UprightFont= *-Regular,
+  BoldFont   = *-Bold,
+]
+\newfontfamily\titlefont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
+\newfontfamily\monofont{IBMPlexMono}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
+
+% ── Colours ────────────────────────────────────────────────────────────
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{111110}
+\definecolor{paperbg}{HTML}{F6F5F2}
+\definecolor{sand}{HTML}{E9E1D3}
+\definecolor{sandlight}{HTML}{F2EEDF}
+\definecolor{rule}{HTML}{DCDAD4}
+\definecolor{mute}{HTML}{6B6963}
+\definecolor{butter}{HTML}{E2A93B}
+\definecolor{butterdark}{HTML}{8A5A1A}
+\definecolor{cobalt}{HTML}{1F3A60}
+\definecolor{forest}{HTML}{1D473A}
+\definecolor{coral}{HTML}{9C3718}
+\definecolor{plum}{HTML}{4A1F58}
+\definecolor{sage}{HTML}{4D6049}
+\colorlet{accent}{\ACCENTCOLOR}
+
+% ── Microtype + hyphenation ────────────────────────────────────────────
+\usepackage{microtype}
+\frenchspacing
+\setlength{\parskip}{0.55em}
+\setlength{\parindent}{0pt}
+\usepackage{setspace}
+\setstretch{1.35}
+
+% ── Headers & footers ──────────────────────────────────────────────────
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\textcolor{mute}{\monofont TRANSITIONS LAB · \PAPERNO}}
+\fancyhead[R]{\footnotesize\textcolor{mute}{\monofont \PAPERRUNHEAD}}
+\fancyfoot[C]{\footnotesize\textcolor{mute}{\thepage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\textcolor{mute}{\thepage}}}
+
+% ── Section titles ─────────────────────────────────────────────────────
+\usepackage{titlesec}
+\titleformat{\section}
+  {\titlefont\Large\color{ink}}
+  {\textcolor{accent}{\thesection}}{0.7em}{}
+\titleformat{\subsection}
+  {\titlefont\large\color{ink}}
+  {\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}
+  {\titlefont\normalsize\color{ink}}
+  {\thesubsubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1.1em}{0.4em}
+
+% ── TOC with dot leaders, sans-serif ───────────────────────────────────
+\usepackage{tocloft}
+\renewcommand{\cfttoctitlefont}{\titlefont\Large\color{ink}}
+\renewcommand{\cftsecfont}{\color{ink}}
+\renewcommand{\cftsecpagefont}{\color{mute}\monofont\small}
+\renewcommand{\cftsubsecfont}{\color{mute}}
+\renewcommand{\cftsubsecpagefont}{\color{mute}\monofont\footnotesize}
+\renewcommand{\cftsecleader}{\hfill}
+\renewcommand{\cftdotsep}{2}
+\renewcommand{\cftsecdotsep}{4}
+\cftsetpnumwidth{2.5em}
+\setlength{\cftbeforesecskip}{0.6em}
+
+% ── Hyperlinks ─────────────────────────────────────────────────────────
+\usepackage[hidelinks,unicode,bookmarks=true]{hyperref}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=butterdark,citecolor=accent}
+
+% ── Lists ──────────────────────────────────────────────────────────────
+\usepackage{enumitem}
+
+% ── Boxes for key findings & facts strips ──────────────────────────────
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\newenvironment{keyfindings}[1]{%
+  \par\vspace{0.6em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sandlight,colframe=sandlight,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=12pt,top=10pt,bottom=10pt,
+    borderline west={3pt}{0pt}{ink},
+  ]
+  {\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{4pt}
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.4em}
+}
+\newtcolorbox{factsbox}{
+  enhanced,breakable,
+  colback=sandlight,colframe=sandlight,
+  boxrule=0pt,leftrule=3pt,arc=0pt,
+  left=14pt,right=12pt,top=10pt,bottom=10pt,
+  borderline west={3pt}{0pt}{ink},
+}
+\newtcolorbox{leadpara}{
+  enhanced,breakable,
+  colback=paperbg,colframe=paperbg,
+  boxrule=0pt,left=0pt,right=0pt,top=0pt,bottom=4pt,arc=0pt,
+  fontupper=\itshape\large,
+}
+
+% ── Figures ────────────────────────────────────────────────────────────
+\usepackage{graphicx}
+\usepackage{caption}
+\captionsetup{font={small,color=ink},labelfont={bf,color=accent},labelsep=period,justification=raggedright,singlelinecheck=false}
+\usepackage{booktabs}
+
+% ── Metadata placeholders (set per-paper via sed) ──────────────────────
+\newcommand{\PAPERNO}{\PAPERNODEF}
+\newcommand{\PAPERRUNHEAD}{\PAPERRUNHEADDEF}
+
+% ── Cover page ─────────────────────────────────────────────────────────
+\newcommand{\MakeCover}{%
+  \begin{titlepage}
+    \thispagestyle{empty}
+    \pagecolor{accent}\color{paperbg}
+    \noindent
+    \begin{minipage}[t]{0.5\textwidth}
+      \raggedright
+      {\monofont\small TRANSITIONS LAB}
+    \end{minipage}%
+    \begin{minipage}[t]{0.5\textwidth}
+      \raggedleft
+      {\monofont\small \COVERNO}
+    \end{minipage}
+
+    \vspace{3.5cm}
+
+    \noindent
+    \begin{tcolorbox}[enhanced,colback=accent,colframe=paperbg,boxrule=0.6pt,arc=0pt,left=11pt,right=11pt,top=5pt,bottom=5pt,width=0.5\textwidth]
+      {\monofont\small\COVERPROGRAMME}
+    \end{tcolorbox}
+
+    \vspace{0.6cm}
+
+    \noindent
+    {\titlefont\fontsize{44pt}{48pt}\selectfont\COVERTITLE\par}
+    \vspace{0.6cm}
+    \noindent
+    {\fontsize{18pt}{24pt}\selectfont\itshape\COVERSUB\par}
+
+    \vfill
+
+    \noindent
+    \textcolor{butter}{\rule{5cm}{3pt}}
+
+    \vspace{0.8cm}
+
+    \noindent
+    \begin{minipage}[t]{0.65\textwidth}
+      \raggedright
+      {\monofont\footnotesize WRITTEN BY THE RESEARCH TEAM AT TRANSITIONS LAB}\\[3pt]
+      {\monofont\footnotesize\color{paperbg!80!accent}\COVERDATE}
+    \end{minipage}%
+    \begin{minipage}[t]{0.35\textwidth}
+      \raggedleft
+      {\monofont\footnotesize\color{paperbg!80!accent}transitionslab.org/research}
+    \end{minipage}
+    \pagebreak
+  \end{titlepage}
+  \pagecolor{paperbg}\color{ink}
+}
+
+% ── Inside-cover metadata page ─────────────────────────────────────────
+\newcommand{\MakeMetaPage}{%
+  \thispagestyle{plain}
+  \vspace*{1cm}
+  {\monofont\small\textcolor{mute}{TRANSITIONS LAB · \PAPERNO · \textsc{\COVERPROGRAMMETXT} · \COVERDATETXT}}
+
+  \vspace{1.6em}
+  {\titlefont\LARGE\COVERTITLE\par}
+  \vspace{0.6em}
+  {\large\itshape\COVERSUB\par}
+  \vspace{0.6em}
+  Written by the research team at Transitions Lab
+
+  \vspace{2em}
+  \textbf{Suggested citation.} Transitions Lab Research Team. (2026). \textit{\COVERTITLE: \COVERSUB.} Transitions Lab \PAPERNOCITE. Transitions Lab, Delft. transitionslab.org/\PAPERSLUG
+
+  \vspace{1em}
+  \textbf{About Transitions Lab.} Transitions Lab is an independent research team based in Delft, the Netherlands, studying how technologies and policies land in the places they actually arrive. The Lab publishes working papers and studies on socio-technical transitions, with every chart naming its source.
+
+  \vspace{1em}
+  \textbf{Licence.} Published under a Creative Commons Attribution 4.0 International licence (CC BY 4.0). The data behind each chart is available on request.
+
+  \vspace{1em}
+  \textbf{Contact.} research@transitionslab.org
+
+  \pagebreak
+}
+
+% ── Begin document ─────────────────────────────────────────────────────
+\begin{document}
+\MakeCover
+\MakeMetaPage
+\pagenumbering{roman}
+\setcounter{page}{3}
+\renewcommand{\contentsname}{Contents}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+$body$
+
+\end{document}

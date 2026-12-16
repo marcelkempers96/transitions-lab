@@ -27,7 +27,7 @@
 <p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-study-03-mine-waste-from-above.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 1.5 MB</span></p>
 
 <figure class="paper-photo paper-photo--bleed">
-  <img src="/assets/img/insight-closed-mine-waste-hero.jpg" alt="Aerial view of a closed mine site in Europe: tailings ponds, waste heaps and remnant infrastructure visible, surrounding countryside green, a small road passing the site's edge.">
+  <img src="/assets/img/strata-feat-map.jpg" alt="Map interface showing closed mine-waste sites across Europe as coloured dots on a terrain basemap, with a side panel showing a site's lifecycle-card preview.">
   <figcaption>A closed mine-waste site in Europe, read from the Sentinel-2 archive. Article 27 of the Critical Raw Materials Act now requires each Member State to build a database of such sites. The question this Study takes on is what a satellite can establish for a competent authority, at scale, and what it cannot.</figcaption>
 </figure>
 

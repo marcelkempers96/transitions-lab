@@ -7023,3 +7023,47 @@ body[data-page^="paper-"] section.light{padding-top:28px;}
   border-bottom:1px solid var(--butter-ink);padding-bottom:1px;
 }
 .research-catalog .paper-card-download:hover{color:var(--ink);border-bottom-color:var(--ink);}
+
+/* ─────────────────────────────────────────────────────────────
+   Research catalogue, reorganised around the six programmes.
+   One flagship card per programme + optional companion card.
+   ───────────────────────────────────────────────────────────── */
+
+.research-catalog .research-programme{
+  grid-column: 1 / -1;
+  display:grid;grid-template-columns:1fr;gap:10px;
+  margin:18px 0 24px;padding:20px;
+  background:var(--card-bg-grad);border:1px solid var(--card-border);
+  border-radius:var(--card-radius);box-shadow:var(--card-shadow);
+}
+.research-catalog .research-programme-head{
+  margin-bottom:10px;padding-bottom:12px;
+  border-bottom:1px solid rgba(10,10,10,.08);
+}
+.research-catalog .research-programme-head .eyebrow{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);
+  margin-bottom:4px;display:block;
+}
+.research-catalog .research-programme-head h2{
+  font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-.01em;
+  font-size:26px;margin:0 0 6px;color:var(--ink);
+}
+.research-catalog .research-programme-head p{
+  margin:0;font-size:14.5px;line-height:1.5;color:var(--mute);max-width:52em;
+}
+
+.research-catalog .paper-card--primary{
+  border:1px solid var(--card-border-strong,rgba(10,10,10,.14)) !important;
+}
+.research-catalog .paper-card--extra{
+  margin-top:8px;opacity:.95;
+  transform:scale(1);
+}
+.research-catalog .paper-card--extra .paper-card-head{
+  font-size:10.5px;
+}
+.research-catalog .paper-card--extra .paper-card-body h3{font-size:21px;}
+.research-catalog .paper-card--extra .paper-card-body .paper-blurb{font-size:14px;}
+
+.research-catalog > .callout{grid-column: 1 / -1;}
