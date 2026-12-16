@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Transitions Lab</title>
+<link>https://transitionslab.org/</link>
+<atom:link href="https://transitionslab.org/feed.xml" rel="self" type="application/rss+xml" />
+<description>Independent research on socio-technical transitions, read from the ground up. Articles and case studies from Transitions Lab.</description>
+<language>en-GB</language>
+<copyright>Transitions Lab</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 12:37:01 GMT</lastBuildDate>
+<generator>Transitions Lab build</generator>
+<item>
+<title>Values in the Niche: Dutch Waste Pyrolysis at Moerdijk</title>
+<link>https://transitionslab.org/insight-values-in-the-niche</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-values-in-the-niche</guid>
+<description>Whether pyrolysis is being developed responsibly in the Netherlands turns less on its chemistry than on whether the actors around it share a value system strong enough to carry an immature technology to market. A case study of the Pyrolyse Proeftuin Zuid-Nederland.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>An Encyclopedia for the Two-Wheeler</title>
+<link>https://transitionslab.org/insight-encyclopedia-for-the-two-wheeler</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-encyclopedia-for-the-two-wheeler</guid>
+<description>Why an open, visual motorcycle encyclopedia matters for the electric transition in the places where a mechanic learns on the street, and why the Lab is now publishing jointly with Motopedia.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The hidden energy economy: what Nairobi&#x27;s unofficial battery chargers say about the swap network</title>
+<link>https://transitionslab.org/insight-hidden-energy-economy</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-hidden-energy-economy</guid>
+<description>Field essay from Nairobi. A hidden battery-charging cabinet in Industrial Area shows how boda boda riders route around thin swap networks. What operators and regulators can learn, and how an M-Pesa-style agent model would bring sites like it inside.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Hands never still: the jua kali fundis Nairobi&#x27;s electric transition cannot afford to lose</title>
+<link>https://transitionslab.org/insight-hands-never-still</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-hands-never-still</guid>
+<description>Field essay from Nairobi. Informal mechanics keep petrol boda bodas running on an open market of Indian originals and Chinese copies. Electric motorcycles route repair through operators&#x27; service centres instead. What that does to Kenya&#x27;s largest informal trade.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Four hours at the hub: time is the real fuel of Nairobi&#x27;s electric boda bodas</title>
+<link>https://transitionslab.org/insight-four-hours-at-the-hub</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-four-hours-at-the-hub</guid>
+<description>Field essay from Nairobi. Kenya&#x27;s electric motorcycle story is told per kilometre, but a rider owing 530 shillings a day cannot spend four of them waiting for a battery to charge. Seventeen interviews with Roam riders, mechanics, M-KOPA and Roam leadership.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>You cannot decide what to do with a closed mine site if nobody has looked at it since it closed</title>
+<link>https://transitionslab.org/insight-closed-mine-waste</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-closed-mine-waste</guid>
+<description>Mining and quarrying produced 22.7% of EU waste in 2022, most of it around sites nobody has surveyed in decades. Article 27 of the CRMA now requires a database. The three pathways (leave / rehabilitate / reprocess) need a current picture of the ground.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A satellite can see the field, not the bargain: who gains when farming becomes verifiable</title>
+<link>https://transitionslab.org/insight-see-the-field-not-the-bargain</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-see-the-field-not-the-bargain</guid>
+<description>Two financings this month make the same bet on smallholder agriculture, one by satellite and one by registry. Holmström&#x27;s informativeness principle, and what it does and does not promise about who captures the gain.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The world built more solar than it can plug in: why renewable additions are about to fall</title>
+<link>https://transitionslab.org/insight-more-than-it-can-plug-in</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-more-than-it-can-plug-in</guid>
+<description>Roughly 2,500 GW of advanced-stage projects wait in connection queues. Barzel&#x27;s theory of rationing by waiting explains who they filter out, and why the biggest industrial users have started building their way around them.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The next storm doesn&#x27;t wait for you to rebuild: measuring resilience across sequences</title>
+<link>https://transitionslab.org/insight-doesnt-wait-for-you-to-rebuild</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-doesnt-wait-for-you-to-rebuild</guid>
+<description>Adaptation is assessed one event at a time. New JRC work on the Philippines and Vietnam points at the variable that decides outcomes: whether recovery finishes before the next storm starts. Holling&#x27;s distinction, recovery time against return interval.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Europe Picked Ten Strategic Sectors for AI. They&#x27;re Adopting It Slowest.</title>
+<link>https://transitionslab.org/insight-ten-winners-slowest</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-ten-winners-slowest</guid>
+<description>New Commission figures show AI use in the EU&#x27;s ten strategic sectors rising from 7 to 18 per cent. In the economy those sectors were carved out of, it went from 8 to 20. The gap did not close. It widened.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Your Salad Is Lying About Its Age: Smart Expiry Dates</title>
+<link>https://transitionslab.org/insight-salad-lying-about-its-age</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-salad-lying-about-its-age</guid>
+<description>A Horizon project can now predict spoilage from sensors instead of a printed date. Buried in its own reporting is the finding that should slow everyone down: the treatment that keeps salad fresh longer does nothing to the pathogens.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>You Can&#x27;t Train a Technician Who Has Nothing to Fix</title>
+<link>https://transitionslab.org/insight-nothing-to-fix</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-nothing-to-fix</guid>
+<description>Africa Skills Week is in Harare this week with a roadmap for turning training into industrial value. The plants that would do the teaching are still being negotiated, and the skill that matters has never been transferable by certificate.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Charger and the Tax: Kenya&#x27;s Electric Signal</title>
+<link>https://transitionslab.org/insight-the-charger-and-the-tax</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-the-charger-and-the-tax</guid>
+<description>Kenya&#x27;s electric-mobility signal is pulling both ways. Ruto directed duty-free import for 100,000 EVs and signed a US$3bn charging-hub MOU; the Finance Bill 2026 proposes 16% VAT on the same vehicles, batteries and chargers. Five findings, three alert signals, one source per line.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>China Ships the Factory, Not Just the Car</title>
+<link>https://transitionslab.org/insight-china-ships-the-factory</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-china-ships-the-factory</guid>
+<description>Where Chinese EV makers are actually building now, which Western plants they are buying, and how fast their share of the car market is moving outside their own. A map of ten operating overseas plants and five more on the way.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The warning arrived. Nobody moved. Why heat-health alerts miss</title>
+<link>https://transitionslab.org/insight-warning-arrived-nobody-moved</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-warning-arrived-nobody-moved</guid>
+<description>Seven in ten adults in England saw a heat-health alert this summer. Forty-one per cent took no action, and the commonest reason was not confusion but irrelevance. The Protective Action Decision Model, applied to measurement.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Sized to the rules, not the roof: industrial solar in Kenya</title>
+<link>https://transitionslab.org/insight-sized-to-the-rules</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-sized-to-the-rules</guid>
+<description>Unilever&#x27;s 800 kW array covers about 30% of its Nairobi factory&#x27;s electricity. The number is not caution; it is what Kenya&#x27;s net-metering rules make worth building. Teece 1986 on appropriability and complementary assets, applied to commercial solar.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The right exists where it can be counted: carbon-market design in Kenya and Indonesia</title>
+<link>https://transitionslab.org/insight-right-where-it-can-be-counted</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-right-where-it-can-be-counted</guid>
+<description>Kenya has capped what it will sell and withheld land carbon from trading. Indonesia has sent grants to 300 community groups instead. Two opposite instruments in one week, and both are answers to the same measurement problem.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Why a Policy Travels</title>
+<link>https://transitionslab.org/insight-why-a-policy-travels</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-why-a-policy-travels</guid>
+<description>New comparative work across forty European contexts finds five governance configurations for just transitions and no universally superior one. That is not a disappointing result. It is the finding, and it changes what a successful pilot is evidence of.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Twenty Million to Move Twenty-Three Billion</title>
+<link>https://transitionslab.org/insight-twenty-million-to-move</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-twenty-million-to-move</guid>
+<description>The African Development Bank is putting $20 million of project preparation support behind four green hydrogen projects representing $23 billion of prospective investment. The ratio is the story, and so is one word in the instrument: reimbursable.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Fuel Price Was Never Theirs to Set</title>
+<link>https://transitionslab.org/insight-fuel-price-not-theirs</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-fuel-price-not-theirs</guid>
+<description>Coal overtook gas in Bangladeshi generation in July, despite years of investment in LNG import infrastructure. The terminals work. The plants work. The one variable the country did not control turned out to be the one that decided whether any of it would run.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Saving Is Agreed</title>
+<link>https://transitionslab.org/insight-the-saving-is-agreed</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-the-saving-is-agreed</guid>
+<description>Twenty-three interviews with riders, mechanics, a lender&#x27;s agent, a manufacturer and a policy advocate in Nairobi. Nobody disputes that an electric motorcycle is cheaper to run - and very little else about the transition is settled.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Permit Is Not the Project</title>
+<link>https://transitionslab.org/insight-permit-is-not-the-project</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-permit-is-not-the-project</guid>
+<description>Europe is reopening its water law to speed mineral permits. The statistic being measured is application-to-decision. The one that decides whether the plant is built is decision-to-operation.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>When Is a Mine Green Infrastructure?</title>
+<link>https://transitionslab.org/insight-when-is-a-mine-green</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-when-is-a-mine-green</guid>
+<description>Europe is deciding how sustainable finance frameworks should treat critical minerals mining. It sounds like a classification question. It is really a distributional one.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Factory Cannot Transition Without the Town</title>
+<link>https://transitionslab.org/insight-factory-and-the-town</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-factory-and-the-town</guid>
+<description>An Italian court has upheld the shutdown of the Taranto blast furnaces. The displaced-worker evidence says most of the loss is not unemployment. It is lower wages, permanently.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Extent of the Market</title>
+<link>https://transitionslab.org/insight-extent-of-the-market</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-extent-of-the-market</guid>
+<description>The AfCFTA Secretariat wants two or three cross-border anchor projects rather than fifty-four national strategies. Adam Smith explained why in 1776, and the obstacles are not tariffs.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Who Buys the Outcome?</title>
+<link>https://transitionslab.org/insight-who-buys-the-outcome</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-who-buys-the-outcome</guid>
+<description>The Commission&#x27;s carbon farming buyers club identifies the right problem. A farmer produces six outputs, one has a price, and the other five beneficiaries are not on the invoice.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Local Content Is Not the Same as Local Benefit</title>
+<link>https://transitionslab.org/insight-local-content-local-benefit</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-local-content-local-benefit</guid>
+<description>Ghana is transferring mining work to Ghanaian contractors and workers warn wages will fall. Competition among sellers to one buyer transmits the pressure to labour by design.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Evidence Arrives Too Early</title>
+<link>https://transitionslab.org/insight-evidence-arrives-too-early</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-evidence-arrives-too-early</guid>
+<description>Hungary&#x27;s central bank is considering climate scenarios in monetary policy. Climate models run to 2100. Monetary policy runs to two years. Carney called it the tragedy of the horizon.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Scheduled, Not Summoned</title>
+<link>https://transitionslab.org/insight-scheduled-not-summoned</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-scheduled-not-summoned</guid>
+<description>A Lagos operator is halving mobility fares by scheduling passengers rather than summoning them. It removed the most expensive feature in urban mobility, which is spontaneity.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>When There Is No Going Back</title>
+<link>https://transitionslab.org/insight-no-going-back</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-no-going-back</guid>
+<description>A €40 million European research programme has opened on novel ecosystems. Once a historical baseline is off the table, restoration becomes a choice about which future counts.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Nobody Wants to Be the First Customer</title>
+<link>https://transitionslab.org/insight-first-customer</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-first-customer</guid>
+<description>Europe is reforming procurement to weight quality, resilience and supply chains against price. The gap is real. The first buyer pays for everybody else, and lowest-price tendering makes it worse.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Survey Is the First Act of the Mine</title>
+<link>https://transitionslab.org/insight-survey-first-act-of-the-mine</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-survey-first-act-of-the-mine</guid>
+<description>Congo is spending $180 million to map what is under its own ground and intends to keep the result in a state databank with tiered access. Owning the survey is the negotiation, conducted in advance.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Strategic Is Not the Same as Financeable</title>
+<link>https://transitionslab.org/insight-strategic-not-financeable</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-strategic-not-financeable</guid>
+<description>Twenty-three of sixty EU strategic critical mineral projects may not reach a final investment decision. Instruments that raise the mean and instruments that narrow the distribution are not the same thing.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Load That Grows When It Is Hot</title>
+<link>https://transitionslab.org/insight-load-that-grows-when-hot</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-load-that-grows-when-hot</guid>
+<description>Data centres are planned as flat demand. Cooling load rises with temperature, which is the same day the rest of the system peaks. That is not baseload, and grid planning treats it as the opposite.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Adoption Is Not the End of the Research</title>
+<link>https://transitionslab.org/insight-adoption-is-the-research</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-adoption-is-the-research</guid>
+<description>Europe has identified the gap between research and uptake. Filling it means treating uptake as science rather than outreach, with a method, a budget line and an independent evaluator.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A Thousand Cars, One Risk</title>
+<link>https://transitionslab.org/insight-a-thousand-cars-one-risk</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-a-thousand-cars-one-risk</guid>
+<description>Tesla put around a thousand driverless Cybercabs on Austin streets. A taxi fleet with drivers is a thousand independent risks. A robotaxi fleet is one risk repeated a thousand times.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 06 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Whose Field Becomes a Wetland</title>
+<link>https://transitionslab.org/insight-whose-field-becomes-a-wetland</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-whose-field-becomes-a-wetland</guid>
+<description>Europe&#x27;s restoration law&#x27;s hard part is allocation. Costs are concentrated and benefits are diffuse, which predicts who organises and where the sites end up.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Who Pays Decides What Gets Built</title>
+<link>https://transitionslab.org/insight-who-pays-decides</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-who-pays-decides</guid>
+<description>Firm clean power has a buyer willing to pay a premium. That solves the hardest problem in energy innovation and hands the direction of technical change to one class of customer.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>When the Agent Pays</title>
+<link>https://transitionslab.org/insight-when-the-agent-pays</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-when-the-agent-pays</guid>
+<description>India is extending a family delegation framework to software agents on UPI. The mechanism transfers and the thing that made it safe does not.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Equity Is the Wrong Money for a Warehouse</title>
+<link>https://transitionslab.org/insight-wrong-money-for-a-warehouse</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-wrong-money-for-a-warehouse</guid>
+<description>A Nigerian agritech has raised working capital on the domestic commercial paper market. The right instrument arriving for the first time changes what a founder should be optimising for.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Trough Before the Dividend</title>
+<link>https://transitionslab.org/insight-trough-before-the-dividend</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-trough-before-the-dividend</guid>
+<description>European farm-resilience evidence shows the practice is profitable across ten years and unaffordable in year two. Adaptive capacity is a balance-sheet variable, not a knowledge variable.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Mandate Is the Mine</title>
+<link>https://transitionslab.org/insight-the-mandate-is-the-mine</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-the-mandate-is-the-mine</guid>
+<description>A R47 billion synthetic aviation fuel project in the Northern Cape is being built against demand that exists only because of an EU quota. The resource underneath this asset is legislative.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Village Twenty Kilometres Off the Road</title>
+<link>https://transitionslab.org/insight-twenty-kilometres-off</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-twenty-kilometres-off</guid>
+<description>A corridor redistributes market access before it creates it, and the places that lose experience no measurable event.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Symbiosis Does Not Arrive on a Site Plan</title>
+<link>https://transitionslab.org/insight-symbiosis-not-a-site-plan</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-symbiosis-not-a-site-plan</guid>
+<description>Rwanda and Namibia are taking the industrial ecosystem as the unit of intervention. The model they are borrowing accreted over twenty years and was never designed.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Municipality Is the Instrument</title>
+<link>https://transitionslab.org/insight-municipality-is-the-instrument</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-municipality-is-the-instrument</guid>
+<description>Only 16 per cent of Europe&#x27;s small municipalities have an adaptation plan. Every adaptation instrument assumes an organisation of a certain size. Below that, more funding does not help.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Who Does It Fail For?</title>
+<link>https://transitionslab.org/insight-who-does-it-fail-for</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-who-does-it-fail-for</guid>
+<description>An accuracy figure is an average and a clinic experiences a distribution. The errors from a system built to include underserved speakers will fall along the same axis as the exclusion.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A Recycled Material Is a Promise</title>
+<link>https://transitionslab.org/insight-recycled-is-a-promise</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-recycled-is-a-promise</guid>
+<description>The Commission reviewed 120 Horizon projects to find out why circular technologies fail to scale. Not one of the recurring bottlenecks it identified is a recycling technology.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Fire Was Put Out by People Making a Living</title>
+<link>https://transitionslab.org/insight-fire-and-livelihood</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-fire-and-livelihood</guid>
+<description>Europe&#x27;s landscapes did not burn like this when people grazed, coppiced and farmed them. Fuel management was a by-product of a livelihood. You cannot purchase a by-product directly without changing what it costs.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Ban Is Not the Policy</title>
+<link>https://transitionslab.org/insight-ban-is-not-the-policy</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-ban-is-not-the-policy</guid>
+<description>Zimbabwe will stop lithium concentrate exports in January and has one processing plant. Morocco is starting battery production without needing a restriction at all. The difference is whether the threat is credible and whether the plant is open.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A Warm House Is Not a Cheaper One</title>
+<link>https://transitionslab.org/insight-warm-house-not-cheaper</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-warm-house-not-cheaper</guid>
+<description>Greece has €4.77 billion for vulnerable households. The prebound effect says the poorest will receive comfort rather than savings, which is a real benefit and not the one the fund promised.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Stacking, Not Switching</title>
+<link>https://transitionslab.org/insight-stacking-not-switching</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-stacking-not-switching</guid>
+<description>Africa will install 17 GW of solar this year and three quarters of it is invisible to official statistics. We can see it because China publishes what it ships. Capacity installed is not fuel displaced.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Lock-In Runs Both Ways</title>
+<link>https://transitionslab.org/insight-lock-in-both-ways</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-lock-in-both-ways</guid>
+<description>The DRC wants to make battery precursor rather than export cobalt. The barrier is qualification, and the same mechanism that shuts the door is why it is worth opening, if the window stays open.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Europe Has Enough Demonstrations</title>
+<link>https://transitionslab.org/insight-enough-demonstrations</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-enough-demonstrations</guid>
+<description>European crop forecasts are down and the pilots have done their job. Feasibility evidence is not adoption evidence, because of who volunteers for a demonstration.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Customers Who Can Leave</title>
+<link>https://transitionslab.org/insight-customers-who-can-leave</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-customers-who-can-leave</guid>
+<description>South African miners are building three gigawatts of their own power. Every large customer that leaves the grid takes its share of the fixed costs with it. Tariff design decides who pays.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Sat, 29 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Smelter Contract</title>
+<link>https://transitionslab.org/insight-the-smelter-contract</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-the-smelter-contract</guid>
+<description>A US$45 billion compute deal includes 460 MW at one site. That is how smelters buy power, and there is sixty years of evidence about those bargains.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Cheaper It Gets to Verify, the Less Anyone Visits</title>
+<link>https://transitionslab.org/insight-cheaper-to-verify</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-cheaper-to-verify</guid>
+<description>Satellite radar can now confirm whether a rice paddy was flooded, plot by plot. That is a real advance. It also removes the last budgeted reason anybody had to go and look.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Behind the Border</title>
+<link>https://transitionslab.org/insight-behind-the-border</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-behind-the-border</guid>
+<description>Around 60 per cent of Africa&#x27;s trade costs sit inside countries rather than at their borders. Variance, not price, is what stops firms depending on each other.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Value Is in the Second Step</title>
+<link>https://transitionslab.org/insight-second-step</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-second-step</guid>
+<description>Firm power was the binding constraint on African mineral processing. It now has a working answer in the Congolese copperbelt. The tariff schedule was always the other half.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>The Right That Matters Is to the Tree</title>
+<link>https://transitionslab.org/insight-right-to-the-tree</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-right-to-the-tree</guid>
+<description>A US$2 billion restoration programme has launched for Asia and the Pacific. The evidence says the constraint is not ownership of the land but permission to cut the tree down.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Nobody Buys a Chiller</title>
+<link>https://transitionslab.org/insight-nobody-buys-a-chiller</link>
+<guid isPermaLink="true">https://transitionslab.org/insight-nobody-buys-a-chiller</guid>
+<description>Industrial efficiency projects with three-year paybacks routinely do not get done. A new US$100 million platform treats that as a financing problem. It is mostly a risk and attention problem, and the product being sold is a counterfactual.</description>
+<dc:creator>Transitions Lab</dc:creator>
+<pubDate>Thu, 27 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+</channel></rss>

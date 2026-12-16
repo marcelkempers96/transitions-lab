@@ -1,0 +1,13 @@
+/* TEAM */
+Organisation: Transitions Lab
+Site: https://transitionslab.org
+Email: marcel@transitionslab.org
+Location: Delft, The Netherlands
+
+/* THANKS */
+Field partners, interview respondents, and the communities who open their time to this work.
+
+/* SITE */
+Last update: 2026-12-16
+Language: English
+Doctype: HTML5

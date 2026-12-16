@@ -1645,6 +1645,12 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
     }
     # Page-type schema
     if slug.startswith("insight-"):
+        iso_date = None
+        try:
+            md = _read_md(slug)
+            iso_date, _, _ = extract_pub_date(md)
+        except Exception:
+            pass
         page = {
             "@context": "https://schema.org",
             "@type": "Article",
@@ -1658,6 +1664,9 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
             "image": f"{SITE_URL}/assets/og/{slug}.png",
             "isPartOf": {"@id": f"{SITE_URL}/#website"},
         }
+        if iso_date:
+            page["datePublished"] = iso_date
+            page["dateModified"] = iso_date
     elif slug.startswith("case-"):
         page = {
             "@context": "https://schema.org",
@@ -1685,6 +1694,23 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
         '<script type="application/ld+json">' + json.dumps(breadcrumb, separators=(',',':')) + '</script>'
         '<script type="application/ld+json">' + json.dumps(page,       separators=(',',':')) + '</script>'
     )
+
+
+def _article_og_tags(slug: str, body: str) -> str:
+    """OG and twitter article:* tags (published_time, section) for insight/case."""
+    if not (slug.startswith("insight-") or slug.startswith("case-")):
+        return ""
+    try:
+        _, _, iso_z = extract_pub_date(body)
+    except NameError:
+        iso_z = None
+    out = []
+    if iso_z:
+        out.append(f'<meta property="article:published_time" content="{iso_z}">')
+    out.append('<meta property="article:author" content="Transitions Lab">')
+    section = "Articles" if slug.startswith("insight-") else "Case studies"
+    out.append(f'<meta property="article:section" content="{section}">')
+    return "\n".join(out)
 
 
 def page_shell(*, slug: str, title: str, description: str, body: str,
@@ -1734,6 +1760,7 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <meta http-equiv="Pragma" content="no-cache">
 {FLASH_INIT}
 <link rel="canonical" href="{canonical}">
+<link rel="alternate" type="application/rss+xml" title="Transitions Lab" href="{SITE_URL}/feed.xml">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -1744,6 +1771,7 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="{'website' if slug == 'index' else 'article'}">
 <meta property="og:site_name" content="Transitions Lab">
+{_article_og_tags(slug, body)}
 <meta property="og:title" content="{htmllib.escape(full_title, quote=True)}">
 <meta property="og:description" content="{htmllib.escape(description, quote=True)}">
 <meta property="og:url" content="{og_url}">
@@ -2882,6 +2910,172 @@ def build_sitemap(paths: list[str]) -> str:
 
 
 # ────────────────────────────────────────────────────────────────────────────
+# Feeds, llms.txt, IndexNow, humans.txt, security.txt
+# ────────────────────────────────────────────────────────────────────────────
+
+# Stable IndexNow key. Lives at /{key}.txt as a plain-text file whose body
+# is exactly this value, which Bing, Yandex, DuckDuckGo, Seznam and Naver
+# fetch to verify ownership. Rotate only if the current one is compromised.
+INDEXNOW_KEY = "3e8a7b9c2d4f6815a9c3e5b7d1f0a8c6"
+
+import datetime as _dt
+
+_MONTHS = {m:i for i,m in enumerate(
+    ['January','February','March','April','May','June',
+     'July','August','September','October','November','December'], start=1)}
+
+def extract_pub_date(md_text: str):
+    """Return (iso_date, rfc822, iso_datetime_z) from the article-date span,
+    or (None, None, None) if no date is present."""
+    m = re.search(r'<span class="article-date">(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})</span>', md_text)
+    if not m:
+        return (None, None, None)
+    day, month, year = int(m.group(1)), m.group(2), int(m.group(3))
+    mo = _MONTHS.get(month)
+    if not mo:
+        return (None, None, None)
+    d = _dt.date(year, mo, day)
+    rfc822 = _dt.datetime(year, mo, day).strftime('%a, %d %b %Y 00:00:00 GMT')
+    return (d.isoformat(), rfc822, d.isoformat() + 'T00:00:00Z')
+
+
+def _read_md(slug: str) -> str:
+    p = ROOT / "content" / f"{slug}.md"
+    try: return p.read_text(encoding="utf-8")
+    except Exception: return ""
+
+
+def _slug_description(slug: str) -> str:
+    return META.get(slug, {}).get("description", "")
+
+
+def build_rss_feed(all_slugs: list[str]) -> str:
+    """RSS 2.0 for every insight-* and case-* page, newest first by
+    article-date. Items without a date fall to the bottom."""
+    import html as _h
+    items = []
+    for slug in all_slugs:
+        if not (slug.startswith("insight-") or slug.startswith("case-")):
+            continue
+        md = _read_md(slug)
+        iso, rfc, _ = extract_pub_date(md)
+        title = META.get(slug, {}).get("title", "").split(" | ")[0] or slug
+        desc = _slug_description(slug)
+        items.append((iso or "0000-00-00", rfc, slug, title, desc))
+    items.sort(reverse=True)
+    now_rfc = _dt.datetime.utcnow().strftime('%a, %d %b %Y %H:%M:%S GMT')
+    parts = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">',
+             '<channel>',
+             '<title>Transitions Lab</title>',
+             f'<link>{SITE_URL}/</link>',
+             f'<atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />',
+             '<description>Independent research on socio-technical transitions, read from the ground up. Articles and case studies from Transitions Lab.</description>',
+             '<language>en-GB</language>',
+             '<copyright>Transitions Lab</copyright>',
+             f'<lastBuildDate>{now_rfc}</lastBuildDate>',
+             '<generator>Transitions Lab build</generator>']
+    for _iso, rfc, slug, title, desc in items[:60]:
+        url = f"{SITE_URL}/{slug}"
+        parts.append('<item>')
+        parts.append(f'<title>{_h.escape(title)}</title>')
+        parts.append(f'<link>{url}</link>')
+        parts.append(f'<guid isPermaLink="true">{url}</guid>')
+        parts.append(f'<description>{_h.escape(desc)}</description>')
+        parts.append('<dc:creator>Transitions Lab</dc:creator>')
+        if rfc:
+            parts.append(f'<pubDate>{rfc}</pubDate>')
+        parts.append('</item>')
+    parts.append('</channel></rss>')
+    return "\n".join(parts) + "\n"
+
+
+def build_llms_txt(all_slugs: list[str]) -> str:
+    """Curated index for AI crawlers (claude.ai, Perplexity, ChatGPT etc).
+    Follows the proposed llms.txt convention: an H1 site name, a short
+    description, then sections of important links with one-line summaries."""
+    parts = [
+        "# Transitions Lab",
+        "",
+        "> Independent research team based in Delft, studying how technologies and policies land in the places they actually arrive. Field research, impact measurement, socio-technical transitions.",
+        "",
+        "Transitions Lab works with funders, consortia, companies and public bodies to produce field-verified evidence of what interventions actually change for the people they are meant to serve. Method stack covers in-depth interviews, before-and-after measurement, stakeholder mapping, and the Horizon Europe Key Impact Pathway logic.",
+        "",
+        "## Core",
+        f"- [Home]({SITE_URL}/): overview of the Lab, services and portfolio",
+        f"- [About]({SITE_URL}/about): mission, problem, how the Lab works",
+        f"- [What we do]({SITE_URL}/what-we-do): services and method summary",
+        f"- [Measuring change]({SITE_URL}/measuring-change): the three-dimension impact frame",
+        f"- [How it works]({SITE_URL}/how-it-works): the engagement model and process",
+        f"- [For funders]({SITE_URL}/for-funders): portfolio verification and the funder dashboard",
+        f"- [For consortia]({SITE_URL}/for-consortia): the four standard Horizon Europe work packages",
+        f"- [Contact]({SITE_URL}/contact): how to reach the Lab",
+        "",
+        "## Case studies",
+    ]
+    for slug in sorted(s for s in all_slugs if s.startswith("case-") and s != "case-studies"):
+        title = META.get(slug, {}).get("title", "").split(" | ")[0] or slug
+        desc = _slug_description(slug)
+        parts.append(f"- [{title}]({SITE_URL}/{slug}): {desc}")
+    parts.extend(["", "## Articles"])
+    article_rows = []
+    for slug in all_slugs:
+        if not slug.startswith("insight-"): continue
+        md = _read_md(slug)
+        iso, _, _ = extract_pub_date(md)
+        title = META.get(slug, {}).get("title", "").split(" | ")[0] or slug
+        desc = _slug_description(slug)
+        article_rows.append((iso or "0000-00-00", slug, title, desc))
+    article_rows.sort(reverse=True)
+    for _iso, slug, title, desc in article_rows:
+        parts.append(f"- [{title}]({SITE_URL}/{slug}): {desc}")
+    parts.extend(["", "## Method and resources",
+                  f"- [Field research]({SITE_URL}/field-research)",
+                  f"- [Impact measurement]({SITE_URL}/impact-measurement)",
+                  f"- [European impact tracking]({SITE_URL}/european-impact-tracking)",
+                  f"- [BRW framework]({SITE_URL}/brw)",
+                  f"- [Readiness levels (TRL/SRL)]({SITE_URL}/readiness-levels)",
+                  f"- [Innovation dynamics]({SITE_URL}/innovation-dynamics)",
+                  f"- [Economics of transitions]({SITE_URL}/economics-of-transitions)",
+                  f"- [Human side of technology]({SITE_URL}/human-side-of-technology)",
+                  f"- [Strata (satellite lifecycle cards for mine waste)]({SITE_URL}/strata)",
+                  "",
+                  "## Feeds",
+                  f"- [RSS]({SITE_URL}/feed.xml)",
+                  f"- [Sitemap]({SITE_URL}/sitemap.xml)",
+                  ""])
+    return "\n".join(parts)
+
+
+def build_humans_txt() -> str:
+    return (
+        "/* TEAM */\n"
+        "Organisation: Transitions Lab\n"
+        "Site: https://transitionslab.org\n"
+        "Email: marcel@transitionslab.org\n"
+        "Location: Delft, The Netherlands\n"
+        "\n"
+        "/* THANKS */\n"
+        "Field partners, interview respondents, and the communities who open their time to this work.\n"
+        "\n"
+        "/* SITE */\n"
+        "Last update: " + _dt.date.today().isoformat() + "\n"
+        "Language: English\n"
+        "Doctype: HTML5\n"
+    )
+
+
+def build_security_txt() -> str:
+    exp = (_dt.date.today() + _dt.timedelta(days=365)).isoformat()
+    return (
+        f"Contact: mailto:marcel@transitionslab.org\n"
+        f"Expires: {exp}T23:59:59Z\n"
+        f"Preferred-Languages: en, nl\n"
+        f"Canonical: {SITE_URL}/.well-known/security.txt\n"
+    )
+
+
+# ────────────────────────────────────────────────────────────────────────────
 # Main
 # ────────────────────────────────────────────────────────────────────────────
 
@@ -3012,6 +3206,19 @@ def main() -> None:
     # 6. Sitemap
     (ROOT / "sitemap.xml").write_text(build_sitemap(written), encoding="utf-8")
     print(f"[map]   sitemap.xml ({len(written)} urls)")
+
+    # 6b. RSS feed, llms.txt, humans.txt, security.txt, IndexNow key.
+    #     Slugs from META keep order; filter is inside each builder.
+    all_slugs = list(META.keys())
+    (ROOT / "feed.xml").write_text(build_rss_feed(all_slugs), encoding="utf-8")
+    print("[feed]  feed.xml")
+    (ROOT / "llms.txt").write_text(build_llms_txt(all_slugs), encoding="utf-8")
+    print("[llms]  llms.txt")
+    (ROOT / "humans.txt").write_text(build_humans_txt(), encoding="utf-8")
+    (ROOT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n", encoding="utf-8")
+    (ROOT / ".well-known").mkdir(exist_ok=True)
+    (ROOT / ".well-known" / "security.txt").write_text(build_security_txt(), encoding="utf-8")
+    print(f"[seo]   humans.txt, security.txt, indexnow-key ({INDEXNOW_KEY[:8]}...)")
 
     # 6. Client-side search index (JSON consumed by site.js).
     idx_json, idx_count = build_search_index()
