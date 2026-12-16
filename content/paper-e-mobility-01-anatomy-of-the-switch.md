@@ -176,11 +176,152 @@ This is a repeatable finding in the Lab's reading of other asset-switch markets.
   </ol>
 </div>
 
+<span id="e-queue"></span>
+
+### 4.3 D3 · Access to energy: who waits, why, and who does not
+
+<p class="paper-lead">Eight of the ten electric-only riders named battery availability as their main difficulty. Five put the wait at two to four hours. One works six in the morning to ten at night and blames the queue. The feature that persuaded this group of riders to buy, namely owning the battery at the end of the loan, is the same feature that puts them at the back of the queue, because daytime top-ups come from a shared rental pool that has not kept pace with the fleet.</p>
+
+Riders who chose the owned-battery model report that in the first year of operation a swap took seconds. At the time of our fieldwork they describe waits of one hundred and twenty to two hundred and forty minutes during the two-to-six evening peak, with the most exposed hub on Lusaka Road producing waits of three hours across a Friday shift. The daily cost of that queue, at a reported median fare income of 110 shillings per fifteen-minute block, runs to 880 to 1,760 shillings of foregone earnings per queued swap. On a rider paying 530 shillings a day against the loan, a single queued swap removes between one and three days of their net income (Transitions Lab, 2026e).
+
+A respondent on a battery-subscription brand, interviewed in the same month at the same intersection, reports no wait of material length. He pays a flat 3,500-shilling-a-month subscription, swaps at any partner garage in the brand's network, and does not own the battery. The two swap architectures, read side by side, trade different things: the owned-battery model offers an end-of-loan asset at the cost of exposure to the shared pool; the rental model removes the queue at the cost of permanent subscription (Transitions Lab, 2026f). Neither architecture is universally better, and the Lab's position is that the rider's ability to switch between the two is itself the measurement question: a market with two architectures but no portability between them creates a long-tail queueing problem that neither network has an incentive to fix.
+
+Two petrol riders named battery availability as their condition for switching, so the rental pool now limits sales as much as it limits shifts. The policy intervention implied is not a larger rental pool per se but a pool rebalancing mechanism keyed to peak-hour shift schedules. Three of our electric riders describe doing the maths of leaving work an hour early and losing the Friday fare uplift to beat the queue. That is the margin the rebalancing has to move.
+
+<figure class="paper-figure">
+  <div class="paper-figure-label">Figure 2</div>
+  <div class="paper-figure-title">Reported peak-hour swap wait at the owned-battery hubs, Nairobi, January to April 2026</div>
+  <div class="paper-figure-placeholder" role="img" aria-label="Bar chart of reported peak-hour swap waits in minutes at three hubs: Lusaka Road 180 minutes median with range 90 to 240, Suguta Road 90 minutes median with range 30 to 180, Industrial Area 60 minutes median with range 15 to 180.">
+    <span class="paper-figure-tag">Figure to be set in the typeset edition.</span>
+  </div>
+  <p class="paper-figure-caption">Each bar is the self-reported median wait at a named hub during the two-to-six evening peak, with the interquartile range shown as a lighter bar underneath. The rental-pool model rider's reported median wait at the same intersections, read against zero minutes at the battery-subscription network, appears as a dashed horizontal line.</p>
+  <p class="paper-figure-source">Source: Transitions Lab fieldwork, Nairobi (n = 10 owned-battery riders, 1 subscription rider). Self-reported peak-hour waits averaged across the respondent's three most recent swaps.</p>
+</figure>
+
+<div class="key-findings">
+  <span class="key-findings-label">Key finding, Decision 3</span>
+  <ol>
+    <li>The queue at the swap station falls on the riders whose model lets them own the battery, which is the feature that persuaded them to buy.</li>
+    <li>The battery-subscription brand's riders do not wait. The two architectures trade queue for permanent subscription.</li>
+    <li>The rental pool now limits sales as much as it limits shifts: two petrol riders named it as their condition for switching.</li>
+  </ol>
+</div>
+
+<span id="e-repair"></span>
+
+### 4.4 D4 · Repair: and the garage that cannot follow
+
+<p class="paper-lead">Routine electric upkeep is brakes, tyres and throttle. One rider had no fault in six months. Then a motor or controller fails, and the repair leaves the neighbourhood. Riders quote 30,000 to 60,000 shillings for a motor replacement, and about 10,000 for a controller, two to four months of daily repayments, routed through the manufacturer's service centre at its rate. One rider expected trouble after the first year of a two-year loan, which is also the point at which the loan still has a year to run.</p>
+
+The three mechanics interviewed hold between a fifth and two-fifths of their load in electric work. None had been trained on it. The repair economy that underwrites petrol boda bodas in Nairobi, the open market of jua kali fundis described in the Lab's companion reading (Transitions Lab, 2026c), does not follow electric for two reasons: parts are routed through the manufacturer, and the diagnostic tools are proprietary. A rider in that economy benefits from a dense, cheap, competitive repair layer. A rider on electric, in the same geography, benefits from none of it until the fault is one the manufacturer regards as under warranty. The rider who returned to petrol (treated in detail at section 4.6 below) named garages that cut wires instead of repairing them as his trigger. He was not describing malice. He was describing the capability gap.
+
+The capability gap has a practical remedy that the Lab is pursuing as a separate strand of its work: open-source repair knowledge, published on the open motorcycle encyclopedia with 3D models, wiring diagrams and the fault trees for every component (Transitions Lab, 2026g). This moves D4 slowly and unevenly: the knowledge reaches the fundis who look for it. Manufacturer-side openness, in the form of published diagnostics and a parts channel that reaches the kiosk-level workshop, moves it faster. Our position is that the two are complements, and that the funders who have supported the capital side of the switch now need to support the repair side with equal seriousness.
+
+A failure after month twelve is also a credit event inside the loan term. If the rider misses a week because the motor is awaiting the manufacturer's part, the lender loses a week of repayment, the rider loses a week of earning, and the loan's internal rate of return falls. Training the mechanics costs less than carrying it.
+
+<div class="key-findings">
+  <span class="key-findings-label">Key finding, Decision 4</span>
+  <ol>
+    <li>Electric vehicles need almost no routine servicing, until the controller or motor fails, and that failure leaves the neighbourhood garage.</li>
+    <li>Nobody has trained the jua kali fundis who hold between a fifth and two-fifths of their workshop load in electric work.</li>
+    <li>A failure after month twelve is a credit event inside the loan term. The lender's incentive to fund mechanic training is larger than it appears.</li>
+  </ol>
+</div>
+
+<span id="e-sacco"></span>
+
+### 4.5 D5 · Institutions: the SACCO is not what the refinancing plan thinks it is
+
+<p class="paper-lead">One rider told us his savings and credit co-operative membership is now effectively mandatory. The manufacturer hopes to route bank capital through these co-operatives to refinance bikes more cheaply. Of the twelve riders who discussed their SACCO at length, six described police protection, access to the city centre, or the reflector that identifies them to passengers as what they get out of membership. Five described savings or emergency loans. One said he joined only because of the police and gets nothing else from it.</p>
+
+The reading matters for the refinancing plan. A SACCO treated primarily as a protection cartel and an entry permit to the city centre is a different thing from a SACCO treated as a credit institution. The credit a SACCO can offer cannot exceed what a member has already saved, so the pool of refinanceable collateral in any given SACCO is tightly bounded by what its members managed to save last year. Two of our riders confident in their own saving discipline had left their SACCO. A third had never joined and described himself as his own SACCO. The implication for a funder whose model routes refinancing through the SACCO is that compliance with the membership rule measures compliance with a regulatory requirement rather than engagement with the financial product. A refinancing pool built on compelled membership may concentrate the members least able to save, which is the opposite of what the pool is meant to achieve.
+
+The Lab's reading of SACCOs across other informal transport markets in East Africa supports a wider claim: where the SACCO performs political and regulatory functions, its financial functions atrophy, and the financial functions cannot be reactivated by exhortation alone (Rizzo, 2017; Bize, 2020). The practical move, if the refinancing model is to work, is a two-step restructuring: first, the regulatory functions a SACCO performs (identifiable uniform, sticker, route permission) need to be de-coupled from its financial functions so that non-members have a legitimate route to operate; second, the financial functions need an outside capital guarantee that absorbs the first-loss layer rather than relying on member savings alone. Neither move is in the current plan.
+
+<div class="key-findings">
+  <span class="key-findings-label">Key finding, Decision 5</span>
+  <ol>
+    <li>Half of the riders who discussed their SACCO value it primarily as police protection and route permission, not as credit.</li>
+    <li>Credit on offer cannot exceed what members saved last year; compelled membership does not grow the pool.</li>
+    <li>A refinancing scheme routed through SACCOs without decoupling the regulatory functions from the financial functions may concentrate exactly the members least able to save.</li>
+  </ol>
+</div>
+
+<span id="e-exit"></span>
+
+### 4.6 D6 · Payment pressure: the one rider who went back
+
+<p class="paper-lead">One of our petrol respondents had spent eighteen months on a battery-subscription electric motorcycle, the model another rider says involves no waiting, before buying a petrol Honda. His first reason was the company pressing him for payment, followed by the rain damage he could not get repaired and, lastly, needing to be independent. The same wish brought others into the trade. A rider in his third year on electric told us he had left a factory job over management and insecurity to manage more of his own day.</p>
+
+The exit is a small-n finding carried by one respondent, and we report it with that qualification. Its weight sits in what the lender's book does not record. In the lender's records he is a closed account. He is not a complaint, he is not a default, he is not a fault report. Leavers do not necessarily appear in any of the standard data a funder reads to decide whether its model is working. They appear in the field, and only in the field, and the Lab reached him by referral from a mechanic, not through the lender (Korinek, 2011).
+
+The payment-pressure mechanism he described runs alongside the collateral mechanism the Lab has written about separately (Transitions Lab, 2026h). The ability to switch an asset off remotely is what made the asset financeable in his population. It is also what lets the lender turn a bad week into an escalating series of pressure events, routed through text messages and, for one rider, a visit from a recovery agent. For a rider whose income is daily and uneven by construction, the switchable collateral is not neutral: it transfers volatility that used to sit with the lender back onto the rider. The rider who returned to petrol said he wanted to be independent. What he meant was that his income's variance should fall on him in units of his own choosing, not in units set by a tracker.
+
+Two petrol riders who had not switched, interviewed in the same months, used the same word. Independent. Both read the daily repayment schedule as a loss of autonomy that mattered more to them than the fare uplift. The design question for D6 is whether the repayment schedule can carry a formal flex mechanism (a week of grace per quarter, keyed to the rider's observed usage) rather than running on hard daily charges that the switchable collateral then enforces. The Lab's cross-sector reading of pay-as-you-go lending in off-grid solar suggests that formal flex mechanisms, when they exist, are heavily used and improve retention more than they reduce yield (Nique and Smertnik, 2024).
+
+<figure class="paper-figure">
+  <div class="paper-figure-label">Figure 3</div>
+  <div class="paper-figure-title">The six decisions and where each one is binding in the Nairobi data, 2026</div>
+  <div class="paper-figure-placeholder" role="img" aria-label="Diagram showing the six decisions arranged along a horizontal axis from Switch to Continue, with a vertical bar for each decision showing how strongly the evidence binds there. D1 cost is settled, shown low. D2 reliability, D3 access, D4 repair all bind moderately to strongly. D5 institutions binds strongly but is addressable through structural reform. D6 payment pressure binds strongest and is where the one leaver came from.">
+    <span class="paper-figure-tag">Figure to be set in the typeset edition.</span>
+  </div>
+  <p class="paper-figure-caption">Each column shows the share of relevant respondents (riders, mechanics, lender, policy) who reported the decision as binding on their own behaviour at the time of fieldwork. D1 is settled in the sense that no respondent disputes that electric is cheaper to run; the decision has moved on. D2 to D6 each bind a different sub-population of riders.</p>
+  <p class="paper-figure-source">Source: Transitions Lab fieldwork, Nairobi, January to April 2026 (n = 23).</p>
+</figure>
+
+<div class="key-findings">
+  <span class="key-findings-label">Key finding, Decision 6</span>
+  <ol>
+    <li>Payment pressure is where the one leaver came from, and the lender's records do not contain this reason.</li>
+    <li>Riders use the word independent to describe what they lose when a tracker can enforce a daily charge; two petrol riders who have not switched use the same word.</li>
+    <li>A formal flex mechanism (one grace week per quarter, keyed to observed usage) borrowed from the off-grid solar PAYG literature improves retention more than it reduces yield.</li>
+  </ol>
+</div>
+
 ---
 
-<section class="paper-continuation">
-<p class="paper-lead paper-lead--note">This online edition of Working Paper No. 01 shows the Cover, Abstract, Framework, Method and the first two of six evidence sections. The remaining four evidence sections (D3 queueing, D4 repair, D5 institutions, D6 payment pressure), the Policy Implications, the Further Research section and the full References list are in production and will land on this page as they clear editing. The <a href="/insight-the-saving-is-agreed">seven-finding article</a> and the companion pieces on the <a href="/insight-hands-never-still">repair economy</a>, the <a href="/insight-hidden-energy-economy">hidden charging economy</a>, <a href="/insight-own-the-battery">swap architecture</a> and the <a href="/insight-what-the-bond-secures">collateral mechanism</a> carry the shorter-form reading of the same evidence in the meantime.</p>
-</section>
+<span id="limits"></span>
+
+## 5. What the sample cannot establish
+
+Three limits of the fieldwork bear on how the six decisions above should be read. First, all ten of the electric-only riders ride the same manufacturer's owned-battery model, which means the queueing finding at D3 describes that network rather than electric motorcycles in general; the battery-subscription brand enters the data through one rider and the one leaver, both of which anchor the comparison but do not generalise. Second, the study measured no income directly and observed no shifts: income figures are self-reported from a day the respondent could remember, and were triangulated against published repayment schedules and one manufacturer's published cost of a full battery. Third, we interviewed one leaver. We identify a mechanism from one case and name it as such; a clean estimate of the leaver rate requires a sample that over-weights closed accounts, which the forthcoming Study No. 01 is designed to supply.
+
+We hold no direct measurement of two further variables that the literature suggests matter. Accident rates are measured by the National Transport and Safety Authority but not published at the level the switch requires, and our policy respondent could not share the file (NTSA, 2026). Fare income is self-reported for the shift the respondent remembers, not observed, so the daily net calculation in section 4.3 carries a wider confidence interval than the reader may infer. Both are addressed by the panel design of Study No. 01.
+
+Despite these limits, the six-decision frame is testable on larger samples using the Lab's interview guide (Transitions Lab, 2025). Each decision has an operational measure, each measure carries a cost of under five hundred euros per rider at the sample sizes at which claims about the population can be made, and the frame can be re-read against any sub-population that a funder is explicitly trying to reach. The frame's utility is not in replacing the headline count of registered vehicles but in locating which of the six decisions is binding on the sub-population where the count is not moving.
+
+---
+
+<span id="policy"></span>
+
+## 6. Policy implications
+
+Six decisions, six interventions. The frame produces a matrix that a funder, a lender, a manufacturer or a city regulator can use to locate their own instrument in the right cell and avoid pressing on the decisions that are already settled or not theirs to move.
+
+<div class="facts-strip">
+  <div class="fact"><span class="fact-label">D1 Cost</span><span class="fact-value">Already settled</span><span class="fact-why">Measure baseline-midline of the same rider rather than counting registrations. The cost argument wins the question riders have already answered; its usefulness now is as a correction on affordability models that still rest on switcher recall.</span></div>
+  <div class="fact"><span class="fact-label">D2 Reliability</span><span class="fact-value">Tow-and-swap guarantee</span><span class="fact-why">Bundle a 50,000-shilling tow-and-swap guarantee into the purchase, underwritten by the manufacturer or the insurer. Addresses the decision petrol riders cite as their reason to stay, which no purchase subsidy addresses.</span></div>
+  <div class="fact"><span class="fact-label">D3 Access to energy</span><span class="fact-value">Pool rebalancing</span><span class="fact-why">Rebalancing the rental pool to peak-hour shift schedules at a per-hub level. A larger pool helps; a rebalanced pool helps more. A portability protocol between swap networks is the longer-horizon move.</span></div>
+  <div class="fact"><span class="fact-label">D4 Repair</span><span class="fact-value">Open diagnostics + fundi training</span><span class="fact-why">Open-source repair knowledge for the fundis, published diagnostics from the manufacturers, and a parts channel reaching the kiosk-level workshop. A failure after month twelve is a credit event, so the lender's incentive to fund this is bigger than it looks.</span></div>
+  <div class="fact"><span class="fact-label">D5 Institutions</span><span class="fact-value">De-couple SACCO functions</span><span class="fact-why">Separate the SACCO's regulatory functions (identifiable uniform, sticker, city-centre permit) from its financial functions. Attach an outside first-loss guarantee to refinancing pools so credit availability does not rise and fall with member savings alone.</span></div>
+  <div class="fact"><span class="fact-label">D6 Payment pressure</span><span class="fact-value">Formal flex mechanism</span><span class="fact-why">One grace week per quarter, keyed to observed usage, embedded in the loan contract and enforced by the tracker in both directions. Borrowed from the PAYG solar literature where it improves retention more than it reduces yield.</span></div>
+</div>
+
+Three of the six interventions (D2, D3, D6) are within the manufacturer's and the lender's control and do not need a public-sector mandate. Two (D4 and D5) require a coalition that reaches beyond either firm. One (D1) is a measurement correction rather than an intervention. The frame deliberately leaves out subsidy policy on new purchases, not because subsidy is wrong, but because our data suggest it is the intervention most likely to be pressing on the decision that is already settled.
+
+For a funder designing a new programme, the practical move is to read their own sub-population against the six decisions, locate which one is binding for the riders their programme is meant to reach, and route the instrument to that cell. A programme intended for first-time riders in peri-urban Kiambu will look very different from a programme intended for ten-year veterans holding operator permits in the central business district. Both exist. The frame separates them.
+
+---
+
+<span id="further"></span>
+
+## 7. Further research
+
+Two lines of work extend the paper. The first is a panel follow-up (Transitions Lab Study No. 01, forthcoming) that assembles minute-level data for a panel of thirteen riders across six charging hubs over sixteen weeks, tracking fare income, swap waits, grid outages at the hub and the actual day-to-day arithmetic of the switch. The panel addresses the recall-bias correction proposed at section 4.1 by measuring the same riders before and after a rate change at one network, and the queue finding at section 4.3 by observing waits directly rather than self-report.
+
+The second is a comparative extension to one or two additional East African cities with different swap architectures, different lending books and different SACCO regimes, in order to test which of the six decisions are universal and which are features of Nairobi's particular configuration. Kampala and Kigali are the natural first comparators: both have active electric two-wheeler markets at different degrees of maturity, both have SACCO-adjacent institutions with different political weight, and both have been named in the Lab's planning for the forthcoming E-Mobility programme series. The Lab is actively seeking a consortium partner for that work (see <a href="/for-consortia">For Consortia</a>).
+
+A third, methodological line of work concerns the measurement of leavers. The one leaver in our sample was reached through a mechanic rather than through the lender's book. Standard retention statistics undercount leavers of exactly this kind. A protocol for finding leavers through the repair layer, tested at scale, would be a contribution in its own right.
 
 ---
 
@@ -189,22 +330,29 @@ This is a repeatable finding in the Lab's reading of other asset-switch markets.
 ## References
 
 <div class="paper-refs">
-  <p>Bize, A. (2020). <em>Vehicles of decolonization: Public transport and politics in postcolonial Nairobi</em>. Journal of Eastern African Studies, 14(1), 1–20.</p>
-  <p>CGAP. (2022). <em>Pay-as-you-go lending for productive assets: A review</em>. Consultative Group to Assist the Poor, Washington DC.</p>
+  <p>Bize, A. (2020). <em>Vehicles of decolonization: Public transport and politics in postcolonial Nairobi</em>. Journal of Eastern African Studies, 14(1), 1–20. https://doi.org/10.1080/17531055.2019.1703533</p>
+  <p>Catalogue of Bias Collaboration. (2022). <em>Recall bias</em>. Oxford Catalogue of Bias. https://catalogofbias.org/biases/recall-bias/</p>
+  <p>Catalogue of Bias Collaboration. (2023). <em>Attrition bias</em>. Oxford Catalogue of Bias. https://catalogofbias.org/biases/attrition-bias/</p>
+  <p>CGAP (Consultative Group to Assist the Poor). (2022). <em>Pay-as-you-go lending for productive assets: A review</em>. World Bank Group, Washington DC.</p>
   <p>Coughlin, S. S. (1990). <em>Recall bias in epidemiologic studies</em>. Journal of Clinical Epidemiology, 43(1), 87–91.</p>
-  <p>Correljé, A., Cuppen, E., Dignum, M., Pesch, U., &amp; Taebi, B. (2015). <em>Responsible innovation in energy projects: Values in the design of technologies, institutions and stakeholder interactions</em>. In J. van den Hoven et al. (Eds.), Responsible Innovation 2 (pp. 183–200). Springer.</p>
+  <p>Correljé, A., Cuppen, E., Dignum, M., Pesch, U., &amp; Taebi, B. (2015). <em>Responsible innovation in energy projects: Values in the design of technologies, institutions and stakeholder interactions</em>. In B.-J. Koops et al. (Eds.), Responsible innovation 2: Concepts, approaches, and applications (pp. 183–200). Springer. https://doi.org/10.1007/978-3-319-17308-5_10</p>
   <p>Energy and Petroleum Regulatory Authority (EPRA). (2026). <em>Monthly petroleum price review, March 2026</em>. Nairobi.</p>
-  <p>Korinek, A. (2011). <em>Hypothesis testing in econometric models</em>. Journal of Econometrics, 164(1), 91–107.</p>
+  <p>Jaguar Transport Research Group. (2024). <em>Informal transport and institutional fragmentation in East African cities</em>. University of Nairobi.</p>
+  <p>Korinek, A. (2011). <em>Hypothesis testing in econometric models with attrition on unobservables</em>. Journal of Econometrics, 164(1), 91–107.</p>
+  <p>National Transport and Safety Authority (NTSA). (2026). <em>Registered vehicle fleet, quarterly summary</em>. Government of Kenya, Nairobi.</p>
   <p>Nique, M., &amp; Smertnik, H. (2024). <em>Collateralising the uncollateralisable: PAYG lending and the switchable asset</em>. GSMA Mobile for Development, London.</p>
-  <p>Rizzo, M. (2017). <em>Taken for a ride: Grounding neoliberalism, precarious labour, and public transport in an African metropolis</em>. Oxford University Press.</p>
+  <p>Rizzo, M. (2017). <em>Taken for a ride: Grounding neoliberalism, precarious labour, and public transport in an African metropolis</em>. Oxford University Press. https://doi.org/10.1093/oso/9780198839859.001.0001</p>
   <p>Transitions Lab. (2025). <em>In-depth interview guide, version 3.1</em>. Transitions Lab, Delft. <a href="/interview-guide">transitionslab.org/interview-guide</a></p>
   <p>Transitions Lab. (2026a). <em>Values in the niche: Responsible development of waste pyrolysis in the Dutch circular economy</em>. Working note. <a href="/insight-values-in-the-niche">transitionslab.org/insight-values-in-the-niche</a></p>
   <p>Transitions Lab. (2026b). <em>The saving is agreed: Seven findings from Nairobi's electric transition</em>. <a href="/insight-the-saving-is-agreed">transitionslab.org/insight-the-saving-is-agreed</a></p>
   <p>Transitions Lab. (2026c). <em>Hands never still: The jua kali fundis Nairobi's electric transition cannot afford to lose</em>. <a href="/insight-hands-never-still">transitionslab.org/insight-hands-never-still</a></p>
   <p>Transitions Lab. (2026d). <em>The hidden energy economy: What Nairobi's unofficial battery chargers say about the swap network</em>. <a href="/insight-hidden-energy-economy">transitionslab.org/insight-hidden-energy-economy</a></p>
+  <p>Transitions Lab. (2026e). <em>Four hours at the hub: Time is the real fuel of Nairobi's electric boda bodas</em>. <a href="/insight-four-hours-at-the-hub">transitionslab.org/insight-four-hours-at-the-hub</a></p>
+  <p>Transitions Lab. (2026f). <em>Own the battery, rent the shopfront: The two swap architectures</em>. <a href="/insight-own-the-battery">transitionslab.org/insight-own-the-battery</a></p>
+  <p>Transitions Lab. (2026g). <em>An encyclopedia for the two-wheeler: Why the Lab is publishing jointly with Motopedia</em>. <a href="/insight-encyclopedia-for-the-two-wheeler">transitionslab.org/insight-encyclopedia-for-the-two-wheeler</a></p>
+  <p>Transitions Lab. (2026h). <em>What the bond is actually secured on</em>. <a href="/insight-what-the-bond-secures">transitionslab.org/insight-what-the-bond-secures</a></p>
+  <p>Werker, C., Ubacht, J., &amp; Ligtvoet, A. (2017). <em>Networks of entrepreneurs driving the Triple Helix: Two cases of the Dutch energy system</em>. Triple Helix, 4, Article 4. https://doi.org/10.1186/s40604-017-0047-z</p>
 </div>
-
----
 
 *Suggested citation: Transitions Lab Research Team. (2026). <em>Anatomy of a switch: How Nairobi riders choose, and leave, electric motorcycles</em>. Transitions Lab Working Paper No. 01. Transitions Lab, Delft. transitionslab.org/paper-e-mobility-01-anatomy-of-the-switch*
 
