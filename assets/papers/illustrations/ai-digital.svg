@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- scattered stars -->
+  <g fill="currentColor" stroke="none">
+    <circle cx="90"  cy="80"  r="2"/>
+    <circle cx="260" cy="60"  r="2.4"/>
+    <circle cx="540" cy="75"  r="2"/>
+    <circle cx="720" cy="140" r="2.2"/>
+    <circle cx="130" cy="340" r="1.8"/>
+    <circle cx="680" cy="330" r="2"/>
+  </g>
+  <!-- ground -->
+  <line x1="60" y1="420" x2="760" y2="420"/>
+  <!-- factory building (left) -->
+  <path d="M 120 420 L 120 290 L 170 290 L 170 260 L 220 290 L 220 260 L 270 290 L 270 260 L 320 290 L 320 420 Z"/>
+  <!-- factory windows (little squares) -->
+  <rect x="135" y="320" width="28" height="22"/>
+  <rect x="135" y="360" width="28" height="22"/>
+  <rect x="185" y="320" width="28" height="22"/>
+  <rect x="185" y="360" width="28" height="22"/>
+  <rect x="235" y="320" width="28" height="22"/>
+  <rect x="235" y="360" width="28" height="22"/>
+  <rect x="285" y="320" width="28" height="22"/>
+  <!-- factory door -->
+  <rect x="285" y="375" width="28" height="45"/>
+  <!-- chimney -->
+  <rect x="150" y="220" width="22" height="70"/>
+  <!-- smoke curl -->
+  <path d="M 160 220 Q 150 200 170 190 Q 190 185 183 165"/>
+  <!-- dashboard panel on the right -->
+  <rect x="480" y="200" width="240" height="160"/>
+  <!-- screen -->
+  <rect x="500" y="220" width="200" height="110"/>
+  <!-- screen axis -->
+  <line x1="510" y1="320" x2="690" y2="320"/>
+  <line x1="510" y1="320" x2="510" y2="230"/>
+  <!-- trend line -->
+  <path d="M 520 300 L 560 280 L 590 290 L 630 255 L 670 240"/>
+  <!-- bars -->
+  <rect x="520" y="300" width="14" height="20" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <rect x="546" y="285" width="14" height="35" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <rect x="572" y="270" width="14" height="50" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <!-- stand -->
+  <path d="M 600 360 L 600 400 L 560 420 L 640 420 L 600 400"/>
+  <!-- connecting dashed line from factory to dashboard -->
+  <path d="M 320 310 Q 400 310 480 300" stroke-dasharray="6,6"/>
+</svg>

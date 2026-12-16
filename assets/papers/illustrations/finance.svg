@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- scattered stars -->
+  <g fill="currentColor" stroke="none">
+    <circle cx="90"  cy="80"  r="2"/>
+    <circle cx="260" cy="60"  r="2.4"/>
+    <circle cx="540" cy="75"  r="2"/>
+    <circle cx="720" cy="140" r="2.2"/>
+    <circle cx="130" cy="340" r="1.8"/>
+    <circle cx="680" cy="330" r="2"/>
+  </g>
+  <!-- ground -->
+  <line x1="60" y1="420" x2="760" y2="420"/>
+  <!-- motorcycle (smaller, on the left) -->
+  <circle cx="170" cy="400" r="30"/>
+  <circle cx="170" cy="400" r="10"/>
+  <circle cx="330" cy="400" r="30"/>
+  <circle cx="330" cy="400" r="10"/>
+  <path d="M 170 400 L 200 350 L 300 350 L 330 400"/>
+  <path d="M 200 350 L 270 340 L 300 350"/>
+  <rect x="215" y="358" width="70" height="40" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <line x1="300" y1="350" x2="355" y2="300"/>
+  <line x1="340" y1="295" x2="370" y2="315"/>
+  <circle cx="362" cy="307" r="6"/>
+  <!-- arrow curving from bike to server/switch -->
+  <path d="M 360 290 Q 450 220 520 250" stroke-dasharray="6,6"/>
+  <polygon points="520,250 512,243 514,258" fill="currentColor" stroke="none"/>
+  <!-- server / switch (right side) -->
+  <rect x="520" y="230" width="200" height="200"/>
+  <line x1="520" y1="280" x2="720" y2="280"/>
+  <line x1="520" y1="330" x2="720" y2="330"/>
+  <line x1="520" y1="380" x2="720" y2="380"/>
+  <!-- status LED dots -->
+  <circle cx="545" cy="255" r="4" fill="currentColor" stroke="none"/>
+  <circle cx="545" cy="305" r="4" fill="currentColor" stroke="none"/>
+  <circle cx="545" cy="355" r="4" fill="currentColor" stroke="none"/>
+  <circle cx="545" cy="405" r="4" fill="currentColor" stroke="none"/>
+  <!-- toggle switches on each row -->
+  <g>
+    <rect x="640" y="247" width="48" height="16"/><circle cx="676" cy="255" r="6" fill="currentColor" stroke="none"/>
+    <rect x="640" y="297" width="48" height="16"/><circle cx="676" cy="305" r="6" fill="currentColor" stroke="none"/>
+    <rect x="640" y="347" width="48" height="16"/><circle cx="652" cy="355" r="6" fill="currentColor" stroke="none"/>
+    <rect x="640" y="397" width="48" height="16"/><circle cx="676" cy="405" r="6" fill="currentColor" stroke="none"/>
+  </g>
+  <!-- lock symbol floating above the server -->
+  <path d="M 600 180 L 600 210 L 660 210 L 660 180"/>
+  <rect x="588" y="208" width="84" height="46"/>
+  <circle cx="630" cy="228" r="5" fill="currentColor" stroke="none"/>
+  <line x1="630" y1="228" x2="630" y2="245"/>
+</svg>

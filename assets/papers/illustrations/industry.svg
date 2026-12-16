@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- scattered stars (small dots) -->
+  <g fill="currentColor" stroke="none">
+    <circle cx="80"  cy="60"  r="2"/>
+    <circle cx="220" cy="90"  r="2.4"/>
+    <circle cx="610" cy="55"  r="2"/>
+    <circle cx="740" cy="130" r="2.2"/>
+    <circle cx="140" cy="200" r="1.8"/>
+    <circle cx="700" cy="330" r="2"/>
+    <circle cx="80"  cy="380" r="2.4"/>
+  </g>
+  <!-- ground -->
+  <line x1="60" y1="420" x2="760" y2="420"/>
+  <!-- horizontal tank at the base -->
+  <ellipse cx="190" cy="360" rx="100" ry="26"/>
+  <line x1="90"  y1="360" x2="90"  y2="420"/>
+  <line x1="290" y1="360" x2="290" y2="420"/>
+  <ellipse cx="190" cy="420" rx="100" ry="14"/>
+  <!-- distillation column (tall) -->
+  <rect x="380" y="130" width="90" height="290"/>
+  <line x1="380" y1="180" x2="470" y2="180"/>
+  <line x1="380" y1="230" x2="470" y2="230"/>
+  <line x1="380" y1="280" x2="470" y2="280"/>
+  <line x1="380" y1="330" x2="470" y2="330"/>
+  <!-- column top cone -->
+  <path d="M 380 130 L 425 90 L 470 130 Z"/>
+  <!-- ladder down one side -->
+  <line x1="385" y1="150" x2="385" y2="405"/>
+  <line x1="395" y1="150" x2="395" y2="405"/>
+  <g>
+    <line x1="385" y1="170" x2="395" y2="170"/>
+    <line x1="385" y1="200" x2="395" y2="200"/>
+    <line x1="385" y1="230" x2="395" y2="230"/>
+    <line x1="385" y1="260" x2="395" y2="260"/>
+    <line x1="385" y1="290" x2="395" y2="290"/>
+    <line x1="385" y1="320" x2="395" y2="320"/>
+    <line x1="385" y1="350" x2="395" y2="350"/>
+    <line x1="385" y1="380" x2="395" y2="380"/>
+  </g>
+  <!-- flare stack on the right -->
+  <rect x="580" y="230" width="42" height="190"/>
+  <line x1="580" y1="420" x2="580" y2="450"/>
+  <line x1="622" y1="420" x2="622" y2="450"/>
+  <!-- flame -->
+  <path d="M 585 230 C 580 210, 595 200, 601 190 C 602 203, 616 205, 617 230 Z" fill="currentColor" fill-opacity="0"/>
+  <!-- accent block (filled) -->
+  <rect x="520" y="340" width="40" height="80" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <!-- connecting pipe column to tank -->
+  <path d="M 290 360 L 340 360 L 340 300 L 380 300"/>
+  <!-- connecting pipe column to flare -->
+  <path d="M 470 240 L 540 240 L 540 270 L 580 270"/>
+</svg>

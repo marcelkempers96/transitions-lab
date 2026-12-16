@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- scattered stars -->
+  <g fill="currentColor" stroke="none">
+    <circle cx="90"  cy="80"  r="2"/>
+    <circle cx="260" cy="60"  r="2.4"/>
+    <circle cx="540" cy="75"  r="2"/>
+    <circle cx="720" cy="140" r="2.2"/>
+    <circle cx="130" cy="340" r="1.8"/>
+    <circle cx="680" cy="330" r="2"/>
+  </g>
+  <!-- swap station kiosk on the left -->
+  <rect x="80" y="200" width="150" height="220"/>
+  <rect x="100" y="230" width="110" height="80"/>
+  <circle cx="155" cy="270" r="18"/>
+  <line x1="155" y1="252" x2="155" y2="288"/>
+  <line x1="137" y1="270" x2="173" y2="288"/>
+  <rect x="100" y="330" width="110" height="70"/>
+  <!-- battery slots (grid) -->
+  <g>
+    <line x1="100" y1="355" x2="210" y2="355"/>
+    <line x1="100" y1="380" x2="210" y2="380"/>
+    <line x1="137" y1="330" x2="137" y2="400"/>
+    <line x1="173" y1="330" x2="173" y2="400"/>
+  </g>
+  <!-- cable from kiosk to bike -->
+  <path d="M 230 310 Q 290 310 340 335"/>
+  <!-- ground -->
+  <line x1="60" y1="420" x2="760" y2="420"/>
+  <!-- electric motorcycle -->
+  <!-- back wheel -->
+  <circle cx="410" cy="400" r="40"/>
+  <circle cx="410" cy="400" r="14"/>
+  <!-- front wheel -->
+  <circle cx="620" cy="400" r="40"/>
+  <circle cx="620" cy="400" r="14"/>
+  <!-- frame -->
+  <path d="M 410 400 L 450 335 L 580 335 L 620 400"/>
+  <!-- seat -->
+  <path d="M 450 335 L 540 320 L 580 335"/>
+  <!-- battery accent block -->
+  <rect x="470" y="345" width="90" height="55" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <!-- handlebar + mast -->
+  <line x1="580" y1="335" x2="650" y2="275"/>
+  <line x1="630" y1="265" x2="670" y2="290"/>
+  <!-- front fork -->
+  <line x1="580" y1="335" x2="620" y2="400"/>
+  <!-- headlight -->
+  <circle cx="658" cy="282" r="7"/>
+  <!-- tail -->
+  <line x1="410" y1="400" x2="378" y2="365"/>
+</svg>

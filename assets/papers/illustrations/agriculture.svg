@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- scattered stars -->
+  <g fill="currentColor" stroke="none">
+    <circle cx="90"  cy="80"  r="2"/>
+    <circle cx="260" cy="60"  r="2.4"/>
+    <circle cx="540" cy="75"  r="2"/>
+    <circle cx="720" cy="140" r="2.2"/>
+    <circle cx="130" cy="340" r="1.8"/>
+    <circle cx="680" cy="330" r="2"/>
+  </g>
+  <!-- smoke curls -->
+  <path d="M 260 170 Q 250 150 270 140 Q 290 135 285 115 Q 275 100 300 95"/>
+  <path d="M 300 175 Q 320 155 310 140 Q 300 125 325 115"/>
+  <!-- kiln barrel -->
+  <ellipse cx="290" cy="200" rx="60" ry="18"/>
+  <line x1="230" y1="200" x2="230" y2="390"/>
+  <line x1="350" y1="200" x2="350" y2="390"/>
+  <ellipse cx="290" cy="390" rx="60" ry="18"/>
+  <!-- rim lines -->
+  <path d="M 230 260 Q 290 270 350 260"/>
+  <path d="M 230 320 Q 290 330 350 320"/>
+  <!-- kiln opening (accent) -->
+  <rect x="266" y="345" width="48" height="40" fill="currentColor" fill-opacity="1" stroke="none"/>
+  <!-- ground line -->
+  <line x1="60" y1="420" x2="760" y2="420"/>
+  <!-- furrows / field lines -->
+  <path d="M 60 430 Q 400 442 760 430"/>
+  <path d="M 60 450 Q 400 462 760 450"/>
+  <!-- seedling + leaves -->
+  <path d="M 500 420 L 500 340"/>
+  <path d="M 500 370 Q 475 360 460 335 Q 485 340 500 365"/>
+  <path d="M 500 365 Q 525 355 545 330 Q 520 338 500 360"/>
+  <path d="M 500 400 Q 480 395 467 378 Q 487 383 500 395"/>
+  <!-- larger plant to the right -->
+  <path d="M 630 420 L 630 310"/>
+  <path d="M 630 370 Q 603 360 587 335 Q 615 345 630 365"/>
+  <path d="M 630 355 Q 660 345 680 318 Q 652 328 630 350"/>
+  <path d="M 630 335 Q 605 325 590 300 Q 616 310 630 330"/>
+</svg>

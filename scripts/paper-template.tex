@@ -1,9 +1,9 @@
 \documentclass[11pt,a4paper]{article}
 
 % ── Layout ─────────────────────────────────────────────────────────────
-\usepackage[a4paper,inner=2.4cm,outer=2.4cm,top=2.6cm,bottom=2.6cm,headsep=14pt,footskip=24pt]{geometry}
+\usepackage[a4paper,inner=2.5cm,outer=2.5cm,top=2.7cm,bottom=2.5cm,headsep=14pt,footskip=28pt]{geometry}
 
-% ── Fonts: IBM Plex Sans + Plex Mono + Newsreader serif for titles ─────
+% ── Fonts ──────────────────────────────────────────────────────────────
 \usepackage{fontspec}
 \setmainfont{IBMPlexSans}[
   Path            = /usr/share/fonts/truetype/ibm-plex/,
@@ -28,29 +28,31 @@
   BoldFont   = *-Bold,
 ]
 \newfontfamily\titlefont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
-\newfontfamily\monofont{IBMPlexMono}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
+\newfontfamily\monofont{IBMPlexMono}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular]
 
 % ── Colours ────────────────────────────────────────────────────────────
 \usepackage{xcolor}
 \definecolor{ink}{HTML}{111110}
 \definecolor{paperbg}{HTML}{F6F5F2}
-\definecolor{sand}{HTML}{E9E1D3}
-\definecolor{sandlight}{HTML}{F2EEDF}
+\definecolor{sand}{HTML}{F5EFE1}
 \definecolor{rule}{HTML}{DCDAD4}
 \definecolor{mute}{HTML}{6B6963}
-\definecolor{butter}{HTML}{E2A93B}
-\definecolor{butterdark}{HTML}{8A5A1A}
-\definecolor{cobalt}{HTML}{1F3A60}
-\definecolor{forest}{HTML}{1D473A}
-\definecolor{coral}{HTML}{9C3718}
-\definecolor{plum}{HTML}{4A1F58}
-\definecolor{sage}{HTML}{4D6049}
-\colorlet{accent}{\ACCENTCOLOR}
+\definecolor{accent}{HTML}{E2A93B}
+\definecolor{sun}{HTML}{E2A93B}
+\definecolor{tlabink}{HTML}{111110}
+\definecolor{tlabcobalt}{HTML}{1F3A60}
+\definecolor{tlabforest}{HTML}{1D473A}
+\definecolor{tlabcoral}{HTML}{9C3718}
+\definecolor{tlabbutter}{HTML}{E2A93B}
+\definecolor{tlabplum}{HTML}{4A1F58}
+\definecolor{tlabsage}{HTML}{4D6049}
+\colorlet{coverbg}{\COVERCOLOR}
+\colorlet{coverfg}{\COVERFG}
 
-% ── Microtype + hyphenation ────────────────────────────────────────────
+% ── Microtype ──────────────────────────────────────────────────────────
 \usepackage{microtype}
 \frenchspacing
-\setlength{\parskip}{0.55em}
+\setlength{\parskip}{0.6em}
 \setlength{\parindent}{0pt}
 \usepackage{setspace}
 \setstretch{1.35}
@@ -59,134 +61,188 @@
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\footnotesize\textcolor{mute}{\monofont TRANSITIONS LAB · \PAPERNO}}
-\fancyhead[R]{\footnotesize\textcolor{mute}{\monofont \PAPERRUNHEAD}}
-\fancyfoot[C]{\footnotesize\textcolor{mute}{\thepage}}
+\fancyhead[L]{\monofont\footnotesize\color{mute}\MakeUppercase{Transitions Lab \PAPERNO}}
+\fancyhead[R]{\monofont\footnotesize\color{mute}\RUNHEAD}
+\fancyfoot[L]{\monofont\footnotesize\color{mute}\MakeUppercase{Transitions Lab · \PAPERNO · \RUNFOOT}}
+\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize\textcolor{mute}{\thepage}}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}}
 
 % ── Section titles ─────────────────────────────────────────────────────
 \usepackage{titlesec}
 \titleformat{\section}
-  {\titlefont\Large\color{ink}}
-  {\textcolor{accent}{\thesection}}{0.7em}{}
+  {\titlefont\LARGE\color{ink}}
+  {\thesection.}{0.6em}{}
 \titleformat{\subsection}
   {\titlefont\large\color{ink}}
   {\thesubsection}{0.6em}{}
 \titleformat{\subsubsection}
   {\titlefont\normalsize\color{ink}}
   {\thesubsubsection}{0.5em}{}
-\titlespacing*{\section}{0pt}{1.4em}{0.5em}
-\titlespacing*{\subsection}{0pt}{1.1em}{0.4em}
+\titlespacing*{\section}{0pt}{2em}{0.7em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
 
-% ── TOC with dot leaders, sans-serif ───────────────────────────────────
+% Big labelled heading with sun-coloured rule, for Contents, Credits,
+% Abstract, Key messages, References.
+\newcommand{\LabelledHeading}[1]{%
+  \par\vspace{0.6em}
+  {\titlefont\huge\color{ink} #1\par}
+  \vspace{0.3em}
+  \noindent\textcolor{sun}{\rule{2.5cm}{2.4pt}}\par
+  \vspace{1em}
+}
+
+% ── TOC with dot leaders ───────────────────────────────────────────────
 \usepackage{tocloft}
-\renewcommand{\cfttoctitlefont}{\titlefont\Large\color{ink}}
-\renewcommand{\cftsecfont}{\color{ink}}
-\renewcommand{\cftsecpagefont}{\color{mute}\monofont\small}
+\renewcommand{\contentsname}{}
+\renewcommand{\cftsecfont}{\titlefont\color{ink}}
+\renewcommand{\cftsecpagefont}{\monofont\color{mute}}
 \renewcommand{\cftsubsecfont}{\color{mute}}
-\renewcommand{\cftsubsecpagefont}{\color{mute}\monofont\footnotesize}
-\renewcommand{\cftsecleader}{\hfill}
+\renewcommand{\cftsubsecpagefont}{\monofont\color{mute}\small}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
 \renewcommand{\cftdotsep}{2}
-\renewcommand{\cftsecdotsep}{4}
-\cftsetpnumwidth{2.5em}
-\setlength{\cftbeforesecskip}{0.6em}
+\cftsetpnumwidth{2.3em}
+\setlength{\cftbeforesecskip}{0.55em}
+\setlength{\cftbeforesubsecskip}{0.15em}
+\cftsetindents{section}{0pt}{2.1em}
+\cftsetindents{subsection}{2.1em}{2.5em}
 
 % ── Hyperlinks ─────────────────────────────────────────────────────────
 \usepackage[hidelinks,unicode,bookmarks=true]{hyperref}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=butterdark,citecolor=accent}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=mute,citecolor=accent}
 
 % ── Lists ──────────────────────────────────────────────────────────────
 \usepackage{enumitem}
+\setlist[itemize]{leftmargin=1.2em,itemsep=2pt,topsep=4pt}
+\setlist[enumerate]{leftmargin=1.5em,itemsep=2pt,topsep=4pt}
 
-% ── Boxes for key findings & facts strips ──────────────────────────────
+% ── Boxes ──────────────────────────────────────────────────────────────
 \usepackage{tcolorbox}
 \tcbuselibrary{breakable,skins}
-\newenvironment{keyfindings}[1]{%
-  \par\vspace{0.6em}
+
+% "IN SHORT" callout: sand background, left sun-coloured rule, bullet list
+\newenvironment{inshort}{%
+  \par\vspace{0.4em}
   \begin{tcolorbox}[
     enhanced,breakable,
-    colback=sandlight,colframe=sandlight,
+    colback=sand,colframe=sand,
     boxrule=0pt,arc=0pt,
-    left=14pt,right=12pt,top=10pt,bottom=10pt,
-    borderline west={3pt}{0pt}{ink},
+    left=14pt,right=14pt,top=10pt,bottom=10pt,
+    borderline west={3pt}{0pt}{sun},
+  ]
+  {\monofont\footnotesize\color{mute}IN SHORT}\par\vspace{4pt}
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.6em}
+}
+
+% Key findings box: same visual as IN SHORT but with a custom label
+\newenvironment{keyfindings}[1]{%
+  \par\vspace{0.4em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=14pt,top=10pt,bottom=10pt,
+    borderline west={3pt}{0pt}{sun},
   ]
   {\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{4pt}
 }{%
   \end{tcolorbox}
-  \par\vspace{0.4em}
-}
-\newtcolorbox{factsbox}{
-  enhanced,breakable,
-  colback=sandlight,colframe=sandlight,
-  boxrule=0pt,leftrule=3pt,arc=0pt,
-  left=14pt,right=12pt,top=10pt,bottom=10pt,
-  borderline west={3pt}{0pt}{ink},
-}
-\newtcolorbox{leadpara}{
-  enhanced,breakable,
-  colback=paperbg,colframe=paperbg,
-  boxrule=0pt,left=0pt,right=0pt,top=0pt,bottom=4pt,arc=0pt,
-  fontupper=\itshape\large,
+  \par\vspace{0.6em}
 }
 
-% ── Figures ────────────────────────────────────────────────────────────
+% Facts strip: simpler sand-background block
+\newenvironment{factsbox}{%
+  \par\vspace{0.4em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=14pt,top=10pt,bottom=10pt,
+    borderline west={3pt}{0pt}{ink},
+  ]
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.6em}
+}
+
+% ── Figures and captions ───────────────────────────────────────────────
 \usepackage{graphicx}
 \usepackage{caption}
-\captionsetup{font={small,color=ink},labelfont={bf,color=accent},labelsep=period,justification=raggedright,singlelinecheck=false}
-\usepackage{booktabs}
+\captionsetup{
+  font={small,color=ink},
+  labelfont={bf,color=ink},
+  labelsep=period,
+  justification=raggedright,
+  singlelinecheck=false,
+  skip=4pt,
+}
 
-% ── Metadata placeholders (set per-paper via sed) ──────────────────────
+\usepackage{booktabs}
+\usepackage{xurl}
+
+% Running head macros (set per-paper)
 \newcommand{\PAPERNO}{\PAPERNODEF}
-\newcommand{\PAPERRUNHEAD}{\PAPERRUNHEADDEF}
+\newcommand{\RUNHEAD}{\RUNHEADDEF}
+\newcommand{\RUNFOOT}{\RUNFOOTDEF}
 
 % ── Cover page ─────────────────────────────────────────────────────────
 \newcommand{\MakeCover}{%
   \begin{titlepage}
     \thispagestyle{empty}
-    \pagecolor{accent}\color{paperbg}
+    \pagecolor{coverbg}\color{coverfg}
+    \vspace*{-1.2cm}
+    % top row: TLab wordmark + paper number
     \noindent
     \begin{minipage}[t]{0.5\textwidth}
       \raggedright
-      {\monofont\small TRANSITIONS LAB}
+      {\titlefont\LARGE\color{coverfg}TRANSITIONS LAB}
     \end{minipage}%
     \begin{minipage}[t]{0.5\textwidth}
       \raggedleft
-      {\monofont\small \COVERNO}
+      {\monofont\footnotesize\color{coverfg}TLAB \COVERPAPERNO}\\[-2pt]
+      {\titlefont\fontsize{44pt}{44pt}\selectfont\color{coverfg}\COVERNUMBER}
     \end{minipage}
 
-    \vspace{3.5cm}
+    \vspace{2.3cm}
 
     \noindent
-    \begin{tcolorbox}[enhanced,colback=accent,colframe=paperbg,boxrule=0.6pt,arc=0pt,left=11pt,right=11pt,top=5pt,bottom=5pt,width=0.5\textwidth]
-      {\monofont\small\COVERPROGRAMME}
-    \end{tcolorbox}
+    {\titlefont\fontsize{34pt}{40pt}\selectfont\color{coverfg}\COVERTITLE\par}
+    \vspace{0.8cm}
+    \noindent
+    {\fontsize{16pt}{22pt}\selectfont\color{coverfg}\COVERSUB\par}
 
-    \vspace{0.6cm}
+    \vspace{1.2cm}
 
     \noindent
-    {\titlefont\fontsize{44pt}{48pt}\selectfont\COVERTITLE\par}
-    \vspace{0.6cm}
-    \noindent
-    {\fontsize{18pt}{24pt}\selectfont\itshape\COVERSUB\par}
+    {\color{coverfg}Written by the research team at Transitions Lab}
 
     \vfill
 
-    \noindent
-    \textcolor{butter}{\rule{5cm}{3pt}}
+    % Illustration block
+    \begin{center}
+      \includegraphics[width=0.78\textwidth]{\COVERILLUSTRATION}
+    \end{center}
 
-    \vspace{0.8cm}
+    \vspace{0.6cm}
+
+    \noindent\textcolor{coverfg}{\rule{\textwidth}{0.5pt}}
+
+    \vspace{0.25cm}
 
     \noindent
-    \begin{minipage}[t]{0.65\textwidth}
+    \begin{minipage}[t]{0.5\textwidth}
       \raggedright
-      {\monofont\footnotesize WRITTEN BY THE RESEARCH TEAM AT TRANSITIONS LAB}\\[3pt]
-      {\monofont\footnotesize\color{paperbg!80!accent}\COVERDATE}
+      {\monofont\footnotesize\color{coverfg}\COVERPROGRAMMETXT}\\[3pt]
+      {\monofont\footnotesize\color{coverfg}\COVERDATE}
     \end{minipage}%
-    \begin{minipage}[t]{0.35\textwidth}
+    \begin{minipage}[t]{0.5\textwidth}
       \raggedleft
-      {\monofont\footnotesize\color{paperbg!80!accent}transitionslab.org/research}
+      {\color{coverfg}Transitions Lab}\\[1pt]
+      {\monofont\footnotesize\color{coverfg}transitionslab.org}
     \end{minipage}
     \pagebreak
   \end{titlepage}
@@ -196,28 +252,58 @@
 % ── Inside-cover metadata page ─────────────────────────────────────────
 \newcommand{\MakeMetaPage}{%
   \thispagestyle{plain}
-  \vspace*{1cm}
-  {\monofont\small\textcolor{mute}{TRANSITIONS LAB · \PAPERNO · \textsc{\COVERPROGRAMMETXT} · \COVERDATETXT}}
-
-  \vspace{1.6em}
-  {\titlefont\LARGE\COVERTITLE\par}
-  \vspace{0.6em}
-  {\large\itshape\COVERSUB\par}
+  \vspace*{2.5cm}
+  {\titlefont\large Transitions Lab \PAPERNOFULL}\par
+  \vspace{0.4em}
+  {\COVERTITLE}\par
   \vspace{0.6em}
   Written by the research team at Transitions Lab
 
-  \vspace{2em}
-  \textbf{Suggested citation.} Transitions Lab Research Team. (2026). \textit{\COVERTITLE: \COVERSUB.} Transitions Lab \PAPERNOCITE. Transitions Lab, Delft. transitionslab.org/\PAPERSLUG
+  \vspace{1.8em}
+  {\titlefont\large Suggested citation}\par
+  Transitions Lab Research Team. (2026). \textit{\COVERTITLE: \COVERSUB.} Transitions Lab \PAPERNOFULL. Transitions Lab, Delft. \href{https://transitionslab.org/\PAPERSLUG}{transitionslab.org/\PAPERSLUG}
 
-  \vspace{1em}
-  \textbf{About Transitions Lab.} Transitions Lab is an independent research team based in Delft, the Netherlands, studying how technologies and policies land in the places they actually arrive. The Lab publishes working papers and studies on socio-technical transitions, with every chart naming its source.
+  \vspace{1.4em}
+  {\titlefont\large About Transitions Lab}\par
+  Transitions Lab is an independent research team based in Delft, the Netherlands, studying how technologies and policies land in the places they actually arrive. The Lab publishes working papers and studies on socio-technical transitions: energy, e-mobility, agriculture, industry, AI, financial inclusion. Every chart names its source.
 
-  \vspace{1em}
-  \textbf{Licence.} Published under a Creative Commons Attribution 4.0 International licence (CC BY 4.0). The data behind each chart is available on request.
+  \vspace{1.4em}
+  {\titlefont\large Disclaimer}\par
+  The views expressed are those of the research team and do not necessarily represent those of the Lab's partners or funders.
 
-  \vspace{1em}
-  \textbf{Contact.} research@transitionslab.org
+  \vspace{1.4em}
+  \copyright{} 2026 Transitions Lab. Published by Transitions Lab under a Creative Commons Attribution 4.0 International licence (CC BY 4.0). Online version: \href{https://transitionslab.org/\PAPERSLUG}{transitionslab.org/\PAPERSLUG}
+  \pagebreak
+}
 
+% ── Credits page ───────────────────────────────────────────────────────
+\newcommand{\MakeCreditsPage}{%
+  \thispagestyle{plain}
+  \vspace*{1cm}
+  \LabelledHeading{Credits}
+
+  \noindent
+  \begin{tabular}{@{}p{3.6cm}@{\hspace{1em}}p{10.5cm}@{}}
+    \toprule
+    {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab \PAPERNOFULL}, \COVERDATE\newline\COVERTITLE \\
+    \midrule
+    {\monofont\small\color{mute}WRITTEN BY} & The research team at Transitions Lab \\
+    \midrule
+    {\monofont\small\color{mute}PROGRAMME} & \COVERPROGRAMMETXT \\
+    \midrule
+    {\monofont\small\color{mute}RESEARCH AND WRITING} & The research team at Transitions Lab \\
+    \midrule
+    {\monofont\small\color{mute}DATA AND CHARTS} & Original Transitions Lab analysis of public data and primary fieldwork. Every chart names its source. The data and code behind each chart are available from the Lab on request. \\
+    \midrule
+    {\monofont\small\color{mute}EDITING AND PRODUCTION} & Transitions Lab \\
+    \midrule
+    {\monofont\small\color{mute}DESIGN AND TYPESETTING} & Transitions Lab house style, set in IBM Plex Sans and IBM Plex Mono \\
+    \midrule
+    {\monofont\small\color{mute}CONTACT} & Transitions Lab\newline Delft, The Netherlands\newline transitionslab.org \\
+    \midrule
+    {\monofont\small\color{mute}LICENCE} & Creative Commons Attribution 4.0 International (CC BY 4.0) \\
+    \bottomrule
+  \end{tabular}
   \pagebreak
 }
 
@@ -225,10 +311,16 @@
 \begin{document}
 \MakeCover
 \MakeMetaPage
+\MakeCreditsPage
+
 \pagenumbering{roman}
-\setcounter{page}{3}
-\renewcommand{\contentsname}{Contents}
+\setcounter{page}{4}
+\thispagestyle{plain}
+\vspace*{1cm}
+\LabelledHeading{Contents}
+{\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{0.9em}
 \tableofcontents
+
 \clearpage
 \pagenumbering{arabic}
 \setcounter{page}{1}
