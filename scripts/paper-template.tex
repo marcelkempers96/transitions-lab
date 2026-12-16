@@ -171,7 +171,9 @@
 
 % ── Figures and captions ───────────────────────────────────────────────
 \usepackage{graphicx}
+\setkeys{Gin}{width=\linewidth,height=0.45\textheight,keepaspectratio}
 \usepackage{caption}
+\usepackage{float}
 \captionsetup{
   font={small,color=ink},
   labelfont={bf,color=ink},
@@ -285,7 +287,7 @@
   \noindent
   \begin{tabular}{@{}p{3.6cm}@{\hspace{1em}}p{10.5cm}@{}}
     \toprule
-    {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab \PAPERNOFULL}, \COVERDATE\newline\COVERTITLE \\
+    {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab \PAPERNOFULL}, \COVERDATE\newline \COVERTITLE \\
     \midrule
     {\monofont\small\color{mute}WRITTEN BY} & The research team at Transitions Lab \\
     \midrule

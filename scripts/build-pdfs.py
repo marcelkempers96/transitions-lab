@@ -101,15 +101,17 @@ def latex_escape(s: str) -> str:
 
 
 def extract_cover(md: str):
-    m = re.search(r'<div class="paper-cover[^"]*">(.*?)</div>\s*\n', md, re.S)
-    if not m: return None
-    block = m.group(1)
-    title = re.search(r'<h2 class="paper-cover-title">(.*?)</h2>', block, re.S)
-    sub   = re.search(r'<p class="paper-cover-sub">(.*?)</p>', block, re.S)
-    prog  = re.search(r'<span class="paper-cover-programme">(.*?)</span>', block, re.S)
-    date  = re.search(r'<span class="paper-cover-date">(.*?)</span>', block, re.S)
+    # Each tag appears exactly once per paper (only inside the cover
+    # block), so grab them from the full markdown rather than from a
+    # pre-extracted block.
+    title = re.search(r'<h2 class="paper-cover-title">(.*?)</h2>', md, re.S)
+    sub   = re.search(r'<p class="paper-cover-sub">(.*?)</p>', md, re.S)
+    prog  = re.search(r'<span class="paper-cover-programme">(.*?)</span>', md, re.S)
+    date  = re.search(r'<span class="paper-cover-date">(.*?)</span>', md, re.S)
+    if not title:
+        return None
     return {
-        'title': strip_html_entities(title.group(1).strip() if title else ''),
+        'title': strip_html_entities(title.group(1).strip()),
         'subtitle': strip_html_entities(re.sub(r'<[^>]+>', '', sub.group(1)).strip() if sub else ''),
         'programme': strip_html_entities((prog.group(1) if prog else '').strip()),
         'date': strip_html_entities((date.group(1) if date else '').strip()),
@@ -226,19 +228,88 @@ def translate_body(md: str, slug: str) -> str:
         return '\n'.join(out)
     md = re.sub(r'<div class="key-findings">(.*?)</div>\s*\n', _kf, md, flags=re.S)
 
-    # References: emit as a labelled heading + hanging-indent list
-    def _refs(m):
-        inner = m.group(1)
-        items = re.findall(r'<p>(.*?)</p>', inner, re.S)
-        out = ['\n```{=latex}\n\\LabelledHeading{References}\n\\begingroup\\setlength{\\parindent}{-1.6em}\\setlength{\\leftskip}{1.6em}\\small\n```']
-        for it in items:
+    # References: parse first, number sequentially, build (surname,year)→N
+    # map, then number inline citations in the rest of the body.
+    refs_map: dict[tuple[str, str], int] = {}
+    refs_text: list[str] = []
+    m_refs = re.search(r'<div class="paper-refs">(.*?)</div>', md, re.S)
+    if m_refs:
+        items = re.findall(r'<p>(.*?)</p>', m_refs.group(1), re.S)
+        for i, it in enumerate(items, start=1):
             t = re.sub(r'<em>(.*?)</em>', r'*\1*', it)
             t = re.sub(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', r'\2 (\1)', t)
             t = strip_html_entities(re.sub(r'<[^>]+>', '', t).strip())
-            out.append('\n' + t + '\n')
-        out.append('\n```{=latex}\n\\endgroup\n```\n')
-        return '\n'.join(out) + '\n'
-    md = re.sub(r'<div class="paper-refs">(.*?)</div>', _refs, md, flags=re.S)
+            refs_text.append(t)
+            # Extract first author surname + year. Handles: Smith, J. M. (2024).
+            # Also: European Commission. (2024). and Transitions Lab. (2026a).
+            km = re.match(r'^([A-Za-zÀ-ÿ&;\-\s]+?)\s*(?:\(((?:n\.d\.-?[a-z]?)|(?:\d{4}[a-z]?))\))?', t)
+            year = None; author = None
+            # Try: Something before (YYYY).
+            y = re.search(r'\((\d{4}[a-z]?)\)', t)
+            if y: year = y.group(1)
+            # Primary surname: first word before first comma or dot
+            a = re.match(r'^([A-Za-zÀ-ÿ\-]+)', t)
+            if a: author = a.group(1).lower()
+            # Also try an "organisation" first-token key
+            org = re.match(r'^([A-Za-zÀ-ÿ\-]+(?:\s+[A-Za-zÀ-ÿ\-]+)+?)\.?\s*\(\d{4}', t)
+            org_key = org.group(1).lower() if org else None
+            if author and year:
+                refs_map[(author, year)] = i
+            if org_key and year:
+                refs_map[(org_key, year)] = i
+        # Rebuild references block as numbered list
+        out = ['\n```{=latex}\n\\LabelledHeading{References}\n\\begingroup\\small\n\\begin{enumerate}[leftmargin=2.2em,labelwidth=1.8em,labelsep=0.4em,itemsep=4pt,topsep=0pt,align=left]\n```']
+        for t in refs_text:
+            # Escape pandoc-sensitive chars lightly: nothing special needed, already plain text
+            out.append('\n```{=latex}\n\\item ' + latex_escape(t) + '\n```\n')
+        out.append('\n```{=latex}\n\\end{enumerate}\n\\endgroup\n```\n')
+        new_refs = '\n'.join(out) + '\n'
+        md = re.sub(r'<div class="paper-refs">(.*?)</div>', lambda _m: new_refs, md, flags=re.S)
+
+    # Drop the handwritten "## References" heading (we emit our own above)
+    md = re.sub(r'^## References\s*\n', '', md, flags=re.M)
+
+    # Number inline citations in the body against refs_map
+    def _parn_cite(m):
+        inside = m.group(1)
+        # Split multi: (Smith, 2024; Jones, 2025)
+        parts = [p.strip() for p in inside.split(';')]
+        nums: list[int] = []
+        for p in parts:
+            yr = re.search(r'(\d{4}[a-z]?)$', p.strip())
+            if not yr:
+                return m.group(0)
+            year = yr.group(1)
+            # author key: first word that looks like a name
+            fw = re.match(r'([A-Za-zÀ-ÿ\-]+)', p.strip())
+            if not fw:
+                return m.group(0)
+            key = (fw.group(1).lower(), year)
+            if key in refs_map:
+                nums.append(refs_map[key])
+            else:
+                # Try a two-word org key
+                two = re.match(r'([A-Za-zÀ-ÿ\-]+\s+[A-Za-zÀ-ÿ\-]+)', p.strip())
+                if two and (two.group(1).lower(), year) in refs_map:
+                    nums.append(refs_map[(two.group(1).lower(), year)])
+                else:
+                    return m.group(0)
+        if not nums: return m.group(0)
+        return '[' + ', '.join(str(n) for n in nums) + ']'
+    md = re.sub(r'\(([A-ZÀ-Ÿ][^()\n]{0,160}?\d{4}[a-z]?)\)', _parn_cite, md)
+
+    # Narrative citations: Smith (2024), Smith et al. (2024), Smith and Jones (2024)
+    def _narr(m):
+        full = m.group(0)
+        year = m.group(2)
+        fw = re.match(r'([A-ZÀ-Ÿ][A-Za-zÀ-ÿ\-]+)', full)
+        if not fw: return full
+        key = (fw.group(1).lower(), year)
+        if key not in refs_map:
+            return full
+        prefix = full.rsplit('(', 1)[0].rstrip()
+        return f'{prefix} [{refs_map[key]}]'
+    md = re.sub(r'([A-ZÀ-Ÿ][A-Za-zÀ-ÿ\-]+(?:\s+(?:et\s+al\.|and\s+[A-ZÀ-Ÿ][A-Za-zÀ-ÿ\-]+))?)\s+\((\d{4}[a-z]?)\)', _narr, md)
 
     # Rename "References" section heading: pandoc will create it via refs block; drop the original
     md = re.sub(r'^## References\s*\n', '', md, flags=re.M)

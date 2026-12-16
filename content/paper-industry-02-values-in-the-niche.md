@@ -130,11 +130,6 @@ The study is a single qualitative case study conducted in late 2020 and revised 
 
 The design has clear limits. A single interview cannot represent the ministry's position. Firm statements are self-reported. The public helix is characterised from secondary sources rather than from surveys of the residents nearest to the Port of Moerdijk. The analysis describes the situation in 2020; where relevant, we note changes that have occurred since. Section 8 sets out how these limits could be addressed by a follow-up study.
 
-<figure class="paper-photo">
-  <img src="/assets/img/insight-values-niche-biochar.jpg" alt="Close-up of biochar in a dark heap with thin smoke rising, the recognisable black honeycomb structure of charred woody material visible across the surface.">
-  <figcaption>Biochar from a Charcotec run at the Proeftuin: the solid product of slow pyrolysis. Whether this char lands in agriculture, cement or long-term carbon storage is less a chemistry question than an institutional one.</figcaption>
-</figure>
-
 ---
 
 <span id="niche"></span>
