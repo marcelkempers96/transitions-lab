@@ -285,6 +285,7 @@ FINAL_CTA_PAGES: set[str] = {
     "for-consortia",
     "research",
     "paper-e-mobility-01-anatomy-of-the-switch",
+    "paper-industry-02-values-in-the-niche",
     "esf-social-innovation",
 }
 
@@ -459,6 +460,7 @@ HERO_COLOR: dict[str, str] = {
     "for-consortia": "cobalt",
     "research": "cobalt",
     "paper-e-mobility-01-anatomy-of-the-switch": "cobalt",
+    "paper-industry-02-values-in-the-niche": "forest",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
     # Method / framework pages (deep cobalt)
@@ -901,6 +903,10 @@ META: dict[str, dict[str, str]] = {
         "title": "Anatomy of a switch: How Nairobi riders choose electric motorcycles | Transitions Lab Working Paper No. 01",
         "description": "Twenty-three in-depth interviews read against a six-decision frame of the switch to electric motorcycles. The cost argument is settled. The remaining five decisions are where the evidence actually sits. Nairobi fieldwork, January to April 2026.",
     },
+    "paper-industry-02-values-in-the-niche": {
+        "title": "Values in the niche: Responsible development of waste pyrolysis at Moerdijk | Transitions Lab Working Paper No. 02",
+        "description": "A qualitative case study of the Pyrolyse Proeftuin Zuid-Nederland. Strategic niche management, Quadruple Helix and values-in-design read together: three value conflicts, three policy interventions, and a value-mapping procedure other niche technologies can adopt.",
+    },
     "capability-statement": {
         "title": "Capability Statement | Transitions Lab",
         "description": "The Lab's field-research capabilities, methods, programme reach and engagement types. Independent, evidence-first work designed for decisions that cannot be settled from a desk.",
@@ -1218,6 +1224,7 @@ STUB_TITLES: dict[str, str] = {
     "for-consortia": "For Consortia",
     "research": "Research",
     "paper-e-mobility-01-anatomy-of-the-switch": "Working Paper No. 01",
+    "paper-industry-02-values-in-the-niche": "Working Paper No. 02",
     "insight-the-reporting-loop": "The Reporting Loop",
     "expertise-energy": "Energy & Water Systems",
     "expertise-agriculture": "Agriculture & Ecosystems",
@@ -2040,6 +2047,7 @@ CRUMB_PARENT: dict[str, str | None] = {
     "for-consortia":            "about",
     "research":                 "about",
     "paper-e-mobility-01-anatomy-of-the-switch": "research",
+    "paper-industry-02-values-in-the-niche": "research",
     "capability-statement":     "about",
     "contact":                  "about",
     "researchers":              "about",

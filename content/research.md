@@ -23,9 +23,7 @@
   </div>
 </a>
 
-<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
-
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card" href="/paper-industry-02-values-in-the-niche">
   <div class="paper-card-head c-forest">
     <span class="paper-no">Working Paper No. 02</span>
     <span class="paper-tag">Industry &amp; Materials</span>
@@ -33,10 +31,12 @@
   <div class="paper-card-body">
     <h3>Values in the niche</h3>
     <p class="paper-sub">Responsible development of waste pyrolysis in the Dutch circular economy</p>
-    <p class="paper-blurb">A rewrite of the Moerdijk case for the Lab's series: Quadruple Helix actor map, values-in-design analysis of four developers and fourteen partners at the Pyrolyse Proeftuin Zuid-Nederland, three value conflicts matched to three policy interventions. Extends the <a href="/insight-values-in-the-niche">working note</a> into a full paper.</p>
-    <span class="paper-meta">Status: drafting</span>
+    <p class="paper-blurb">Qualitative case study of the Pyrolyse Proeftuin Zuid-Nederland at Moerdijk. Strategic niche management, Quadruple Helix actor map and values-in-design analysis of four developers and the fourteen-partner programme. Three value conflicts matched to three policy interventions, plus a value-mapping procedure other niche technologies can adopt.</p>
+    <span class="paper-meta">December 2026 &middot; 44 pp</span>
   </div>
 </a>
+
+<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
 
 <a class="paper-card is-forthcoming" href="#forthcoming">
   <div class="paper-card-head c-butter">
