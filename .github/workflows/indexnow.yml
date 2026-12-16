@@ -1,0 +1,59 @@
+name: IndexNow submit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap.xml'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build URL list from sitemap.xml
+        id: urls
+        shell: bash
+        run: |
+          python3 <<'PY' > urls.json
+          import re, json, pathlib
+          xml = pathlib.Path('sitemap.xml').read_text()
+          urls = re.findall(r'<loc>([^<]+)</loc>', xml)
+          print(json.dumps(urls))
+          PY
+          echo "count=$(python3 -c 'import json;print(len(json.load(open("urls.json"))))')" >> $GITHUB_OUTPUT
+
+      - name: Submit to IndexNow (Bing, Yandex, DuckDuckGo, Seznam, Naver)
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json, urllib.request, urllib.error
+          urls = json.load(open('urls.json'))
+          payload = json.dumps({
+            "host": "transitionslab.org",
+            "key": "3e8a7b9c2d4f6815a9c3e5b7d1f0a8c6",
+            "keyLocation": "https://transitionslab.org/3e8a7b9c2d4f6815a9c3e5b7d1f0a8c6.txt",
+            "urlList": urls[:10000],
+          }).encode()
+          endpoints = [
+            ("api.indexnow.org",     "https://api.indexnow.org/IndexNow"),
+            ("www.bing.com",         "https://www.bing.com/indexnow"),
+            ("yandex.com",           "https://yandex.com/indexnow"),
+            ("search.seznam.cz",     "https://search.seznam.cz/indexnow"),
+            ("searchadvisor.naver.com", "https://searchadvisor.naver.com/indexnow"),
+          ]
+          for label, url in endpoints:
+              try:
+                  req = urllib.request.Request(url, data=payload, headers={'Content-Type':'application/json; charset=utf-8'}, method='POST')
+                  with urllib.request.urlopen(req, timeout=30) as r:
+                      print(f"  {label:<28} HTTP {r.status}")
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode(errors='replace')[:200]
+                  print(f"  {label:<28} HTTP {e.code}  {body}")
+              except Exception as e:
+                  print(f"  {label:<28} err: {e}")
+          print(f"Submitted {len(urls)} URLs.")
+          PY
