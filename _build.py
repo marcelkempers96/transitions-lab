@@ -283,6 +283,8 @@ FINAL_CTA_PAGES: set[str] = {
     "what-we-do",
     "for-funders",
     "for-consortia",
+    "research",
+    "paper-e-mobility-01-anatomy-of-the-switch",
     "esf-social-innovation",
 }
 
@@ -455,6 +457,8 @@ HERO_COLOR: dict[str, str] = {
     "insight-values-in-the-niche": "forest",
     "for-funders": "cobalt",
     "for-consortia": "cobalt",
+    "research": "cobalt",
+    "paper-e-mobility-01-anatomy-of-the-switch": "cobalt",
     "capability-statement": "cobalt",
     "esf-social-innovation": "butter",
     # Method / framework pages (deep cobalt)
@@ -889,6 +893,14 @@ META: dict[str, dict[str, str]] = {
         "title": "For Horizon Europe Consortia | Impact, Evaluation & Engagement Work Packages | Transitions Lab",
         "description": "A non-academic partner for the impact, socio-economic evaluation, stakeholder engagement and exploitation work packages in Horizon Europe, MSCA Staff Exchanges, Erasmus+ and WIDERA consortia. Four standard WPs ready to paste into Part B.",
     },
+    "research": {
+        "title": "Research | Working Papers and Studies | Transitions Lab",
+        "description": "The Lab's longer-form research series: working papers and studies on socio-technical transitions, published open access. One framework and one body of evidence per paper. Updated as new papers land.",
+    },
+    "paper-e-mobility-01-anatomy-of-the-switch": {
+        "title": "Anatomy of a switch: How Nairobi riders choose electric motorcycles | Transitions Lab Working Paper No. 01",
+        "description": "Twenty-three in-depth interviews read against a six-decision frame of the switch to electric motorcycles. The cost argument is settled. The remaining five decisions are where the evidence actually sits. Nairobi fieldwork, January to April 2026.",
+    },
     "capability-statement": {
         "title": "Capability Statement | Transitions Lab",
         "description": "The Lab's field-research capabilities, methods, programme reach and engagement types. Independent, evidence-first work designed for decisions that cannot be settled from a desk.",
@@ -1204,6 +1216,8 @@ STUB_TITLES: dict[str, str] = {
     "qualitative-vs-quantitative": "Qualitative vs Quantitative",
     "for-funders": "For Funders",
     "for-consortia": "For Consortia",
+    "research": "Research",
+    "paper-e-mobility-01-anatomy-of-the-switch": "Working Paper No. 01",
     "insight-the-reporting-loop": "The Reporting Loop",
     "expertise-energy": "Energy & Water Systems",
     "expertise-agriculture": "Agriculture & Ecosystems",
@@ -2024,6 +2038,8 @@ CRUMB_PARENT: dict[str, str | None] = {
     "who-we-serve":             "about",
     "for-funders":              "about",
     "for-consortia":            "about",
+    "research":                 "about",
+    "paper-e-mobility-01-anatomy-of-the-switch": "research",
     "capability-statement":     "about",
     "contact":                  "about",
     "researchers":              "about",

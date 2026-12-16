@@ -6715,3 +6715,268 @@ section.statement{
     color:var(--mute);margin-bottom:4px;
   }
 }
+
+/* ─────────────────────────────────────────────────────────────
+   Working paper layout: RITA-style front cover, serif body,
+   figure blocks, facts strips, key findings boxes, references.
+   ───────────────────────────────────────────────────────────── */
+
+/* Front cover: dark plate with programme colour, logo top-left,
+   big serif title, mono kicker and date at the bottom. Full-bleed
+   on desktop inside the normal prose container. */
+.paper-cover{
+  display:grid;
+  grid-template-rows:auto 1fr auto auto;
+  min-height:520px;
+  padding:48px 40px 36px;
+  margin:0 0 42px;
+  background:var(--ink);
+  color:var(--paper);
+  border-radius:0;
+  position:relative;
+}
+.paper-cover.c-cobalt  { background:linear-gradient(170deg, #1f3a60 0%, #11213a 100%); }
+.paper-cover.c-forest  { background:linear-gradient(170deg, #1d473a 0%, #0f281f 100%); }
+.paper-cover.c-coral   { background:linear-gradient(170deg, #9c3718 0%, #601e0b 100%); }
+.paper-cover.c-butter  { background:linear-gradient(170deg, #8a5a1a 0%, #5a3a10 100%); color:#F5EDDD; }
+.paper-cover.c-plum    { background:linear-gradient(170deg, #4a1f58 0%, #291030 100%); }
+.paper-cover.c-sage    { background:linear-gradient(170deg, #4d6049 0%, #2b3626 100%); }
+.paper-cover.c-ink     { background:#111110; }
+
+.paper-cover-top{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.paper-cover-logo{height:28px;width:auto;filter:brightness(0) invert(1);opacity:.92;}
+.paper-cover-no{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(245,237,221,.78);
+}
+.paper-cover-mid{
+  align-self:end;
+  padding:44px 0 24px;
+}
+.paper-cover-programme{
+  display:inline-block;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:12px;letter-spacing:.17em;text-transform:uppercase;
+  color:rgba(245,237,221,.78);
+  margin-bottom:22px;padding:5px 11px;
+  border:1px solid rgba(245,237,221,.3);
+}
+.paper-cover-title{
+  font-family:'Newsreader',Georgia,serif;font-weight:500;
+  font-size:clamp(44px,8vw,78px);line-height:1.02;letter-spacing:-.02em;
+  margin:0 0 12px;color:var(--paper);
+}
+.paper-cover-sub{
+  font-family:'Newsreader',Georgia,serif;font-weight:400;font-style:italic;
+  font-size:clamp(20px,2.6vw,27px);line-height:1.3;letter-spacing:-.01em;
+  margin:0;color:rgba(245,237,221,.9);
+  max-width:28em;
+}
+.paper-cover-bar{
+  height:6px;background:var(--butter);margin:18px 0 20px;
+  max-width:200px;
+}
+.paper-cover.c-butter .paper-cover-bar{background:#F5EDDD;}
+.paper-cover.c-coral  .paper-cover-bar{background:#F5A170;}
+.paper-cover.c-forest .paper-cover-bar{background:#A6BFA3;}
+.paper-cover.c-plum   .paper-cover-bar{background:#C8A3D3;}
+.paper-cover.c-sage   .paper-cover-bar{background:#D9D3AC;}
+.paper-cover.c-ink    .paper-cover-bar{background:var(--butter);}
+.paper-cover-foot{
+  display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(245,237,221,.78);
+}
+.paper-cover-foot > div{display:flex;flex-direction:column;gap:5px;}
+.paper-cover-foot .paper-cover-kicker{letter-spacing:.14em;}
+.paper-cover-foot .paper-cover-date{color:rgba(245,237,221,.62);}
+.paper-cover-foot .paper-cover-url{color:rgba(245,237,221,.62);}
+
+@media(max-width:640px){
+  .paper-cover{padding:34px 24px 26px;min-height:460px;}
+  .paper-cover-mid{padding:30px 0 18px;}
+  .paper-cover-programme{font-size:11px;margin-bottom:16px;padding:4px 9px;}
+  .paper-cover-title{font-size:clamp(34px,10vw,54px);}
+  .paper-cover-sub{font-size:17px;}
+  .paper-cover-foot{font-size:11px;}
+}
+
+/* Paper body. Sits inside the normal .prose container but shifts
+   headings and spacing toward long-form reading. */
+.prose .paper-meta{color:var(--mute);font-size:13px;margin:-8px 0 26px;}
+.prose .paper-abstract{
+  font-family:'Newsreader',Georgia,serif;font-weight:400;
+  font-size:19px;line-height:1.55;color:var(--ink);
+  background:var(--card-bg-grad);border:1px solid var(--card-border);
+  box-shadow:var(--card-shadow);border-radius:var(--card-radius);
+  padding:22px 26px;margin:8px 0 22px;
+}
+.prose .paper-keywords{font-size:13.5px;color:var(--mute);margin-bottom:18px;}
+.prose .paper-lead{
+  font-family:'Newsreader',Georgia,serif;font-weight:400;
+  font-size:18px;line-height:1.55;color:var(--ink);margin:0 0 20px;
+}
+.prose .paper-lead--note{
+  padding:14px 18px;background:rgba(10,10,10,.03);
+  border-left:3px solid var(--butter-ink);font-size:16px;font-style:italic;
+}
+
+/* Contents block */
+.prose .paper-toc{
+  padding:22px 26px;margin:0 0 28px;
+  background:var(--card-bg-grad);border:1px solid var(--card-border);
+  box-shadow:var(--card-shadow);border-radius:var(--card-radius);
+  font-family:'Inter','Hanken Grotesk',sans-serif;font-size:14.5px;line-height:1.75;
+}
+.prose .paper-toc > ol{list-style:none;padding:0;margin:0;counter-reset:toc1;}
+.prose .paper-toc > ol > li{counter-increment:toc1;}
+.prose .paper-toc > ol > li::before{
+  content:counter(toc1) ". ";color:var(--mute);margin-right:6px;
+  font-variant-numeric:tabular-nums;
+}
+.prose .paper-toc > ol > li > ol{list-style:none;padding:0 0 0 22px;margin:6px 0 10px;counter-reset:toc2;}
+.prose .paper-toc > ol > li > ol > li{counter-increment:toc2;color:var(--mute);}
+.prose .paper-toc > ol > li > ol > li::before{
+  content:counter(toc1) "." counter(toc2) " ";color:var(--mute);margin-right:4px;font-size:12.5px;
+}
+.prose .paper-toc a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent;}
+.prose .paper-toc a:hover{border-bottom-color:var(--butter-ink);}
+
+/* Facts strip (Decision table or quick stats).
+   Each row is a label | value | explanation column. */
+.prose .facts-strip{
+  display:grid;grid-template-columns:1fr;gap:10px;
+  margin:12px 0 26px;padding:16px 18px;
+  background:#F2EEDF;border-left:3px solid var(--ink);
+}
+.prose .facts-strip .fact{
+  display:grid;grid-template-columns:72px 1fr;
+  gap:10px 16px;align-items:baseline;
+  padding:6px 0;
+  border-bottom:1px solid rgba(10,10,10,.08);
+}
+.prose .facts-strip .fact:last-child{border-bottom:0;}
+.prose .facts-strip .fact .fact-label{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--mute);
+}
+.prose .facts-strip .fact .fact-value{
+  font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:19px;color:var(--ink);
+  line-height:1.25;
+}
+.prose .facts-strip .fact .fact-why{
+  grid-column:1 / -1;
+  font-size:14.5px;line-height:1.55;color:var(--ink);opacity:.86;
+  margin-top:4px;
+}
+.prose .facts-strip--tight .fact{grid-template-columns:140px 1fr;border-bottom:0;padding:4px 0;}
+.prose .facts-strip--tight .fact .fact-value{font-size:16px;font-family:'Inter',sans-serif;font-weight:500;}
+
+/* Figure block (map, chart, photo placeholder) */
+.prose .paper-figure{margin:22px 0 28px;}
+.prose .paper-figure-label{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
+}
+.prose .paper-figure-title{
+  font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:20px;line-height:1.35;
+  color:var(--ink);margin:4px 0 12px;
+}
+.prose .paper-figure-placeholder{
+  background:#F2EEDF;border:1px dashed rgba(10,10,10,.22);
+  min-height:180px;display:flex;align-items:center;justify-content:center;
+  color:var(--mute);font-size:13px;text-align:center;padding:24px;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+}
+.prose .paper-figure-tag{letter-spacing:.14em;text-transform:uppercase;font-size:11px;}
+.prose .paper-figure-caption{
+  font-size:14px;line-height:1.55;color:var(--ink);opacity:.86;
+  margin:10px 0 4px;
+}
+.prose .paper-figure-source{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:12px;color:var(--mute);margin:0;
+}
+
+/* Key findings box */
+.prose .key-findings{
+  background:#F2EEDF;border-left:4px solid var(--ink);
+  padding:18px 22px;margin:18px 0 26px;
+}
+.prose .key-findings-label{
+  display:block;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);
+  margin-bottom:8px;
+}
+.prose .key-findings ol{margin:0;padding-left:22px;}
+.prose .key-findings li{margin:5px 0;line-height:1.55;}
+
+/* References */
+.prose .paper-refs p{
+  padding-left:30px;text-indent:-30px;
+  font-size:14.5px;line-height:1.55;margin:4px 0 10px;
+}
+
+/* Continuation note */
+.prose .paper-continuation{margin:18px 0 28px;}
+
+/* Research catalogue cards */
+.research-catalog{display:grid;grid-template-columns:1fr;gap:14px;margin:18px 0 28px;}
+@media(min-width:720px){.research-catalog{grid-template-columns:1fr 1fr;}}
+.research-catalog > .eyebrow{
+  grid-column:1 / -1;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);
+  margin:14px 0 2px;
+}
+.paper-card{
+  display:flex;flex-direction:column;
+  text-decoration:none;color:var(--ink);
+  background:var(--card-bg-grad);border:1px solid var(--card-border);
+  box-shadow:var(--card-shadow);border-radius:var(--card-radius);
+  overflow:hidden;
+  transition:transform .18s ease, box-shadow .2s ease;
+}
+.paper-card:hover{transform:translateY(-2px);box-shadow:var(--card-shadow-hover);}
+.paper-card-head{
+  padding:14px 18px;color:#F5EDDD;
+  display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11px;letter-spacing:.17em;text-transform:uppercase;
+}
+.paper-card-head.c-cobalt {background:#1f3a60;}
+.paper-card-head.c-forest {background:#1d473a;}
+.paper-card-head.c-coral  {background:#9c3718;}
+.paper-card-head.c-butter {background:#8a5a1a;}
+.paper-card-head.c-plum   {background:#4a1f58;}
+.paper-card-head.c-sage   {background:#4d6049;}
+.paper-card-head.c-ink    {background:#111110;}
+.paper-card-head .paper-no{letter-spacing:.2em;}
+.paper-card-head .paper-tag{opacity:.84;}
+.paper-card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;}
+.paper-card-body h3{
+  font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:24px;line-height:1.15;
+  margin:0;letter-spacing:-.01em;
+}
+.paper-card-body .paper-sub{
+  font-family:'Newsreader',Georgia,serif;font-weight:400;font-style:italic;
+  font-size:16px;line-height:1.35;color:var(--ink);margin:0;
+}
+.paper-card-body .paper-blurb{font-size:14.5px;line-height:1.55;margin:4px 0 2px;color:var(--ink);}
+.paper-card-body .paper-blurb a{color:var(--ink);border-bottom:1px solid var(--butter-ink);}
+.paper-card-body .paper-meta{
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);
+  margin-top:8px;
+}
+.paper-card.is-forthcoming{opacity:.92;}
+.paper-card.is-forthcoming:hover{transform:none;box-shadow:var(--card-shadow);cursor:default;}
+
+/* Paper pages hide the default page-hero so the cover block is the
+   first thing the reader sees. */
+body[data-page^="paper-"] .page-hero{display:none;}
+body[data-page^="paper-"] section.light{padding-top:28px;}
+@media(max-width:860px){ body[data-page^="paper-"] section.light{padding-top:18px;} }
