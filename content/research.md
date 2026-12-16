@@ -36,20 +36,20 @@
   </div>
 </a>
 
-<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
-
-<a class="paper-card is-forthcoming" href="#forthcoming">
+<a class="paper-card" href="/paper-agriculture-03-biochar-at-three-scales">
   <div class="paper-card-head c-butter">
     <span class="paper-no">Working Paper No. 03</span>
     <span class="paper-tag">Agriculture &amp; Ecosystems</span>
   </div>
   <div class="paper-card-body">
     <h3>Biochar at three scales</h3>
-    <p class="paper-sub">Lombok kilns, Dutch pilots, and the economics that decide where biochar actually lands</p>
-    <p class="paper-blurb">A three-site comparison of pyrolysis-produced biochar: small open-source kilns at smallholder scale in Lombok, pilot plants in the Pyrolyse Proeftuin, and the industrial Moerdijk route. One chemistry, three economic logics, one question: when does biochar reach the field.</p>
-    <span class="paper-meta">Status: data assembly</span>
+    <p class="paper-sub">Lombok kilns, Dutch pilots and the industrial route, read as one chemistry with three economic logics</p>
+    <p class="paper-blurb">A binding-constraint reading across the three scales at which the Lab has observed biochar production. The constraint is information asymmetry on Lombok, the bio-heat subsidy at the Dutch pilot, and end-of-waste classification at industrial scale. Three scale-specific interventions and a scale-adaptive certification protocol the Lab is piloting through Pyropower.</p>
+    <span class="paper-meta">December 2026 &middot; 46 pp</span>
   </div>
 </a>
+
+<p class="eyebrow">Forthcoming &middot; Q1 2027</p>
 
 <a class="paper-card is-forthcoming" href="#forthcoming">
   <div class="paper-card-head c-coral">
