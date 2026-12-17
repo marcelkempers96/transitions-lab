@@ -17,61 +17,61 @@ SCRATCH.mkdir(parents=True, exist_ok=True)
 # paper number label, cover number, illustration SVG slug, programme text.
 PAPERS = [
     dict(slug='paper-industry-02-values-in-the-niche',
-         pdf='tlab-wp-02-values-in-the-niche',
+         pdf='tlab-2026-report-industry-and-materials',
          cover_bg='tlabforest', cover_fg='paperbg',
-         pub_no='WORKING PAPER NO. 02',
-         pub_no_full='Working Paper No. 02',
-         cover_no='02', cover_paper='WORKING PAPER',
+         pub_no='2026 REPORT · INDUSTRY & MATERIALS',
+         pub_no_full='2026 Report, Industry & Materials',
+         cover_no='01', cover_paper='2026 REPORT · INDUSTRY & MATERIALS',
          illustration='industry',
          programme_txt='INDUSTRY & MATERIALS',
          date='DECEMBER 2026',
          ),
     dict(slug='paper-e-mobility-01-anatomy-of-the-switch',
-         pdf='tlab-wp-01-anatomy-of-a-switch',
+         pdf='tlab-2026-report-e-mobility-and-transport',
          cover_bg='tlabcobalt', cover_fg='paperbg',
-         pub_no='WORKING PAPER NO. 01',
-         pub_no_full='Working Paper No. 01',
-         cover_no='01', cover_paper='WORKING PAPER',
+         pub_no='2026 REPORT · E-MOBILITY & TRANSPORT',
+         pub_no_full='2026 Report, E-Mobility & Transport',
+         cover_no='02', cover_paper='2026 REPORT · E-MOBILITY & TRANSPORT',
          illustration='e-mobility',
          programme_txt='E-MOBILITY & TRANSPORT',
          date='DECEMBER 2026',
          ),
     dict(slug='paper-energy-04-water-at-the-household-meter',
-         pdf='tlab-wp-04-water-at-the-household-meter',
+         pdf='tlab-2026-report-energy-and-water-systems',
          cover_bg='tlabcoral', cover_fg='paperbg',
-         pub_no='WORKING PAPER NO. 04',
-         pub_no_full='Working Paper No. 04',
-         cover_no='04', cover_paper='WORKING PAPER',
+         pub_no='2026 REPORT · ENERGY & WATER SYSTEMS',
+         pub_no_full='2026 Report, Energy & Water Systems',
+         cover_no='03', cover_paper='2026 REPORT · ENERGY & WATER SYSTEMS',
          illustration='energy',
          programme_txt='ENERGY & WATER SYSTEMS',
          date='DECEMBER 2026',
          ),
     dict(slug='paper-agriculture-03-biochar-at-three-scales',
-         pdf='tlab-wp-03-biochar-at-three-scales',
+         pdf='tlab-2026-report-agriculture-and-ecosystems',
          cover_bg='tlabbutter', cover_fg='ink',
-         pub_no='WORKING PAPER NO. 03',
-         pub_no_full='Working Paper No. 03',
-         cover_no='03', cover_paper='WORKING PAPER',
+         pub_no='2026 REPORT · AGRICULTURE & ECOSYSTEMS',
+         pub_no_full='2026 Report, Agriculture & Ecosystems',
+         cover_no='04', cover_paper='2026 REPORT · AGRICULTURE & ECOSYSTEMS',
          illustration='agriculture',
          programme_txt='AGRICULTURE & ECOSYSTEMS',
          date='DECEMBER 2026',
          ),
     dict(slug='paper-ai-05-absorbing-not-deploying',
-         pdf='tlab-wp-05-absorbing-not-deploying',
+         pdf='tlab-2026-report-ai-and-digital',
          cover_bg='tlabplum', cover_fg='paperbg',
-         pub_no='WORKING PAPER NO. 05',
-         pub_no_full='Working Paper No. 05',
-         cover_no='05', cover_paper='WORKING PAPER',
+         pub_no='2026 REPORT · AI & DIGITAL',
+         pub_no_full='2026 Report, AI & Digital',
+         cover_no='05', cover_paper='2026 REPORT · AI & DIGITAL',
          illustration='ai-digital',
          programme_txt='AI & DIGITAL',
          date='DECEMBER 2026',
          ),
     dict(slug='paper-study-02-asset-switch-economy',
-         pdf='tlab-study-02-asset-switch-economy',
+         pdf='tlab-2026-report-financial-inclusion',
          cover_bg='tlabink', cover_fg='paperbg',
-         pub_no='STUDY NO. 02',
-         pub_no_full='Study No. 02',
-         cover_no='02', cover_paper='STUDY',
+         pub_no='2026 REPORT · FINANCIAL INCLUSION',
+         pub_no_full='2026 Report, Financial Inclusion',
+         cover_no='06', cover_paper='2026 REPORT · FINANCIAL INCLUSION',
          illustration='finance',
          programme_txt='FINANCIAL INCLUSION',
          date='DECEMBER 2026',
@@ -212,17 +212,28 @@ def translate_body(md: str, slug: str) -> str:
         return '\n'.join(out)
     md = re.sub(r'<div class="facts-strip[^"]*">(.*?)</div>\s*\n', _facts, md, flags=re.S)
 
-    # Key findings box with "IN SHORT"-style look
+    # Key findings / case-study box with "IN SHORT"-style look.
+    # Accepts either <ol>/<li> or a single <p> body; emits an itemize list
+    # for the former, a plain paragraph for the latter.
     def _kf(m):
         inner = m.group(1)
         label = re.search(r'<span class="key-findings-label">(.*?)</span>', inner, re.S)
         lbl = strip_html_entities(label.group(1).strip() if label else 'Key findings')
         items = re.findall(r'<li>(.*?)</li>', inner, re.S)
-        out = ['\n```{=latex}', r'\begin{keyfindings}{' + latex_escape(lbl) + r'}', r'\begin{itemize}']
-        for it in items:
-            t = strip_html_entities(re.sub(r'<[^>]+>', '', it).strip())
-            out.append(r'  \item ' + latex_escape(t))
-        out.append(r'\end{itemize}')
+        out = ['\n```{=latex}', r'\begin{keyfindings}{' + latex_escape(lbl) + r'}']
+        if items:
+            out.append(r'\begin{itemize}')
+            for it in items:
+                t = strip_html_entities(re.sub(r'<[^>]+>', '', it).strip())
+                out.append(r'  \item ' + latex_escape(t))
+            out.append(r'\end{itemize}')
+        else:
+            paras = re.findall(r'<p[^>]*>(.*?)</p>', inner, re.S)
+            for p in paras:
+                t = re.sub(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', r'\2 (\1)', p)
+                t = re.sub(r'<em>(.*?)</em>', r'*\1*', t)
+                t = strip_html_entities(re.sub(r'<[^>]+>', '', t).strip())
+                out.append(latex_escape(t) + r'\par')
         out.append(r'\end{keyfindings}')
         out.append('```\n')
         return '\n'.join(out)

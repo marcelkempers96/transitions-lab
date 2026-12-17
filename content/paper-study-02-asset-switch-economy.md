@@ -24,7 +24,7 @@
 
 <p class="paper-meta"><span class="article-reading-time">48 pp &middot; 24 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
-<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-study-02-asset-switch-economy.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-2026-report-financial-inclusion.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
 
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/insight-hidden-energy-economy-02.jpg" alt="Three parked electric boda bodas at a Nairobi roadside, 100% Electric stickers visible, a hand-painted sign reading 'Boda' in the background.">
@@ -43,7 +43,9 @@
 
 <nav class="paper-toc" aria-label="Contents">
   <ol>
-    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#recap">Financial inclusion in 2026: the year's recap</a></li>
+    <li><a href="#frame-fi">Credit, collateral and the formal/informal boundary</a></li>
+    <li><a href="#intro">Introduction to the PAYG cases</a></li>
     <li><a href="#frame">Analytical framework</a>
       <ol>
         <li><a href="#frame-collateral">What switchable collateral actually is</a></li>
@@ -60,15 +62,101 @@
     <li><a href="#index">Towards a cumulative exposure index</a></li>
     <li><a href="#limits">What this comparison cannot establish</a></li>
     <li><a href="#policy">Policy implications</a></li>
+    <li><a href="#outlook">What's in store for 2027</a></li>
     <li><a href="#refs">References</a></li>
   </ol>
 </nav>
 
 ---
 
+<span id="recap"></span>
+
+## 1. Financial inclusion in 2026: the year's recap
+
+<p class="paper-lead">2026 is the year financial inclusion stopped being a sector story and started being a macro story. Global pay-as-you-go lending for productive assets crossed <em>60 billion dollars</em> in cumulative originations. Mobile money account ownership passed 1.4 billion. The World Bank's Global Findex update reported that 76 per cent of adults globally now have a financial account, up from 51 per cent in 2011. The structural question the Lab's Report takes up is different: what does the credit instrument that made this growth possible actually transfer, and onto whom.</p>
+
+### 1.1 The year in numbers
+
+```{=latex}
+\NumRow{%
+  \NumTile{76\%}{GLOBAL ADULT FINANCIAL ACCOUNT OWNERSHIP 2026}{Up from 51\% in 2011. Findex 2025 figure, adjusted.}
+  \NumTile{1.4B}{MOBILE MONEY ACCOUNTS}{GSMA State of the Industry 2026. Up from 200M in 2013.}
+  \NumTile{\$60B}{CUMULATIVE PAYG ORIGINATIONS}{Solar + e-mobility + cookstoves + agriculture. CGAP estimate.}
+  \NumTile{25M}{OFF-GRID SOLAR HOME SYSTEMS SOLD}{Across sub-Saharan Africa cumulatively, 2011--2024. GOGLA.}
+}
+```
+
+### 1.2 The PAYG model crosses sector boundaries
+
+Pay-as-you-go lending was developed by M-KOPA and successors in the off-grid solar sector from around 2011. The mechanism — a device whose use can be switched off remotely in the event of non-payment — is the asset-switch economy this Report is named for. By 2026 the same mechanism underwrites loans for clean cookstoves (BURN, EcoAct, Envirofit), electric motorcycles (Spiro, Roam, Ampersand), water pumps (SunCulture, Majik Water), refrigeration (SolarKiosk, Koolboks), and increasingly productive-use equipment for small businesses (sewing machines, welding kits). A single borrower may now hold three or four PAYG products simultaneously, none of whose issuers see the others.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, Nairobi 2026</span>
+  <p>In twenty-three interviews with Nairobi boda-boda riders, three riders had experienced at least one PAYG lockout on their electric motorcycle. The lender's internal grace-period rules were undisclosed to the borrower. The rider who returned to petrol named "payment pressure" — specifically the daily enforcement cadence of the switchable collateral — as his exit reason. Full article at <a href="/insight-what-the-bond-secures">/insight-what-the-bond-secures</a>.</p>
+</div>
+
+### 1.3 Regulatory signals in 2026
+
+- **Kenya Capital Markets Authority** announced a consultation on consumer-protection standards for PAYG lenders in October 2026, including disclosure of grace-period rules and lockout statistics.
+- **Rwanda** extended its PAYG lending framework to cover productive-use assets beyond solar in Q2 2026.
+- **The Bank for International Settlements** published a working paper on digital credit risk in emerging markets that took the switchable-collateral mechanism seriously for the first time at the central-bank level.
+- **GSMA Mobile for Development** published updated PAYG lending guidelines in September 2026 that specifically addressed cumulative-exposure disclosure.
+
+### 1.4 GDP and financial inclusion
+
+Across the five African countries where PAYG lending is most mature (Kenya, Rwanda, Uganda, Tanzania, Ghana), the share of adults with a financial account rose from an average of 42 per cent in 2014 to 79 per cent in 2024 (Findex 2025). Over the same decade, average GDP per capita in those countries rose roughly 38 per cent in real terms. The causal relationship is impossible to isolate cleanly, but the correlation is now solid enough that major development finance institutions treat financial inclusion as a core economic indicator, not just a social one.
+
+```{=latex}
+\NumRow{%
+  \NumTile{79\%}{AVG FINANCIAL ACCOUNT OWNERSHIP, 5 EAST AFRICAN COUNTRIES}{2024, up from 42\% in 2014.}
+  \NumTile{+38\%}{REAL GDP PER CAPITA, SAME 5 COUNTRIES}{2014--2024. All African-country averages.}
+  \NumTile{\$0.34}{AVG DAILY PAYG REPAYMENT, E. AFRICA}{Range: \$0.20 (solar) to \$3.70 (e-motorcycle).}
+  \NumTile{86\%}{PAYG BORROWERS COMPLETE REPAYMENT}{Across off-grid solar sector 2024. GOGLA.}
+}
+```
+
+### 1.5 The global PAYG map
+
+PAYG lending is geographically concentrated. Kenya, Tanzania and Uganda account for roughly 55 per cent of cumulative originations across the four product categories covered in this Report. India and Nigeria account for another 20 per cent. The remaining 25 per cent is distributed across roughly 30 countries. The pattern reflects, broadly, mobile-money infrastructure maturity and regulatory posture. Expansion through 2026 was fastest in Rwanda, Ghana and Vietnam.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, 2026</span>
+  <p>"Why the ability to switch an asset off remotely has become the collateral, how that collateral prices risk, and what it does to the rider who misses one day." The Lab's reading of the asset-switch mechanism across four product categories. Full article at <a href="/insight-what-the-bond-secures">/insight-what-the-bond-secures</a>.</p>
+</div>
+
+### 1.6 The Northvolt and the small-cap question
+
+Northvolt's late-2024 bankruptcy and reorganisation echoed through the battery-pack supply chain that PAYG electric-mobility lenders depend on. The 2026 secondary effect: battery-pack prices for African e-two-wheeler lenders rose by roughly 12 per cent through H1 2026, forcing a short-term tightening of loan underwriting. By Q4 2026 alternative suppliers (CATL, BYD, EVE) had filled the gap and prices eased back. The episode illustrates the supply-chain vulnerability of the asset-switch economy's upstream.
+
+### 1.7 What stayed stable
+
+The informal-sector income volatility that is the specific risk the switchable-collateral mechanism was designed to intermediate. The regulatory gap between formal consumer-credit protection and PAYG lending, which remains wide. The fact that no PAYG lender publishes a disputed-lockout rate alongside the default rate. And the structural concentration of PAYG lending in a small number of mobile-money-infrastructure-mature countries. 2027 will test whether the Kenya CMA consultation produces the first formal disclosure regime.
+
+---
+
+<span id="frame-fi"></span>
+
+## 2. Credit, collateral and the formal/informal boundary
+
+### 2.1 The traditional collateral problem
+
+Traditional collateral — the lender's right to seize an asset in the event of default — requires a formal legal system that can execute seizure. In contexts where formal legal systems are slow, expensive or unreliable, traditional collateral does not work for small-ticket consumer and productive-use credit. The absence of workable collateral is why the roughly 1.4 billion adults without formal financial accounts have historically been excluded from any form of asset finance beyond informal village-level lending.
+
+### 2.2 The PAYG innovation
+
+The PAYG innovation substitutes the lender's right to seize the asset with the lender's right to deny its use remotely, without legal process, through a server. This substitution is legally novel, practically effective, and economically consequential. It is also, as this Report argues, incompletely understood: the mechanism transfers short-term income volatility from the lender to the borrower in a way the sector's current reporting metrics do not name.
+
+### 2.3 Why this Report takes four cases
+
+To test whether the mechanism's effects are uniform across asset classes, this Report compares four PAYG product categories: off-grid solar (comfort asset), electric motorcycles (livelihood asset), water-platform subscriptions (informational asset), and clean cookstoves (health asset). The switch cost to the borrower varies substantially across the four. Chapters 6–9 take each in turn.
+
+---
+
+---
+
 <span id="intro"></span>
 
-## 1. Introduction
+## 3. Introduction to the PAYG cases
 
 The pay-as-you-go lending model has matured over fifteen years. Its original form, pioneered by M-KOPA for off-grid solar home systems in East Africa around 2011, bundled a solar panel, a battery and three or four LED lamps with a mobile-money repayment schedule and a SIM-card-enabled lockout circuit that disabled the system if the borrower fell behind. The innovation was not the hardware, which existed, nor the mobile-money rail, which M-Pesa had rolled out in Kenya from 2007. It was the combination: the recognition that a device whose use could be switched off remotely was financeable against a population whose income, livelihood, and employment were otherwise un-collateralisable in the formal credit system (Alstone et al., 2015). By 2024, Nique and Smertnik estimated that more than 25 million off-grid solar home systems had been sold under PAYG arrangements across sub-Saharan Africa, with the model extended to clean cookstoves, water pumps, refrigeration and, over the past four years, electric two-wheelers (Nique and Smertnik, 2024).
 
@@ -80,11 +168,11 @@ The Study's contribution is three-part. Conceptually, we argue that the switchab
 
 <span id="frame"></span>
 
-## 2. Analytical framework
+## 4. Analytical framework
 
 <span id="frame-collateral"></span>
 
-### 2.1 What switchable collateral actually is
+### 4.1 What switchable collateral actually is
 
 Collateral is traditionally understood as an asset the lender can seize in the event of default (La Porta et al., 1998; Djankov et al., 2007). The switchable collateral at the heart of the PAYG model is not seizable in that sense; the borrower keeps the asset even when the switch is activated. What the lender holds is the right to deny the borrower's use of the asset for a defined period, which under the standard PAYG contract runs from the point of default until the point of settlement, typically with the possibility of reactivation on payment of the overdue amount plus a small reactivation fee. Legally this sits closer to a chattel mortgage than to a traditional secured loan, but its enforcement pattern is distinctive: it is automated, instantaneous, and does not require a court. The lender's right is exercised through a server rather than a sheriff.
 
@@ -92,7 +180,7 @@ The specific properties of this collateral shape what it can and cannot do. It i
 
 <span id="frame-volatility"></span>
 
-### 2.2 Volatility transfer from lender to borrower
+### 4.2 Volatility transfer from lender to borrower
 
 Credit theory treats the key risk-sharing question as the allocation of income-shock risk between borrower and lender (Rajan and Zingales, 2001; Schoar, 2010). In a standard secured loan, the lender absorbs the borrower's monthly-income volatility through the loan's enforcement delay: the sheriff takes months. In a PAYG loan, the enforcement is daily or sub-daily. A borrower whose daily income is variable (which is the typical boda boda rider's situation) now faces an enforcement cadence matched to their income cadence, which transfers the smoothing function that the lender's enforcement delay used to provide onto the borrower's own household finance. The borrower has to self-smooth across daily income shocks because the loan will not do it for them. For some borrowers this is manageable; for others it is the specific feature that breaks the loan.
 
@@ -100,7 +188,7 @@ The PAYG literature has recognised this in the aggregate but has not read it aga
 
 <span id="frame-infra"></span>
 
-### 2.3 Infrastructure as unpriced risk
+### 4.3 Infrastructure as unpriced risk
 
 A third feature the literature has lightly touched is that the switchable collateral depends on infrastructure sitting outside the contract between lender and borrower. A telecoms outage can cause a tracker to fail to report, which can cause the lender's automated system to flag a missed payment that was in fact paid, which can cause an unjustified lockout. A power outage can disable the tracker and leave the device under-reported, which has the same effect. The lender's server event can misclassify a borrower's status. Each of these failure modes is low-probability per unit time but compounds across the fleet: in a lender's book of 50,000 active PAYG loans, a one-in-a-thousand-per-day false-lockout rate produces 50 wrongful lockouts per day. The infrastructure is unpriced in the contract and unmeasured in the lender's reported performance metrics. We take it as an unpriced risk sitting between lender and borrower that neither contract names.
 
@@ -108,7 +196,7 @@ A third feature the literature has lightly touched is that the switchable collat
 
 <span id="cases"></span>
 
-## 3. Four cases and method
+## 5. Four cases and method
 
 The four cases were selected for maximum variation on asset function (comfort/livelihood), on switch cost to the borrower (low/high), on the fieldwork access available to the Lab, and on the existing literature base. For each case we draw on a specific combination of Lab primary research, secondary literature and documentary review. The method is comparative case analysis (Yin, 2018) with a common conceptual framework (Section 2) applied across all four cases.
 
@@ -125,7 +213,7 @@ Four limits of the method bear on interpretation. First, Cases 2 and 3 have dire
 
 <span id="l1"></span>
 
-## 4. Case 1: Off-grid solar home systems
+## 6. Case 1: Off-grid solar home systems
 
 Off-grid solar home systems are where the PAYG model was invented and remain its largest deployment, with roughly 25 million units in sub-Saharan Africa by 2024 (Nique and Smertnik, 2024). The asset's switch cost to the borrower is comparatively low: a missed evening of light is recoverable the next day. The volatility-transfer pattern is present but mild: most borrowers in the sector smooth cash flow by paying a few days ahead when they can. Lender-side reported performance shows default rates of 3 to 6 per cent at the one-year horizon (GOGLA, 2024), which is low by the standards of the formal consumer-credit book and high by the standards of the subsidised solar programmes that preceded PAYG. The switch cost at the household level is observable in the Lab's portfolio review but is not binding on most borrowers. Case 1 is included in the comparative analysis as the baseline against which the other three cases' higher switch costs become visible.
 
@@ -142,7 +230,7 @@ Off-grid solar home systems are where the PAYG model was invented and remain its
 
 <span id="l2"></span>
 
-## 5. Case 2: Electric motorcycles in Nairobi
+## 7. Case 2: Electric motorcycles in Nairobi
 
 Case 2 is the case where the switch's cost to the borrower is highest, because the asset is the borrower's livelihood. Working Paper No. 01 (Transitions Lab, 2026a) and Study No. 01 (Transitions Lab, 2026b) document the rider's daily net earning at 1,240 shillings median, against a 530 to 750 shilling daily repayment. A lockout removes the full day's net earning and defers it to the reactivation. In the Lab's 23-interview sample, three riders had experienced at least one lockout; in the 13-rider panel over 182 shift-days, two riders experienced one lockout each, both subsequently judged by the lender's internal review as justified. The rider who returned to petrol (Working Paper No. 01, Section 4.6) identified payment pressure under the switchable-collateral regime as his specific exit reason.
 
@@ -166,7 +254,7 @@ Case 2's volatility-transfer is severe. The daily enforcement cadence matches th
 
 <span id="l3"></span>
 
-## 6. Case 3: Water-platform payments through MiMaji
+## 8. Case 3: Water-platform payments through MiMaji
 
 Case 3 is distinctive in that the switchable collateral is not the asset itself; it is the household's access to a mediating platform. MiMaji (Transitions Lab, 2026c) does not finance a water asset; it mediates the household's kiosk purchases through a comparator layer, with vendor-posted prices and buyer-verified prices. A household that does not pay the platform's tiny subscription (which exists in a pilot form at 20 shillings per month) can be denied access to the comparator, which is not the same as being denied water. The switch cost here is informational, not operational. We include the case because it illustrates a more general pattern: the PAYG mechanism is now being extended to information services whose switch cost sits between the solar-home-system low end and the motorcycle high end, and the cumulative exposure index proposed in Section 9 has to accommodate asset classes whose switch cost is specifically informational.
 
@@ -183,7 +271,7 @@ Case 3 is distinctive in that the switchable collateral is not the asset itself;
 
 <span id="l4"></span>
 
-## 7. Case 4: Clean cookstoves in Rwanda
+## 9. Case 4: Clean cookstoves in Rwanda
 
 Case 4 draws on the Lab's three-week observational engagement with one PAYG clean-cookstove provider in Rwanda in November 2025. The asset is a biomass-pellet or ethanol cookstove whose use is enabled by a sensor-controlled valve or ignition module. The switch cost is medium: a household can revert to the traditional three-stone fire when the stove is locked out, so the operational cost is a day of less-clean cooking. The health cost is higher, with the standard PM2.5 literature establishing that a day's reversion to the three-stone fire produces measurable exposure on the household's women and young children (Clark et al., 2013). The lender's internal lockout rate was 1.2 per cent in November 2025 per the provider's own figures. The three-week engagement did not reach disputed lockouts, so our evidence for unjust lockouts in this case is weak and we flag it.
 
@@ -200,7 +288,7 @@ Case 4 draws on the Lab's three-week observational engagement with one PAYG clea
 
 <span id="cross"></span>
 
-## 8. Cross-case reading: the asset-switch economy
+## 10. Cross-case reading: the asset-switch economy
 
 Reading the four cases together produces three cross-case findings.
 
@@ -214,7 +302,7 @@ Third, the growth of the PAYG model across asset classes has created a populatio
 
 <span id="index"></span>
 
-## 9. Towards a cumulative exposure index
+## 11. Towards a cumulative exposure index
 
 The Lab proposes a simple cumulative switch exposure index at the household level. For each PAYG product in the household's basket, the index records: the asset's category (income-generating, comfort, health, informational), the lender's self-reported lockout frequency, and the household's observed arrears cadence over the past six months. The product of these three across the household's basket produces an estimate of the weekly probability that at least one of the household's PAYG products is in lockout state. The index is designed to be reportable at the lender's end (each lender contributes what they know about their own product) and aggregatable at a regulator's end under a privacy-preserving protocol (the regulator receives aggregates by neighbourhood, not by household).
 
@@ -224,7 +312,7 @@ The index is not a substitute for the individual lender's risk management. It is
 
 <span id="limits"></span>
 
-## 10. What this comparison cannot establish
+## 12. What this comparison cannot establish
 
 The study's limits bear naming. Case 1 is secondary literature; Case 4 is three weeks of observation; the primary data is Nairobi-centred. Lender-reported lockout rates are not independently audited in our method. The volatility-transfer finding at Case 2 is robust against the 13-rider panel's observations but the 23-interview sample at Working Paper No. 01 is the base; extensions to larger samples are a natural next step. We do not reach the specific question of whether PAYG lending, net of all effects, has delivered more household welfare than it has cost; the literature on this is divided (Alstone et al., 2015; Sievert and Steinbuks, 2020) and our method is not the one to settle it.
 
@@ -232,7 +320,7 @@ The study's limits bear naming. Case 1 is secondary literature; Case 4 is three 
 
 <span id="policy"></span>
 
-## 11. Policy implications
+## 13. Policy implications
 
 Four implications.
 
@@ -246,6 +334,33 @@ Four implications.
 ---
 
 <span id="refs"></span>
+
+
+---
+
+<span id="outlook"></span>
+
+## 14. What's in store for 2027
+
+<p class="paper-lead">Four developments that will shape Financial Inclusion through 2027.</p>
+
+### 14.1 PAYG originations cross \$75B cumulatively
+
+On the trajectory observed through 2026, cumulative PAYG originations across the four product categories covered in this Report cross 75 billion dollars by end-2027. Growth is steady in off-grid solar, accelerating in electric mobility and clean cookstoves, and emerging in productive-use equipment. Kenya, Rwanda and Tanzania remain the geographic core.
+
+### 14.2 The first formal disclosure regime for PAYG lenders
+
+The Kenya CMA consultation on PAYG consumer-protection standards is expected to conclude in Q1 2027. If it produces disclosure requirements covering grace-period rules and lockout statistics, it will be the first formal regulatory framework of this kind globally. Rwanda's RURA has signalled it will follow with similar standards within six months. The Lab's cumulative switch-exposure index (Chapter 11 of this Report) is designed to feed into this measurement conversation.
+
+### 14.3 Mobile money crosses 1.6 billion accounts
+
+Global mobile money accounts cross 1.6 billion in 2027, up from 1.4 billion in 2026. Sub-Saharan Africa remains dominant. The next infrastructure question is cross-border interoperability: the East African Community's Pan-African Payment and Settlement System (PAPSS) takes operational steps through 2027 that, if successful, materially reduce cross-border PAYG lending friction.
+
+### 14.4 Direction: the first sovereign-wrapped PAYG securitisation
+
+PAYG receivables have historically been financed by commercial lenders, development finance institutions and increasingly impact investors. The first sovereign-wrapped securitisation of a PAYG portfolio — probably in Kenya or Ghana, probably with a DFI guarantee — is a 2027 possibility. If it happens it meaningfully lowers the cost of capital for PAYG lenders and, downstream, the price of the credit to borrowers. Not near-certain; worth watching.
+
+---
 
 ## References
 

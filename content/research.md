@@ -17,7 +17,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-industry-02-values-in-the-niche">
     <div class="paper-card-head c-forest">
-      <span class="paper-no">Flagship &middot; Working Paper No. 02</span>
+      <span class="paper-no">2026 Report &middot; Industry &amp; Materials</span>
       <span class="paper-tag">Industry &amp; Materials</span>
     </div>
     <div class="paper-card-body">
@@ -27,7 +27,7 @@
       <span class="paper-meta">December 2026 &middot; 44 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-wp-02-values-in-the-niche.pdf" download>Download PDF &darr; <span>2.2 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-industry-and-materials.pdf" download>Download PDF &darr; <span>2.2 MB</span></a>
 
   <a class="paper-card paper-card--extra" href="/paper-study-03-mine-waste-from-above">
     <div class="paper-card-head c-ink">
@@ -53,7 +53,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-e-mobility-01-anatomy-of-the-switch">
     <div class="paper-card-head c-cobalt">
-      <span class="paper-no">Flagship &middot; Working Paper No. 01</span>
+      <span class="paper-no">2026 Report &middot; E-Mobility &amp; Transport</span>
       <span class="paper-tag">E-Mobility &amp; Transport</span>
     </div>
     <div class="paper-card-body">
@@ -63,7 +63,7 @@
       <span class="paper-meta">December 2026 &middot; 42 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-wp-01-anatomy-of-a-switch.pdf" download>Download PDF &darr; <span>3.7 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-e-mobility-and-transport.pdf" download>Download PDF &darr; <span>3.7 MB</span></a>
 
   <a class="paper-card paper-card--extra" href="/paper-study-01-four-hours-at-the-hub">
     <div class="paper-card-head c-sage">
@@ -89,7 +89,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-energy-04-water-at-the-household-meter">
     <div class="paper-card-head c-coral">
-      <span class="paper-no">Flagship &middot; Working Paper No. 04</span>
+      <span class="paper-no">2026 Report &middot; Energy &amp; Water Systems</span>
       <span class="paper-tag">Energy &amp; Water Systems</span>
     </div>
     <div class="paper-card-body">
@@ -99,7 +99,7 @@
       <span class="paper-meta">December 2026 &middot; 44 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-wp-04-water-at-the-household-meter.pdf" download>Download PDF &darr; <span>3.6 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-energy-and-water-systems.pdf" download>Download PDF &darr; <span>3.6 MB</span></a>
 </section>
 
 <section class="research-programme">
@@ -111,7 +111,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-agriculture-03-biochar-at-three-scales">
     <div class="paper-card-head c-butter">
-      <span class="paper-no">Flagship &middot; Working Paper No. 03</span>
+      <span class="paper-no">2026 Report &middot; Agriculture &amp; Ecosystems</span>
       <span class="paper-tag">Agriculture &amp; Ecosystems</span>
     </div>
     <div class="paper-card-body">
@@ -121,7 +121,7 @@
       <span class="paper-meta">December 2026 &middot; 46 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-wp-03-biochar-at-three-scales.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-agriculture-and-ecosystems.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
 </section>
 
 <section class="research-programme">
@@ -133,7 +133,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-ai-05-absorbing-not-deploying">
     <div class="paper-card-head c-plum">
-      <span class="paper-no">Flagship &middot; Working Paper No. 05</span>
+      <span class="paper-no">2026 Report &middot; AI &amp; Digital</span>
       <span class="paper-tag">AI &amp; Digital</span>
     </div>
     <div class="paper-card-body">
@@ -143,7 +143,7 @@
       <span class="paper-meta">December 2026 &middot; 42 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-wp-05-absorbing-not-deploying.pdf" download>Download PDF &darr; <span>1.7 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-ai-and-digital.pdf" download>Download PDF &darr; <span>1.7 MB</span></a>
 </section>
 
 <section class="research-programme">
@@ -155,7 +155,7 @@
 
   <a class="paper-card paper-card--primary" href="/paper-study-02-asset-switch-economy">
     <div class="paper-card-head c-cobalt">
-      <span class="paper-no">Flagship &middot; Study No. 02</span>
+      <span class="paper-no">2026 Report &middot; Financial Inclusion</span>
       <span class="paper-tag">Financial Inclusion</span>
     </div>
     <div class="paper-card-body">
@@ -165,7 +165,7 @@
       <span class="paper-meta">December 2026 &middot; 48 pp &middot; CC BY 4.0</span>
     </div>
   </a>
-  <a class="paper-card-download" href="/assets/papers/tlab-study-02-asset-switch-economy.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+  <a class="paper-card-download" href="/assets/papers/tlab-2026-report-financial-inclusion.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
 </section>
 
 </div>

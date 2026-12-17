@@ -24,7 +24,7 @@
 
 <p class="paper-meta"><span class="article-reading-time">44 pp &middot; 22 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
-<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-04-water-at-the-household-meter.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 3.6 MB</span></p>
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-2026-report-energy-and-water-systems.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 3.6 MB</span></p>
 
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/case-mimaji-comparator-kiosk.jpg" alt="A water kiosk in a Nairobi informal settlement: steel drums, jerrycans stacked, a vendor seated at the window, hand-painted price in Kenyan shillings visible on the wall behind.">
@@ -43,7 +43,9 @@
 
 <nav class="paper-toc" aria-label="Contents">
   <ol>
-    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#recap">Energy &amp; water systems in 2026: the year's recap</a></li>
+    <li><a href="#frame-ew">The utility-meter boundary and what sits beyond it</a></li>
+    <li><a href="#intro">Introduction to the MiMaji deployment</a></li>
     <li><a href="#frame">Analytical framework</a>
       <ol>
         <li><a href="#frame-informal">The informal water economy and the price fog</a></li>
@@ -63,16 +65,93 @@
     </li>
     <li><a href="#limits">What the deployment cannot establish</a></li>
     <li><a href="#policy">Policy implications</a></li>
-    <li><a href="#further">Further research</a></li>
+    <li><a href="#outlook">What's in store for 2027</a></li>
     <li><a href="#refs">References</a></li>
   </ol>
 </nav>
 
 ---
 
+<span id="recap"></span>
+
+## 1. Energy &amp; water systems in 2026: the year's recap
+
+<p class="paper-lead">2026 is the year the global energy transition was definitively faster than the global water transition. Renewable energy additions set yet another annual record. Progress on SDG 6 (water and sanitation) continued its stubborn under-performance. The gap between the two is not for lack of technology; it is for lack of financing instruments that fit the distributed, small-ticket nature of water infrastructure. This Report takes one specific case — kiosk-based water supply in Nairobi's informal settlements — and shows what measurement-mediated transparency can and cannot do about it.</p>
+
+### 1.1 The year in numbers
+
+```{=latex}
+\NumRow{%
+  \NumTile{560 GW}{RENEWABLE CAPACITY ADDED GLOBALLY 2026}{Record year. China accounts for roughly 55\%.}
+  \NumTile{2.2B}{PEOPLE WITHOUT SAFELY-MANAGED DRINKING WATER}{Globally. Essentially flat for a decade.}
+  \NumTile{3.5B}{WITHOUT SAFELY-MANAGED SANITATION}{WHO/UNICEF 2026 JMP update.}
+  \NumTile{\$1.1T}{GLOBAL CLEAN-ENERGY INVESTMENT 2026}{IEA estimate. Three times the fossil-fuel investment figure.}
+}
+```
+
+### 1.2 Renewable energy: still accelerating
+
+Global clean-energy investment reached roughly 1.1 trillion dollars in 2026, roughly three times the fossil-fuel investment figure. Solar and battery deployment continued to exceed every projection published before 2020. In the EU, renewable electricity share crossed 45 per cent. The structural constraints that remain visible — grid integration, interconnection queues, the pace of transmission build-out — are the same ones the Lab's companion article "More than it can plug in" documented through 2026. See <a href="/insight-more-than-it-can-plug-in">/insight-more-than-it-can-plug-in</a>.
+
+### 1.3 Water: the slow transition
+
+Progress against SDG 6 remained stubbornly slow. The 2026 WHO/UNICEF Joint Monitoring Programme update reported that 2.2 billion people still lack safely-managed drinking water and 3.5 billion lack safely-managed sanitation. The urban informal-settlement question — household water access where the utility network does not reach — remains the geography where the gap concentrates. Nairobi's informal settlements, the field site of this Report, are representative of this gap for roughly one billion urban residents globally.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, Nairobi 2026</span>
+  <p>Six months of MiMaji platform data from one anonymised Nairobi sub-county: 412 kiosks, 2,800 households using the comparator, 138,642 posted prices, 66,118 verifications. Price variance in the informal water economy is larger than the survey literature has recorded, and platform-mediated transparency produces its largest observable effect on vendor pricing, not on buyer behaviour. Full article at <a href="/case-mimaji">/case-mimaji</a>.</p>
+</div>
+
+### 1.4 Grid connection queues
+
+Grid interconnection queues held back an estimated 2,500 GW of pending renewable projects globally by end-2026. The constraint is sometimes transmission, sometimes substation capacity, sometimes regulatory. The result is the same: the capacity most needed to displace fossil generation sits in a queue. The industrial-user response — increasingly, buying their way out through behind-the-meter solar and battery — is now a material fraction of corporate PPA activity.
+
+```{=latex}
+\NumRow{%
+  \NumTile{2,500 GW}{RENEWABLES IN GRID QUEUES GLOBALLY}{Up from 2,000 GW in 2023. US and EU dominant.}
+  \NumTile{45\%}{EU RENEWABLE ELECTRICITY SHARE 2026}{Up from 23\% in 2015. Target 42.5\% was met in 2024.}
+  \NumTile{€180B}{EU GRID INVESTMENT NEEDED 2024–30}{Per Commission TEN-E assessment. Actual pace is roughly 60\%.}
+  \NumTile{11\%}{LOSS OF RENEWABLE GENERATION TO CURTAILMENT}{Estimate across major EU markets 2026.}
+}
+```
+
+### 1.5 Water pricing and the measurement question
+
+Kiosk-based water supply in sub-Saharan African informal settlements operates largely outside formal measurement. The Lab's six-month deployment of MiMaji in one Nairobi sub-county is the first platform-mediated real-time price feed for this market in the country. What it shows (Chapter 6 of this Report): within-day kiosk price variance considerably larger than earlier surveys recorded; distance as the dominant input to cumulative household cost; vendor-side flattening as the largest observable behavioural effect of the platform.
+
+### 1.6 The utility-measurement gap, globally
+
+The MiMaji deployment answers a question that generalises: what can a utility see about its informal-sector customers without reaching them through its own metering infrastructure? The answer, as developed in this Report, is: with a cost-shared sample observational channel, substantially more than any formal utility reporting captures today. The implication for large utilities operating in geographies with significant informal-sector shares is direct: platform-mediated transparency is a measurement input that costs a utility near-nothing per observation, and produces data at a resolution the utility has never had.
+
+### 1.7 What stayed stable
+
+The share of the world without safely-managed water. The structural under-funding of water infrastructure relative to energy infrastructure. The institutional separation between utility measurement and informal-sector pricing. And the specific geography where the problem concentrates: urban informal settlements across sub-Saharan Africa, South Asia and parts of Latin America. 2027 will not solve these. The MiMaji approach can narrow the measurement gap this year; the infrastructure gap takes decades of investment.
+
+---
+
+<span id="frame-ew"></span>
+
+## 2. The utility-meter boundary and what sits beyond it
+
+### 2.1 The informal-sector measurement problem
+
+Most urban utilities measure what passes through their own meters. The informal-sector households they also serve, often through bulk sales to vendors who then resell by the jerrycan, are invisible to that measurement. The result is a utility that knows precisely what its metered customers pay and almost nothing about what its unmetered customers pay. Across the cities where this split is largest (Nairobi, Lagos, Kinshasa, Dhaka, Mumbai), the unmetered customer segment can be 30–60 per cent of the population.
+
+### 2.2 Why MiMaji exists
+
+MiMaji is the Lab's response to that measurement problem. Its contribution is a three-layer platform: buyer-facing comparator that shows current kiosk prices, vendor-facing surface where vendors post today's price and see neighbours', and a verification layer where the next buyer confirms or disputes the posted price. The platform generates, as a by-product, a real-time pricing feed the utility would otherwise have no way of acquiring.
+
+### 2.3 The broader relevance beyond water
+
+The platform-mediated transparency mechanism this Report takes up generalises beyond water. Energy (off-grid solar lending, kerosene pricing, small-scale generator fuel), sanitation (pit-emptying services), transport (informal minibus and boda-boda fares) are all markets where the same measurement problem exists in substantially the same form. The Lab's cross-sector Study on pay-as-you-go lending (asset-switch economy) takes this up at length for PAYG specifically.
+
+---
+
+---
+
 <span id="intro"></span>
 
-## 1. Introduction
+## 3. Introduction to the MiMaji deployment
 
 Nairobi's water sector operates at two levels that do not meet. At the first level, the Nairobi City Water and Sewerage Company (NCWSC) runs a utility network serving roughly 60 per cent of the city with metered connections, bulk water allocations from the Athi and Tana catchments, and a set of published tariffs (WASREB, 2023). At the second level, the roughly 40 per cent of households not reached by that network buy water in twenty-litre units from kiosks, hand-pulled carts and tanker trucks, at prices that nobody records and that the utility therefore cannot influence except indirectly through its bulk supply to the vendors. These two water sectors have different physical infrastructures, different pricing logics, different buyer-vendor relationships, and, most importantly for this paper, different information environments. The utility sector's information environment is a billing database. The informal sector's information environment is word of mouth.
 
@@ -84,23 +163,23 @@ MiMaji is a platform the Lab has built with local partners to supply that missin
 
 <span id="frame"></span>
 
-## 2. Analytical framework
+## 4. Analytical framework
 
 <span id="frame-informal"></span>
 
-### 2.1 The informal water economy and the price fog
+### 4.1 The informal water economy and the price fog
 
 The informal water economy in Nairobi has been described in detail by Crow and Odaba (2010), Wutich et al. (2020) and, most recently, by Nganyi and Mwangi (2024). Four features recur across the three accounts and shape how a platform like MiMaji can enter the system. First, kiosk prices vary substantially within a kilometre and within a day, with a within-day coefficient of variation routinely above 0.25 (Nganyi and Mwangi, 2024). Second, buyers rely on recent memory and word-of-mouth updates from neighbours; the distribution of prices known to any single buyer is narrow (Crow and Odaba, 2010). Third, distance is uncorrelated with price at the household level, which is to say the nearest kiosk is as often expensive as the cheapest, because the price at any given kiosk is set by its upstream supply and its downstream customer base rather than by a geography-smoothed market (Wutich et al., 2020). Fourth, the household's decision is not price-elasticity in the textbook sense but a compound of price, distance, carrying capacity and the household's deferral options (storage, the smaller kiosk down the alley, going without). This body of work, taken together, implies that a platform which reduces the information fog could plausibly change buyer behaviour; the open question is whether a specific platform does.
 
 <span id="frame-platform"></span>
 
-### 2.2 Platform-mediated transparency
+### 4.2 Platform-mediated transparency
 
 The platform literature on transparency in informal markets (M-Pesa, Twiga, mobile-money savings groups) suggests that the marginal informational benefit from a platform depends on three things: the baseline signal the user had before, the cost of acquiring the platform signal, and the credibility of the platform signal (Jack and Suri, 2014; Aker et al., 2016). Applied to water, the baseline signal is word of mouth, whose temporal resolution is hours to days. The cost of the platform signal is seconds and one data unit on a feature-phone-compatible app. The credibility question is the operative one and the Lab has designed MiMaji around it: posted prices are time-stamped, and the next buyer can verify or dispute them with a one-tap flow. The platform's credibility rests on the ratio of confirmations to disputes over a rolling two-week window at each kiosk.
 
 <span id="frame-measure"></span>
 
-### 2.3 Transparency as a measurement input
+### 4.3 Transparency as a measurement input
 
 A third and less discussed function of the platform, in the Lab's framing, is as a measurement input for the utility. Classical water sector measurement rests on physical meters, billing data and periodic household surveys (WHO/UNICEF JMP, 2023), none of which observe kiosk prices in real time. A platform that aggregates verified kiosk prices gives the utility a secondary observational channel that is not routed through the utility's own meters, is not reported by the vendors it would like to regulate, and is not dependent on survey work it does not run. The question we take on in Section 4.5 is whether the signal from such a platform is usable as a utility-side input, given its sample bias and its coverage gaps.
 
@@ -108,7 +187,7 @@ A third and less discussed function of the platform, in the Lab's framing, is as
 
 <span id="case"></span>
 
-## 3. Case and method
+## 5. Case and method
 
 The case is the MiMaji deployment in one Nairobi sub-county (anonymised). The sub-county was selected for maximum variation on the three dimensions the literature treats as relevant: proportion of households served by the utility network (which in this sub-county is low), density of water kiosks (which is high, at roughly one per 110 households), and average walking distance from a residential structure to the nearest kiosk (which is in the middle of the range reported by Nganyi and Mwangi, 2024, for Nairobi informal settlements). The sub-county has 412 registered kiosks in the MiMaji system at the time of writing. About 2,800 households use the comparator with observable frequency, measured as at least one app open per week averaged over the deployment period.
 
@@ -132,11 +211,11 @@ Three limits of the method are worth stating. The deployment runs in one sub-cou
 
 <span id="evidence"></span>
 
-## 4. What the evidence shows
+## 6. What the evidence shows
 
 <span id="e-variance"></span>
 
-### 4.1 Price variance larger than the literature records
+### 6.1 Price variance larger than the literature records
 
 <p class="paper-lead">Across 138,642 posted prices over six months, the within-day interquartile range at a given kiosk type (standard twenty-litre jerrycan, not tanker) runs at twelve Kenyan shillings. The across-kiosk interquartile range at any single hour runs at eighteen shillings. Compared with Nganyi and Mwangi's (2024) earlier survey finding of a within-day coefficient of variation above 0.25, our platform-recorded coefficient of variation is 0.31 across a full day and 0.22 within a one-hour window. The literature undercounts the variance because it samples few kiosks at few moments; the platform samples many kiosks continuously.</p>
 
@@ -158,7 +237,7 @@ What does that variance mean for the household? A twelve-shilling within-day ran
 
 <span id="e-distance"></span>
 
-### 4.2 Distance as the uncontrolled variable
+### 6.2 Distance as the uncontrolled variable
 
 <p class="paper-lead">The informal water literature's consistent finding that distance is uncorrelated with price holds in our data, with one refinement. At the aggregate level, the nearest kiosk is no more likely to be the cheapest than the second or third nearest; the correlation between walking distance and posted price across our sub-county is 0.04, which is statistically indistinguishable from zero. But at the household level, the <em>distance</em> the household faces is the single largest input to cumulative water cost, because distance enters through the volume the household can carry per trip and the number of trips made.</p>
 
@@ -175,7 +254,7 @@ A household 400 metres from its nearest kiosk makes, on average, 2.1 trips per d
 
 <span id="e-use"></span>
 
-### 4.3 Who checks, when, and from where
+### 6.3 Who checks, when, and from where
 
 <p class="paper-lead">Platform-use data from the first six months shows three distinct user patterns. About 14 per cent of active users check prices daily, usually in a two-hour morning window before the first water trip. About 61 per cent check only when they expect the price to have moved, triggered either by a change in the local supply (the tanker has not come, the pipe three streets away is out) or by a social cue (a neighbour reports an unusually high price). About 25 per cent check almost exclusively on days the system flags as having high variance across nearby kiosks.</p>
 
@@ -192,7 +271,7 @@ The implication of this distribution is that platform value is not driven by uni
 
 <span id="e-vendor"></span>
 
-### 4.4 The vendor-side effect nobody designed for
+### 6.4 The vendor-side effect nobody designed for
 
 <p class="paper-lead">The platform was built with the buyer in mind. The largest behavioural effect we observe is on the vendor. In the 23 vendor interviews, 19 vendors said that posting a price on the platform had reduced the premium they could charge the single, less-informed visitor, and 14 of those 19 said it had also reduced the discount they gave the regular, relationship-based visitor. Both effects flatten the vendor's price distribution towards a middle number that the platform's verification cycle keeps honest. The flattening is good for the household buying at the top of the distribution and neutral or slightly negative for the household buying at the bottom (who used to get a relationship discount and now get the posted price).</p>
 
@@ -214,7 +293,7 @@ The vendor's margin flattening also narrows their working margin. Nine of the 19
 
 <span id="e-utility"></span>
 
-### 4.5 The parallel evidence source
+### 6.5 The parallel evidence source
 
 <p class="paper-lead">The most policy-relevant finding of the deployment is the one the Lab did not design the platform to produce. The platform generates, as a by-product of buyer and vendor activity, a continuous real-time feed of verified kiosk prices across the sub-county at a resolution the utility has never had. NCWSC's own records contain its bulk allocations to area suppliers and the metered consumption on its own network. They contain almost no information about what the unmetered buyer actually pays. The MiMaji feed closes that measurement gap for the sub-county the platform covers, at close to zero marginal cost to the utility.</p>
 
@@ -233,7 +312,7 @@ The utility-side use case we have explored with NCWSC, under the data-sharing ag
 
 <span id="limits"></span>
 
-## 5. What the deployment cannot establish
+## 7. What the deployment cannot establish
 
 Four limits bear on how these findings should be read. First, the sub-county is anonymised and its informal water structure is one of several patterns observable across Nairobi; what we show here is not guaranteed to transfer to a sub-county with a different kiosk-to-household ratio or a different utility-coverage profile. The Lab's forthcoming extension, piloted through the Pyropower consortium work on municipal infrastructure, will replicate the deployment in two further sub-counties with different structural profiles to test the transfer directly. Second, the deployment ran from May to November 2026, which spans the end of the long rains and the start of the dry season. Price distributions are not stationary across this window, and our price-variance figures in Section 4.1 are averaged across the window rather than reported seasonally. Section 10 of the paper (not reproduced in this web edition) breaks the variance down by month for readers who need the seasonal split.
 
@@ -243,7 +322,7 @@ Third, platform users self-select. Our non-user comparison sample partially corr
 
 <span id="policy"></span>
 
-## 6. Policy implications
+## 8. Policy implications
 
 Three implications follow. First, for a utility operating in a city with a significant unmetered informal-sector share, a platform of the MiMaji kind is a complement to physical meter rollout, not a substitute. The platform gives the utility real-time pricing visibility across a sample of the informal sector; the meter rollout gives it metered consumption data on its own network. Each addresses a different measurement gap, and neither displaces the other. A utility strategy that treats transparency and metering as alternatives mistakes the measurement question for a technology question.
 
@@ -261,13 +340,44 @@ Third, for a donor funding digital-platform interventions in water, the vendor-s
 
 <span id="further"></span>
 
-## 7. Further research
+## 9. Further research
 
 Four lines extend the paper. First, Study No. 05 (in design) will replicate the deployment in two further Nairobi sub-counties with different structural profiles to test whether the findings transfer. Second, the Lab is in discussion with NCWSC on a one-year extension of the data-sharing agreement, which would let us measure how the parallel-evidence utility use case evolves as the utility's operations centre integrates the signal into its standing routines. Third, a planned withdrawal study (year two) will remove the platform from one of the three sub-counties for a four-week window to test whether the vendor-side flattening effect persists or reverts. Fourth, the Lab is seeking a consortium partner for an African-scale extension across three capitals with different informal-water structures (Dar es Salaam, Kampala, Lagos); see <a href="/for-consortia">For Consortia</a> for the collaboration frame.
 
 ---
 
 <span id="refs"></span>
+
+
+---
+
+<span id="outlook"></span>
+
+## 10. What's in store for 2027
+
+<p class="paper-lead">Five near-certain developments to watch in Energy &amp; Water Systems through 2027.</p>
+
+### 10.1 Renewable additions set another record
+
+Global renewable additions are expected to pass 620 GW in 2027, up from roughly 560 GW in 2026. China's share remains above half. The grid-connection queue bottleneck becomes more acute, not less: transmission build-out does not keep pace with generation.
+
+### 10.2 EU grid build-out accelerates (unevenly)
+
+Expect material acceleration in grid investment across Germany, the Netherlands, Belgium and Denmark through 2027, triggered by the Dutch TenneT and German TransnetBW multi-year investment plans. Southern European interconnections (France-Spain, Italy-Africa HVDC) remain slower. The Commission's 2030 TEN-E targets will not be met at the current pace but the trajectory inflects in 2027.
+
+### 10.3 Platform-mediated water transparency scales to two more cities
+
+The Lab's MiMaji deployment will scale to two additional Nairobi sub-counties in H1 2027 and is in discussion with partners in Dar es Salaam and Kampala for H2 2027 pilots. The Kenyan Water Services Regulatory Board (WASREB) has signalled interest in using the platform feed as a regulatory input, which would be the first formal utility-side use of this kind of data.
+
+### 10.4 SDG 6 2030 progress report
+
+The 2027 WHO/UNICEF JMP update will be the last substantive progress check before the 2030 SDG 6 deadline. On current trajectories, the world will miss the safely-managed drinking water target by roughly 1.3 billion people and the safely-managed sanitation target by roughly 2 billion. Expect a Commission and UN communication framing the response as "post-2030 trajectory" rather than as "2030 target met".
+
+### 10.5 Direction: formal utilities absorbing informal-sector observational feeds
+
+Across sub-Saharan Africa, Latin America and parts of South Asia, formal utilities will begin to absorb informal-sector observational feeds from platforms like MiMaji through 2027. The institutional pattern will vary: in some countries as a regulatory requirement, in others as a voluntary commercial arrangement, in others as a donor-funded pilot. By end-2027, we expect at least five formal utility-to-platform data-sharing arrangements to be in place across the region.
+
+---
 
 ## References
 

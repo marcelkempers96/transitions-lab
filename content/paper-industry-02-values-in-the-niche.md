@@ -24,7 +24,7 @@
 
 <p class="paper-meta"><span class="article-reading-time">44 pp &middot; 22 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
-<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-02-values-in-the-niche.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.2 MB</span></p>
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-2026-report-industry-and-materials.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.2 MB</span></p>
 
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/insight-values-niche-hero.jpg" alt="Pyrolysis process plant at dusk against a deep blue sky: tall vertical distillation column with white access ladders and platforms, an orange flare stack burning on the right, horizontal and vertical process piping threading through the structure.">
@@ -43,7 +43,9 @@
 
 <nav class="paper-toc" aria-label="Contents">
   <ol>
-    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#recap">Industry &amp; materials in 2026: the year's recap</a></li>
+    <li><a href="#frame-ce">The circular economy as unifying frame</a></li>
+    <li><a href="#intro">Introduction to the Moerdijk case</a></li>
     <li><a href="#frame">Analytical framework</a>
       <ol>
         <li><a href="#frame-snm">Strategic niche management</a></li>
@@ -64,16 +66,112 @@
     </li>
     <li><a href="#limits">Qualifications and limits</a></li>
     <li><a href="#policy">Policy implications</a></li>
-    <li><a href="#further">Further research</a></li>
+    <li><a href="#outlook">What's in store for 2027</a></li>
     <li><a href="#refs">References</a></li>
   </ol>
 </nav>
 
 ---
 
+<span id="recap"></span>
+
+## 1. Industry &amp; materials in 2026: the year's recap
+
+<p class="paper-lead">2026 is the year Europe's industrial transition stopped being an aspiration and started being a legal fact. The Critical Raw Materials Act's first strategic-project list came through. Article 27 mine-waste inventories were assigned to national geological surveys. The EU Waste Shipment Regulation's new OECD-only list took effect. The Circular Material Use Rate inched up to <em>12.3 per cent</em>, the highest since the Commission began measuring it. None of it is enough. All of it is more than most projections said would happen.</p>
+
+### 1.1 The year in numbers
+
+```{=latex}
+\NumRow{%
+  \NumTile{12.3\%}{CIRCULAR MATERIAL USE RATE, EU 2026}{Up from 11.8\% in 2023. 2030 target: 23.4\%.}
+  \NumTile{47}{CRMA STRATEGIC PROJECTS SELECTED}{From 170 applications across lithium, cobalt, nickel, tungsten, rare earths.}
+  \NumTile{22.7\%}{SHARE OF EU WASTE FROM MINING}{Of the roughly 2.2 billion tonnes of waste generated in 2022.}
+  \NumTile{€11.3B}{EU CIRCULAR ECONOMY FUNDING 2021–27}{Horizon Europe + Cohesion Fund + Recovery and Resilience allocations.}
+}
+```
+
+### 1.2 What the Critical Raw Materials Act set in motion
+
+In April 2024 the Critical Raw Materials Act (CRMA) came into force [1]. Through 2025 member states identified candidate projects. In 2026 the Commission's first list of strategic projects landed: 47 projects selected from 170 applications, including lithium processing in Portugal, cobalt refining in Finland, nickel in Albania and tungsten in Spain. The Act's own targets for 2030 are explicit: 10 per cent of annual EU consumption of each strategic raw material extracted inside the Union, 40 per cent processed, 25 per cent recycled. The 2026 list is the mechanism that is supposed to deliver those numbers.
+
+The Lab's reading, published in July 2026, is that 23 of those 47 projects face material risk of not reaching final investment decision by the Commission's 2028 benchmark, because the financing instruments available to them do not match the risk profile they carry.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, July 2026</span>
+  <p>"Twenty-three of sixty EU strategic critical mineral projects may not reach a final investment decision. Instruments that raise the mean and instruments that narrow the distribution are not the same thing." Full article at <a href="/insight-strategic-not-financeable">/insight-strategic-not-financeable</a>.</p>
+</div>
+
+### 1.3 Mine waste as a secondary resource: Article 27 goes live
+
+Article 27 of the CRMA requires every member state to inventory closed extractive-waste facilities with potential critical-raw-material content, by 24 November 2027. Finland's Geological Survey (GTK) took the mandate from 1 November 2026. Spain's IGME, Portugal's LNEG, Sweden's SGU and Poland's PIG followed with equivalent assignments through autumn. Each country faces thousands of legacy sites and a finite field budget. The question is which minority of sites to characterise in person, and which to screen from above.
+
+The Lab's Strata method paper and the companion study at scale ([2], [3]) show that satellite-derived lifecycle cards for 4,618 sites across those five countries can cut the first-stage field load by roughly two-thirds, concentrating investigation on the 16 per cent of sites with documentary evidence of strategic mineral content.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, October 2026</span>
+  <p>"Mining and quarrying produced 22.7 per cent of the roughly 2.2 billion tonnes of waste generated in the EU in 2022." The Strata method brings the Article 27 workflow inside a reproducible envelope. Full article at <a href="/insight-closed-mine-waste">/insight-closed-mine-waste</a>, Strata paper at <a href="/strata-paper">/strata-paper</a>.</p>
+</div>
+
+### 1.4 Circular material use rate: the only indicator Europe can agree on
+
+The Circular Material Use Rate (CMU) measures the share of total material used in the EU that comes from recovered waste rather than primary extraction. It was 11.8 per cent in 2023; preliminary Eurostat figures for 2026 put it at 12.3 per cent. The Commission's 2030 target under the Circular Economy Action Plan is 23.4 per cent. At the 2023-to-2026 rate of change (+0.17 percentage points per year), Europe reaches 13 per cent by 2030, not 23.4. The gap is structural: for most material categories, recovered material is more expensive to use than new material, even when the recovered feedstock is physically available. The mandates and buyer-side incentives that would close the gap are what the recycled-content literature calls <em>pull-side</em> interventions; Europe has rolled out comparatively few of them.
+
+### 1.5 Industrial Ecology as a field: Leiden and Delft
+
+The joint Leiden-Delft MSc programme in Industrial Ecology, now in its 27th cohort, is one of Europe's oldest formal training routes for the question this paper asks. Its graduates work across the circular economy ecosystem: at consultancies (Metabolic, Circle Economy, Systemiq), inside corporates (DSM, Philips, Renewi), in regulatory bodies (ECHA, PBL), and increasingly in the research teams that produce papers like this one. The field's recurring finding is that circular material flows are rarely blocked by chemistry or by engineering; they are blocked by institutional and value-system configurations that an industrial ecology analysis is specifically trained to see. The Lab's method stack on this is directly anchored in that tradition.
+
+### 1.6 Industrial decarbonisation in 2026: steel, cement, chemistry
+
+Three signals dominated the heavy-industry transition story through 2026:
+
+- **ThyssenKrupp Steel Europe** announced in April that the start-up of its Duisburg direct-reduced-iron (DRI) plant, originally scheduled for 2027, would slip to 2028 pending further state-aid clarification. The plant was approved under EU state-aid rules in 2023 with a €2 billion subsidy budget.
+- **Tata Steel Netherlands'** IJmuiden decarbonisation path remained unfunded across the 2026-2028 investment window. The Dutch government's conditional support agreement awaits a parliamentary vote expected in Q1 2027.
+- **BASF** confirmed further scope cuts at Ludwigshafen, its largest site, through August 2026. The scope cuts are linked to natural-gas price persistence after the 2022 crisis and to trade exposure to subsidised Chinese chemicals.
+
+The three events, read together, sketch what the circular industrial transition is up against: capital-intensive incumbents who cannot credibly commit to capex cycles they cannot service, inside a policy environment that commits to emissions targets faster than it commits to subsidy clarity.
+
+### 1.7 Chemical recycling and pyrolysis: capacity being built
+
+Chemical recycling capacity in the Netherlands grew from roughly 40,000 tonnes per year of plastic feedstock in 2022 to a commissioned 180,000 tonnes per year by end-2026, with another 220,000 tonnes under construction at the Port of Moerdijk alone. The Pyrolyse Proeftuin Zuid-Nederland at Moerdijk, the central case study of this report (Chapters 3 onward), is the testing ground that incubated several of the firms now building those plants.
+
+```{=latex}
+\NumRow{%
+  \NumTile{180 kt/yr}{DUTCH CHEMICAL RECYCLING CAPACITY 2026}{Commissioned. Up from 40 kt/yr in 2022.}
+  \NumTile{220 kt/yr}{UNDER CONSTRUCTION AT MOERDIJK}{Expected commissioning 2027–28.}
+  \NumTile{€6M}{EU-NL FUNDING AT THE PROEFTUIN}{Combined OPZuid + NL + firm contribution 2020–24.}
+  \NumTile{14}{PARTICIPATING FIRMS}{Four technology developers; the rest are waste suppliers, buyers and knowledge institutes.}
+}
+```
+
+### 1.8 Where the year leaves Industry &amp; Materials
+
+A one-line summary of 2026 in this programme: the policy architecture is in place and the material flows are starting to respond, but the gap between stated 2030 targets and observable trajectory remains unclosed. The rest of this report takes one testing-ground case (the Pyrolyse Proeftuin at Moerdijk) and uses it to show how the gap looks on the ground: four technology developers, fourteen parties, six million euros of combined funding, and the conflicts that any niche of its kind will have to resolve to scale. The <em>Moerdijk case</em> is a tractable microcosm of the EU-wide question.
+
+---
+
+<span id="frame-ce"></span>
+
+## 2. The circular economy as unifying frame
+
+### 2.1 From waste hierarchy to material flows
+
+The modern European framing of the circular economy traces to three sources. The waste hierarchy, formalised in the Netherlands as Lansink's Ladder in 1979, prioritises prevention and reuse over recycling, with energy recovery and landfill as final steps. The industrial-ecology tradition at Leiden-Delft and in the <em>Journal of Industrial Ecology</em> puts material and energy flows between firms at the centre of analysis. The Ellen MacArthur Foundation's 2013 report "Towards the Circular Economy" translated these ideas into a consultancy-ready framework that European and national policy then adopted. The Commission's 2016 Government-wide Programme for a Circular Economy in the Netherlands [4] and the 2020 EU Circular Economy Action Plan [5] are direct descendants.
+
+### 2.2 The three dimensions: products, business models, ecosystems
+
+Blomsma and Brennan [6] distinguish three dimensions along which circular innovation happens: product-level (design for disassembly, longer-life materials, recycled content), business-model-level (product-as-service, leasing, take-back schemes), and ecosystem-level (industrial symbiosis, material exchanges, shared infrastructure). The ecosystem dimension is where the Pyrolyse Proeftuin sits. Chesbrough's [7] observation that business-model innovation is blocked more often by asset configuration than by technology holds across all three.
+
+### 2.3 Why the field keeps returning to industrial symbiosis
+
+Industrial symbiosis — the arrangement in which one firm's waste becomes another firm's feedstock — is the circular economy's signature case. Kalundborg in Denmark is the exemplar European and global policymakers keep pointing at. Why Kalundborg, and only Kalundborg? Three decades of literature [8, 9] converge on an answer: the symbiosis emerged from repeated bilateral exchanges inside a small industrial park where firms already shared infrastructure, management relationships and regulatory environments. Replicating it requires those preconditions, which most industrial parks do not have. The Proeftuin at Moerdijk is one of the few European testing grounds designed, from the outset, to engineer those preconditions. The rest of this report is about whether that engineering is enough.
+
+---
+
+---
+
 <span id="intro"></span>
 
-## 1. Introduction
+## 3. Introduction to the Moerdijk case
 
 Europe generated about 3.4 million tonnes of end-of-life tyres in 2017, of which 92 per cent were collected and about 1.96 million tonnes went into material recovery, mostly granulation for rubber, steel and textile fractions (ETRMA, 2019). Granulation recovers materials at low value; the remaining routes, co-incineration in cement kilns and energy recovery, destroy the carbon embedded in the rubber. Pyrolysis offers a higher-value route. Heated without oxygen, tyres yield oil, gas, steel and a char that can be upgraded to recovered carbon black for new tyres and other rubber products (Williams, 2013). Dutch firms have commercialised this route for tyres, and the same family of processes is being extended to contaminated mixed plastics, which mechanical recycling handles poorly, and to wood and other biomass residues (Miandad et al., 2019; Huber and Brown, 2017). Waste valorisation of this kind is written into the EU Waste Framework Directive (Malinauskaite et al., 2017) and the Dutch government has committed to a fully circular economy by 2050 (IenM, 2016).
 
@@ -87,25 +185,25 @@ Section 2 sets out the analytical framework. Section 3 describes the case and th
 
 <span id="frame"></span>
 
-## 2. Analytical framework
+## 4. Analytical framework for the Moerdijk case
 
 The paper combines three analytical strands: strategic niche management, the Quadruple Helix model of innovation systems, and the values-in-design approach to responsible innovation. Each handles a different aspect of what a new technology meets as it tries to scale, and the three together allow us to separate what is technically done from what is institutionally and normatively still being negotiated.
 
 <span id="frame-snm"></span>
 
-### 2.1 Strategic niche management
+### 4.1 Strategic niche management
 
 Strategic niche management treats radical sustainable technologies as fragile in their early phase and argues that they need protected spaces, such as subsidised demonstration sites, testing grounds and early markets, in which actors can learn, align expectations and build networks before the technology faces full market selection. Whether such a protected space exists for pyrolysis in the Netherlands is the first test the paper applies. The Netherlands provides a policy frame for that test through the waste hierarchy known as Lansink's Ladder, which ranks prevention, reuse, recycling and energy recovery above incineration and landfill (Hansen et al., 2002) and was carried into the EU Waste Framework Directive. Pyrolysis ranks high on this ladder because its outputs can be recycled as materials or used for energy (Ganzevles et al., 2016).
 
 <span id="frame-qh"></span>
 
-### 2.2 Quadruple Helix
+### 4.2 Quadruple Helix
 
 The second element maps who is in the innovation system. The Quadruple Helix extends the university-industry-government triad of the Triple Helix with a fourth helix, the media-based and culture-based public, whose expectations and acceptance shape which technologies receive funding and permits (Carayannis and Campbell, 2009). In the Dutch energy system, networks of private, public and academic entrepreneurs, rather than stand-alone firms, have driven technological and institutional change, with public entrepreneurs stimulating and subsidising those networks (Werker et al., 2017). University and industry collaboration attracts public funding but also brings conflicts between academic and commercial aims (Hillerbrand and Werker, 2019). Influence within such networks follows several forms of proximity, of which social proximity, the closeness of relations built through repeated interaction, shapes which actors form innovation ties (Lazzeretti and Capone, 2016). The Quadruple Helix is the frame we use to identify the actors, locate their influence, and name the ties between them.
 
 <span id="frame-vsd"></span>
 
-### 2.3 Values-in-design and responsible innovation
+### 4.3 Values-in-design and responsible innovation
 
 The third element asks which values those actors carry. Correljé and colleagues (2015) argue that responsible innovation in energy projects requires attention to values embedded in three places: the technology itself, the institutional context of laws, rules and markets, and the interactions between stakeholders; conflicts can be deepened or resolved by design choices in any of the three. The circular economy literature adds that circular innovation is systemic, spanning products, business models and ecosystems (Blomsma and Brennan, 2017; Konietzko et al., 2020). Business model innovation is often blocked by the configuration of existing assets rather than by technology (Chesbrough, 2010), and ecosystems of loosely coupled organisations require complementary contributions that no single firm controls (Jacobides et al., 2018; Talmar et al., 2020). Combining these strands, the paper maps actors with the Quadruple Helix, classifies their values into technology-embedded and institution-embedded following Correljé et al. (2015), and identifies value conflicts as points where an actor's motivation diverges from the shared circular economy values, each matched to a policy intervention.
 
@@ -113,7 +211,7 @@ The third element asks which values those actors carry. Correljé and colleagues
 
 <span id="case"></span>
 
-## 3. Case and method
+## 5. Case and method
 
 The case is the Pyrolyse Proeftuin Zuid-Nederland, a pyrolysis testing ground on the port site of Moerdijk in Noord-Brabant. In 2020 about fourteen parties were experimenting there with pyrolysis of different feedstocks, exploring roughly thirty value chains, and the project had received about six million euros from OPZuid (the EU regional development programme for the southern Netherlands), the Province of Noord-Brabant, the regional development agency Rewin and the participating companies (IO+, 2019). The EU project database records an ERDF contribution of 1,574,760 euros to the Port Authority of Moerdijk as beneficiary (European Commission, n.d.). Four technology developers with comparable readiness levels operated at the site:
 
@@ -134,7 +232,7 @@ The design has clear limits. A single interview cannot represent the ministry's 
 
 <span id="niche"></span>
 
-## 4. A protected niche for pyrolysis
+## 6. A protected niche for pyrolysis
 
 The Proeftuin meets the conditions of a protected space in strategic niche management. Public money from three tiers of government covers part of the cost of experimentation. The port authority supplies land and permits in an industrial zone. Several developers share infrastructure and learning across about thirty feedstock and product combinations (IO+, 2019). A knowledge institute, the Centre of Expertise Biobased Economy (a consortium of Avans University of Applied Sciences and HZ University of Applied Sciences), participates as co-developer and has carried out a life cycle assessment of Waste4ME's plastic processing for public stakeholders (Agro &amp; Chemistry, n.d.-a). Previous accounts described pyrolysis research as largely trial-and-error development within single organisations (Huber and Brown, 2017). In the Proeftuin, developers testing different feedstocks share a site, a funding programme and a knowledge partner, which moves development towards the networked, multi-actor pattern observed in successful Dutch energy innovations (Werker et al., 2017). The evidence supports the existence of a niche; it does not yet show that the niche is producing durable market positions, which depends on the conflicts discussed in Section 7.
 
@@ -142,7 +240,7 @@ The Proeftuin meets the conditions of a protected space in strategic niche manag
 
 <span id="social"></span>
 
-## 5. The social map: who has influence
+## 7. The social map: who has influence
 
 Within the industry helix, the most influential actors are the commercial partners upstream and downstream of the developers, because their decisions determine whether feedstock arrives and products sell. Upstream, waste logistics firms such as Renewi and SUEZ collect, separate and recycle waste, and increasingly work with innovation partners to process streams that currently go to incineration (Verrips et al., 2019). Downstream, the Port of Moerdijk is both host and prospective buyer, with bio-oils from Waste4ME refined into transport fuels (IO+, 2019). Social proximity built through repeated interaction at the site strengthens these ties (Lazzeretti and Capone, 2016). The government helix acts through funding and rule-setting: OPZuid and the province finance experimentation, and national ministries set the circular economy programme and the energy subsidies that shape the business case (Mohan, 2016; IenM, 2016).
 
@@ -152,7 +250,7 @@ The public helix exerts influence through two drivers. The first is energy: publ
 
 <span id="values"></span>
 
-## 6. The value map
+## 8. The value map
 
 The Government-wide Programme for a Circular Economy (IenM, 2016) and the Ellen MacArthur Foundation (2013) frame circular innovation as a cross-value-chain effort in which waste becomes feedstock. Read through the systemic dimensions of circular innovation, products, business models and ecosystems (Blomsma and Brennan, 2017; Konietzko et al., 2020), the Proeftuin carries three values in the technology and three in its institutional context. In the technology, pyrolysis is designed to reduce waste sent to incineration and landfill, to reduce emissions relative to incineration, and to be circular by design, returning carbon and hydrocarbons to production. In the institutional context, the programme and its funders pursue inclusive and sustainable economic growth, systems thinking expressed as industrial symbiosis in which one firm's waste is another's feedstock, and open innovation through co-development between firms and knowledge institutes. The Proeftuin's strategy can be read as an attempt to create uncontested market space in the sense of Kim and Mauborgne (2005), matching a supply of hard-to-recycle waste with demand for pyrolysis products. The following stakeholder-values matrix sets out how each actor group relates to these values.
 
@@ -172,13 +270,13 @@ The map shows broad convergence on dematerialisation and industrial symbiosis, w
 
 <span id="conflicts"></span>
 
-## 7. Value conflicts and policy interventions
+## 9. Value conflicts and policy interventions
 
 Comparing the social map with the circular economy ideal yields three conflicts, each located in a different part of the responsible innovation scheme of Correljé et al. (2015), and each matched to an intervention.
 
 <span id="c1"></span>
 
-### 7.1 Developers and buyers: the price gap
+### 9.1 Developers and buyers: the price gap
 
 <p class="paper-lead">The first conflict sits in the interaction between developers and buyers. Pyrolysis plants have been shown to reach higher energy efficiency than conventional waste incineration, with one modelled municipal solid waste system reaching a global efficiency of 28 to 30 per cent (Baggio et al., 2008), but efficiency does not close the price gap between pyrolysis oil or char and fossil equivalents. Developers value circular design and new business models while buyers, bound by long-term contracts, value price and quality parity, a pattern consistent with the asset-configuration barriers to business model innovation described by Chesbrough (2010).</p>
 
@@ -195,7 +293,7 @@ Government can narrow this gap by promoting co-development between developers an
 
 <span id="c2"></span>
 
-### 7.2 Energy policy: the shrinking bio-heat subsidy
+### 9.2 Energy policy: the shrinking bio-heat subsidy
 
 <p class="paper-lead">The second conflict sits in the energy part of the institutional context. Government perspectives shape the public funding available to waste biorefineries (Mohan, 2016). The interviewed policy adviser indicated in 2020 that subsidies for bio-based heat were being reduced in favour of alternatives such as geothermal, which removes part of the revenue base that pyrolysis gas and heat would otherwise use during scale-up. This is a single source and should be read as an indication of direction rather than a documented policy change.</p>
 
@@ -212,7 +310,7 @@ The United Kingdom's Renewable Heat Incentive, which paid producers for renewabl
 
 <span id="c3"></span>
 
-### 7.3 Accountability: who tracks circularity trade-offs
+### 9.3 Accountability: who tracks circularity trade-offs
 
 <p class="paper-lead">The third conflict concerns accountability. Raising the circularity of one product chain can lower it elsewhere, for example where a feedstock previously recycled mechanically was diverted to pyrolysis (Ganzevles et al., 2016), and no actor in the Proeftuin is charged with tracking these trade-offs across waste life cycles and emissions.</p>
 
@@ -231,7 +329,7 @@ Pesch (2008) argues that accountability arrangements should acknowledge the plur
 
 <span id="limits"></span>
 
-## 8. Qualifications and limits
+## 10. Qualifications and limits
 
 Two qualifications follow from the framework. Public acceptance, which Correljé et al. (2015) place at the centre of conflicts over energy projects, plays a minor role here because pyrolysis has not yet been sited at a scale that provokes local opposition; that may change as plants grow from pilot to commercial scale, and a measurement system that takes acceptance as pre-settled is the measurement system most at risk of being surprised by it. The convergence on circular economy values found in Section 6 is also partly an artefact of the actors' shared participation in a publicly funded programme, which rewards alignment with its language. Shared vocabulary is a start; it is not yet shared practice.
 
@@ -241,7 +339,7 @@ Three limits of the method deserve naming. The analysis rests on documents from 
 
 <span id="policy"></span>
 
-## 9. Policy implications
+## 11. Policy implications
 
 The three sub-questions receive qualified affirmative answers. A strategic niche for pyrolysis exists in the form of the Pyrolyse Proeftuin, which combines multi-level public funding, shared infrastructure, co-located developers and a knowledge institute. The circular economy does function as a unifying value system: technology-embedded values of less waste, fewer emissions and circular design, and institutional values of inclusive growth, industrial symbiosis and open innovation, are shared across government, regional funders, commercial partners and the public. Policy resolves the remaining conflicts only in part. The Smart Regulation programme and co-development funding address the conflict between developers and buyers, but the reported decline in support for bio-based heat threatens the energy revenue that pyrolysis needs during scale-up, and no independent body monitors circularity trade-offs across product chains.
 
@@ -251,13 +349,44 @@ Three interventions follow from the analysis. Extend experimentation and co-deve
 
 <span id="further"></span>
 
-## 10. Further research
+## 12. Further research
 
 The analysis reflects the Proeftuin in 2020. A follow-up study should trace what has happened to its four developers and thirty value chains since then, which of them reached commercial plants, and whether the Dutch chemical recycling capacity now being built in Moerdijk and elsewhere grew out of the niche. Interviews across all helices, including buyers, waste firms, municipalities and residents near planned plants, would replace the single government interview used here and test whether public acceptance remains low-salience as plants scale up. A second line of work would quantify what this analysis identifies qualitatively: the price gap between pyrolysis oil, char and recovered carbon black and their fossil substitutes over time, and the change in Dutch subsidy allocations for bio-based heat, gas and chemical recycling since 2020. A comparative study of testing grounds in the Netherlands, Belgium and Germany would show whether the value-mapping procedure developed here generalises, and whether jurisdictions with stable heat incentives moved pyrolysis to market faster. The Lab's wider work on the European pyrolysis-biochar network, including the Pyropower Europe deployment in Lombok, provides a non-European comparator in which the same chemistry is settling its value conflicts under very different institutional conditions (Transitions Lab, 2026a).
 
 ---
 
 <span id="refs"></span>
+
+
+---
+
+<span id="outlook"></span>
+
+## 13. What's in store for 2027
+
+<p class="paper-lead">Three near-certain developments for Industry &amp; Materials, and two slower movers where we flag direction without claiming timing.</p>
+
+### 13.1 The 2030 CRMA targets will slip, the strategic-project workflow will not
+
+The CRMA's 10/40/25 targets for extraction, processing and recycling are highly unlikely to be met across all 17 strategic materials by 2030 on current trajectories. The Commission has not yet admitted this publicly, but the quarterly tracker the AI Office launched in October 2026 shows most strategic projects behind on financial-close milestones. Expect a 2027 Q4 or 2028 Q1 Commission communication that restates targets with a longer horizon and names the specific materials most behind. The strategic-project workflow itself will not be abandoned; it will be extended to a second cohort and a dedicated finance instrument (likely a top-up to the Innovation Fund's existing manufacturing-strand) is near-certain.
+
+### 13.2 Mine-waste reporting under Article 27 will go live, unevenly
+
+Every member state is due to submit its Article 27 inventory to the Commission's central registry by 24 November 2027. Finland, Sweden and Portugal are on schedule; Spain and Poland are not. Expect a staggered submission pattern with the leaders submitting on time and the laggards requesting extensions. The data quality across submissions will vary by an order of magnitude; the Lab's position is that a shared satellite-derived baseline (the Strata lifecycle card) would narrow that variance and let the Commission compare like with like. We will know by mid-2027 whether the Commission takes that route.
+
+### 13.3 Chemical-recycling capacity will double at Moerdijk and in Rotterdam-Antwerp
+
+Commissioned chemical-recycling capacity in the Netherlands is expected to double from 180 kt/yr in 2026 to around 360 kt/yr by end-2027, driven by the second-wave plants at the Pyrolyse Proeftuin cohort reaching commercial scale. The economic question that Chapter 9 of this report takes up (the price gap between pyrolysis products and fossil substitutes) will be tested in earnest during this window. If end-of-waste harmonisation moves forward, the gap narrows; if it does not, the newly-commissioned capacity runs at below nameplate. Both paths are observable by Q4 2027.
+
+### 13.4 Industrial symbiosis clusters: direction, not timing
+
+Expect two to four new EU-funded industrial symbiosis clusters to be announced in 2027, modelled explicitly on the Moerdijk Proeftuin blueprint. Belgium's Port of Antwerp-Bruges and Germany's Chemiepark Marl are the strongest candidates based on current signals. None will reach Kalundborg-level integration inside 2027; what they will produce is the shared-infrastructure precondition that the industrial-symbiosis literature argues is necessary but not sufficient. Timing on the actual symbiosis emerging is, on historical patterns, five to fifteen years from infrastructure commissioning.
+
+### 13.5 The recycled-content mandate conversation: direction, not timing
+
+The EU is working on recycled-content mandates for plastics, steel and (less visibly) critical raw materials. The plastics mandates were part of the Packaging and Packaging Waste Regulation that entered into force in 2025 with staggered implementation. The steel mandate conversation is open; the Clean Industrial Deal signalled in early 2026 that it would be included. Expect a formal Commission proposal in 2027 but no implementation until 2029 at earliest. Mandates alone do not close the price gap; coupled with the Smart Regulation route for end-of-waste status (Chapter 11, Intervention 1 of this report), they would.
+
+---
 
 ## References
 

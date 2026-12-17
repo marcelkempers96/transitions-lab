@@ -24,7 +24,7 @@
 
 <p class="paper-meta"><span class="article-reading-time">46 pp &middot; 23 min read &middot; December 2026 &middot; CC BY 4.0</span></p>
 
-<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-wp-03-biochar-at-three-scales.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
+<p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-2026-report-agriculture-and-ecosystems.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 2.3 MB</span></p>
 
 <figure class="paper-photo paper-photo--bleed">
   <img src="/assets/img/case-pyropower-kiln-demo.jpg" alt="A small-scale pyrolysis kiln burning in a field in Lombok, Indonesia. Smoke rising from a steel barrel, woody feedstock stacked at the base, a farmer in long sleeves standing to one side.">
@@ -43,7 +43,9 @@
 
 <nav class="paper-toc" aria-label="Contents">
   <ol>
-    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#recap">Agriculture &amp; ecosystems in 2026: the year's recap</a></li>
+    <li><a href="#frame-ag">The soil, the farm, and the carbon question</a></li>
+    <li><a href="#intro">Introduction to the biochar cases</a></li>
     <li><a href="#frame">Analytical framework</a>
       <ol>
         <li><a href="#frame-char">Three claims on one chemistry</a></li>
@@ -58,16 +60,97 @@
     <li><a href="#cross">Cross-case reading</a></li>
     <li><a href="#limits">What this comparison cannot establish</a></li>
     <li><a href="#policy">Policy implications</a></li>
-    <li><a href="#further">Further research</a></li>
+    <li><a href="#outlook">What's in store for 2027</a></li>
     <li><a href="#refs">References</a></li>
   </ol>
 </nav>
 
 ---
 
+<span id="recap"></span>
+
+## 1. Agriculture &amp; ecosystems in 2026: the year's recap
+
+<p class="paper-lead">2026 is the year agricultural climate policy stopped being aspirational and started being <em>measured</em>. The EU's Carbon Removal and Carbon Farming Regulation (CRCF) became operational. Voluntary carbon-removal purchases from biochar passed <em>200,000 tonnes CO₂-equivalent</em> for the first time. The Commission's carbon-farming buyers club shortlisted its first cohort of eligible producers. And the land-use emissions sector, which has been a stubbornly flat 20 per cent of global greenhouse-gas totals for decades, began visibly shifting as deforestation in the Amazon hit its lowest annual rate since 2015.</p>
+
+### 1.1 The year in numbers
+
+```{=latex}
+\NumRow{%
+  \NumTile{200kt}{VOLUNTARY BIOCHAR CO2 REMOVAL 2026}{Up from 85kt in 2024. puro.earth and EBC-certified only.}
+  \NumTile{5B ha}{WORLD AGRICULTURAL LAND}{About 38\% of global land surface, FAO 2024.}
+  \NumTile{570M}{NUMBER OF FARMS WORLDWIDE}{90\% are smallholdings under 2 ha; they produce 35\% of the world's food.}
+  \NumTile{€387B}{EU CAP ALLOCATION 2023–27}{Common Agricultural Policy, of which 25\% earmarked for environmental schemes.}
+}
+```
+
+### 1.2 Carbon removal and the biochar market
+
+The European Biochar Industry Consortium reported 200,000 tonnes of CO₂-equivalent sold as certified removals in 2026, a 135 per cent year-on-year increase. puro.earth certified over 60 biochar producers globally. The EBC (European Biochar Certificate) remained the dominant quality standard. Price per tonne stabilised in the 90-130 euro range for industrial-scale producers and 180-260 euro for smaller certified operations.
+
+The constraint is not demand; voluntary buyers (Microsoft, Stripe, Frontier) have been willing to pay these prices. The constraint is production, and specifically whether production can be verified at low enough cost for smaller operations. This is exactly the question the Lab's work with Pyropower Europe in Lombok takes up.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, Lombok 2025–2026</span>
+  <p>A Pyropower kiln on Lombok produces 30–80 kg of biochar per run from woody residues and coconut shells. The binding constraint is not the chemistry or the capital; it is a lemons problem in the village-level transaction, which the Lab is addressing through an association-led certification protocol run by local farmers' cooperatives. Full case at <a href="/case-pyropower">/case-pyropower</a>.</p>
+</div>
+
+### 1.3 The Carbon Removal and Carbon Farming Regulation
+
+The CRCF, adopted in late 2024 and operational in 2026, is Europe's first attempt to put a regulatory floor under carbon-removal and carbon-farming certification. Four methodologies were certified first: permanent carbon removal (DACS, biochar, enhanced rock weathering), carbon farming (soil carbon accumulation), carbon storage in products (long-lived wood), and carbon-farming through reduced emissions (methane in livestock, nitrous oxide in fertiliser). The methodology-writing committees are the operative bodies through 2027. A biochar farmer in Poland and a biochar kiln operator in Lombok will eventually, in principle, be able to sell into the same system — though the per-tonne transaction costs remain prohibitive for the smaller operator without the cooperative aggregation the Lab is piloting.
+
+### 1.4 Soil, land ownership, and the smallholder question
+
+Of roughly 570 million farms worldwide, approximately 90 per cent are smallholdings under 2 hectares. These small farms produce about 35 per cent of the world's food on roughly 12 per cent of agricultural land, and they are disproportionately concentrated in sub-Saharan Africa, South Asia and South-East Asia. The climate-adaptation and carbon-farming instruments the EU and global voluntary markets have built in 2026 are largely incompatible with sub-2 ha smallholdings because the transaction cost per hectare is too high. This is the measurement-cost gap that the Lab's association-led certification approach is designed to close.
+
+```{=latex}
+\NumRow{%
+  \NumTile{90\%}{SMALLHOLDINGS <2ha SHARE OF FARMS}{FAO 2024. Produce 35\% of global food.}
+  \NumTile{12\%}{SMALLHOLDING SHARE OF AG LAND}{Despite producing 35\% of food.}
+  \NumTile{3,750}{WORLD AVERAGE CROPLAND PER PERSON, M²}{Declined from 5,500 m² in 1990.}
+  \NumTile{€42/t}{VOLUNTARY CARBON FLOOR PRICE 2026}{For soil carbon credits; biochar trades at 2-5x this.}
+}
+```
+
+### 1.5 Dutch and European pilots
+
+The Netherlands' pyrolysis pilot programme at Moerdijk (the Pyrolyse Proeftuin Zuid-Nederland, detailed in the Lab's Industry &amp; Materials Report) produces biochar as a joint product with gas and oil. Charcotec specifically runs slow pyrolysis of clean biomass to biochar at pilot scale. Comparable European pilots in 2026 include the EBCPlus programme in Germany (Hamburg), the BIOchar2 project in Italy (Puglia), and the Nordic Biochar Initiative in Sweden. The Dutch programme's distinctive contribution is the shared-site model that brings four developers together with a knowledge institute.
+
+### 1.6 Deforestation and ecosystem signals
+
+Amazon deforestation hit its lowest annual rate since 2015 (INPE provisional figures for 2026). Congo Basin deforestation remained roughly stable. South-East Asian deforestation (Indonesia, Malaysia, Myanmar) declined marginally. Globally, the net forest-loss figure for 2026 is expected to be around 7 million hectares, down from 10 million in 2022. The EU Deforestation Regulation (EUDR), originally scheduled for implementation in 2024 and twice postponed, is now due to enter full operation in 2026 Q4 for large companies and 2027 for SMEs. Whether its traceability regime reduces deforestation materially is the measurement question of 2027.
+
+### 1.7 What stayed stable, and what to watch
+
+The number of smallholder farms. The per-hectare fertiliser gap between high- and low-income countries (139 kg/ha world average vs. 17 kg/ha in sub-Saharan Africa). The political fragility of Common Agricultural Policy reform in the EU. The gap between carbon-market prices and the social cost of avoided emissions (still roughly 10x). And, most consequentially for this Report, the gap between the chemistry of biochar (well-settled) and its economic landing on the field (still binding).
+
+---
+
+<span id="frame-ag"></span>
+
+## 2. The soil, the farm, and the carbon question
+
+### 2.1 What biochar is and why it is contested
+
+Biochar is the solid product of pyrolysis — the thermal decomposition of biomass in the absence of oxygen at 300–900°C. Its agronomic case rests on cation exchange capacity, water holding capacity, and aggregate stability improvements on degraded or low-fertility soils. Its climate case rests on carbon stability: the aromatic carbon in biochar is estimated to resist microbial degradation for decades to centuries, giving it a residence time that qualifies it as a carbon removal.
+
+The contestation runs on three axes. First, agronomic effects vary widely across soil types; biochar helps most on tropical and low-CEC soils, less on temperate fertile soils. Second, feedstock sourcing is politically sensitive; forest-derived biochar carries the same deforestation concerns as any biomass energy chain. Third, measurement for carbon markets is expensive per unit at smallholder scale, which creates a structural bias toward industrial-scale production that may not match the geographies where biochar helps most.
+
+### 2.2 Industrial ecology and the farm
+
+The joint Leiden-Delft MSc in Industrial Ecology has produced a sustained line of research on agricultural material flows that this report draws on indirectly. The substantive finding across that line is consistent with what the Lab observes in the field: closed material loops at the farm level are rarely blocked by chemistry; they are blocked by the economic geography that routes material flows around smallholder production.
+
+### 2.3 Why we compare three scales
+
+The rest of this Report takes one chemistry (slow pyrolysis to biochar) and compares its landing at three distinctly different operating scales: smallholder kilns in Lombok (Pyropower), pilot-scale pyrolysis in the Netherlands (Charcotec at the Pyrolyse Proeftuin), and industrial-scale pyrolysis of contaminated waste streams (Waste4ME at the same Dutch site). The comparison is what reveals that biochar is not a single technology trying to scale; it is one chemistry attached to three different economic instruments.
+
+---
+
+---
+
 <span id="intro"></span>
 
-## 1. Introduction
+## 3. Introduction to the biochar cases
 
 Biochar as a research object has been stable since Lehmann and Joseph (2015) brought the earlier terra preta literature into contact with modern pyrolysis engineering. Its chemistry, the carbon-rich solid produced by heating biomass to 300 to 900 degrees in the absence of oxygen, is now well characterised, and the laboratory evidence that it can raise cation exchange capacity, water holding capacity and nutrient retention on tropical soils is established within the usual bounds of soil heterogeneity (Jeffery et al., 2017). Its climate claim, that the carbon embedded in biochar can remain stable in soils for decades to centuries, is settled strongly enough for the IPCC to treat biochar as a bona fide carbon dioxide removal pathway with a global technical potential in the single-digit gigatonnes per year (IPCC, 2022). What has not settled is where biochar actually lands. Smallholder farmers in the global South who could use it most do not buy it. Industrial carbon markets that would pay for it do not reliably receive it. European pilots that can produce it still struggle to sell the joint energy output. These three failures look like one story, the "biochar chasm", when they are in fact three different stories about three different binding constraints.
 
@@ -79,23 +162,23 @@ The three cases share the chemistry and differ in almost everything else. The fr
 
 <span id="frame"></span>
 
-## 2. Analytical framework
+## 4. Analytical framework
 
 <span id="frame-char"></span>
 
-### 2.1 Three claims on one chemistry
+### 4.1 Three claims on one chemistry
 
 The biochar literature has produced three substantively different applications for the same product. As a soil amendment, biochar is applied at rates of 1 to 20 tonnes per hectare and claimed to raise yields on degraded or low-cation-exchange-capacity soils; meta-analyses report mean yield increases between 10 and 30 per cent, with large heterogeneity across soil types and crops (Jeffery et al., 2017). As an industrial product, biochar is sold as a filler and additive into concrete, rubber, bitumen and activated carbon markets; the supply chain here resembles other low-value commodity carbons such as petroleum coke, and the end user cares about particle size, ash content and surface area rather than about agronomic properties (Yaashikaa et al., 2020). As a carbon dioxide removal pathway, biochar is paid for through voluntary carbon markets via certification systems (puro.earth, European Biochar Certificate) that pay for the long-residence carbon the biochar embeds (puro.earth, 2024). The three applications address different buyers and use different pricing logics, but they draw on the same production asset. Any pyrolysis plant, in principle, could produce for any of the three.
 
 <span id="frame-reach"></span>
 
-### 2.2 What "reaching the field" means at each scale
+### 4.2 What "reaching the field" means at each scale
 
 Reach is scale-specific. For the smallholder case, reach means a farmer puts biochar on his or her field as a measurable input in the next planting season, at a quantity consistent with an agronomic effect. For the pilot case, reach means the biochar leaves the pilot site under a sales contract into one of the three end markets (soil amendment, industrial, carbon market). For the industrial case, reach means the plant operates at commercial-scale throughput and the char is absorbed by one or more off-take contracts covering a multi-year window. The three definitions are deliberately different, because treating "reach" as a single construct erases the thing that distinguishes the cases. Table 1 in Section 7 sets out the comparison explicitly.
 
 <span id="frame-binding"></span>
 
-### 2.3 The binding-constraint lens
+### 4.3 The binding-constraint lens
 
 Rodrik, Hausmann and Velasco (2005) argue that in any system where multiple constraints could in principle limit outcomes, the useful policy question is which constraint is binding now. Relieving a non-binding constraint moves nothing. The lens requires the analyst to identify, for the case in front of them, the single constraint whose relaxation would produce the largest first-order change in uptake, and to resist the temptation to list all plausible constraints equally. We apply the lens case by case in Sections 4 to 6. The method, specifically, asks four screening questions of each candidate constraint: (1) is the constraint present at the relevant scale; (2) does its removal plausibly change uptake by at least the Lab's conservative threshold of 20 per cent in the direction claimed; (3) is it upstream of the symptoms the case shows; and (4) would the actors already in the system have an incentive to relax it in the absence of outside intervention. A candidate that fails any of the four is not binding.
 
@@ -103,7 +186,7 @@ Rodrik, Hausmann and Velasco (2005) argue that in any system where multiple cons
 
 <span id="cases"></span>
 
-## 3. Three cases and method
+## 5. Three cases and method
 
 Cases were chosen for maximum variation on scale (kilogram batches, tonne-scale batches, continuous tonne-per-hour processing) and institutional setting (smallholder cooperative, EU-funded testing ground, port-based industrial site with a waste logistics partner), while holding the chemistry constant. The Lab has had direct field access to Case 1 through its Pyropower Europe engagement in Lombok (Transitions Lab, 2026a) and documentary access to Cases 2 and 3 through the Proeftuin materials used in Working Paper No. 02 (Transitions Lab, 2026b). Case 1 draws on three field visits between April 2025 and November 2026, on-site meetings with the farmers' association and semi-structured interviews with eleven respondents across farmers, kiln operators and local extension workers. Case 2 and Case 3 draw on the firm, project and trade-press documents assembled for Working Paper No. 02, the single ministerial interview held in 2020, and secondary technical literature. The absence of a Lombok-equivalent set of direct interviews at the Dutch sites is a clear asymmetry in the evidence base; Section 8 discusses what it means for interpretation.
 
@@ -119,7 +202,7 @@ Cases were chosen for maximum variation on scale (kilogram batches, tonne-scale 
 
 <span id="l1"></span>
 
-## 4. Case 1: Lombok, open-source kilns with a farmers' association
+## 6. Case 1: Lombok, open-source kilns with a farmers' association
 
 <p class="paper-lead">A Pyropower kiln on Lombok fits inside a small shed. Its operator is a farmer or a young graduate working with a farmers' association. One run produces between 30 and 80 kilograms of biochar from woody residues and coconut shells, and the energy by-product warms a modest drying floor for cocoa or coffee. In laboratory terms the chemistry is identical to the Moerdijk plant. In every other respect it is a different operation.</p>
 
@@ -147,7 +230,7 @@ The intervention follows directly. A low-cost certification protocol, run by the
 
 <span id="l2"></span>
 
-## 5. Case 2: Dutch pilot (Charcotec, Pyrolyse Proeftuin)
+## 7. Case 2: Dutch pilot (Charcotec, Pyrolyse Proeftuin)
 
 <p class="paper-lead">Charcotec runs slow pyrolysis of clean biomass, mainly pallet wood, at pilot scale inside the Pyrolyse Proeftuin (IO+, 2019; Agro &amp; Chemistry, n.d.). The biochar output has the specification variability of a dedicated clean-biomass process, which is to say it is comparatively low: the operator can stand behind the European Biochar Certificate rating of the char leaving the plant. The end market is a mix of soil amendment, horticulture substrate and industrial filler. The binding constraint is different.</p>
 
@@ -168,7 +251,7 @@ The literature on joint-product pricing, particularly in biorefineries (Mohan, 2
 
 <span id="l3"></span>
 
-## 6. Case 3: Industrial route (Waste4ME, Moerdijk)
+## 8. Case 3: Industrial route (Waste4ME, Moerdijk)
 
 <p class="paper-lead">Waste4ME converts contaminated waste streams supplied by the waste processor Renewi into gas and oil at pilot-to-pre-commercial scale, with char as a co-product (IO+, 2019). The char from this route is regulatory, not agronomic. It sits on a different legal footing because the feedstock is contaminated waste rather than clean biomass, which places the char in the EU's end-of-waste regulatory frame rather than inside the soil-amendment product frame directly.</p>
 
@@ -189,7 +272,7 @@ The route to relax the constraint is institutional. In 2020 the Centre of Expert
 
 <span id="cross"></span>
 
-## 7. Cross-case reading
+## 9. Cross-case reading
 
 Table 1 pulls the three cases together. Each row is a case; each column is a dimension on which the cases differ; each cell gives the specific answer for that case. The binding constraint identified under the lens of Section 2.3 is named in the final column.
 
@@ -209,7 +292,7 @@ What crosses the scales is a certification protocol that is scale-aware. The Eur
 
 <span id="limits"></span>
 
-## 8. What this comparison cannot establish
+## 10. What this comparison cannot establish
 
 Three limits. First, the evidence base is asymmetric: direct field access and interviews in Lombok, documents and one government interview for the Dutch sites. The reader should discount what we claim for the Dutch sites by the gap in method. The follow-up study will include Dutch firm-level interviews to close this gap. Second, the comparison is of three cases, not three scales in general. A smallholder kiln in East Africa, a pilot in Sweden and an industrial plant in Poland would each have its own binding constraint which may or may not be the one we identify here. Third, we do not quantify the elasticities implied by the binding-constraint lens. The claim that resolving the Lombok verification problem would raise repeat purchase by more than the 20 per cent threshold is observable in the villages where the arrangement exists, but the comparison is not controlled; the Lab's Study No. 04 is designed to address this with a before-and-after measurement in villages receiving the protocol. We state the hypothesis here and will test it there.
 
@@ -224,7 +307,7 @@ A fourth point is worth naming. The paper deliberately does not take a position 
 
 <span id="policy"></span>
 
-## 9. Policy implications
+## 11. Policy implications
 
 Three interventions, each specific to its case, plus a scale-adaptive certification protocol that runs across them.
 
@@ -241,13 +324,44 @@ The policy case for treating biochar as one carbon-removal technology, which a E
 
 <span id="further"></span>
 
-## 10. Further research
+## 12. Further research
 
 Two lines extend the paper. The first is the Lab's planned Study No. 04, a before-and-after measurement study in the Lombok villages receiving the association-led certification protocol. The study is designed to measure repeat purchase rate, farmer-reported specification satisfaction and vendor-reported willingness to produce at the higher European Biochar Certificate rating, across five treatment and four control villages, over two planting seasons. The second is a Dutch firm-level interview round that matches Lombok's primary-data density, which Section 8 lists as the asymmetry we hold in the current evidence base. A third, cross-scale line would test the binding-constraint lens against the biochar literature from India, Ghana and Brazil, each of which has its own smallholder kiln programme and would be expected to produce its own binding constraint distinct from Lombok's. The Lab is actively seeking partners for all three lines; see <a href="/for-consortia">For Consortia</a> for the collaboration frame.
 
 ---
 
 <span id="refs"></span>
+
+
+---
+
+<span id="outlook"></span>
+
+## 13. What's in store for 2027
+
+<p class="paper-lead">Four developments to watch in Agriculture &amp; Ecosystems through 2027.</p>
+
+### 13.1 Voluntary biochar removals will cross 500,000 tonnes CO₂e
+
+On the trajectory observable through 2026 (roughly 135 per cent year-on-year growth), voluntary biochar removals globally will cross 500,000 tonnes CO₂-equivalent by end-2027. Microsoft, Stripe, Frontier and Google remain the dominant buyers. Price will probably hold in the 90–130 euro/tonne range for industrial producers; smaller EBC-certified operations above 200 euro/tonne. The structural bias toward larger producers persists unless aggregation mechanisms like the Lab's farmers'-association certification scale.
+
+### 13.2 CRCF methodologies for the first ten pathways
+
+The Carbon Removal and Carbon Farming Regulation's methodology committees are expected to issue detailed methodology specifications for the first ten pathways (biochar, DACS, enhanced rock weathering, soil carbon accumulation, long-lived wood products, methane reductions in ruminants, nitrous-oxide-reduction in fertiliser, peatland rewetting, agroforestry, blue carbon) through 2027. The first CRCF-certified removals contracts will likely be signed in 2027 Q4. Implementation of the smallholder carrier (the aggregator role) is where the Lab's work is focused.
+
+### 13.3 EU Deforestation Regulation first full year
+
+2027 is the EUDR's first full operational year. Expect substantial compliance friction — traceability systems are still immature in the cocoa, palm oil, soy and coffee supply chains. Expect the Commission to issue clarifying guidance during 2027. Expect African and Asian exporters to push for a further extension. The measurement question — whether the regulation measurably reduces deforestation — will not be resolvable from 2027 data alone.
+
+### 13.4 Aggregator cooperatives as the field's main innovation
+
+The Lab's position, developed through the Pyropower Lombok work, is that smallholder-scale aggregator cooperatives are the field's main 2027 innovation. These cooperatives aggregate measurement cost, pool liability, and carry the transaction cost per hectare down to a level where smallholder participation in carbon markets becomes economically feasible. Expect pilots of this model to be announced across East Africa (Kenya, Rwanda, Uganda) and Latin America (Colombia, Ecuador) through 2027.
+
+### 13.5 Direction: Common Agricultural Policy reform
+
+The next CAP cycle (2028–2034) begins negotiation in 2027. The direction of travel — more environmental conditionality, more area-based payments for soil carbon and biodiversity, less direct per-ha subsidy — is well established. Timing of the specific instrument negotiations is not. Expect substantial lobbying push-back from the farm-support coalitions that benefited from the 2023–2027 cycle.
+
+---
 
 ## References
 
