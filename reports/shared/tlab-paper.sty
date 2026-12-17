@@ -103,7 +103,7 @@
   colour/.store in=\rita@colour, colour={},
 }
 \newcommand{\ritasetup}[1]{\pgfkeys{/rita,#1}%
-  \def\rita@progname{}\def\rita@subcol{ritaprog}\def\rita@iccol{ritaprogdark}\def\rita@coverfg{white}\def\rita@logo{tlab-logo-white}%
+  \def\rita@progname{}\def\rita@subcol{ritaprog}\def\rita@iccol{ritaprogdark}\def\rita@coverfg{white}\def\rita@logo{tlab-logo-colour-white}%
   \definecolor{ritaaccent}{HTML}{F2A33A}%
   \ifdefstring{\rita@prog}{IM}{\colorlet{ritaprog}{prgcobalt}\def\rita@progname{Industry \& Materials}\def\rita@subcol{prgcobalt!62!white}}{}
   \ifdefstring{\rita@prog}{EM}{\colorlet{ritaprog}{prgcoral}\def\rita@progname{E-Mobility \& Transport}}{}
@@ -111,7 +111,7 @@
   \ifdefstring{\rita@prog}{AE}{\colorlet{ritaaccent}{white}\colorlet{ritaprog}{prgsun}\def\rita@progname{Agriculture \& Ecosystems}\def\rita@subcol{prgsun!62!black}\def\rita@iccol{prgsun!62!black}}{}
   \ifdefstring{\rita@prog}{AI}{\colorlet{ritaprog}{prgplum}\def\rita@progname{AI \& Digital Systems}\def\rita@subcol{prgplum!58!white}}{}
   \ifdefstring{\rita@prog}{FI}{\colorlet{ritaprog}{prgteal}\def\rita@progname{Financial Inclusion}\def\rita@subcol{prgteal!65!white}}{}
-  \ifdefempty{\rita@colour}{}{\definecolor{ritaaccent}{HTML}{F2A33A}\definecolor{ritaprog}{HTML}{\rita@colour}\def\rita@subcol{ritaprog}\def\rita@coverfg{white}\def\rita@logo{tlab-logo-white}}%
+  \ifdefempty{\rita@colour}{}{\definecolor{ritaaccent}{HTML}{F2A33A}\definecolor{ritaprog}{HTML}{\rita@colour}\def\rita@subcol{ritaprog}\def\rita@coverfg{white}\def\rita@logo{tlab-logo-colour-white}}%
   \hypersetup{pdftitle={\rita@title}, pdfauthor={Transitions Lab Research Team}, pdfsubject={Transitions Lab \rita@kind\space No. \rita@number}}%
 }
 \colorlet{ritaprog}{prgcoral}
@@ -169,7 +169,7 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyhead[L]{\ttfamily\scriptsize\color{ritamute}\MakeUppercase{Transitions Lab 2026 \rita@kind\ No.\ \rita@number}}
-\fancyhead[R]{\includegraphics[height=3mm]{\ritalogopath tlab-logo-black}}
+\fancyhead[R]{\includegraphics[height=3.4mm]{\ritalogopath tlab-logo-colour}}
 \fancyfoot[L]{\ttfamily\scriptsize\color{ritamute}\MakeUppercase{Transitions Lab \textperiodcentered\ \rita@kind\ \rita@number\ \textperiodcentered\ \rita@short}}
 \fancyfoot[R]{\sffamily\scriptsize\color{ritaink}\thepage}
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\sffamily\scriptsize\thepage}}
@@ -181,7 +181,7 @@
     \fill[ritaprog] (current page.south west) rectangle (current page.north east);
     % logo
     \node[anchor=north west,inner sep=0] at ($(current page.north west)+(22mm,-22mm)$)
-      {\includegraphics[height=17mm]{\ritalogopath\rita@logo}};
+      {\includegraphics[width=72mm]{\ritalogopath\rita@logo}};
     \node[anchor=north east,inner sep=0,text=\rita@coverfg,align=right,font=\sffamily\footnotesize]
       at ($(current page.north east)+(-22mm,-23mm)$) {\MakeUppercase{2026 \rita@kind}\\[1mm]{\fontsize{34}{34}\selectfont\bfseries \rita@number}};
     % line-art illustration (shared/rita-coverart.tex)
@@ -208,7 +208,7 @@
   \thispagestyle{empty}
   \vspace*{\fill}
   {\small\sffamily
-  \includegraphics[height=7mm]{\ritalogopath tlab-logo-black}\par\vspace{6mm}
+  \includegraphics[width=55mm]{\ritalogopath tlab-logo-colour}\par\vspace{6mm}
   \textbf{Transitions Lab 2026 \rita@kind\ No.\ \rita@number}\par
   \rita@title\par\vspace{6mm}
   \textbf{Suggested citation}\par \rita@citation\par\vspace{6mm}
