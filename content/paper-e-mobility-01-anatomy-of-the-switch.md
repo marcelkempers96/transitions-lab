@@ -452,6 +452,118 @@ The country profiles that follow apply the same analytical frame — demand, pol
 
 ---
 
+## 2.8 Company profiles
+
+Eight firms whose product, pricing and finance decisions shape the global two-wheeler electric transition between 2026 and 2030. We cover two incumbent ICE manufacturers positioning for the switch, two Indian pure-play electric brands at IPO scale, three African PAYG-integrated operators, and one dedicated social-enterprise feature.
+
+```{=latex}
+\CompanyProfile
+  {}{BYD}{INCUMBENT · SHENZHEN, CHINA}
+  {%
+    \CTile{CNY 760 Bn}{REVENUE 2025}
+    \CTile{4.2 M}{VEHICLES SOLD}
+    \CTile{38\%}{CHINA BEV SHARE}
+    \CTile{\$1,900}{SEAGULL PRICE}
+  }
+  {Not a two-wheeler manufacturer at scale, but the single most important firm in the 2026 global electric mobility story. BYD's vertically integrated battery (Blade LFP), motor and vehicle supply chain allows it to sell the Seagull hatchback for under USD 2,000 inside China and USD 10,500 in Europe. The company shipped 4.2 million vehicles globally in 2025 and is on track to overtake Toyota by unit count by 2027. Battery cost at USD 70/kWh is roughly 25-30\% below the European BEV industry average.
+
+  Why it matters to this Report: BYD's cost structure sets the cap on what competitor two-wheeler battery suppliers can charge. The battery-pack costs that make African PAYG e-moto economics work (USD 110-150/kWh landed) exist only because BYD's Blade-cell pricing has moved the global market. Chinese export two-wheeler brands (Tailg, Yadea, Luyuan) also benefit directly.}
+  {Company 2025 annual report; CPCA new-energy vehicle data; BloombergNEF Lithium-Ion Battery Price Survey 2026.}
+
+\CompanyProfile
+  {}{TVS Motor Company}{INCUMBENT · CHENNAI, INDIA}
+  {%
+    \CTile{INR 400 Bn}{REVENUE 2025}
+    \CTile{4.1 M}{UNITS SOLD}
+    \CTile{14\%}{INDIAN 2W SHARE}
+    \CTile{iQube}{EV FLAGSHIP}
+  }
+  {India's third-largest two-wheeler manufacturer and the most aggressive electrification player among the ICE incumbents. TVS iQube (electric scooter) shipped 420,000 units in FY2025, roughly 11\% of the Indian electric two-wheeler market. The company's Hosur electric-vehicle plant has annual capacity for 1.5 million units. Partnership with BMW Motorrad (CE 02 platform) extends the brand internationally.
+
+  Why it matters: TVS is the proof point that incumbent ICE manufacturers can make the transition profitably at market scale, against the pure-play electric challengers. FY2025 EBITDA margin on the iQube business reached 7.8\%, approaching parity with the ICE portfolio. Chapter 1.2 of this Report tracks TVS as the counterfactual to Ola Electric.}
+  {Company Q4 FY2025 earnings; SMEV monthly registrations; JATO Dynamics India 2W data 2026.}
+
+\CompanyProfile
+  {}{Ola Electric}{CHALLENGER · BANGALORE, INDIA}
+  {%
+    \CTile{INR 55 Bn}{REVENUE 2025}
+    \CTile{620 K}{S1 SHIPPED}
+    \CTile{17\%}{INDIAN EV 2W}
+    \CTile{IPO Aug 2024}{LISTED}
+  }
+  {Electric two-wheeler pure-play. IPO on NSE/BSE August 2024; share price declined roughly 70\% from listing peak to Q3 2026 close as unit economics came under scrutiny. Still the single largest electric two-wheeler brand in India by registrations. Backward integration into cell manufacturing (Bharat Cell at Krishnagiri) partially operational; profitability pathway contested.
+
+  Why it matters: Ola's post-IPO performance is the market signal that pure-play electric two-wheeler scaling is harder than the equity-financing cycle predicted. Service-network capacity and warranty provisions have been the binding constraint. Chapter 3 Nairobi evidence shows the same pattern at smaller scale: scaling requires service capacity ahead of sales.}
+  {Company Q2 FY2026 earnings; SEBI red herring prospectus; SMEV electric 2W monthly data.}
+
+\CompanyProfile
+  {}{Ather Energy}{CHALLENGER · BANGALORE, INDIA}
+  {%
+    \CTile{INR 18 Bn}{REVENUE 2025}
+    \CTile{150 K}{UNITS SOLD}
+    \CTile{450}{FAST-CHARGE PTS}
+    \CTile{IPO Q4 2024}{LISTED}
+  }
+  {Smaller Indian electric two-wheeler pure-play with premium positioning and a dedicated public fast-charging network (Ather Grid). Listed Q4 2024. Partnership with Hero MotoCorp (minority stake) provides distribution scale. Strongly differentiated on software, user-interface and over-the-air update capabilities. 150,000 units in FY2025.
+
+  Why it matters: Ather's charging-network-as-moat strategy is the lead empirical case for the swap vs. plug architectural question in Chapter 2.5. Its proprietary fast-charger spec (compatible only with Ather vehicles) is the clearest commercial anti-portability argument.}
+  {Company 2025 annual report; SMEV monthly registrations; Ather Grid station tracker.}
+
+\CompanyProfile
+  {}{VinFast}{CHALLENGER · HANOI, VIETNAM}
+  {%
+    \CTile{\$1.7 Bn}{REVENUE 2025}
+    \CTile{120 K}{VEHICLES}
+    \CTile{\$8.2 Bn}{CAPITAL BURNED}
+    \CTile{NASDAQ}{LISTED}
+  }
+  {Vietnamese electric-vehicle producer, Vingroup subsidiary, listed on NASDAQ 2023 via SPAC. Primary product is 4-wheel electric SUVs, with an extensive two-wheeler range (Klara, Impes) that dominates the Vietnamese electric moped market (~65\% share). Vinfast has attempted US and European market entry at scale; results modest. Group financing from Vingroup substantial; sustainable financial path remains to be demonstrated.
+
+  Why it matters: VinFast is the Asia-ex-China frontier case for export-oriented electric mobility. Its Vietnamese two-wheeler business is profitable and provides the cash cushion for the four-wheel international adventure; the inverse of the European Northvolt model.}
+  {Company Q4 2025 20-F; VAMA Vietnam auto statistics; Reuters EV export tracker 2026.}
+
+\CompanyProfile
+  {}{Spiro}{PAYG OPERATOR · COTONOU, BENIN}
+  {%
+    \CTile{\$620 M}{CAPITAL RAISED}
+    \CTile{90,000+}{BIKES DEPLOYED}
+    \CTile{7}{AFRICAN MARKETS}
+    \CTile{AP Moller}{BACKER}
+  }
+  {Pan-African electric motorcycle operator and the largest by fleet. Headquartered in Benin, operating in Benin, Togo, Rwanda, Uganda, Kenya, Nigeria and Cameroon as of end-2026. Backed by Equitane plus the AP Moller-Maersk Decarbonisation Fund; cumulative capital raised over USD 620 million. Owns and operates proprietary swap stations; rider pays per swap (typical USD 1.40-1.80) plus lease-to-own.
+
+  Why it matters: Spiro is the single largest operator of PAYG-integrated electric mobility in Africa. Its deployment economics are the empirical benchmark for the Lab's Nairobi comparison case. Growth into Uganda (government-backed) is the clearest sovereign-partnership template for the sector. Chapter 2.5 of this Report takes up the proprietary-vs-portable swap debate.}
+  {Company press releases 2026; GSMA Mobile for Development data 2026; Reuters Africa Mobility tracker.}
+
+\CompanyProfile
+  {}{M-Kopa}{PAYG OPERATOR · NAIROBI, KENYA}
+  {%
+    \CTile{\$500 M}{CAPITAL RAISED}
+    \CTile{6 M+}{CUSTOMERS}
+    \CTile{\$500 M}{ANNUAL REVENUE}
+    \CTile{5}{COUNTRIES}
+  }
+  {Nairobi-based PAYG financier, originally solar-home-system focused, now serving over 6 million customers across Kenya, Uganda, Nigeria, Ghana and South Africa. Solar systems remain the volume driver; smartphone finance has become the dollar driver (nearly USD 300 of the USD 500 million 2025 revenue). Electric motorcycle entry in 2024 via the M-Kopa Ride programme in partnership with BIG Capital. Closed a USD 250 million securitisation facility in Q3 2026.
+
+  Why it matters: M-Kopa is the measurement anchor for Chapter 2 of the Finance Study (asset-switch economy). The firm's loan-origination machinery and credit-risk model is the sector's most data-rich. Entry into e-motos signals the convergence of solar-PAYG and transport-PAYG as a single mechanism.}
+  {Company 2025 investor update; TechCrunch funding tracker 2026; GSMA Mobile for Development report 2026.}
+
+\SocEntProfile
+  {Ampersand}{PAYG · SOCIAL ENTERPRISE · KIGALI, RWANDA}
+  {%
+    \CTile{3,100}{BIKES DEPLOYED}
+    \CTile{42}{SWAP STATIONS}
+    \CTile{70\%}{CO2 REDUCTION}
+    \CTile{\$64 M}{CAPITAL RAISED}
+  }
+  {Rwanda's leading electric motorcycle operator and the first swap-network business in Africa to combine for-profit operation with a legally binding social-impact charter. Ampersand's mission commits the firm to ride-cost parity with petrol within 36 months of swap-network commissioning in any city it enters. Revenue model: per-swap payments; the firm owns the batteries and the station network. Series B closed Q2 2026 at USD 64 million cumulative with Ecosystem Integrity Fund + Acumen + Breakthrough Energy Ventures.
+
+  Why it matters: Ampersand is the most quantified example of the Lab's "social enterprise as rate-setter" thesis in Chapter 11 of this Report. The firm's per-swap pricing discipline (locked by the social-impact charter to rider cost parity with petrol) sets the ceiling for what other operators can charge in the Kigali and Nairobi markets. The implication is that a well-capitalised social-impact operator can effectively act as the sector's price regulator in the absence of state regulation.}
+  {Company Q2 2026 investor update; Acumen portfolio brief 2026; Agence Rwandaise de Régulation E-Mobility framework 2025.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>

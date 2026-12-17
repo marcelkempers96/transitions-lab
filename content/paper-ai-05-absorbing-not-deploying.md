@@ -318,6 +318,105 @@ Country profiles apply the deployment-versus-absorption measurement to three Eur
 
 ---
 
+## 2.8 Company profiles
+
+Seven firms whose decisions shape the AI deployment-and-absorption landscape. Four frontier model providers, two European AI hardware and infrastructure players, one European product-AI case. Profiles are kept to one page each; logos pending licensing.
+
+```{=latex}
+\CompanyProfile
+  {}{OpenAI}{INCUMBENT · SAN FRANCISCO, USA}
+  {%
+    \CTile{\$20 Bn}{REVENUE 2026 est.}
+    \CTile{800 M+}{WEEKLY USERS}
+    \CTile{\$200 Bn}{VALUATION Q3 2026}
+    \CTile{GPT-5}{FLAGSHIP MODEL}
+  }
+  {Leading commercial frontier-model provider. Annualised revenue approaching USD 20 billion by end-2026, 70-75\% consumer (ChatGPT Plus and Pro) and 25-30\% enterprise plus API. Compute footprint anchored at Microsoft Azure data centres, with an announced infrastructure diversification to Oracle and SoftBank joint venture. Enterprise deployment in European strategic sectors is substantial but less common than in North America: EBIS industrial survey Q3 2026 shows OpenAI as the vendor in roughly 18\% of European industrial AI deployments.
+
+  Why it matters: OpenAI's pricing cadence is what sets the sector reference for firm-level deployment cost. Enterprise-tier pricing and model-performance trajectory are the external parameters against which every Cluster 5 absorption calculation is made. The gap between its deployment share and its absorption share in European industry is the measurement problem Chapter 2.1 of this Report calls out.}
+  {Company Q3 2026 revenue disclosure; EBIS Industrial AI Vendor Survey; The Information OpenAI financing coverage 2026.}
+
+\CompanyProfile
+  {}{Anthropic}{CHALLENGER · SAN FRANCISCO, USA}
+  {%
+    \CTile{\$7 Bn}{REVENUE 2026 est.}
+    \CTile{Claude Opus 5}{FLAGSHIP MODEL}
+    \CTile{\$170 Bn}{VALUATION}
+    \CTile{AWS+Google}{COMPUTE}
+  }
+  {Frontier-model provider with a research orientation (Responsible Scaling Policy, Constitutional AI methodology), founded 2021 by former OpenAI researchers. Compute anchored at AWS and Google Cloud. Enterprise penetration disproportionately high relative to consumer footprint: roughly 40\% of European Cluster 5 firms that have deployed AI name Anthropic as a vendor in the EBIS Q3 2026 survey, against a consumer market share closer to 7-8\%.
+
+  Why it matters: Anthropic's Cluster-5 deployment share is the leading indicator for the hypothesis that industrial-adoption-friendly vendor positioning (safety-first framing, enterprise contracts, model interpretability tools) matters for absorption. If the hypothesis is correct, Chapter 4 of this Report would predict the firm's deployment-to-absorption ratio to be lower than OpenAI's.}
+  {Company Q2 2026 enterprise deployment summary; EBIS Industrial AI Vendor Survey; The Information Anthropic revenue reporting 2026.}
+
+\CompanyProfile
+  {}{Mistral AI}{EU CHALLENGER · PARIS, FRANCE}
+  {%
+    \CTile{€1.2 Bn}{REVENUE 2026 est.}
+    \CTile{€6 Bn}{VALUATION}
+    \CTile{Mistral Large 3}{FLAGSHIP MODEL}
+    \CTile{Open-weights}{DUAL TRACK}
+  }
+  {European flagship frontier-model provider. Open-weights research models (Mistral 7B, Mixtral 8x22B) co-exist with proprietary commercial offerings (Mistral Large). European sovereign-cloud positioning (Microsoft Azure France, OVHcloud) is a central commercial differentiator. 2025 partnership with Microsoft + the French state's France 2030 AI strategy anchor the firm as the EU's stake in frontier AI.
+
+  Why it matters: Mistral is the strategic-autonomy signal for European AI. Its revenue growth (approaching EUR 1.2bn in 2026) is the test of whether Europe can host a commercially viable frontier-AI business without US compute dependency. Enterprise penetration in France and Benelux is markedly stronger than in Germany or Italy; this Report's Chapter 2.4 cross-national deployment variance picks up this effect.}
+  {Company Q3 2026 funding announcement; French Government France 2030 AI strategy 2024-26; Les Echos Mistral revenue coverage 2026.}
+
+\CompanyProfile
+  {}{Aleph Alpha}{EU CHALLENGER · HEIDELBERG, GERMANY}
+  {%
+    \CTile{\$500 M}{CAPITAL RAISED}
+    \CTile{Luminous}{FLAGSHIP MODEL}
+    \CTile{Public sector}{PRIMARY MARKET}
+    \CTile{2019}{FOUNDED}
+  }
+  {German frontier-model provider; pivoted in late 2024 from pure-play model development to applied-AI platform (PhariaAI) for enterprise and public-sector customers. Heidelberg University academic links; investors include SAP, Hewlett-Packard Enterprise, Innovation Park Artificial Intelligence (IPAI). Revenue scale remains below the Paris and US challengers; the firm's bet is on sovereign-sector AI contracts.
+
+  Why it matters: Aleph Alpha is the most explicit case of a frontier-AI firm pivoting towards the European industrial-adoption problem this Report describes. Its business model rebuild around enterprise absorption (not deployment) is exactly the adaptation Chapter 11 would predict is needed on both the demand and the supply sides.}
+  {Company 2026 strategy summary; Handelsblatt coverage 2025-26; IPAI network press materials.}
+
+\CompanyProfile
+  {}{Silo AI}{EU INFRASTRUCTURE · HELSINKI, FINLAND}
+  {%
+    \CTile{AMD}{PARENT (2024)}
+    \CTile{300+}{AI ENGINEERS}
+    \CTile{Poro}{OPEN-SOURCE EU LLM}
+    \CTile{\$665 M}{ACQ. VALUE}
+  }
+  {Europe's largest private AI applied-research organisation; acquired by AMD in 2024 for USD 665 million. Continues to operate with its own identity post-acquisition. Developed Poro, an open-source EU-languages-capable LLM. Industrial AI work covers predictive maintenance, computer vision for manufacturing quality control, and autonomous-driving perception stacks.
+
+  Why it matters: Silo AI is the empirical proof point for European applied-AI consulting at scale. Its client list spans industrials across the Nordics, Germany and the Netherlands. The firm is a major vector by which models from US frontier labs actually land inside European industrial processes; absorption happens through firms like Silo.}
+  {Company 2025 post-acquisition materials; AMD Q3 2024 earnings call; TechCrunch acquisition coverage.}
+
+\CompanyProfile
+  {}{DeepL}{EU PRODUCT AI · COLOGNE, GERMANY}
+  {%
+    \CTile{€500 M+}{REVENUE 2025}
+    \CTile{30 M}{ACTIVE USERS}
+    \CTile{30+}{LANGUAGES}
+    \CTile{Benchmark leader}{TRANSLATION}
+  }
+  {German machine-translation specialist. Consistently outperforms Google Translate on European-language benchmarks. Enterprise API business has grown faster than consumer: approximately 60\% of 2025 revenue is enterprise, serving over 50,000 corporate customers. Launched DeepL Write (AI-assisted writing) in 2023 as a vertical adjacency.
+
+  Why it matters: DeepL is the clearest European product-AI success case. The firm has sustained category leadership against significantly better-resourced US competitors through specialisation. Chapter 11 of this Report cites the firm as the archetype of what applied-domain AI leadership can look like outside the frontier-model race.}
+  {Company 2025 press release; WELT / Handelsblatt coverage; Gartner Machine Translation Magic Quadrant 2026.}
+
+\CompanyProfile
+  {}{Helsing}{EU STARTUP · MUNICH, GERMANY}
+  {%
+    \CTile{€5 Bn}{VALUATION Q3 2026}
+    \CTile{€800 M}{SERIES D}
+    \CTile{Defense AI}{SECTOR FOCUS}
+    \CTile{UK+DE+FR}{SOVEREIGN BACK}
+  }
+  {European defence-AI specialist. Series D in Q3 2026 at EUR 5 billion valuation; EUR 800 million raised, led by Spotify founder Daniel Ek and a consortium of European sovereign-wealth and defence-industry backers. Delivers AI software for air-defence, loitering-munition autonomy and C2 infrastructure. Operates under European strategic-autonomy framing; contracts with the UK, German and French governments.
+
+  Why it matters: Helsing is the single best-capitalised European AI startup building for a strategic sector. Its product category (defence AI) is outside the normal Cluster 5 industrial scope of this Report, but the firm's rise is a signal that European enterprise-AI capital flows exist when the mission is correctly framed.}
+  {Company Q3 2026 funding announcement; FT defence-tech coverage; Reuters European defence-AI tracker 2026.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>

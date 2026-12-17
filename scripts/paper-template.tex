@@ -337,25 +337,37 @@
     left=14pt,right=14pt,top=10pt,bottom=12pt,
     borderline west={3pt}{0pt}{sun},
   ]
-  \noindent
-  \begin{minipage}[c]{0.25\linewidth}
-    \ifx\relax#1\relax
-      {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#2}
-    \else
-      \includegraphics[width=\linewidth,height=2.6cm,keepaspectratio]{#1}
-    \fi
-  \end{minipage}\hfill
-  \begin{minipage}[c]{0.72\linewidth}
-    {\monofont\footnotesize\color{mute}COMPANY PROFILE · \MakeUppercase{#3}}\par
-    \vspace{2pt}
-    {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#2\par}
-  \end{minipage}
+  {\monofont\footnotesize\color{mute}COMPANY PROFILE · \MakeUppercase{#3}}\par
+  \vspace{2pt}
+  {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#2\par}
   \par\vspace{10pt}
   \noindent #4\par
   \vspace{10pt}
   {\small #5\par}
   \vspace{6pt}
   {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}Sources: #6}
+  \end{tcolorbox}
+}
+
+% Social-enterprise feature: same macro, different label
+\newcommand{\SocEntProfile}[5]{%
+  \par\vspace{14pt}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=14pt,top=10pt,bottom=12pt,
+    borderline west={3pt}{0pt}{tlabforest},
+  ]
+  {\monofont\footnotesize\color{tlabforest}SOCIAL ENTERPRISE · \MakeUppercase{#2}}\par
+  \vspace{2pt}
+  {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#1\par}
+  \par\vspace{10pt}
+  \noindent #3\par
+  \vspace{10pt}
+  {\small #4\par}
+  \vspace{6pt}
+  {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}Sources: #5}
   \end{tcolorbox}
 }
 

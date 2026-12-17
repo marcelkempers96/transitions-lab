@@ -315,6 +315,105 @@ Three country profiles follow: the smallholder-dominant case (Indonesia, Lombok)
 
 ---
 
+## 2.8 Company profiles
+
+Seven firms whose decisions shape the biochar and carbon-farming markets described in Chapter 1 and the smallholder-aggregation thesis of Chapter 2. We cover three large incumbents (fertiliser, trading, ag-tech), three carbon-market platforms, and one dedicated social-enterprise feature.
+
+```{=latex}
+\CompanyProfile
+  {}{Yara International}{INCUMBENT · OSLO, NORWAY}
+  {%
+    \CTile{\$15 Bn}{REVENUE 2025}
+    \CTile{60+}{COUNTRIES}
+    \CTile{3.5 Mt}{GREEN AMMONIA}
+    \CTile{14k+}{EMPLOYEES}
+  }
+  {World's largest nitrogen-fertiliser producer. Major shift post-2022: Yara Clean Ammonia spun as a commercial unit, with 3.5 Mt/yr of green-ammonia offtake agreements signed by Q3 2026 (Porsgrunn electrolyser conversion, Pilbara Green Ammonia JV with H2U, Herøya CCS). Yara's digital farming platform (Atfarm) is operational across 80 countries. Carbon footprint of nitrogen production has declined 19\% since 2020, mostly from electrification of ammonia synthesis.
+
+  Why it matters: Yara is the demand-side anchor for European green hydrogen and the single largest industrial-scale user of the fertiliser-industry's own decarbonisation levers. The firm's pricing on green-ammonia-derived urea is the measurement point for farmer-facing scope-3 carbon pricing in EU agriculture.}
+  {Company 2025 annual report; IFA statistics 2026; Reuters Hydrogen Supply tracker 2026.}
+
+\CompanyProfile
+  {}{John Deere}{INCUMBENT · MOLINE, ILLINOIS, USA}
+  {%
+    \CTile{\$55 Bn}{REVENUE 2025}
+    \CTile{1.3 M}{CONNECTED MACHINES}
+    \CTile{See \& Spray}{AI PLATFORM}
+    \CTile{35+ M ha}{DATA COVERAGE}
+  }
+  {Agricultural-equipment market leader; aggressive move into AI-mediated precision agriculture in the past four years. See \& Spray (herbicide-application AI) now deployed on over 25 million hectares in the US, Argentina and Brazil, with documented 60-80\% reduction in herbicide volume. Starfire GPS and Operations Center software layer connects 1.3 million machines globally. The firm has become one of the five largest proprietary agricultural-data platforms worldwide.
+
+  Why it matters: John Deere is the real empirical case against which the carbon-farming MRV protocols covered in Chapter 2.5 will be measured. Its machine-generated field-level data is at scale sufficient to anchor AI-mediated protocol calibration — the question is whether platform-independent MRV standards will emerge, or whether Deere's proprietary rails will become the de facto measurement infrastructure.}
+  {Company 2025 10-K; USDA precision-agriculture adoption data; Deere Operations Center technical papers 2026.}
+
+\CompanyProfile
+  {}{Syngenta Group}{INCUMBENT · BASEL, SWITZERLAND}
+  {%
+    \CTile{\$33 Bn}{REVENUE 2025}
+    \CTile{100+}{COUNTRIES}
+    \CTile{ChemChina}{OWNERSHIP}
+    \CTile{Sustainable Ag 2030}{PROGRAMME}
+  }
+  {Global crop-science company (seeds and crop-protection products). Owned by ChemChina since 2017; group includes ADAMA. Sustainable Ag 2030 programme targets 1 billion smallholder farmer reach and 7\% carbon-intensity reduction in the firm's product portfolio by 2030. Investment in biologicals (microbial and biochemical crop inputs) accelerated: Valagro acquisition integrated, and pipeline reached 55\% of new product filings being biologicals by end-2026.
+
+  Why it matters: Syngenta's incumbent position across seeds, crop-protection and the emerging biologicals category makes the firm the single most capitalized bet on whether the agricultural-input industry can transition to lower-carbon-intensity products at scale without sacrificing yields. The firm's own-science protocols for regenerative-agriculture measurement are the counter-standard to the carbon-platform protocols described below.}
+  {Company 2025 annual report; AgBiome \& AgFunder Investor Reports 2026; Rabobank Crop Protection Review.}
+
+\CompanyProfile
+  {}{Indigo Ag}{CHALLENGER · BOSTON, MASSACHUSETTS, USA}
+  {%
+    \CTile{\$1.2 Bn}{CAPITAL RAISED}
+    \CTile{14 M ha}{ACRES UNDER MGMT}
+    \CTile{\$30/t}{CARBON PAID TO FARMER}
+    \CTile{Microbial seed}{PRODUCT CORE}
+  }
+  {Microbial-seed-treatment and digital-agriculture company. Pivoted hard into carbon farming after a difficult 2022-24: Indigo Carbon, a protocol-and-platform business measuring on-farm carbon sequestration under Verra VCS and Climate Action Reserve methodologies, is now the firm's primary growth engine. Corporate buyers include JPMorgan, Shopify, Barclays, IBM. Average farmer payment of USD 30 per tonne CO2e sequestered (2025 cohort). Over 14 million acres of US cropland enrolled.
+
+  Why it matters: Indigo is the most data-rich case of the first wave of commercial-scale carbon farming in the US. Its measurement protocol is the one Lab Chapter 2.5 adapts for smallholder association-level aggregation. Default-rate experience (farmer non-delivery of promised practices) is about 11\%, which is a realistic benchmark for what to expect in African deployments.}
+  {Company 2025 investor update; Verra VCS registry; Fast Company Carbon Market Review 2026.}
+
+\CompanyProfile
+  {}{Nori}{CHALLENGER STARTUP · SEATTLE, WASHINGTON, USA}
+  {%
+    \CTile{\$30 M}{CAPITAL RAISED}
+    \CTile{650 K t}{CO2e REMOVED}
+    \CTile{\$25/t}{AVG. PRICE}
+    \CTile{450+}{FARMER PARTNERS}
+  }
+  {Early carbon-farming marketplace, founded 2017 in Seattle. Vertical integration of measurement, verification and sales. Unlike Indigo, Nori works through independent verifiers (SustainCert). About 650,000 tonnes CO2e removed cumulatively to end-2026. Buyers include Shopify, Stripe Climate, Patagonia. Platform fee: 10\% of farmer payment.
+
+  Why it matters: Nori is the counterpoint to Indigo in Chapter 2.4 of this Report: a lighter-weight, lower-capital business that competes on buyer-facing transparency and a cleaner smart-contract integration. For smallholder deployments, its protocol is easier to adapt; for industrial-scale deployments, its measurement granularity is insufficient.}
+  {Company 2026 marketplace summary; SustainCert verification records; Climate.gov carbon-market tracker.}
+
+\CompanyProfile
+  {}{Boomitra}{CHALLENGER STARTUP · SAN JOSE, CA / CHENNAI, INDIA}
+  {%
+    \CTile{\$15 M}{CAPITAL RAISED}
+    \CTile{5 M ha}{COVERAGE}
+    \CTile{\$8/t}{VERIFICATION COST}
+    \CTile{AI remote sensing}{CORE TECH}
+  }
+  {Soil-carbon measurement using satellite remote sensing plus AI, targeting smallholder deployments across India, Latin America and Africa. Measurement cost per tonne is USD 8 (vs. USD 60-110 for conventional ground-truth-heavy smallholder protocols), which puts it in the range where smallholder participation in voluntary carbon markets is economically viable. Over 5 million hectares enrolled by end-2026. Verra VCS methodology approval for remote-sensing-primary monitoring received October 2025.
+
+  Why it matters: Boomitra's protocol is the single most important technical development for smallholder carbon farming in the past three years. If remote-sensing-primary verification achieves wide methodology acceptance, the economic case for association-level smallholder aggregation (Chapter 2.6) becomes substantially stronger.}
+  {Company 2025 investor update; Verra VCS methodology VM0042; Nature Climate Change Boomitra protocol paper 2026.}
+
+\SocEntProfile
+  {One Acre Fund}{AGRICULTURAL DEVELOPMENT · SOCIAL ENTERPRISE · KAKAMEGA, KENYA}
+  {%
+    \CTile{1.8 M+}{FARMERS SERVED}
+    \CTile{8}{COUNTRIES}
+    \CTile{\$105}{INCOME INCREASE / FARMER}
+    \CTile{45\%}{PORTFOLIO FROM FEES}
+  }
+  {Kenya-headquartered agricultural-development organisation serving 1.8 million smallholder farmers across Kenya, Rwanda, Burundi, Tanzania, Uganda, Zambia, Malawi and Ethiopia. Model: in-kind credit (seeds + fertiliser), on-ground extension, repayment-after-harvest. Independent evaluation: farmers in the programme earn USD 105 more per acre than control-group farmers (RCT, J-PAL and IDinsight, pooled 2022-24 results). Hybrid revenue model: 45\% self-funded through farmer repayments and sales margins, 55\% philanthropy.
+
+  Why it matters: One Acre Fund is the closest existing operating model to the smallholder cooperative aggregation thesis of Chapter 2.6. The firm's distribution network reaches 1.8 million farmers at per-farmer administrative cost of about USD 25-40 per year; this is the benchmark that any carbon-farming-at-smallholder-scale operator needs to match or beat. A partnership strategy for carbon-farming protocol rollout should go through, not around, this organisation.}
+  {Organisation 2025 annual report; IDinsight M\&E brief 2024; GiveWell charity analysis 2025.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>

@@ -334,6 +334,105 @@ Country profiles apply the PAYG mechanism to three lead African markets, each sh
 
 ---
 
+## 2.8 Company profiles
+
+Seven firms whose decisions shape the mobile-money and PAYG landscape in Africa. Three incumbent telecom-anchored platforms, two PAYG lenders, one digital-credit startup, and one dedicated social-finance feature.
+
+```{=latex}
+\CompanyProfile
+  {}{Safaricom (M-Pesa)}{INCUMBENT · NAIROBI, KENYA}
+  {%
+    \CTile{KES 350 Bn}{REVENUE 2025}
+    \CTile{52 M+}{M-PESA USERS}
+    \CTile{45\%}{KENYAN GDP MOVED}
+    \CTile{350,000+}{AGENTS}
+  }
+  {Kenya's dominant telecom operator and the single most important mobile-money platform in Africa. M-Pesa processes transactions equivalent to roughly 45\% of Kenyan GDP annually. 350,000+ agents deployed; agent-density outperforms any other African market by a factor of 3-4×. The M-Pesa for Business programme extends the platform into merchant acquiring and SME lending (M-Pesa Overdraft, Fuliza).
+
+  Why it matters: Safaricom is the measurement anchor for all PAYG economics in East Africa. The platform's take-rate and the agent-network reach set the floor on what other providers can charge for financial services. Lab's position in Chapter 11 is that Safaricom's cross-subsidisation of financial services from telecom revenue is a structural policy-economy question that regulators have not yet addressed effectively.}
+  {Company 2025 annual report; CBK National Payment System data; GSMA Mobile Money State of the Industry 2026.}
+
+\CompanyProfile
+  {}{MTN Group (MoMo)}{INCUMBENT · JOHANNESBURG, SOUTH AFRICA}
+  {%
+    \CTile{ZAR 220 Bn}{REVENUE 2025}
+    \CTile{90 M+}{MOMO USERS}
+    \CTile{17}{COUNTRIES}
+    \CTile{\$2.1 Bn}{MOMO 2025 REVENUE}
+  }
+  {Africa's largest telecom operator by footprint. MTN Mobile Money (MoMo) is the second-largest African mobile-money platform by users (90+ million active), operating across Ghana, Uganda, Cameroon, Rwanda, Ivory Coast, Nigeria and 11 others. Target-operating-model shift in 2024 structurally separated MoMo as a standalone fintech business unit, enabling third-party capital participation (Mastercard took 3.8\%).
+
+  Why it matters: MTN MoMo is the second measurement anchor for pan-African PAYG economics. Its entry into Nigeria via Payment Service Bank status has opened the largest African market for mobile-money retail penetration. Chapter 2.4 of this Report describes the resulting regulatory landscape.}
+  {Company 2025 annual report; MoMo standalone 2025 investor update; Reuters Mastercard investment coverage 2024.}
+
+\CompanyProfile
+  {}{OPay}{CHALLENGER · LAGOS, NIGERIA}
+  {%
+    \CTile{\$1.1 Bn}{CAPITAL RAISED}
+    \CTile{35 M+}{ACTIVE USERS}
+    \CTile{\$2.75 Bn}{2024 VALUATION}
+    \CTile{SoftBank}{BACKER}
+  }
+  {Nigerian super-app and payment platform; originally Opera's Africa payments subsidiary, independent since 2022. 35 million+ active users in Nigeria, with growing operations in Egypt and Pakistan. Non-telecom-anchored, so distinctive against Safaricom and MTN. Grew to prominence during the Nigerian naira cash scarcity of 2023 and has since consolidated as the largest non-telecom African payment platform.
+
+  Why it matters: OPay is the telecom-independent counterpart to M-Pesa and MoMo. The rise of this model in Nigeria is the clearest empirical signal that the telecom-anchored mobile-money architecture is not the only path to scale. Chapter 2 Finance Study takes OPay as the counterfactual for the Kenyan Safaricom cross-subsidy question.}
+  {Company Q3 2026 investor update; TechCrunch Africa funding coverage; CBN Payment Services licensing 2026.}
+
+\CompanyProfile
+  {}{M-Kopa}{PAYG LENDER · NAIROBI, KENYA}
+  {%
+    \CTile{\$500 M}{CAPITAL RAISED}
+    \CTile{6 M+}{CUSTOMERS}
+    \CTile{\$500 M}{ANNUAL REVENUE}
+    \CTile{5}{COUNTRIES}
+  }
+  {See the Lab's E-Mobility Report (Chapter 2.8) for the deeper profile of this firm. Summary: 6 million+ customers across Kenya, Uganda, Nigeria, Ghana and South Africa. Solar-home-system, smartphone and (since 2024) electric-motorcycle finance. Closed a USD 250 million securitisation facility Q3 2026 — the largest single PAYG-sector structured-finance transaction to date.
+
+  Why it matters here: M-Kopa's securitisation facility is the proof point for Chapter 2.3 (Credit, collateral and the formal/informal boundary) that PAYG receivables can be packaged into structured-credit products at material scale. The securitisation is the Lab's single most-cited data point for the "institutional lending at scale" thesis.}
+  {Company Q3 2026 investor update; TechCrunch funding tracker 2026; Fitch PAYG securitisation rating 2026.}
+
+\CompanyProfile
+  {}{Jumo}{PAYG LENDER · CAPE TOWN, SOUTH AFRICA}
+  {%
+    \CTile{\$320 M}{CAPITAL RAISED}
+    \CTile{21 M}{CUSTOMERS}
+    \CTile{\$7 Bn}{CUMULATIVE LOANS}
+    \CTile{8}{COUNTRIES}
+  }
+  {South African digital-financial-services firm. Partners with mobile network operators (MTN, Tigo, Airtel) to deliver credit and savings products to the operators' subscriber base. Operating in Ghana, Tanzania, Uganda, Kenya, Zambia, Pakistan, Cote d'Ivoire and Cameroon. 21 million unique customers; cumulative loan origination exceeding USD 7 billion since inception.
+
+  Why it matters: Jumo is the platform-level counterpart to M-Kopa's asset-level PAYG model. The firm's product is pure digital credit (not asset-backed), which puts it in a different risk category and regulatory tier. Jumo's loan performance data is one of the richest proprietary PAYG datasets available anywhere in Africa.}
+  {Company 2025 investor summary; Mastercard Foundation partnership disclosures; CGAP Africa Digital Credit 2026 review.}
+
+\CompanyProfile
+  {}{Tala}{CHALLENGER STARTUP · LOS ANGELES, USA / NAIROBI, KENYA}
+  {%
+    \CTile{\$370 M}{CAPITAL RAISED}
+    \CTile{9 M+}{CUSTOMERS}
+    \CTile{\$5 Bn}{LIFETIME LENT}
+    \CTile{4}{COUNTRIES}
+  }
+  {US-headquartered PAYG-adjacent digital-credit specialist operating in Kenya, Philippines, Mexico and India. Mobile-app-first underwriting using alternative data (SMS metadata, device usage patterns). Smaller than Jumo by customer count but with a longer product history. Equity investors include IVP, Revolution Growth, PayPal Ventures.
+
+  Why it matters: Tala is the leading case of alternative-data-based underwriting at scale in Africa and Asia. Its risk-management model (first-time borrower through a rising-limit staircase) is the closest existing commercial parallel to the collateralisation-by-staircase architecture that Chapter 2.2 of this Report proposes.}
+  {Company Q3 2026 press release; Forbes Africa fintech ranking 2026; CGAP Africa Digital Credit 2026 review.}
+
+\SocEntProfile
+  {Kiva}{FINANCIAL INCLUSION · SOCIAL ENTERPRISE · SAN FRANCISCO, USA}
+  {%
+    \CTile{5 M+}{BORROWERS}
+    \CTile{\$2.2 Bn}{LIFETIME LENT}
+    \CTile{90+}{COUNTRIES}
+    \CTile{96\%}{REPAYMENT RATE}
+  }
+  {International crowdfunded-microlending platform. Donors fund individual loans to small-scale entrepreneurs in 90+ countries through a network of local microfinance partners. Over USD 2.2 billion lent cumulatively since 2005; 5 million+ borrowers; repayment rate 96\%. Non-profit structure; donors are not paid interest.
+
+  Why it matters: Kiva is the longest-running proof of concept for crowdfunded international microfinance. The 96\% repayment rate is the robust-counter to the industry assumption that microfinance at scale requires commercial-rate lending. Chapter 11 of this Report cites Kiva as the social-enterprise benchmark for what responsible lending-at-scale can look like, and as the alternative frame against which PAYG commercial players should be measured.}
+  {Organisation 2025 annual report; CGAP Microfinance Portfolio Review 2026; Stanford Social Innovation Review Kiva case 2024.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>

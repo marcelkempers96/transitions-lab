@@ -349,6 +349,92 @@ The profiles below apply the industrial-ecology frame to the five European marke
 
 ---
 
+## 2.8 Company profiles
+
+The following profiles cover the firms whose capital-expenditure decisions, product launches and off-take agreements will shape EU circular and industrial-decarbonisation outcomes between 2026 and 2030. Logos are omitted pending licensing confirmation.
+
+```{=latex}
+\CompanyProfile
+  {}{ThyssenKrupp Steel Europe}{INCUMBENT · DUISBURG, GERMANY}
+  {%
+    \CTile{11.0 Mt}{STEEL 2025}
+    \CTile{€11.2 Bn}{REVENUE}
+    \CTile{2.5 Mt}{H2-DRI TARGET}
+    \CTile{€2.0 Bn}{CCfD SUPPORT}
+  }
+  {Europe's largest steel producer at a single integrated site. Duisburg Hamborn hosts 11 Mt of crude steel capacity; the company's tkH2Steel programme targets 2.5 Mt/yr of hydrogen-based DRI by 2029, backed by EUR 2.0 billion in federal Carbon Contracts for Difference funding (Klimaschutzverträge auction round 1, 2024). Sanctioned capex of EUR 3.1 billion in total. The project is the single largest steel decarbonisation programme in Europe; the Netherlands's HBIS equivalent and SSAB's HYBRIT are smaller at point of commissioning.
+
+  Why it matters to this Report: ThyssenKrupp's cost per tonne of green steel (currently indicated at EUR 760-840/t at full H2-DRI run, against conventional blast-furnace cost of EUR 540-590/t) is the European reference figure for Chapter 7's Section on green-steel procurement by automotive off-takers. Mercedes-Benz, BMW and Volkswagen have off-take MoUs for first H2-DRI output.}
+  {Company 2025 annual report; Agora Industry H2 Steel tracker 2026; BMWK Klimaschutzverträge auction 2024 published results.}
+
+\CompanyProfile
+  {}{SSAB}{INCUMBENT · STOCKHOLM, SWEDEN}
+  {%
+    \CTile{4.1 Mt}{STEEL 2025}
+    \CTile{SEK 115 Bn}{REVENUE}
+    \CTile{HYBRIT}{H2-DRI PILOT}
+    \CTile{100\%}{GREEN BY 2030}
+  }
+  {Nordic steel producer with the most aggressive H2-DRI transition timeline of any large European producer. HYBRIT (joint venture with LKAB and Vattenfall) commissioned its demonstration plant in Luleå in 2025; commercial scale-up to 1.0 Mt by 2028. SSAB has announced the full conversion of its Nordic operations to fossil-free by 2030, five to seven years ahead of the broader EU steel sector. Early off-take agreements with Volvo, Mercedes, IKEA at 15-25\% premium.
+
+  Why it matters: SSAB is the counterfactual for the German transition. A clean grid (Swedish hydropower + nuclear) and sanctioned capacity allow a faster transition at lower risk-premium. The Northvolt collapse (adjacent cluster, battery sector) is the cautionary tale of what scale-up outside integrated industrial clusters can look like.}
+  {Company 2025 annual report; HYBRIT Development AB disclosures; IEA Steel 2026 Review.}
+
+\CompanyProfile
+  {}{BASF}{INCUMBENT · LUDWIGSHAFEN, GERMANY}
+  {%
+    \CTile{€65 Bn}{REVENUE 2025}
+    \CTile{90 kt}{CHEM RECYCLING}
+    \CTile{130}{PRODUCTION SITES}
+    \CTile{3.0 Mt/yr}{CO2 TARGET CUT}
+  }
+  {Largest chemical producer in the world by revenue. Verbund model (integrated chemical complex) at Ludwigshafen and Antwerp is Europe's defining industrial-symbiosis case. ChemCycling programme commissioned 90 kt/yr of chemical-recycling capacity by end-2026 across Ludwigshafen, Antwerp and Düsseldorf. Target: 3 Mt/yr CO2 reduction by 2030 (against 2018 baseline).
+
+  Why it matters: the ChemCycling pyrolysis-oil off-take arrangement with Quantafuel, Plastic Energy and Ajay-Group plastic-waste processors is Europe's largest buyer-side demand signal for mixed-plastic pyrolysis. BASF's purchasing decisions substantially set the price-floor for the chemical-recycling pipeline described in Chapter 2.6.}
+  {Company 2025 annual report; CEFIC Facts \& Figures 2026; Plastics Europe Recycling Capacity Review 2026.}
+
+\CompanyProfile
+  {}{Umicore}{INCUMBENT · BRUSSELS, BELGIUM}
+  {%
+    \CTile{€4.1 Bn}{REVENUE 2025}
+    \CTile{80 kt}{BATT. REC. CAPACITY}
+    \CTile{40\%}{EU MARKET SHARE}
+    \CTile{200+}{PHD CHEMISTS}
+  }
+  {Europe's dominant battery materials recycler and precious-metals refiner. The Olen (Belgium) and Hoboken (Belgium) plants constitute the largest battery recycling and materials recovery operation in the EU. Target: 80 kt/yr of battery-recycling capacity by end-2027, rising to 240 kt/yr by 2030. CRMA strategic-project designation received October 2026.
+
+  Why it matters: Umicore is the proof point for Article 27 CRMA permitting acceleration (Chapter 1.2). Its second-wave expansion in Loyola Belgium under the CRMA strategic-project track completed its permitting in 8 months rather than the baseline 30-36. The firm is the measurement anchor for recycling-content compliance under the Battery Regulation.}
+  {Company 2025 annual report; European Commission CRMA Strategic Projects first list 2026; ACEA Battery Materials Report.}
+
+\CompanyProfile
+  {}{Stegra (H2 Green Steel)}{CHALLENGER STARTUP · BODEN, SWEDEN}
+  {%
+    \CTile{€6.5 Bn}{CAPITAL RAISED}
+    \CTile{5.0 Mt}{GREEN STEEL TARGET}
+    \CTile{2027}{COMMISSIONING}
+    \CTile{1,500}{HEADCOUNT}
+  }
+  {European industrial startup building the first integrated green-steel plant from the ground up, at Boden in northern Sweden. Series D closing in Q3 2026 took total capital raised past EUR 6.5 billion, the largest climate-tech raise in European history. Target: 5.0 Mt/yr output by 2030, all H2-DRI from hydropower-sourced hydrogen. Early off-takers include Mercedes, BMW, Scania and ZF Friedrichshafen.
+
+  Why it matters: Stegra's capex-per-tonne of annual capacity (EUR 1,300) is markedly lower than the brownfield Thyssen and SSAB conversions (EUR 2,100-2,800). It will set the reference for what Chapter 7 calls "greenfield-at-cluster" economics — the transition path that bypasses existing integrated plants.}
+  {Company Q3 2026 financing announcement; EIB funding disclosure; Reuters green-steel capacity tracker 2026.}
+
+\CompanyProfile
+  {}{Fairphone}{CHALLENGER STARTUP · AMSTERDAM, NETHERLANDS}
+  {%
+    \CTile{€120 M}{REVENUE 2025}
+    \CTile{750 K}{PHONES SHIPPED}
+    \CTile{8+ yrs}{AVG. DEVICE LIFE}
+    \CTile{B-Corp}{CERTIFICATION}
+  }
+  {Dutch circular-electronics manufacturer. Design for modular repair and ethical mineral sourcing. Fairphone 6 (launched 2025) uses 70\% recycled or fair-trade materials by mass; the user can replace the battery, screen, cameras and headphone jack with a standard screwdriver. 750,000 phones shipped cumulatively. The firm has single-handedly moved the EU Right-to-Repair regulatory debate from theory to practice.
+
+  Why it matters: Fairphone proves the value chain for Chapter 2.3 Repair, Remanufacturing, Remining. The 8-year average device life (vs. industry 3.2 years) is the quantified case for recycled-content and repair policy. Its influence on EU Ecodesign for Sustainable Products Regulation (ESPR) implementing acts for consumer electronics has been substantive.}
+  {Company 2025 impact report; GSMA ESG Insights 2026; European Commission ESPR consultation documents.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>

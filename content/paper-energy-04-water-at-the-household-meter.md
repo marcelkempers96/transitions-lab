@@ -329,6 +329,92 @@ Country profiles apply the kiosk / mini-grid / home-connection economics to thre
 
 ---
 
+## 2.8 Company profiles
+
+Six firms whose decisions shape the water-service landscape described in Chapter 1 and the measurement-architecture thesis of Chapter 2. Three incumbent utilities and services companies, two PAYG water startups, and one social-enterprise feature.
+
+```{=latex}
+\CompanyProfile
+  {}{Veolia}{INCUMBENT · AUBERVILLIERS, FRANCE}
+  {%
+    \CTile{€45 Bn}{REVENUE 2025}
+    \CTile{98 M}{WATER CUSTOMERS}
+    \CTile{58}{COUNTRIES}
+    \CTile{3.1 bn m³}{WATER TREATED}
+  }
+  {World's largest water and environmental-services firm. 2022 acquisition of Suez (partial, at the French government's insistence) left Veolia with the dominant European water-services position. Operating in 58 countries, serving 98 million water customers. African operations across Morocco, Tunisia, Gabon and Niger. Target: 100\% smart-meter coverage of operated European water networks by 2030.
+
+  Why it matters: Veolia is the utility-industry anchor for the Chapter 2.3 utility-measurement thesis. The firm's digital-metering and leak-detection systems are the state-of-the-art infrastructure for formal-sector water; its African operations are the test of whether utility models designed in Europe can be ported to kiosk-dominated contexts.}
+  {Company 2025 annual report; Global Water Intelligence utility ranking 2026; ASPA African water-services tracker.}
+
+\CompanyProfile
+  {}{Severn Trent plc}{INCUMBENT · COVENTRY, UNITED KINGDOM}
+  {%
+    \CTile{£2.4 Bn}{REVENUE 2025}
+    \CTile{8.4 M}{CUSTOMERS}
+    \CTile{19\%}{NRW}
+    \CTile{£12.9 Bn}{PR24 INVESTMENT}
+  }
+  {UK regional water-and-sewerage utility covering the English Midlands. Ofwat Price Review 2024 (PR24) committed the firm to GBP 12.9 billion of capital investment over 2025-30, including the largest leak-reduction programme of any UK utility. Non-revenue water at 19\% is the UK industry benchmark. Consistently rated the top-performing UK water utility on service and environmental indicators.
+
+  Why it matters: Severn Trent is the structural counterpoint to the African informal-utility context of this Report. It shows what a fully-regulated, well-capitalised water utility delivers at the household meter, and by comparison illustrates how far Nairobi-like contexts have to travel. Chapter 2.5 of this Report uses the firm's capex-per-connection economics as the benchmark against which kiosk and mini-grid unit economics are compared.}
+  {Company 2024-25 annual report; Ofwat PR24 Final Determinations; UK Water Industry Research Benchmark 2026.}
+
+\CompanyProfile
+  {}{Grundfos}{INCUMBENT · BJERRINGBRO, DENMARK}
+  {%
+    \CTile{€4.8 Bn}{REVENUE 2025}
+    \CTile{19 M}{PUMPS SHIPPED}
+    \CTile{SE for All}{PARTNERSHIP}
+    \CTile{Lifelink}{PRODUCT LINE}
+  }
+  {Danish water-pumping technology firm. The Lifelink product line specifically targets African kiosk and mini-grid deployments: solar-powered pumps with M2M connectivity and PAYG back-end integration. Over 3,000 Lifelink installations across Kenya, Uganda, Tanzania, Burkina Faso, Mali and Ethiopia. The firm commits roughly 2\% of pre-tax profit to its Poul Due Jensen Foundation, which cross-subsidises Lifelink deployments.
+
+  Why it matters: Grundfos is the dominant industrial-sector supplier to African kiosk and mini-grid deployments. Its hardware economics (capex per installed pump capacity) is a key input into the three-modality economic comparison of Chapter 2.5.}
+  {Company 2025 annual report; Grundfos Lifelink impact brief 2026; SEforAll Partnership Portfolio.}
+
+\CompanyProfile
+  {}{CityTaps}{CHALLENGER STARTUP · PARIS, FRANCE / NIAMEY, NIGER}
+  {%
+    \CTile{\$12 M}{CAPITAL RAISED}
+    \CTile{6,500}{HOUSEHOLDS}
+    \CTile{3}{COUNTRIES}
+    \CTile{PAYG}{METER TECH}
+  }
+  {Paris-based company deploying PAYG prepaid smart water meters at the household level, in partnership with municipal utilities. Operating in Niger, Mozambique, Madagascar. Each meter is mobile-money integrated: households top up via Orange Money or similar, and water flows at sub-second response time. 6,500 households served by end-2026, up from 2,200 in 2024.
+
+  Why it matters: CityTaps is the one lead example of a pure PAYG water meter deployment in Africa, integrated not into kiosks (Lab Chapter 2) but directly at utility-piped household connections. The question Chapter 2.5 raises is whether CityTaps's model scales as mini-grid and home-connection penetration rises in African cities; the firm's unit economics suggest yes.}
+  {Company Q3 2026 investor update; GSMA Mobile for Development case study; IRC WASH policy brief 2026.}
+
+\CompanyProfile
+  {}{eWATERpay}{CHALLENGER STARTUP · CAMBRIDGE, UK / DAR ES SALAAM, TANZANIA}
+  {%
+    \CTile{\$8 M}{CAPITAL RAISED}
+    \CTile{280+}{WATER POINTS}
+    \CTile{6}{COUNTRIES}
+    \CTile{NFC+Mobile}{TECH STACK}
+  }
+  {UK-registered company deploying NFC-card plus mobile-money payment infrastructure for rural water points across Tanzania, Zambia, Mozambique, Sierra Leone, Ghana and The Gambia. Technology replaces unsupervised collection or handshake-based payment with verified transactions. 280+ water points live; typical installation pays for itself in 14-22 months through improved collection rates.
+
+  Why it matters: eWATERpay is the proof of PAYG water adoption outside kiosk-dominated settings. Its retail model is complementary to Lab Chapter 7's kiosk-pricing comparator thesis: the two systems address different problems in the same transparent-pricing continuum.}
+  {Company 2025 investor summary; Water for People impact brief 2026; UNICEF WASH data portal.}
+
+\SocEntProfile
+  {Water \& Sanitation for the Urban Poor (WSUP)}{WATER UTILITY PARTNERSHIP · SOCIAL ENTERPRISE · LONDON, UK / NAIROBI}
+  {%
+    \CTile{30 M+}{PEOPLE SERVED}
+    \CTile{10}{COUNTRIES}
+    \CTile{\$38 M}{ANNUAL BUDGET}
+    \CTile{40\%}{INCOME FROM UTILITIES}
+  }
+  {International NGO structured as a partnership between corporate (Thames Water, Severn Trent, Yorkshire Water), philanthropic (Gates Foundation) and utility backers. Operates across Bangladesh, Ghana, Kenya, Madagascar, Mozambique, Rwanda, Sierra Leone, Uganda, Zambia and Nigeria. Model: embed utility-reform specialists inside African water utilities; co-design pro-poor service-extension mechanisms. 30 million people served cumulatively.
+
+  Why it matters: WSUP is the leading embedded-partnership model for African utility reform. Its approach (work with the utility, not around it) is the structural counterpoint to the PAYG-meter and kiosk-platform approaches described in the rest of this Report. The Lab's position in Chapter 11 is that both approaches are needed; this Report's MiMaji platform is complementary to the WSUP model, not competitive with it.}
+  {WSUP 2025 annual report; Gates Foundation grant portfolio; Kenya WASREB utility performance 2026.}
+```
+
+---
+
 ---
 
 <span id="intro"></span>
