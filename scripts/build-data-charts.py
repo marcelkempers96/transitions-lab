@@ -45,32 +45,55 @@ LAB = {
     'sage_d':  '#7E9C7D',
 }
 
+# ─── IBM Plex typography, matched to the paper body ────────────────────
+# Fall back silently when Plex isn't present on the host.
 plt.rcParams.update({
-    'font.family': 'sans-serif',
+    'font.family': ['IBM Plex Sans', 'Helvetica Neue', 'Helvetica', 'DejaVu Sans'],
     'font.size': 10,
-    'axes.edgecolor': LAB['rule'],
-    'axes.labelcolor': LAB['ink'],
-    'axes.titlecolor': LAB['ink'],
-    'axes.titlesize': 12,
+    'font.weight': 'normal',
+    'axes.titlelocation': 'left',
+    'axes.titlesize': 12.5,
     'axes.titleweight': 'bold',
-    'axes.titlepad': 14,
+    'axes.titlecolor': LAB['ink'],
+    'axes.titlepad': 16,
+    'axes.labelcolor': LAB['mute'],
+    'axes.labelsize': 9,
+    'axes.labelpad': 6,
+    'axes.edgecolor': LAB['rule'],
+    'axes.linewidth': 0.7,
     'axes.spines.top': False,
     'axes.spines.right': False,
+    'axes.spines.left': False,
+    'axes.spines.bottom': True,
     'axes.grid': True,
+    'axes.grid.axis': 'y',
     'grid.color': LAB['rule'],
     'grid.linestyle': '-',
     'grid.linewidth': 0.6,
-    'grid.alpha': 0.5,
+    'grid.alpha': 0.55,
     'xtick.color': LAB['mute'],
     'ytick.color': LAB['mute'],
     'xtick.labelsize': 9,
     'ytick.labelsize': 9,
+    'xtick.major.size': 0,
+    'ytick.major.size': 0,
+    'xtick.direction': 'out',
     'figure.facecolor': LAB['paperbg'],
     'axes.facecolor': LAB['paperbg'],
     'savefig.facecolor': LAB['paperbg'],
     'legend.frameon': False,
     'legend.fontsize': 9,
+    'patch.linewidth': 0,
 })
+
+
+def _style_axes(ax):
+    """Add a subtle left margin rule and align-left title."""
+    for spine in ('left',):
+        if ax.spines.get(spine) is not None:
+            ax.spines[spine].set_visible(False)
+    ax.spines['bottom'].set_color(LAB['rule'])
+    ax.spines['bottom'].set_linewidth(0.8)
 
 
 def save(fig, slug, csv_rows=None, csv_header=None):
