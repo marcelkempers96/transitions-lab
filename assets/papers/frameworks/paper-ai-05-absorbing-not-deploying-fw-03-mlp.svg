@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Multi-level perspective</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Geels (2002, 2011) applied to Cluster 5 AI</text>
+<rect x="60" y="70" width="440" height="60" rx="4" fill="#1F3A60" fill-opacity="0.08" stroke="none"/>
+<rect x="60" y="70" width="440" height="60" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="90" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">LANDSCAPE</text>
+<text x="280.0" y="108" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Climate pressure · strategic autonomy · demographic change</text>
+<rect x="60" y="150" width="440" height="100" rx="4" fill="#E2A93B" fill-opacity="0.15" stroke="none"/>
+<rect x="60" y="150" width="440" height="100" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="170" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">REGIME</text>
+<text x="280.0" y="188" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Cluster 5 firms: utilities, automotive engineering, grid operators, mobility specialists</text>
+<text x="280.0" y="206" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">20-year asset cycles · safety procurement · incumbent IT stacks</text>
+<text x="280.0" y="232" font-size="9" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">LOCK-IN points: compliance, interoperability, legacy procurement</text>
+<rect x="60" y="270" width="440" height="70" rx="4" fill="#1F3A60" fill-opacity="0.14" stroke="none"/>
+<rect x="60" y="270" width="440" height="70" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="290" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">NICHES</text>
+<text x="280.0" y="308" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">AI start-ups · consulting pilots · regulatory sandboxes · open-weights research</text>
+<text x="280.0" y="324" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Where novel practices stabilise before challenging the regime</text>
+<line x1="230.0" y1="135" x2="230.0" y2="150"/><path d="M 226.0 143.0 L 230.0 150 L 234.0 143.0"/>
+<text x="250.0" y="142" font-size="8.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">pressure</text>
+<line x1="330.0" y1="270" x2="330.0" y2="255"/><path d="M 334.0 262.0 L 330.0 255 L 326.0 262.0"/>
+<text x="345.0" y="260" font-size="8.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">experiments</text>
+</svg>

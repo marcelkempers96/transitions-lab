@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Switch-cost framework</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Rider-side decisions × asset characteristics</text>
+<rect x="110" y="90" width="340" height="220" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<line x1="280.0" y1="90" x2="280.0" y2="310"/>
+<line x1="110" y1="200.0" x2="450" y2="200.0"/>
+<text x="195.0" y="121.0" font-size="8" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">LOW COST · LOW RISK</text>
+<text x="195.0" y="139.0" font-size="11" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Easy switch</text>
+<text x="195.0" y="159.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Phones, PAYG solar</text>
+<text x="365.0" y="121.0" font-size="8" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">HIGH COST · LOW RISK</text>
+<text x="365.0" y="139.0" font-size="11" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Rational switch</text>
+<text x="365.0" y="159.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Electric motorcycles</text>
+<text x="195.0" y="231.0" font-size="8" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">LOW COST · HIGH RISK</text>
+<text x="195.0" y="249.0" font-size="11" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Avoided switch</text>
+<text x="195.0" y="269.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Water platforms</text>
+<text x="365.0" y="231.0" font-size="8" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">HIGH COST · HIGH RISK</text>
+<text x="365.0" y="249.0" font-size="11" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Blocked switch</text>
+<text x="365.0" y="269.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Grid connection</text>
+<text x="280.0" y="80" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">← low switch cost        high switch cost →</text>
+<text x="98" y="200.0" font-size="9" font-weight="400" stroke="none" fill="#1F3A60" transform="rotate(-90 98 200.0)" text-anchor="middle">← low risk        high risk →</text>
+</svg>

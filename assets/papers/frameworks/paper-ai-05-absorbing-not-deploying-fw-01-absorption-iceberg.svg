@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Deployment vs absorption</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">What the EC KPI measures and what it misses</text>
+<line x1="60" y1="160" x2="500" y2="160" stroke-dasharray="4 3"/>
+<text x="50" y="164" font-size="8" font-weight="400" text-anchor="end" stroke="none" fill="#1F3A60">waterline</text>
+<path d="M 160 160 L 280 60 L 400 160 L 340 320 L 220 320 Z" fill="#F6F5F2" stroke="currentColor" stroke-width="1.8"/>
+<text x="280" y="100" font-size="12" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">DEPLOYMENT</text>
+<text x="280" y="118" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">one model, in operation</text>
+<text x="280" y="132" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">(what the Eurostat question asks)</text>
+<text x="280" y="190" font-size="12" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">ABSORPTION</text>
+<text x="280" y="208" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">processes restructured</text>
+<text x="280" y="222" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">roles redefined</text>
+<text x="280" y="236" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">procurement redesigned</text>
+<text x="280" y="250" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">measurement dashboards built</text>
+<text x="280" y="264" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">compensation structures re-routed</text>
+<text x="280" y="290" font-size="9.5" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">3× larger than deployment</text>
+<text x="280" y="304" font-size="9.5" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">and slower</text>
+</svg>

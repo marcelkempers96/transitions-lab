@@ -176,6 +176,21 @@ The informal-sector income volatility that is the specific risk the switchable-c
 
 <span id="frame-fi"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- PAYG originations across the four lead African markets passed \$890M (Kenya alone) in 2026.
+- M-Kopa\textquoteright{}s Q3 2026 \$250M securitisation is the single largest PAYG structured-finance transaction to date.
+- Livelihood assets (e-motorcycles) have the lowest default rate; information assets (water) the highest 90-day drop-off.
+
+\textbf{Look out for:} Nigerian PSB-licensed PAYG providers scaling beyond the South-West through 2027.
+
+\textbf{How to help:} if you invest in PAYG, pool receivables across operators before securitising — single-operator notes are too thin.
+
+\textbf{Read for more:} Lab insight \textit{What the bond secures} (/insight-what-the-bond-secures).
+\end{tipsbox}
+```
+
 ## 2. Credit, collateral and the formal/informal boundary
 
 ### 2.1 The traditional collateral problem
@@ -470,6 +485,19 @@ The Study's contribution is three-part. Conceptually, we argue that the switchab
 <span id="frame"></span>
 
 ## 4. Analytical framework
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-study-02-asset-switch-economy-fw-01-credit-spiral.pdf}\caption*{\footnotesize\textbf{Figure. The credit-collateral-formalisation spiral.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-study-02-asset-switch-economy-fw-02-value-chain.pdf}\caption*{\footnotesize\textbf{Figure. The PAYG value chain: operator → borrower → platform → investor.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-study-02-asset-switch-economy-fw-03-three-buckets.pdf}\caption*{\footnotesize\textbf{Figure. The asset-switch economy: three product buckets with distinct unit economics.}}\end{figure}
+```
 
 <span id="frame-collateral"></span>
 

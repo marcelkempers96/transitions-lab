@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="30" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Quadruple Helix</text>
+<text x="280.0" y="50" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Co-innovation across four social spheres (Carayannis &amp; Campbell 2009)</text>
+<circle cx="280.0" cy="160.0" r="70" fill="#1F3A60" fill-opacity="0.18" stroke="#1F3A60" stroke-width="1.8"/>
+<circle cx="345.0" cy="215.0" r="70" fill="#E2A93B" fill-opacity="0.18" stroke="#E2A93B" stroke-width="1.8"/>
+<circle cx="215.0" cy="215.0" r="70" fill="#9C3718" fill-opacity="0.18" stroke="#9C3718" stroke-width="1.8"/>
+<circle cx="280.0" cy="270.0" r="70" fill="#1D473A" fill-opacity="0.18" stroke="#1D473A" stroke-width="1.8"/>
+<text x="280.0" y="85.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">INDUSTRY</text>
+<text x="280.0" y="97.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Firms, suppliers,</text>
+<text x="280.0" y="107.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">off-takers</text>
+<text x="345.0" y="215.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">ACADEMIA</text>
+<text x="215.0" y="215.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">GOVERNMENT</text>
+<text x="280.0" y="362.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">CIVIL SOCIETY</text>
+<text x="280.0" y="374.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Communities,</text>
+<text x="280.0" y="384.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">NGOs, media</text>
+<text x="175.0" y="215.0" font-size="10" font-weight="bold" text-anchor="end" stroke="none" fill="currentColor">GOVERNMENT</text>
+<text x="175.0" y="227.0" font-size="8.5" font-weight="400" text-anchor="end" stroke="none" fill="#1F3A60">Policy, permits,</text>
+<text x="175.0" y="237.0" font-size="8.5" font-weight="400" text-anchor="end" stroke="none" fill="#1F3A60">procurement</text>
+<text x="385.0" y="215.0" font-size="10" font-weight="bold" text-anchor="start" stroke="none" fill="currentColor">ACADEMIA</text>
+<text x="385.0" y="227.0" font-size="8.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">Universities,</text>
+<text x="385.0" y="237.0" font-size="8.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">research institutes</text>
+<text x="280.0" y="215.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">INNOVATION</text>
+</svg>

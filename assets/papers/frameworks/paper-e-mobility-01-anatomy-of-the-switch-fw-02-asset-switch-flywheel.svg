@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="30" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">The asset-switch flywheel</text>
+<text x="280.0" y="50" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">How PAYG repayment data compounds into scale</text>
+<circle cx="280.0" cy="90.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="90.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">OPERATOR</text>
+<text x="280.0" y="103.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Delivers bike +</text>
+<text x="280.0" y="112.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">swap service</text>
+<circle cx="375.2627944162883" cy="145.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="375.2627944162883" y="145.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">RIDER</text>
+<text x="375.2627944162883" y="158.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Pays per week</text>
+<text x="375.2627944162883" y="167.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">from earnings</text>
+<circle cx="375.2627944162883" cy="255.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="375.2627944162883" y="255.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">DATA</text>
+<text x="375.2627944162883" y="268.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Platform records</text>
+<text x="375.2627944162883" y="277.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">use + repayment</text>
+<circle cx="280.0" cy="310.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="310.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">CREDIT</text>
+<text x="280.0" y="323.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Portfolio graded</text>
+<text x="280.0" y="332.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">and securitised</text>
+<circle cx="184.73720558371173" cy="255.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="184.73720558371173" y="255.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">INVESTOR</text>
+<text x="184.73720558371173" y="268.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Buys notes,</text>
+<text x="184.73720558371173" y="277.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">releases capital</text>
+<circle cx="184.73720558371176" cy="145.0" r="32" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="184.73720558371176" y="145.0" font-size="9" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">NEW BIKES</text>
+<text x="184.73720558371176" y="158.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Reinvested in</text>
+<text x="184.73720558371176" y="167.0" font-size="8" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">next cohort</text>
+<path d="M 295.3 91.1 A 110 110 0 0 1 366.7 132.3"/><path d="M 357.8 129.1 L 366.7 132.3 L 365.7 122.9"/>
+<path d="M 382.0 158.8 A 110 110 0 0 1 382.0 241.2"/><path d="M 380.4 231.9 L 382.0 241.2 L 389.6 235.7"/>
+<path d="M 366.7 267.7 A 110 110 0 0 1 295.3 308.9"/><path d="M 302.5 302.9 L 295.3 308.9 L 303.9 312.8"/>
+<path d="M 264.7 308.9 A 110 110 0 0 1 193.3 267.7"/><path d="M 202.2 270.9 L 193.3 267.7 L 194.3 277.1"/>
+<path d="M 178.0 241.2 A 110 110 0 0 1 178.0 158.8"/><path d="M 179.6 168.1 L 178.0 158.8 L 170.4 164.3"/>
+<path d="M 193.3 132.3 A 110 110 0 0 1 264.7 91.1"/><path d="M 257.5 97.1 L 264.7 91.1 L 256.1 87.2"/>
+<text x="280.0" y="200.0" font-size="11" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">FLYWHEEL</text>
+<text x="280.0" y="214.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">repayment → credit</text>
+</svg>

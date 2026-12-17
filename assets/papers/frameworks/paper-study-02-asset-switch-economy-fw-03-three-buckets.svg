@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">The asset-switch economy: three product buckets</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Comfort / livelihood / information assets have different unit economics</text>
+<rect x="20.0" y="80" width="160" height="30" rx="4" fill="#1F3A60" fill-opacity="0.22" stroke="none"/>
+<rect x="20.0" y="80" width="160" height="240" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="100.0" y="100" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">COMFORT</text>
+<text x="100.0" y="140" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Example</text>
+<text x="100.0" y="156" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Off-grid solar, cookstove</text>
+<line x1="40.0" y1="174" x2="160.0" y2="174"/>
+<text x="100.0" y="190" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Performance</text>
+<text x="100.0" y="206" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Default 11–17%</text>
+<line x1="40.0" y1="224" x2="160.0" y2="224"/>
+<text x="100.0" y="240" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Value to borrower</text>
+<text x="100.0" y="256" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Household utility</text>
+<rect x="200.0" y="80" width="160" height="30" rx="4" fill="#E2A93B" fill-opacity="0.22" stroke="none"/>
+<rect x="200.0" y="80" width="160" height="240" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="100" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">LIVELIHOOD</text>
+<text x="280.0" y="140" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Example</text>
+<text x="280.0" y="156" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">E-motorcycle, farm tool</text>
+<line x1="220.0" y1="174" x2="340.0" y2="174"/>
+<text x="280.0" y="190" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Performance</text>
+<text x="280.0" y="206" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Default 6–11%</text>
+<line x1="220.0" y1="224" x2="340.0" y2="224"/>
+<text x="280.0" y="240" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Value to borrower</text>
+<text x="280.0" y="256" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Daily income</text>
+<rect x="380.0" y="80" width="160" height="30" rx="4" fill="#9C3718" fill-opacity="0.22" stroke="none"/>
+<rect x="380.0" y="80" width="160" height="240" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="460.0" y="100" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">INFORMATION</text>
+<text x="460.0" y="140" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Example</text>
+<text x="460.0" y="156" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Water platform, agri app</text>
+<line x1="400.0" y1="174" x2="520.0" y2="174"/>
+<text x="460.0" y="190" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Performance</text>
+<text x="460.0" y="206" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Drop-off 30–60%</text>
+<line x1="400.0" y1="224" x2="520.0" y2="224"/>
+<text x="460.0" y="240" font-size="8" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Value to borrower</text>
+<text x="460.0" y="256" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Per-use value</text>
+</svg>

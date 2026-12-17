@@ -169,6 +169,21 @@ The dominance of US and Chinese model providers in the base-model segment. The d
 
 <span id="frame-ai"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- EU AI use rose from 8\% (2023) to 20\% (2026) across firms 10+. Strategic sectors lag.
+- Deployment outpaces absorption at roughly 3:1 across Cluster 5 interviews.
+- The binding factor is management attention, not compute or regulation.
+
+\textbf{Look out for:} AI Act enforcement first-wave (2027) and whether it flattens strategic-sector adoption further.
+
+\textbf{How to create change:} if you commission AI in a strategic-sector firm, allocate restructuring budget equal to deployment budget.
+
+\textbf{Read for more:} Lab insight \textit{AI absorptive capacity} (/insight-ai-absorptive-capacity).
+\end{tipsbox}
+```
+
 ## 2. The deployment-vs-absorption distinction
 
 ### 2.1 Why the use statistic is misleading
@@ -458,6 +473,19 @@ The paper's contribution is to decompose the absorption gap into four components
 <span id="frame"></span>
 
 ## 4. Analytical framework
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-ai-05-absorbing-not-deploying-fw-01-absorption-iceberg.pdf}\caption*{\footnotesize\textbf{Figure. Deployment vs absorption — the iceberg model.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-ai-05-absorbing-not-deploying-fw-02-four-component-gap.pdf}\caption*{\footnotesize\textbf{Figure. The four-component absorption gap — the Lab\textquoteright{}s Cluster 5 decomposition.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-ai-05-absorbing-not-deploying-fw-03-mlp.pdf}\caption*{\footnotesize\textbf{Figure. Multi-level perspective (Geels 2002, 2011) applied to Cluster 5.}}\end{figure}
+```
 
 <span id="frame-absorb"></span>
 

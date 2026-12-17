@@ -176,6 +176,21 @@ The share of the world without safely-managed water. The structural under-fundin
 
 <span id="frame-ew"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- 2026 is the year the energy transition definitively outpaced the water transition.
+- Africa\textquoteright{}s water-utility NRW averaged 41\%; six capitals have more than 40\% of population on non-piped supply.
+- Platform-mediated transparency can\textquoteright{}t replace infrastructure, but it can give regulators the real-time evidence they lack.
+
+\textbf{Look out for:} Rwanda WASAC scaling the kiosk-regulation model to Uganda and Tanzania through 2027.
+
+\textbf{How to help:} if you fund water utilities, insist on measurement coverage of the non-metered economy.
+
+\textbf{Read for more:} Lab insights \textit{More than it can plug in} (/insight-more-than-it-can-plug-in) and \textit{Load that grows when hot} (/insight-load-that-grows-when-hot).
+\end{tipsbox}
+```
+
 ## 2. The utility-meter boundary and what sits beyond it
 
 ### 2.1 The informal-sector measurement problem
@@ -448,6 +463,19 @@ MiMaji is a platform the Lab has built with local partners to supply that missin
 <span id="frame"></span>
 
 ## 4. Analytical framework
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-energy-04-water-at-the-household-meter-fw-01-platform-loop.pdf}\caption*{\footnotesize\textbf{Figure. The platform-mediated transparency loop — MiMaji, Nairobi.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-energy-04-water-at-the-household-meter-fw-02-meter-boundary.pdf}\caption*{\footnotesize\textbf{Figure. The utility-meter boundary — formal vs informal water economy.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-energy-04-water-at-the-household-meter-fw-03-three-modalities.pdf}\caption*{\footnotesize\textbf{Figure. Three water delivery modalities compared: home connection, mini-grid, kiosk.}}\end{figure}
+```
 
 <span id="frame-informal"></span>
 

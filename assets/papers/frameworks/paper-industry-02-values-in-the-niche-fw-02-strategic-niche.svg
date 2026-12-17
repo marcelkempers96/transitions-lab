@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="30" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Strategic niche management</text>
+<text x="280.0" y="50" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">The niche's three functions (Kemp, Schot &amp; Hoogma 1998)</text>
+<circle cx="123.2" cy="180.0" r="50" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="123.2" y="177.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">EXPECTATIONS</text>
+<text x="123.2" y="192.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Shared, specific,</text>
+<text x="123.2" y="203.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">high-quality</text>
+<circle cx="280.0" cy="151.2" r="50" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="148.2" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">NETWORKS</text>
+<text x="280.0" y="163.2" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Deep, broad,</text>
+<text x="280.0" y="174.2" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">resourceful</text>
+<circle cx="436.8" cy="180.0" r="50" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="436.8" y="177.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">LEARNING</text>
+<text x="436.8" y="192.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">First + second order</text>
+<text x="436.8" y="203.0" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">(assumptions as well</text>
+<path d="M 173.2 180.0 Q 201.6 126.19999999999999 230.0 151.2"/><path d="M 225.6 157.9 L 230.0 151.2 L 221.9 150.8"/>
+<path d="M 330.0 151.2 Q 358.4 126.19999999999999 386.8 180.0"/><path d="M 378.7 180.4 L 386.8 180.0 L 382.4 173.3"/>
+<path d="M 386.8 220.0 Q 280.0 250.0 173.2 220.0"/><path d="M 180.2 216.0 L 173.2 220.0 L 180.2 224.0"/>
+<rect x="168.0" y="280.8" width="224.0" height="46" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<rect x="168.0" y="280.8" width="224.0" height="46" rx="4" fill="#E2A93B" fill-opacity="0.14" stroke="none"/>
+<text x="280.0" y="296.8" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">PROTECTED NICHE</text>
+<text x="280.0" y="310.8" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">from which the technology can mature</text>
+<line x1="123.2" y1="230.0" x2="196.0" y2="280.8"/><path d="M 188.0 280.1 L 196.0 280.8 L 192.5 273.5"/>
+<line x1="280.0" y1="201.2" x2="280.0" y2="280.8"/><path d="M 276.0 273.8 L 280.0 280.8 L 284.0 273.8"/>
+<line x1="436.8" y1="230.0" x2="364.0" y2="280.8"/><path d="M 367.5 273.5 L 364.0 280.8 L 372.0 280.1"/>
+</svg>

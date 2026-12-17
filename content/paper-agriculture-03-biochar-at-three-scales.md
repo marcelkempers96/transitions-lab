@@ -168,6 +168,21 @@ The number of smallholder farms. The per-hectare fertiliser gap between high- an
 
 <span id="frame-ag"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- 2026 is the first year carbon-farming policy moved from aspirational to measured.
+- Certified biochar production tripled since 2024; verification cost still binds smallholder participation.
+- The chemistry is settled; the economics of landing biochar on the field is not.
+
+\textbf{Look out for:} Boomitra-style remote-sensing-primary VCS methodologies maturing through 2027.
+
+\textbf{How to create change:} fund association-level MRV infrastructure, not individual-farmer enrolment.
+
+\textbf{Read for more:} Lab insights \textit{Who buys the outcome} (/insight-who-buys-the-outcome) and \textit{Doesn\textquoteright{}t wait for you to rebuild} (/insight-doesnt-wait-for-you-to-rebuild).
+\end{tipsbox}
+```
+
 ## 2. The soil, the farm, and the carbon question
 
 ### 2.1 What biochar is and why it is contested
@@ -453,6 +468,19 @@ The three cases share the chemistry and differ in almost everything else. The fr
 <span id="frame"></span>
 
 ## 4. Analytical framework
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-agriculture-03-biochar-at-three-scales-fw-01-three-scales.pdf}\caption*{\footnotesize\textbf{Figure. Three scales, one chemistry — smallholder (Lombok), pilot (Charcotec), industrial (Waste4ME).}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-agriculture-03-biochar-at-three-scales-fw-02-binding-constraint.pdf}\caption*{\footnotesize\textbf{Figure. The binding-constraint lens — four screening questions.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-agriculture-03-biochar-at-three-scales-fw-03-aggregation-toc.pdf}\caption*{\footnotesize\textbf{Figure. Theory of change for smallholder cooperative aggregation.}}\end{figure}
+```
 
 <span id="frame-char"></span>
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="30" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">Platform-mediated transparency loop</text>
+<text x="280.0" y="50" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">MiMaji in Nairobi</text>
+<circle cx="280.0" cy="100.0" r="36" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="280.0" y="100.0" font-size="9.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">BUYER</text>
+<text x="280.0" y="113.0" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Opens comparator</text>
+<text x="280.0" y="122.0" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">before fetching</text>
+<circle cx="370.35036904803957" cy="165.64338553438" r="36" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="370.35036904803957" y="165.64338553438" font-size="9.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">PRICE</text>
+<text x="370.35036904803957" y="178.64338553438" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Posted by</text>
+<text x="370.35036904803957" y="187.64338553438" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">nearest kiosks</text>
+<circle cx="335.8395989677849" cy="271.85661446562" r="36" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="335.8395989677849" y="271.85661446562" font-size="9.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">DECISION</text>
+<text x="335.8395989677849" y="284.85661446562" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Which kiosk,</text>
+<text x="335.8395989677849" y="293.85661446562" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">how many jerrycans</text>
+<circle cx="224.16040103221508" cy="271.85661446562" r="36" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="224.16040103221508" y="271.85661446562" font-size="9.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">VERIFY</text>
+<text x="224.16040103221508" y="284.85661446562" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Buyer confirms</text>
+<text x="224.16040103221508" y="293.85661446562" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">posted price on arrival</text>
+<circle cx="189.6496309519604" cy="165.64338553438" r="36" fill="#F6F5F2" stroke="currentColor" stroke-width="1.5"/>
+<text x="189.6496309519604" y="165.64338553438" font-size="9.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">FEED</text>
+<text x="189.6496309519604" y="178.64338553438" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Utility receives</text>
+<text x="189.6496309519604" y="187.64338553438" font-size="8.3" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">parallel evidence</text>
+<path d="M 296.5 101.4 A 95 95 0 0 1 363.9 150.4"/><path d="M 355.7 145.7 L 363.9 150.4 L 364.5 141.0"/>
+<path d="M 374.1 181.8 A 95 95 0 0 1 348.3 261.0"/><path d="M 350.3 251.8 L 348.3 261.0 L 357.5 258.7"/>
+<path d="M 321.6 280.4 A 95 95 0 0 1 238.4 280.4"/><path d="M 247.7 279.4 L 238.4 280.4 L 243.4 288.4"/>
+<path d="M 211.7 261.0 A 95 95 0 0 1 185.9 181.8"/><path d="M 189.8 190.4 L 185.9 181.8 L 179.9 189.0"/>
+<path d="M 196.1 150.4 A 95 95 0 0 1 263.5 101.4"/><path d="M 256.5 107.8 L 263.5 101.4 L 254.8 97.9"/>
+<text x="280.0" y="195.0" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">PRICE</text>
+<text x="280.0" y="208.0" font-size="9" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">transparency</text>
+</svg>

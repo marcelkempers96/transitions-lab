@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">The utility-meter boundary</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">What sits beyond the measured economy</text>
+<rect x="40" y="80" width="220" height="230" rx="4" fill="#1F3A60" fill-opacity="0.12" stroke="none"/>
+<rect x="40" y="80" width="220" height="230" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="150" y="100" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">FORMAL (metered)</text>
+<text x="150" y="130" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Utility</text>
+<text x="150" y="148" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Tariff regulation</text>
+<text x="150" y="166" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Volumetric data</text>
+<text x="150" y="184" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Audit trail</text>
+<text x="150" y="210" font-size="9" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">What the regulator sees</text>
+<rect x="300" y="80" width="220" height="230" rx="4" fill="#E2A93B" fill-opacity="0.15" stroke="none"/>
+<rect x="300" y="80" width="220" height="230" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="410" y="100" font-size="10" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">INFORMAL (unmetered)</text>
+<text x="410" y="130" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Kiosks, vendors</text>
+<text x="410" y="148" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Negotiated price</text>
+<text x="410" y="166" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· No continuous data</text>
+<text x="410" y="184" font-size="9.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">· Word-of-mouth</text>
+<text x="410" y="210" font-size="9" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">What the regulator cannot see</text>
+<line x1="280" y1="80" x2="280" y2="310" stroke-dasharray="4 3"/>
+<text x="280" y="70" font-size="8.5" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">METER BOUNDARY</text>
+<path d="M 260 260 Q 280.0 275 300 260"/><path d="M 293.0 264.0 L 300 260 L 293.0 256.0"/>
+<text x="280" y="290" font-size="9" font-weight="700" text-anchor="middle" stroke="none" fill="#1F3A60">Platform-mediated</text>
+<text x="280" y="302" font-size="8.5" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">parallel evidence feed</text>
+</svg>

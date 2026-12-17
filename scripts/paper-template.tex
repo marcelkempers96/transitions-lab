@@ -208,6 +208,26 @@
   \par\vspace{0.4em}
 }
 
+% Tips / takeaways callout: cobalt-blue tinted box with a lightbulb icon.
+% Used for "Look out for...", "How to help...", "Takeaways", "Read for more",
+% "Video to watch" style pullouts.
+\definecolor{tipbg}{HTML}{E8EEF6}
+\definecolor{tipfr}{HTML}{1F3A60}
+\newenvironment{tipsbox}[1]{%
+  \par\vspace{0.6em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=tipbg,colframe=tipfr,
+    boxrule=0pt,arc=3pt,
+    left=14pt,right=14pt,top=10pt,bottom=12pt,
+    borderline west={3pt}{0pt}{tipfr},
+  ]
+  {\monofont\footnotesize\color{tipfr}\MakeUppercase{#1}}\par\vspace{4pt}
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.4em}
+}
+
 % Big number tile: large sans number in programme colour + mono label + line of body.
 \newcommand{\BigNumber}[3]{%
   \par\vspace{0.4em}

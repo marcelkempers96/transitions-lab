@@ -194,6 +194,21 @@ A one-line summary of 2026 in this programme: the policy architecture is in plac
 
 <span id="frame-ce"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- CRMA, CRCF, Clean Industrial Deal: the policy architecture is in place.
+- Capacity is being built but default-rate risk at 23 of 60 CRMA projects.
+- The circular economy frame is useful only if it names binding constraints.
+
+\textbf{What to look out for:} the 2026 Article 27 inventories — they are the first time the EU measures what lives in mine-waste at the member-state level.
+
+\textbf{Read for more:} Lab insight \textit{Strategic projects are not yet financeable} (/insight-strategic-not-financeable).
+
+\textbf{A video to watch:} \textit{The Moerdijk Pyrolyse Proeftuin} (short Lab film) — why the three-firm cluster model matters.
+\end{tipsbox}
+```
+
 ## 2. The circular economy as unifying frame
 
 
@@ -476,6 +491,19 @@ Section 2 sets out the analytical framework. Section 3 describes the case and th
 <span id="frame"></span>
 
 ## 4. Analytical framework for the Moerdijk case
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-industry-02-values-in-the-niche-fw-01-circular-loop.pdf}\caption*{\footnotesize\textbf{Figure. The circular economy loop — the frame around every chapter of this Report.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-industry-02-values-in-the-niche-fw-02-strategic-niche.pdf}\caption*{\footnotesize\textbf{Figure. Strategic Niche Management: the three functions a protected niche has to carry.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-industry-02-values-in-the-niche-fw-03-quadruple-helix.pdf}\caption*{\footnotesize\textbf{Figure. Quadruple Helix: four social spheres whose co-innovation the Moerdijk niche depends on.}}\end{figure}
+```
 
 The paper combines three analytical strands: strategic niche management, the Quadruple Helix model of innovation systems, and the values-in-design approach to responsible innovation. Each handles a different aspect of what a new technology meets as it tries to scale, and the three together allow us to separate what is technically done from what is institutionally and normatively still being negotiated.
 

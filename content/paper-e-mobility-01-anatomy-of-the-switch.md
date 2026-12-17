@@ -173,6 +173,21 @@ The informal transport labour force that owns and operates the overwhelming majo
 
 <span id="frame-em"></span>
 
+
+```{=latex}
+\begin{tipsbox}{IN SHORT · CHAPTER 1 TAKEAWAYS}
+- Kenya + Uganda now lead African 2W electrification; Nigeria lags on price-parity.
+- Payback is binding — 33 months in Nigeria, 14 months in Kenya.
+- The constraint is credit availability for the under-banked rider, not the vehicle itself.
+
+\textbf{Look out for:} Kenya NTSA + Rwanda RURA portability standard conversations in 2027.
+
+\textbf{How to help:} if you fund or implement e-mobility, prioritise SACCO-mediated credit architectures over individual lending.
+
+\textbf{Read for more:} Lab insights \textit{Ten winners, slowest} (/insight-ten-winners-slowest) and \textit{The agent pays} (/insight-when-the-agent-pays).
+\end{tipsbox}
+```
+
 ## 2. The electric two-wheeler as the fastest-moving transition
 
 
@@ -605,6 +620,19 @@ The remainder of the paper is organised as follows. Section 2 sets out the six-d
 <span id="frame"></span>
 
 ## 4. The switch, as six decisions
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-e-mobility-01-anatomy-of-the-switch-fw-01-six-decisions.pdf}\caption*{\footnotesize\textbf{Figure. The switch as six decisions — Lab Nairobi fieldwork (n=23 riders, 2026).}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-e-mobility-01-anatomy-of-the-switch-fw-02-asset-switch-flywheel.pdf}\caption*{\footnotesize\textbf{Figure. The asset-switch flywheel — how PAYG repayment compounds into investment.}}\end{figure}
+```
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-e-mobility-01-anatomy-of-the-switch-fw-03-switch-cost.pdf}\caption*{\footnotesize\textbf{Figure. Switch-cost framework — rider decisions by cost × risk quadrant.}}\end{figure}
+```
 
 <p class="paper-lead">A rider does not choose between petrol and electric. A rider, over a period of weeks or months, chooses whether to take a credit instrument whose collateral is switchable; whether to depend on a fuel source that is not sold at every corner; whether to travel to a fixed point to refuel rather than a point of their own choosing; whether to trust a repair chain whose last-mile fundi is not yet trained; whether to join a savings co-operative that controls both their credit and their access to the city centre; and, as a continuous decision, whether the payment schedule the lender has set is survivable in a bad week. These six are the decisions the switch is actually made out of.</p>
 

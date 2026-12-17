@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" font-family="IBM Plex Sans, Hanken Grotesk, sans-serif">
+<text x="280.0" y="28" font-size="14" font-weight="bold" text-anchor="middle" stroke="none" fill="currentColor">The binding-constraint lens</text>
+<text x="280.0" y="48" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">Four screening questions (Rodrik, Hausmann, Velasco 2005 — adapted)</text>
+<rect x="70.0" y="80" width="420" height="44" rx="4" fill="#E2A93B" fill-opacity="0.14" stroke="none"/>
+<rect x="70.0" y="80" width="420" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="86.0" y="98" font-size="10" font-weight="bold" text-anchor="start" stroke="none" fill="currentColor">1. PRESENT?</text>
+<text x="86.0" y="114" font-size="9.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">Is the constraint present at the relevant scale?</text>
+<line x1="280.0" y1="125" x2="280.0" y2="136"/><path d="M 276.0 129.0 L 280.0 136 L 284.0 129.0"/>
+<text x="302.0" y="133" font-size="8.5" font-weight="700" text-anchor="start" stroke="none" fill="#1F3A60">YES</text>
+<path d="M 496.0 102.0 L 510.0 102.0"/>
+<text x="530.0" y="106.0" font-size="9" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">NO → not binding</text>
+<rect x="70.0" y="138" width="420" height="44" rx="4" fill="#E2A93B" fill-opacity="0.14" stroke="none"/>
+<rect x="70.0" y="138" width="420" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="86.0" y="156" font-size="10" font-weight="bold" text-anchor="start" stroke="none" fill="currentColor">2. SUFFICIENT?</text>
+<text x="86.0" y="172" font-size="9.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">Would removing it change uptake by 20%+?</text>
+<line x1="280.0" y1="183" x2="280.0" y2="194"/><path d="M 276.0 187.0 L 280.0 194 L 284.0 187.0"/>
+<text x="302.0" y="191" font-size="8.5" font-weight="700" text-anchor="start" stroke="none" fill="#1F3A60">YES</text>
+<path d="M 496.0 160.0 L 510.0 160.0"/>
+<text x="530.0" y="164.0" font-size="9" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">NO → not binding</text>
+<rect x="70.0" y="196" width="420" height="44" rx="4" fill="#E2A93B" fill-opacity="0.14" stroke="none"/>
+<rect x="70.0" y="196" width="420" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="86.0" y="214" font-size="10" font-weight="bold" text-anchor="start" stroke="none" fill="currentColor">3. UPSTREAM?</text>
+<text x="86.0" y="230" font-size="9.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">Does it sit upstream of observed symptoms?</text>
+<line x1="280.0" y1="241" x2="280.0" y2="252"/><path d="M 276.0 245.0 L 280.0 252 L 284.0 245.0"/>
+<text x="302.0" y="249" font-size="8.5" font-weight="700" text-anchor="start" stroke="none" fill="#1F3A60">YES</text>
+<path d="M 496.0 218.0 L 510.0 218.0"/>
+<text x="530.0" y="222.0" font-size="9" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">NO → not binding</text>
+<rect x="70.0" y="254" width="420" height="44" rx="4" fill="#E2A93B" fill-opacity="0.14" stroke="none"/>
+<rect x="70.0" y="254" width="420" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="86.0" y="272" font-size="10" font-weight="bold" text-anchor="start" stroke="none" fill="currentColor">4. UNRELAXED?</text>
+<text x="86.0" y="288" font-size="9.5" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">Would actors leave it in place without help?</text>
+<path d="M 496.0 276.0 L 510.0 276.0"/>
+<text x="530.0" y="280.0" font-size="9" font-weight="400" text-anchor="start" stroke="none" fill="#1F3A60">NO → not binding</text>
+<text x="280.0" y="320" font-size="10" font-weight="400" text-anchor="middle" stroke="none" fill="#1F3A60">⟶ Only a candidate that passes all four is the binding constraint</text>
+</svg>
