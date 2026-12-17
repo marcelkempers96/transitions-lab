@@ -192,7 +192,8 @@
     % title block
     \node[anchor=north west,inner sep=0,text width=166mm,text=\rita@coverfg,align=left]
       at ($(current page.north west)+(22mm,-62mm)$) {%
-        {\sffamily\fontsize{28}{32}\selectfont\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 \rita@title\par}
+        {\sffamily\fontsize{30}{34}\selectfont\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 \rita@title\par}
+        \vspace{3mm}{\sffamily\fontsize{24}{28}\selectfont 2026 \rita@kind\par}
         \ifx\rita@subtitle\empty\else\vspace{6mm}{\sffamily\fontsize{15}{19}\selectfont\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 \rita@subtitle\par}\fi
         \vspace{12mm}{\sffamily\fontsize{13}{17}\selectfont Written by \rita@authors\par}};
     % footer band
@@ -343,6 +344,7 @@
   \clearpage\thispagestyle{fancy}%
   {\ttfamily\scriptsize\color{ritamute}\MakeUppercase{Transitions Lab 2026 \rita@kind\ No.\ \rita@number\ \textperiodcentered\ \rita@date\ \textperiodcentered\ \rita@progname}\par}
   \vspace{5mm}{\sffamily\fontsize{24}{28}\selectfont\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000 \rita@title\par}
+  \vspace{1mm}{\sffamily\fontsize{18}{22}\selectfont 2026 \rita@kind\par}
   \ifx\rita@subtitle\empty\else\vspace{3mm}{\sffamily\fontsize{14}{18}\selectfont\color{ritaink}\raggedright \rita@subtitle\par}\fi
   \vspace{12mm}
   {\sffamily\bfseries\large Abstract\par}\vspace{1.5mm}{\color{ritaprog}\rule{18mm}{2pt}}\par\vspace{4mm}
