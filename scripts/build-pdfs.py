@@ -204,7 +204,7 @@ def translate_body(md: str, slug: str) -> str:
     # Abstract: wrap in LabelledHeading
     def _abstract(m):
         txt = strip_html_entities(re.sub(r'<[^>]+>', '', m.group(1)).strip())
-        return '\n```{=latex}\n\\LabelledHeading{Abstract}\n```\n\n' + txt + '\n\n'
+        return '\n```{=latex}\n\\clearpage\\LabelledHeading{Abstract}\n```\n\n' + txt + '\n\n'
     md = re.sub(r'<p class="paper-abstract">(.*?)</p>', _abstract, md, flags=re.S)
 
     # Keywords: translate as a small sand table row
