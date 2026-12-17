@@ -8,3 +8,6 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# Intermediate PDFs inside the tex/ build dir; canonical copies live in outputs/pdfs/
+rita-style/tex/*.pdf

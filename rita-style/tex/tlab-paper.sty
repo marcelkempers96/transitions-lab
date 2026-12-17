@@ -94,11 +94,20 @@
   \refstepcounter{section}%
   \vspace*{0pt}
   {\monofont\footnotesize\color{mute}CHAPTER \twodigits{section}}\par\vspace{0.4em}
-  \noindent\begin{minipage}[t]{0.65\textwidth}\vspace{0pt}
-    {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2}\labsub{#3}\par
-  \end{minipage}\hfill
-  \ifx\relax#4\relax\else
-    \begin{minipage}[t]{0.32\textwidth}\vspace{0pt}
+  \def\tlab@illus{#4}%
+  \ifx\tlab@illus\empty
+    % no illustration — title takes full page width, ragged-right so no
+    % mid-word break even for long titles like "Batteries, charging & swap infrastructure"
+    \noindent\begin{minipage}[t]{\linewidth}\vspace{0pt}
+      \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+      {\titlefont\fontsize{28pt}{32pt}\selectfont\color{ink}#2}\labsub{#3}\par
+    \end{minipage}
+  \else
+    \noindent\begin{minipage}[t]{0.63\textwidth}\vspace{0pt}
+      \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+      {\titlefont\fontsize{28pt}{32pt}\selectfont\color{ink}#2}\labsub{#3}\par
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.33\textwidth}\vspace{0pt}
       \raggedleft\includegraphics[width=\linewidth]{#4}
     \end{minipage}
   \fi
@@ -113,6 +122,22 @@
   \refstepcounter{labsub}%
   \par\vspace{1.0em}
   {\titlefont\normalsize\color{ink}\thelabsub\quad #1}{\lightfont\normalsize\color{prg}: #2}\par\vspace{0.3em}
+}
+
+% ── Key messages row (shared) ─────────────────────────────────────────
+% \labkeymsg{NN}{title}{body} — 5 of these per Key messages page.
+% Left cell is a fixed 22mm box so the oversize numeral never pushes the
+% body minipage into the right margin; body cell takes whatever remains.
+\newcommand{\labkeymsg}[3]{%
+  \noindent
+  \begin{minipage}[t]{22mm}\vspace{0pt}%
+    \makebox[22mm][l]{\lightfont\fontsize{42pt}{46pt}\selectfont\color{mute}#1}%
+  \end{minipage}\hspace{4mm}%
+  \begin{minipage}[t]{\dimexpr\linewidth-26mm\relax}\vspace{0.3em}%
+    {\titlefont\fontsize{14pt}{18pt}\selectfont\color{ink}\raggedright #2\par}\vspace{0.4em}
+    {\fontsize{10.5pt}{14pt}\selectfont #3\par}
+  \end{minipage}\par\vspace{1.1em}%
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}%
 }
 
 % ── IN SHORT box ──────────────────────────────────────────────────────
