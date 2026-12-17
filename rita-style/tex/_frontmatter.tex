@@ -15,24 +15,29 @@
   \thispagestyle{empty}
   \pagecolor{prg}\color{white}
   \vspace*{-1.2cm}
-  % Top row: Transitions Lab logo (left) + 2026 REPORT kicker and big report
-  % number (right). The logo is the white-transparent horizontal lockup so it
-  % sits cleanly on the programme-coloured cover.
-  \noindent\begin{minipage}[t]{0.5\textwidth}
+  % Top row: Transitions Lab logo top-left, "2026 REPORT" kicker + large
+  % report number top-right. Both minipages are bottom-aligned (b) so the
+  % oversize numeral sits on the same baseline as the logo rather than
+  % pushing down into the title area.
+  \noindent\begin{minipage}[b]{0.5\textwidth}
     \raggedright
     \includegraphics[height=14mm]{../../assets/brand/logo-stacked-white-trim.png}
   \end{minipage}%
-  \begin{minipage}[t]{0.5\textwidth}
+  \begin{minipage}[b]{0.5\textwidth}
     \raggedleft
-    {\monofont\footnotesize\color{white}2026 REPORT}\\[4pt]
-    {\titlefont\fontsize{56pt}{58pt}\selectfont\color{white}\textbf{\tlabreportno}}
+    {\monofont\footnotesize\color{white}2026 REPORT}\\[2pt]
+    {\titlefont\fontsize{44pt}{44pt}\selectfont\color{white}\textbf{\tlabreportno}}
   \end{minipage}
-  \vspace{1.8cm}
-  % Title + deck
-  \noindent{\titlefont\fontsize{38pt}{44pt}\selectfont\color{white}\raggedright\tlabtitle\par}
-  \vspace{0.6cm}
-  \noindent{\lightfont\fontsize{15pt}{20pt}\selectfont\color{white}\raggedright\tlabsubtitle\par}
-  \vspace{0.8cm}
+  \par\vspace{2.6cm}
+  % Title — full width, raggedright, no hyphenation; set after enough
+  % vertical clearance that it never collides with the top-right number.
+  \noindent{\titlefont\fontsize{44pt}{50pt}\selectfont\color{white}\raggedright
+    \hyphenpenalty=10000\exhyphenpenalty=10000\tlabtitle\par}
+  \vspace{0.7cm}
+  % Enlarged 2026 summary deck — bigger, lighter weight, programme-paper
+  % readability
+  \noindent{\lightfont\fontsize{22pt}{28pt}\selectfont\color{white}\raggedright\tlabsubtitle\par}
+  \vspace{1.0cm}
   \noindent{\monofont\footnotesize\color{white}WRITTEN BY THE RESEARCH TEAM AT TRANSITIONS LAB}
   \vfill
   % Hero illustration
