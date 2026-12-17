@@ -70,23 +70,25 @@
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}}
 
 % ── Section titles ─────────────────────────────────────────────────────
-% Our chapter / section headings in markdown already carry their own
-% numbers ("## 1. Industry & materials..."), so disable LaTeX's own
-% automatic numbering and the TOC numbering prefix. secnumdepth=-2 is
-% below \part level, so nothing is numbered automatically.
+% Markdown headings carry their own numbers; disable auto numbering.
+% Every top-level chapter (\section) starts on a new page and uses the
+% programme colour. Subsections stay compact and in ink.
 \setcounter{secnumdepth}{-2}
 \usepackage{titlesec}
-\titleformat{\section}
-  {\titlefont\LARGE\color{ink}}
-  {}{0em}{}
+\titleformat{\section}[block]
+  {\titlefont\fontsize{30pt}{34pt}\selectfont\color{coverbg}}
+  {}{0em}
+  {}
+  [{\vspace{0.3em}\noindent\textcolor{coverbg}{\rule{3.2cm}{3pt}}\vspace{0.3em}}]
 \titleformat{\subsection}
-  {\titlefont\large\color{ink}}
+  {\titlefont\Large\color{ink}}
   {}{0em}{}
 \titleformat{\subsubsection}
-  {\titlefont\normalsize\color{ink}}
+  {\titlefont\normalsize\color{coverbg}}
   {}{0em}{}
-\titlespacing*{\section}{0pt}{2em}{0.7em}
-\titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
+\titlespacing*{\section}{0pt}{0em}{0.9em}
+\titlespacing*{\subsection}{0pt}{1.6em}{0.4em}
+\titlespacing*{\subsubsection}{0pt}{1.0em}{0.3em}
 
 % Big labelled heading with sun-coloured rule, for Contents, Credits,
 % Abstract, Key messages, References.
@@ -98,21 +100,21 @@
   \vspace{1em}
 }
 
-% ── TOC with dot leaders ───────────────────────────────────────────────
+% ── TOC with dot leaders (celebrated: programme colour on chapters) ───
 \usepackage{tocloft}
 \renewcommand{\contentsname}{}
-\renewcommand{\cftsecfont}{\titlefont\color{ink}}
-\renewcommand{\cftsecpagefont}{\monofont\color{mute}}
-\renewcommand{\cftsubsecfont}{\color{mute}}
+\renewcommand{\cftsecfont}{\titlefont\large\color{coverbg}}
+\renewcommand{\cftsecpagefont}{\monofont\large\color{coverbg}}
+\renewcommand{\cftsubsecfont}{\color{ink}}
 \renewcommand{\cftsubsecpagefont}{\monofont\color{mute}\small}
-\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
-\renewcommand{\cftsubsecleader}{\cftdotfill{\cftdotsep}}
-\renewcommand{\cftdotsep}{2}
-\cftsetpnumwidth{2.3em}
-\setlength{\cftbeforesecskip}{0.55em}
-\setlength{\cftbeforesubsecskip}{0.15em}
-\cftsetindents{section}{0pt}{2.1em}
-\cftsetindents{subsection}{2.1em}{2.5em}
+\renewcommand{\cftsecleader}{\titlefont\color{coverbg!30}\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsubsecleader}{\color{rule}\cftdotfill{\cftdotsep}}
+\renewcommand{\cftdotsep}{2.5}
+\cftsetpnumwidth{2.6em}
+\setlength{\cftbeforesecskip}{0.85em}
+\setlength{\cftbeforesubsecskip}{0.2em}
+\cftsetindents{section}{0pt}{0em}
+\cftsetindents{subsection}{1.2em}{2.5em}
 
 % ── Hyperlinks ─────────────────────────────────────────────────────────
 \usepackage[hidelinks,unicode,bookmarks=true]{hyperref}
@@ -192,31 +194,30 @@
   \par\vspace{0.4em}
 }
 
-% Big number tile: large sans number + mono label + one-line body.
-% Usage in LaTeX: \BigNumber{35.7 TWh}{SOLAR GENERATION, 2024}{Up elevenfold from 2015.}
+% Big number tile: large sans number in programme colour + mono label + line of body.
 \newcommand{\BigNumber}[3]{%
   \par\vspace{0.4em}
   \noindent\begin{minipage}[t]{\linewidth}
-    \textcolor{sun}{\rule{2cm}{2pt}}\par
+    \textcolor{coverbg}{\rule{2.4cm}{2.5pt}}\par
     \vspace{3pt}
-    {\titlefont\fontsize{30pt}{32pt}\selectfont\color{ink}#1\par}
-    \vspace{3pt}
+    {\titlefont\fontsize{38pt}{40pt}\selectfont\color{coverbg}#1\par}
+    \vspace{4pt}
     {\monofont\footnotesize\color{mute}#2\par}
     \vspace{3pt}
     {\small #3\par}
   \end{minipage}\par\vspace{0.6em}%
 }
 
-% Big-number row: 4 tiles side-by-side
+% Big-number row: 4 tiles side-by-side, coloured numbers.
 \newcommand{\NumRow}[1]{%
   \par\vspace{0.4em}
   \noindent #1\par\vspace{0.6em}%
 }
 \newcommand{\NumTile}[3]{%
   \begin{minipage}[t]{0.23\linewidth}
-    \textcolor{sun}{\rule{1.6cm}{2pt}}\par\vspace{3pt}
-    {\titlefont\fontsize{22pt}{24pt}\selectfont\color{ink}#1\par}\vspace{3pt}
-    {\monofont\scriptsize\color{mute}#2\par}\vspace{3pt}
+    \textcolor{coverbg}{\rule{1.8cm}{2.4pt}}\par\vspace{3pt}
+    {\titlefont\fontsize{26pt}{28pt}\selectfont\color{coverbg}\raggedright\sloppy #1\par}\vspace{3pt}
+    {\monofont\scriptsize\color{mute}\raggedright #2\par}\vspace{3pt}
     {\scriptsize #3\par}
   \end{minipage}\hfill
 }
@@ -234,22 +235,21 @@
 % See markdown papers for usage examples. Takes 6 args:
 % 1 region tag; 2 title; 3 tile row; 4 narrative; 5 market-today panel;
 % 6 outlook chart block.
-\newcommand{\CPLabel}[1]{\par\vspace{2pt}\textbf{#1:} }
+\newcommand{\CPLabel}[1]{\par\vspace{5pt}\noindent\textcolor{coverbg}{\textbf{#1}}~·~}
 
 \newcommand{\CTile}[2]{%
   \begin{minipage}[t]{0.155\linewidth}
-    \textcolor{sun}{\rule{0.8cm}{1.5pt}}\par\vspace{2pt}
-    {\titlefont\fontsize{12pt}{14pt}\selectfont\color{ink}\raggedright\sloppy #1\par}\vspace{1pt}
+    \textcolor{coverbg}{\rule{0.9cm}{2pt}}\par\vspace{3pt}
+    {\titlefont\fontsize{16pt}{18pt}\selectfont\color{coverbg}\raggedright\sloppy #1\par}\vspace{2pt}
     {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}\raggedright\sloppy #2\par}
   \end{minipage}\hfill
 }
 
-% Wider tile for 3-4 tile rows (company profiles): 22% wide, slightly
-% larger number for the roomier column.
+% Wider tile for 3-4 tile rows (company profiles).
 \newcommand{\CTileW}[2]{%
   \begin{minipage}[t]{0.22\linewidth}
-    \textcolor{sun}{\rule{0.9cm}{1.5pt}}\par\vspace{2pt}
-    {\titlefont\fontsize{14pt}{16pt}\selectfont\color{ink}\raggedright\sloppy #1\par}\vspace{1pt}
+    \textcolor{coverbg}{\rule{1.0cm}{2pt}}\par\vspace{3pt}
+    {\titlefont\fontsize{18pt}{20pt}\selectfont\color{coverbg}\raggedright\sloppy #1\par}\vspace{2pt}
     {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}\raggedright\sloppy #2\par}
   \end{minipage}\hfill
 }
@@ -365,24 +365,28 @@
   \end{tcolorbox}
 }
 
-% Social-enterprise feature: same macro, different label
+% Social-enterprise feature card: larger, uses programme colour, star
+% badge and a left-bar in the programme colour to signal a featured
+% callout. These profiles get page-level emphasis, mirroring the
+% treatment RITA gives to its lead case studies.
 \newcommand{\SocEntProfile}[5]{%
-  \par\vspace{14pt}
+  \par\vspace{18pt}
   \begin{tcolorbox}[
     enhanced,breakable,
-    colback=sand,colframe=sand,
-    boxrule=0pt,arc=0pt,
-    left=14pt,right=14pt,top=10pt,bottom=12pt,
-    borderline west={3pt}{0pt}{tlabforest},
+    colback=coverbg!8,colframe=coverbg,
+    boxrule=1.2pt,arc=4pt,
+    left=18pt,right=18pt,top=16pt,bottom=18pt,
   ]
-  {\monofont\footnotesize\color{tlabforest}SOCIAL ENTERPRISE · \MakeUppercase{#2}}\par
-  \vspace{2pt}
-  {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#1\par}
-  \par\vspace{10pt}
+  {\monofont\footnotesize\color{coverbg}★\, SOCIAL ENTERPRISE · \MakeUppercase{#2}}\par
+  \vspace{4pt}
+  {\titlefont\fontsize{24pt}{26pt}\selectfont\color{coverbg}#1\par}
+  \vspace{4pt}
+  \noindent\textcolor{coverbg}{\rule{3cm}{2pt}}
+  \par\vspace{12pt}
   \noindent #3\par
-  \vspace{10pt}
+  \vspace{12pt}
   {\small #4\par}
-  \vspace{6pt}
+  \vspace{8pt}
   {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}Sources: #5}
   \end{tcolorbox}
 }
