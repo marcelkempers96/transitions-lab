@@ -14,6 +14,7 @@
 \RequirePackage{booktabs}
 \RequirePackage{longtable}
 \RequirePackage{calc}
+\RequirePackage{needspace}
 
 % ── Fonts: IBM Plex Sans, Mono, Serif ──────────────────────────────────
 \RequirePackage{fontspec}
@@ -99,9 +100,13 @@
   \fi
 }
 \newcommand{\chaptertitle}[4]{%
-  \clearpage
+  % Break to a new page ONLY when fewer than ~12 cm remain on this page —
+  % otherwise flow the new chapter directly under the previous one so
+  % short chapters don't leave huge white bottoms. The CHAPTER kicker,
+  % 30pt title, deck and full-width rule are enough visual separation.
+  \par\vspace{1.0em}
+  \needspace{12cm}
   \refstepcounter{section}%
-  \vspace*{0pt}
   {\monofont\footnotesize\color{mute}CHAPTER \twodigits{section}}\par\vspace{0.5em}
   \def\tlab@illus{#4}%
   \ifx\tlab@illus\empty
@@ -284,18 +289,21 @@
 }
 
 % ── Back cover ─────────────────────────────────────────────────────────
+% \pagecolor applies lazily at shipout, so DO NOT reset it to paper at
+% the end — that would make the back-cover page itself ship with the
+% paper colour. This is the last page of the document; no reset needed.
 \newcommand{\backcover}{%
   \clearpage\thispagestyle{empty}%
-  \pagecolor{prg}\color{white}
+  \pagecolor{prg}
+  \noindent\color{white}%
   \vspace*{\fill}
   \begin{center}
-  \includegraphics[height=22mm]{../../assets/brand/logo-stacked-white-trim.png}\par\vspace{0.8em}
-  {\monofont\footnotesize TRANSITIONSLAB.ORG}\par\vspace{2.0em}
-  {\monofont\footnotesize 2026 REPORT SERIES}\par\vspace{0.3em}
-  {\lightfont\footnotesize Six programmes · Six reports}\par
+  \color{white}\includegraphics[height=22mm]{../../assets/brand/logo-stacked-white-trim.png}\par\vspace{1.0em}
+  {\color{white}\monofont\footnotesize TRANSITIONSLAB.ORG}\par\vspace{2.0em}
+  {\color{white}\monofont\footnotesize 2026 REPORT SERIES}\par\vspace{0.3em}
+  {\color{white}\lightfont\footnotesize Six programmes \textperiodcentered{} Six reports}\par
   \end{center}
   \vspace*{\fill}
-  \pagecolor{paper}\color{ink}
 }
 
 % Need pgffor for notes lines
