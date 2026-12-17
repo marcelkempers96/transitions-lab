@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">Industry &amp; Materials</span>
-    <h2 class="paper-cover-title">Values in the niche</h2>
-    <p class="paper-cover-sub">Responsible development of waste pyrolysis in the Dutch circular economy. The case of the Pyrolyse Proeftuin Zuid-Nederland, Moerdijk</p>
+    <h2 class="paper-cover-title">Industry &amp; Materials</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of circular industry, materials policy and the decarbonisation of heavy industry in Europe and beyond</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">

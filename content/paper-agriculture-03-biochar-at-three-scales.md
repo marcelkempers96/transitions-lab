@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">Agriculture &amp; Ecosystems</span>
-    <h2 class="paper-cover-title">Biochar at three scales</h2>
-    <p class="paper-cover-sub">Lombok kilns, Dutch pilots and the industrial route, read as one chemistry with three economic logics</p>
+    <h2 class="paper-cover-title">Agriculture &amp; Ecosystems</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of carbon farming, soil, land, deforestation and food-system transitions, smallholder to industrial</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">

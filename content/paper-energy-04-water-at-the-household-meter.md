@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">Energy &amp; Water Systems</span>
-    <h2 class="paper-cover-title">Water at the household meter</h2>
-    <p class="paper-cover-sub">What the MiMaji platform in Nairobi shows about pricing, distance and the value of knowing</p>
+    <h2 class="paper-cover-title">Energy &amp; Water Systems</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of the renewables transition, SDG 6 progress, utility reform and the measurement-and-access gap at the household meter</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">

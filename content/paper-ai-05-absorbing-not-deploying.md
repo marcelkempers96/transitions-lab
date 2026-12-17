@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">AI &amp; Digital</span>
-    <h2 class="paper-cover-title">Absorbing, not deploying</h2>
-    <p class="paper-cover-sub">Why Europe's ten strategic sectors are the slowest AI adopters, and what the absorption gap is actually made of</p>
+    <h2 class="paper-cover-title">AI &amp; Digital</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of AI adoption, compute infrastructure, digital access and the gap between deploying models and absorbing them</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">

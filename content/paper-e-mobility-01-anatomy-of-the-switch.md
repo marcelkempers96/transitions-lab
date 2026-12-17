@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">E-Mobility &amp; Transport</span>
-    <h2 class="paper-cover-title">Anatomy of a switch</h2>
-    <p class="paper-cover-sub">How Nairobi riders choose, and leave, electric motorcycles</p>
+    <h2 class="paper-cover-title">E-Mobility &amp; Transport</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of electric mobility, charging architectures and the informal transport economy across Africa, Asia and Europe</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">

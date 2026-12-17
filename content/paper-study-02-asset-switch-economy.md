@@ -9,8 +9,8 @@
   </div>
   <div class="paper-cover-mid">
     <span class="paper-cover-programme">Financial Inclusion</span>
-    <h2 class="paper-cover-title">The asset-switch economy</h2>
-    <p class="paper-cover-sub">Pay-as-you-go lending from solar home systems to electric motorcycles, and what remote repossession does to collateral</p>
+    <h2 class="paper-cover-title">Financial Inclusion</h2>
+    <p class="paper-cover-sub">A 2026 synthesis of mobile money, PAYG lending, structured finance and the asset-switch economy across Africa and South Asia</p>
   </div>
   <div class="paper-cover-bar"></div>
   <div class="paper-cover-foot">
