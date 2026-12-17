@@ -232,6 +232,123 @@ Chemical recycling of plastics is one of the fastest-growing capacity segments i
 
 ---
 
+## 2.7 Country profiles
+
+The profiles below apply the industrial-ecology frame to the five European markets with the highest concentration of circular-industry capacity. Each profile shows capacity on the ground today, the regulatory and policy position for 2026, and a 2035 scenario band.
+
+```{=latex}
+\CountryProfile
+  {Western Europe}
+  {Netherlands: the symbiosis benchmark}
+  {%
+    \CTile{180 kt}{CHEM RECYCLING}
+    \CTile{3}{SYMBIOSIS CLUSTERS}
+    \CTile{30.6\%}{CMU RATE}
+    \CTile{€48 Bn}{CIRC. ECON. GVA}
+    \CTile{76}{SCORE}
+    \CTile{1 · fit 1}{RANK}
+  }
+  {%
+    The Netherlands leads EU circular performance: CMU rate is 2.5× the EU average, three operating industrial-symbiosis clusters (Moerdijk, Botlek, Chemelot), and the dominant share of installed European chemical recycling capacity. Delft-Leiden Industrial Ecology programme is the field's academic centre.
+    \CPLabel{Policy} National Circular Economy Programme 2026–2030 targets 50\% CMU by 2030. Procurement rules mandate recycled content in public construction.
+    \CPLabel{Infrastructure} Moerdijk pyrolysis cluster, Botlek steam-and-feedstock grid, Chemelot-Sittard chemical park. Rail, waterway and pipeline connections to Antwerp and the Ruhr.
+    \CPLabel{Willingness to pay} Industrial off-takers accept 8–14\% green premium on verified recycled content; public procurement 12–22\%.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{€48 Bn}{CIRCULAR ECONOMY GVA}{%
+      \LegendDot{sun} Chemical recycling 22\%\\
+      \LegendDot{sun!50} Metals + minerals 44\%\\
+      \LegendDot{tlabink!40} Other 34\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,400)(2026,450)(2028,600)(2030,780)(2032,1000)(2035,1300)}%
+      {(2024,400)(2026,500)(2028,750)(2030,1100)(2032,1500)(2035,2000)}%
+      {(2024,400)(2026,580)(2028,950)(2030,1500)(2032,2100)(2035,2800)}%
+      {3000}{kt chem recycling capacity}%
+      {commissioned 180 kt rising to 1,100 kt on base S-curve as Moerdijk second-wave projects and the Chemelot expansion come online.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Central Europe}
+  {Germany: steel decarbonisation at scale}
+  {%
+    \CTile{44 Mt}{CRUDE STEEL}
+    \CTile{3.4 Mt}{H2-DRI PIPELINE}
+    \CTile{14.2\%}{CMU RATE}
+    \CTile{€85 Bn}{CIRC. ECON. GVA}
+    \CTile{72}{SCORE}
+    \CTile{2 · fit 2}{RANK}
+  }
+  {%
+    Germany is Europe's largest steel producer and largest chemical producer. The H2-DRI transition is the sector's defining 2026-35 question: ThyssenKrupp (Duisburg), ArcelorMittal (Bremen, Eisenhüttenstadt), Salzgitter (Salzgitter) have signed off on a combined 3.4 Mt/yr hydrogen-based DRI pipeline. Net-Zero Industry Act support, plus national Carbon Contracts for Difference, underpin the economics.
+    \CPLabel{Policy} Federal CCfD programme (Klimaschutzverträge) runs rolling auctions. 2026 revision expanded eligible sectors to chemicals and cement.
+    \CPLabel{Infrastructure} Hydrogen Core Network (9,700 km pipeline target by 2032) is the critical infrastructure dependency. Industrial-energy pricing still 2.2× US equivalent.
+    \CPLabel{Willingness to pay} Automotive green-steel procurement confirmed (Mercedes, BMW, VW) at 10–20\% premium; construction at parity only.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{44 Mt}{CRUDE STEEL /YR}{%
+      \LegendDot{sun} Blast furnace today 70\%\\
+      \LegendDot{sun!50} EAF / scrap 30\%\\
+      \LegendDot{tlabink!40} H2-DRI (2030 target) 8\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,0)(2028,200)(2030,800)(2032,1500)(2035,2500)}%
+      {(2024,0)(2026,0)(2028,400)(2030,1600)(2032,2800)(2035,4200)}%
+      {(2024,0)(2026,0)(2028,700)(2030,2500)(2032,4500)(2035,6500)}%
+      {7000}{kt H2-DRI output}%
+      {sanctioned 3.4 Mt capacity reaches commissioning by 2029; on the base S-curve H2-DRI accounts for 9\% of German primary steel by 2030, 24\% by 2035.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Nordic}
+  {Sweden: the clean-industry pilot and the Northvolt lesson}
+  {%
+    \CTile{4.1 Mt}{CRUDE STEEL}
+    \CTile{2 Mt}{H2-DRI (HYBRIT)}
+    \CTile{9.1\%}{CMU RATE}
+    \CTile{90\%+}{DECARB GRID}
+    \CTile{66}{SCORE}
+    \CTile{5 · fit 3}{RANK}
+  }
+  {%
+    Smaller industrial base than Germany, but the sector's pilot ground: HYBRIT at SSAB, H2 Green Steel at Boden, Stegra. Very clean grid (hydropower + nuclear) makes electrified processes competitive. Northvolt's 2024-25 collapse is the 2026 reference case for how hard battery scale-up is at European cost base.
+    \CPLabel{Policy} Klimatkliv industrial-emissions reduction grants plus EU ETS Innovation Fund funding. Permitting reform (2025) halved typical lead times.
+    \CPLabel{Infrastructure} Luleå-Boden industrial cluster is the densest green-steel geography in Europe. Grid constraint is now the binding factor on further capex.
+    \CPLabel{Willingness to pay} Early off-take commitments confirmed at 15-25\% premium; sustained demand depends on EU CBAM implementation path.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{4.1 Mt}{CRUDE STEEL /YR}{%
+      \LegendDot{sun} Blast furnace 85\%\\
+      \LegendDot{sun!50} HYBRIT pilot 2\%\\
+      \LegendDot{tlabink!40} 2030 target 60\% green
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,100)(2028,400)(2030,900)(2032,1500)(2035,2200)}%
+      {(2024,0)(2026,200)(2028,700)(2030,1700)(2032,2700)(2035,3500)}%
+      {(2024,0)(2026,300)(2028,1100)(2030,2500)(2032,3800)(2035,4800)}%
+      {5000}{kt H2-DRI output}%
+      {HYBRIT + H2GS + Stegra ramp to 1.7 Mt by 2030 on the base S-curve, roughly 40\% of Swedish steel output.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

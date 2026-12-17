@@ -212,6 +212,123 @@ The transparency-and-measurement mechanism this Report describes is not water-sp
 
 ---
 
+## 2.7 Country profiles
+
+Country profiles apply the kiosk / mini-grid / home-connection economics to three markets with different utility-landscape positions. The scenario band runs non-piped supply as a share of the urban population.
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Kenya: the platform-mediated-transparency pilot ground}
+  {%
+    \CTile{52\%}{PIPED COVERAGE}
+    \CTile{44\%}{NRW}
+    \CTile{1,150}{KIOSKS, NAIROBI}
+    \CTile{\$4.2/m³}{KIOSK PRICE}
+    \CTile{68}{SCORE}
+    \CTile{1 · fit 1}{RANK}
+  }
+  {%
+    Kenya is the lead market for platform-mediated water transparency. The MiMaji deployment in Nairobi (see Chapters 3-9) covers 1,150 kiosks across Kibera, Mathare and Mukuru. Regulatory interface (WASREB) is the most developed in East Africa.
+    \CPLabel{Policy} Water Act 2016 and WASREB regulatory framework support kiosk operators formally; carbon-credit integration still unclear.
+    \CPLabel{Infrastructure} Nairobi Water + Sewerage Company (NCWSC) is the primary utility; 1,150 kiosks + 42 water mini-grids + roughly 180 private tanker-trucks make up the non-piped supply.
+    \CPLabel{Willingness to pay} Households pay 12-18\% of daily income on water in kiosk-served areas, vs. 2-4\% for piped-connected households.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{48\%}{POP. NON-PIPED}{%
+      \LegendDot{sun} Piped home 52\%\\
+      \LegendDot{sun!50} Kiosk / mini-grid 38\%\\
+      \LegendDot{tlabink!40} Tanker / vendor 10\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,48)(2026,46)(2028,43)(2030,39)(2032,36)(2035,32)}%
+      {(2024,48)(2026,44)(2028,38)(2030,31)(2032,25)(2035,18)}%
+      {(2024,48)(2026,41)(2028,32)(2030,22)(2032,14)(2035,8)}%
+      {55}{\% non-piped}%
+      {non-piped share declines to 31\% by 2030 on base S-curve (12 million m³/day diverted to piped + mini-grid supply).}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {West Africa}
+  {Nigeria: largest unmet demand}
+  {%
+    \CTile{21\%}{PIPED COVERAGE}
+    \CTile{51\%}{NRW}
+    \CTile{14,000}{VENDORS, LAGOS}
+    \CTile{\$6.5/m³}{VENDOR PRICE}
+    \CTile{54}{SCORE}
+    \CTile{8 · fit 6}{RANK}
+  }
+  {%
+    Nigeria has the largest absolute informal-water market in Africa: ~90 million people without household piped supply, over 100 utility and state-water schemes operating at under half of design throughput. Lagos is the single largest concentrated market, with ~14,000 licensed and unlicensed vendors supplying the non-piped population.
+    \CPLabel{Policy} National Water Resources Policy 2024 recognises small-water providers but implementation is fragmented across 36 states; political-economy barriers to utility reform remain severe.
+    \CPLabel{Infrastructure} Lagos Water Corporation covers only 10\% of design load; mini-grid and tanker vendors dominate. Vendor pricing opaque.
+    \CPLabel{Willingness to pay} Households in non-piped areas pay 15-25\% of daily income on water. Platform entry barrier: vendor consolidation.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{79\%}{POP. NON-PIPED}{%
+      \LegendDot{sun} Piped home 21\%\\
+      \LegendDot{sun!50} Kiosk / vendor 54\%\\
+      \LegendDot{tlabink!40} Private borehole 25\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,79)(2026,78)(2028,76)(2030,74)(2032,72)(2035,68)}%
+      {(2024,79)(2026,77)(2028,74)(2030,69)(2032,64)(2035,58)}%
+      {(2024,79)(2026,75)(2028,70)(2030,62)(2032,54)(2035,44)}%
+      {85}{\% non-piped}%
+      {non-piped share declines slowly: 69\% by 2030 on base S-curve. Infrastructure build-out binding; platform-mediated transparency is tactical, not structural.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Rwanda: the regulated-utility benchmark}
+  {%
+    \CTile{64\%}{PIPED COVERAGE}
+    \CTile{29\%}{NRW}
+    \CTile{280}{KIOSKS, KIGALI}
+    \CTile{\$2.9/m³}{KIOSK PRICE}
+    \CTile{72}{SCORE}
+    \CTile{2 · fit 2}{RANK}
+  }
+  {%
+    Rwanda's WASAC is the African benchmark for utility reform: 64\% piped coverage urban, NRW at 29\% (on track for sub-25\% by 2028). Kigali's 280 formal water kiosks are already utility-regulated and metered. The non-piped water market here is the smallest of the African lead markets, but the regulatory-design transferability is the highest.
+    \CPLabel{Policy} RURA's water-and-sanitation framework (2023, strengthened 2025) licenses kiosk operators under WASAC supervision; Vision 2050 targets 100\% urban piped supply by 2035.
+    \CPLabel{Infrastructure} 280 licensed kiosks + 94 water mini-grids + WASAC extension pipelines reach 90\% of Kigali's population by 2026.
+    \CPLabel{Willingness to pay} Households pay 4-8\% of daily income on water; platform value is thinner here because formal pricing is already transparent.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{36\%}{POP. NON-PIPED}{%
+      \LegendDot{sun} Piped home 64\%\\
+      \LegendDot{sun!50} Formal kiosks 28\%\\
+      \LegendDot{tlabink!40} Informal 8\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,36)(2026,32)(2028,26)(2030,20)(2032,14)(2035,8)}%
+      {(2024,36)(2026,30)(2028,22)(2030,14)(2032,8)(2035,3)}%
+      {(2024,36)(2026,27)(2028,18)(2030,8)(2032,3)(2035,1)}%
+      {40}{\% non-piped}%
+      {non-piped share declines sharply: 14\% by 2030 on base S-curve. Utility expansion is the primary driver; kiosk sector phased down formally.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

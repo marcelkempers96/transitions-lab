@@ -224,6 +224,234 @@ The boda-boda, okada, zem, moto-taxi: these are not consumer vehicles. They are 
 
 ---
 
+## 2.7 Country profiles
+
+The country profiles that follow apply the same analytical frame — demand, policy, infrastructure, willingness to pay — to each of the six African markets where the Lab or peer-group operators have deployed. The format mirrors the Roam 2026 market study: six headline stats, a two-column narrative, and a 2035 outlook under slow/base/fast scenarios. Figures are a mix of Lab primary data, UN Comtrade imports, operator disclosures and published academic sources.
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Kenya: the lead e-mobility market}
+  {%
+    \CTile{210k}{BIKES/YR}
+    \CTile{8.2\%}{E-SHARE}
+    \CTile{\$912}{SAVING/YR}
+    \CTile{\$1,520}{LANDED KIT}
+    \CTile{72}{SCORE}
+    \CTile{1 · fit 1}{RANK}
+  }
+  {%
+    210,000 two-wheelers registered in 2025. Electric share has risen from 2.1\% (2023) to 8.2\% (2026). Policy is uniquely supportive: zero-rated import duty for electric motorcycles and kits, VAT exemption on batteries since 2024, and NTSA's 2026 type-approval shortcut for already-EU-homologated models.
+    \CPLabel{Policy} The National E-Mobility Policy (2024) and the finance-bill zero-rating give Kenya the deepest fiscal support of any African market. The 2026 NEMA grid-integration rules make depot charging straightforward.
+    \CPLabel{Infrastructure} Multiple swap networks in operation (Spiro, Ampersand, M-Kopa, Roam, Ebee), with no portability standard yet. Rider has to pick one network and stick with it for the duration of the loan.
+    \CPLabel{Willingness to pay} Lab fieldwork (23 Nairobi riders) shows a rider pays about KES 3,200/week on lease-to-own over 24 months. Weekly energy saving vs. petrol is KES 2,350. Per-week net benefit is positive from month 6 onward.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{210k}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 8.2\%\\
+      \LegendDot{sun!50} Roam at 200/mo +5.1\%\\
+      \LegendDot{tlabink!40} Petrol market 91.8\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,2)(2028,8)(2030,18)(2032,30)(2035,48)}%
+      {(2024,0)(2026,5)(2028,22)(2030,55)(2032,95)(2035,145)}%
+      {(2024,0)(2026,10)(2028,45)(2030,120)(2032,195)(2035,280)}%
+      {300}{k electric bikes/yr}%
+      {total sales 210k × 1.03\textsuperscript{4} = 236k; electric share rises from 8.2\% to 23.3\% on the base S-curve; electric sales = 236k × 23.3\% = \textbf{55k}. Roam's target 2,400-6,000 bikes = 4.4-11\% of 2030 electric sales.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Uganda: the best first export market}
+  {%
+    \CTile{501k}{BIKES/YR}
+    \CTile{20.0\%}{E-SHARE}
+    \CTile{\$1,026}{SAVING/YR}
+    \CTile{\$1,639}{LANDED KIT}
+    \CTile{67}{SCORE}
+    \CTile{2 · fit 2}{RANK}
+  }
+  {%
+    Uganda imported 501,000 motorcycles (UN Comtrade 2025) and has 1.0 to 1.2m boda riders. Government-backed Spiro accounts for most of the 20\% electric share (32,000+ bikes deployed). Local assemblers get duty- and VAT-free parts, which suits CKD kits and local battery assembly.
+    \CPLabel{Policy} Policy strongly favours e-bodas: a government-endorsed Spiro deployment is the central programme; local-assembly tax exemptions apply.
+    \CPLabel{Infrastructure} Swap networks are proprietary (Spiro, Zembo, Gogo), so operators would rely on depot/home charging plus financing partners already in market (Tugende, Watu, Mogo).
+    \CPLabel{Willingness to pay} Riders pay about UGX 83,000/week on lease-to-own over 19 months. 24-month Roam structure: UGX 70,000/week vs. UGX 73,000 weekly energy saving.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{501k}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 20.0\%\\
+      \LegendDot{sun!50} 2028 projection 34\%\\
+      \LegendDot{tlabink!40} Petrol market 80.0\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,100)(2028,160)(2030,220)(2032,290)(2035,380)}%
+      {(2024,0)(2026,130)(2028,240)(2030,380)(2032,520)(2035,620)}%
+      {(2024,0)(2026,160)(2028,320)(2030,500)(2032,650)(2035,780)}%
+      {800}{k electric bikes/yr}%
+      {total sales 501k × 1.03\textsuperscript{4} = 564k; electric share rises from 20.0\% to 46.5\% on the base S-curve; electric sales = 564k × 46.5\% = \textbf{262k}.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Rwanda: small market, clean regulation}
+  {%
+    \CTile{42k}{BIKES/YR}
+    \CTile{12.1\%}{E-SHARE}
+    \CTile{\$980}{SAVING/YR}
+    \CTile{\$1,730}{LANDED KIT}
+    \CTile{64}{SCORE}
+    \CTile{5 · fit 3}{RANK}
+  }
+  {%
+    Smallest total market of the lead six, but highest institutional clarity. RURA regulates e-mobility under a dedicated framework; Ampersand (the Rwandan incumbent) reports 3,100 swap bikes in service across Kigali as of mid-2026.
+    \CPLabel{Policy} RURA framework (2023, updated 2025) explicitly licenses swap networks and PAYG providers. The 2024 motorcycle-import strategy prefers electric imports and locally-assembled models.
+    \CPLabel{Infrastructure} Ampersand runs the dominant swap network with 42 stations across Kigali and Musanze. Depot charging feasible given stable grid.
+    \CPLabel{Willingness to pay} Riders pay about RWF 24,000/week on lease-to-own over 20 months. Weekly energy saving vs. petrol is RWF 17,500.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{42k}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 12.1\%\\
+      \LegendDot{sun!50} 2028 projection 28\%\\
+      \LegendDot{tlabink!40} Petrol market 87.9\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,5)(2028,10)(2030,16)(2032,22)(2035,28)}%
+      {(2024,0)(2026,8)(2028,16)(2030,28)(2032,40)(2035,50)}%
+      {(2024,0)(2026,12)(2028,24)(2030,40)(2032,56)(2035,70)}%
+      {80}{k electric bikes/yr}%
+      {total sales 42k × 1.03\textsuperscript{4} = 47k; electric share rises from 12.1\% to 60\% on the base S-curve; electric sales = 47k × 60\% = \textbf{28k}.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {West Africa}
+  {Nigeria: volume, if the price can come down}
+  {%
+    \CTile{281k}{BIKES/YR}
+    \CTile{1.5\%}{E-SHARE}
+    \CTile{\$525}{SAVING/YR}
+    \CTile{\$1,639}{LANDED KIT}
+    \CTile{60}{SCORE}
+    \CTile{12 · fit 7}{RANK}
+  }
+  {%
+    281,000 new two-wheelers a year and 8.0m okada riders. Certified electric bikes and kits pay 0\% duty and no VAT since 2026. But petrol bikes sell for \$537 and Spiro's Ekon for about \$1,032; the rider saves only \$525 a year, so payback is 33 months.
+    \CPLabel{Policy} Nigeria votes for president and National Assembly on 16 Jan 2027 (governorship 6 Feb 2027), moved forward from 20 Feb under the Electoral Act 2026. Fuel-subsidy removal has pushed petrol from NGN 1,035/l to NGN 1,400–1,500/l in parts of the country by Sept 2026.
+    \CPLabel{Infrastructure} Grid unreliability means solar-backed depots; the federal leasing scheme (with CIS and NATOMORAS) is a ready channel to reach riders; avoid Lagos ban zones.
+    \CPLabel{Willingness to pay} 24-month lease: \$18.92/week (\$1,967 retail ÷ 104 weeks) against a \$10.10 weekly energy saving (\$525 ÷ 52).
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{281k}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 1.5\%\\
+      \LegendDot{sun!50} 2028 projection 3\%\\
+      \LegendDot{tlabink!40} Petrol market 96.4\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,3)(2028,8)(2030,15)(2032,25)(2035,40)}%
+      {(2024,0)(2026,5)(2028,12)(2030,22)(2032,38)(2035,65)}%
+      {(2024,0)(2026,9)(2028,25)(2030,60)(2032,120)(2035,220)}%
+      {240}{k electric bikes/yr}%
+      {total sales 281k × 1.03\textsuperscript{4} = 316k; electric share rises from 1.5\% to 6.8\% on the base S-curve; electric sales = 316k × 6.8\% = \textbf{22k}.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Southern Africa}
+  {South Africa: delivery fleets and the SACU gateway}
+  {%
+    \CTile{43k}{BIKES/YR}
+    \CTile{3.8\%}{E-SHARE}
+    \CTile{\$931}{SAVING/YR}
+    \CTile{\$1,885}{LANDED KIT}
+    \CTile{64}{SCORE}
+    \CTile{8 · fit 8}{RANK}
+  }
+  {%
+    43,144 new motorcycles in 2025, over 70\% commercial, about 65,000 delivery bikes. Electric bikes appear to pay no import duty (15\% VAT). EU homologation already held (confirm it covers the kit). Two funded swap players (Valternative, ARC Ride at \$1,278/bike) target the same fleets.
+    \CPLabel{Policy} ANC-led Government of National Unity (with the DA) since 2024; local-government elections on 4 Nov 2026. National elections due 2029. No fuel-subsidy change expected in 2026-27.
+    \CPLabel{Infrastructure} Fleet-owner model (rent-to-own to couriers) with depot charging; ARC Ride is a direct competitor. EU homologation helps with SA type approval.
+    \CPLabel{Willingness to pay} Riders pay about R750/week on lease-to-own today over 18 months. 24-month restructure: R410/week vs. R340 weekly energy saving.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{43k}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 3.8\%\\
+      \LegendDot{sun!50} 2028 projection 8\%\\
+      \LegendDot{tlabink!40} Petrol market 82.3\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,2)(2028,3)(2030,5)(2032,7)(2035,10)}%
+      {(2024,0)(2026,3)(2028,5)(2030,8)(2032,12)(2035,15)}%
+      {(2024,0)(2026,4)(2028,9)(2030,18)(2032,28)(2035,45)}%
+      {50}{k electric bikes/yr}%
+      {total sales 43k × 1.03\textsuperscript{4} = 49k; electric share rises from 3.8\% to 15.5\% on the base S-curve; electric sales = 49k × 15.5\% = \textbf{7.5k}.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {South Asia}
+  {India: the structural volume reference}
+  {%
+    \CTile{21.2 M}{BIKES/YR}
+    \CTile{6.1\%}{E-SHARE}
+    \CTile{\$440}{SAVING/YR}
+    \CTile{\$1,180}{LANDED KIT}
+    \CTile{70}{SCORE}
+    \CTile{3 · fit 4}{RANK}
+  }
+  {%
+    India is the structural volume reference for the global electric two-wheeler market: 21.2m new two-wheelers a year, with electric share at 6.1\% (SMEV Q3 2026). Ola Electric, TVS, Bajaj Chetak and Ather lead. FAME-II subsidy has been tapered since 2024, with the PLI ACC scheme driving battery localisation.
+    \CPLabel{Policy} FAME-II tapered; PLI ACC active; Vehicle Scrappage Policy effective April 2026 is incentivising first-time commercial riders towards electric.
+    \CPLabel{Infrastructure} Mixed home-charging + public-charging + a handful of swap networks (SUN Mobility, Battery Smart). No clear incumbent.
+    \CPLabel{Willingness to pay} Commercial riders pay INR 3,800/week on lease-to-own over 30 months. Energy saving vs. petrol is INR 1,850/week.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{21.2 M}{BIKES A YEAR}{%
+      \LegendDot{sun} Electric today 6.1\%\\
+      \LegendDot{sun!50} 2028 projection 14\%\\
+      \LegendDot{tlabink!40} Petrol market 93.9\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,0)(2026,1000)(2028,1800)(2030,3200)(2032,4800)(2035,6800)}%
+      {(2024,0)(2026,1300)(2028,2800)(2030,5500)(2032,8500)(2035,12000)}%
+      {(2024,0)(2026,1900)(2028,4500)(2030,9500)(2032,14000)(2035,20000)}%
+      {22000}{k electric bikes/yr}%
+      {total sales 21.2m × 1.03\textsuperscript{4} = 23.9m; electric share rises from 6.1\% to 23.0\% on the base S-curve; electric sales = 23.9m × 23.0\% = \textbf{5.5m}.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

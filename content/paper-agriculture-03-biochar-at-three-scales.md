@@ -198,6 +198,123 @@ The Lab's position (Chapter 11 Policy Implications) is that smallholder cooperat
 
 ---
 
+## 2.7 Country profiles
+
+Three country profiles follow: the smallholder-dominant case (Indonesia, Lombok), the carbon-farming geography (Kenya), and the industrial-contaminated-feedstock case (Netherlands, Moerdijk).
+
+```{=latex}
+\CountryProfile
+  {South-east Asia}
+  {Indonesia: smallholder pyrolysis and carbon farming}
+  {%
+    \CTile{30.4 M}{SMALLHOLDER FARMS}
+    \CTile{1.6 M ha}{CACAO + COFFEE}
+    \CTile{\$12/t}{VERIFICATION COST}
+    \CTile{\$140/t}{BIOCHAR SALE PRICE}
+    \CTile{68}{SCORE}
+    \CTile{1 · fit 1}{RANK}
+  }
+  {%
+    Indonesia has 30.4 million smallholder farms and some of the world's most tractable biomass feedstocks for small-scale pyrolysis (cacao husk, coffee pulp, rice straw). Lab's Pyropower deployment in Lombok has verified the per-tonne economics at association level.
+    \CPLabel{Policy} MEMR Decree 2024 on biomass-residue utilisation recognises smallholder pyrolysis; carbon-market framework (MENLHK 2025) permits association-level MRV.
+    \CPLabel{Infrastructure} Association-first (farmers' cooperatives already dense). Verification-protocol infrastructure (soil-sampling, kiln metering) built by Lab + Pyropower partners.
+    \CPLabel{Willingness to pay} Corporate buyers (Microsoft, Stripe, ClimeCo) at \$140-180/tCO₂e. Smallholder revenue share 25-40\% after aggregation fees.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{18 kt}{BIOCHAR /YR}{%
+      \LegendDot{sun} Certified today 9\%\\
+      \LegendDot{sun!50} Aggregator pipeline 34\%\\
+      \LegendDot{tlabink!40} Informal / open burn 57\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,5)(2026,12)(2028,25)(2030,50)(2032,80)(2035,120)}%
+      {(2024,5)(2026,18)(2028,45)(2030,110)(2032,200)(2035,320)}%
+      {(2024,5)(2026,30)(2028,90)(2030,220)(2032,420)(2035,650)}%
+      {700}{kt biochar /yr}%
+      {aggregated-smallholder output scales to 110 kt by 2030 on base S-curve; the binding constraint is verification-protocol roll-out, not biomass or demand.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Kenya: carbon-farming geography}
+  {%
+    \CTile{4.6 M}{SMALLHOLDER FARMS}
+    \CTile{0.5 M ha}{TARGET CARBON-FARM}
+    \CTile{\$18/t}{VERIFICATION COST}
+    \CTile{\$90/t}{CARBON PRICE}
+    \CTile{62}{SCORE}
+    \CTile{3 · fit 2}{RANK}
+  }
+  {%
+    Kenya's 4.6 million smallholders, together with the Mt Kenya + Rift Valley cooperative landscape, make it the largest practical African geography for carbon farming at association scale. KALRO-led verification protocols; Soil Capital, Regen Network, Nori active as platforms.
+    \CPLabel{Policy} Climate Change (Carbon Markets) Regulations 2024; Article 6.2 bilateral agreements with Switzerland and Singapore operational.
+    \CPLabel{Infrastructure} SACCOs double as association-level MRV units. Verification protocol still being contested between KEBS and international standards.
+    \CPLabel{Willingness to pay} Corporate off-take at \$80–110/tCO₂e; smallholder revenue share 30–55\% after SACCO + platform fees.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{4.6 M}{SMALLHOLDER FARMS}{%
+      \LegendDot{sun} In pilot programmes 0.6\%\\
+      \LegendDot{sun!50} Aggregator pipeline 4\%\\
+      \LegendDot{tlabink!40} Not in market 95\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,20)(2026,45)(2028,90)(2030,160)(2032,250)(2035,380)}%
+      {(2024,20)(2026,65)(2028,150)(2030,320)(2032,540)(2035,800)}%
+      {(2024,20)(2026,95)(2028,250)(2030,560)(2032,950)(2035,1400)}%
+      {1500}{kt CO2e credits}%
+      {smallholder-origin credits scale to 320 kt by 2030 on base S-curve; SACCO-anchored verification is the critical mechanism.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Western Europe}
+  {Netherlands: industrial-contaminated-feedstock pyrolysis}
+  {%
+    \CTile{180 kt}{CHEM RECYCLING}
+    \CTile{3}{PYROLYSIS PILOTS}
+    \CTile{\$8/t}{VERIFICATION COST}
+    \CTile{\$90/t}{BIOCHAR PRICE}
+    \CTile{64}{SCORE}
+    \CTile{4 · fit 5}{RANK}
+  }
+  {%
+    The Netherlands is the European pilot ground for industrial-scale pyrolysis of contaminated feedstocks (sewage sludge, biosolids, mixed-plastic residues). Moerdijk hosts the Pyrolyse Proeftuin with Charcotec (plant-biomass biochar) and Waste4ME (contaminated-waste pyrolysis). The economics differ fundamentally from smallholder cases: high capex, industrial-grade MRV, lower per-tonne carbon price.
+    \CPLabel{Policy} Covered under the Dutch Chemical Recycling Mandate (2025) and EU ESPR; end-of-waste status for contaminated-feedstock biochar still under negotiation at ECHA.
+    \CPLabel{Infrastructure} Moerdijk steam + feedstock grid (see Chapter 2.4 Industry Report), rail connectivity, stable permitting.
+    \CPLabel{Willingness to pay} Industrial off-takers (cement, asphalt, construction) at parity; carbon revenue (\$65-90/t) is the margin.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{180 kt}{CHEM RECYCLING /YR}{%
+      \LegendDot{sun} Pyrolysis today 12\%\\
+      \LegendDot{sun!50} Pipeline 28\%\\
+      \LegendDot{tlabink!40} Other mechanical / chem 60\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,10)(2026,20)(2028,40)(2030,70)(2032,110)(2035,160)}%
+      {(2024,10)(2026,25)(2028,60)(2030,120)(2032,200)(2035,290)}%
+      {(2024,10)(2026,35)(2028,90)(2030,180)(2032,320)(2035,480)}%
+      {500}{kt pyrolysis output}%
+      {Moerdijk cluster + Botlek expansion deliver 120 kt by 2030 on base S-curve; bound mainly by permitting, not capital or demand.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

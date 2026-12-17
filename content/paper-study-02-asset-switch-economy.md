@@ -217,6 +217,123 @@ The regulatory conditions for PAYG scale depend on four distinct policy windows:
 
 ---
 
+## 2.7 Country profiles
+
+Country profiles apply the PAYG mechanism to three lead African markets, each showing a different structural interaction between mobile-money infrastructure, non-bank credit regulation, and asset-category product mix.
+
+```{=latex}
+\CountryProfile
+  {East Africa}
+  {Kenya: the PAYG lead market}
+  {%
+    \CTile{82\%}{MM ADULTS}
+    \CTile{\$890 M}{PAYG ORIGS 2026}
+    \CTile{4}{SECTORS LIVE}
+    \CTile{11\%}{DEFAULT RATE}
+    \CTile{76}{SCORE}
+    \CTile{1 · fit 1}{RANK}
+  }
+  {%
+    Kenya is the global PAYG benchmark. M-Pesa infrastructure (82\% of adults active), four live PAYG product sectors (solar, e-moto, water, cookstoves), and CBK's Digital Credit Providers framework (2024) make it the lead market for both deployment and research. M-Kopa (solar + smartphones), Spiro + Ampersand (e-motos), MiMaji (water) all here.
+    \CPLabel{Policy} CBK Digital Credit Providers framework (2024) licenses PAYG lenders directly; disclosure rules and effective-rate ceilings apply.
+    \CPLabel{Infrastructure} M-Pesa + Airtel Money agent network: over 350,000 active agents. Credit-bureau integration under TransUnion operational since 2022.
+    \CPLabel{Willingness to pay} Consumer trust in PAYG high (NPS ~55 across lead providers); SACCO-based group guarantee mechanisms available.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{\$890 M}{PAYG ORIGINATIONS}{%
+      \LegendDot{sun} Solar + SHS 41\%\\
+      \LegendDot{sun!50} E-motos 28\%\\
+      \LegendDot{tlabink!40} Other (water, cookstove) 31\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,650)(2026,890)(2028,1200)(2030,1600)(2032,2100)(2035,2800)}%
+      {(2024,650)(2026,890)(2028,1400)(2030,2200)(2032,3200)(2035,4500)}%
+      {(2024,650)(2026,890)(2028,1700)(2030,2900)(2032,4500)(2035,6500)}%
+      {7000}{\$M PAYG orig./yr}%
+      {PAYG originations reach \$2.2bn by 2030 on base S-curve; e-mobility share rises to 42\%, overtaking solar + SHS.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {West Africa}
+  {Ghana: the regulated mid-market}
+  {%
+    \CTile{73\%}{MM ADULTS}
+    \CTile{\$240 M}{PAYG ORIGS 2026}
+    \CTile{3}{SECTORS LIVE}
+    \CTile{14\%}{DEFAULT RATE}
+    \CTile{68}{SCORE}
+    \CTile{3 · fit 2}{RANK}
+  }
+  {%
+    Ghana is the model regulatory environment: Bank of Ghana's Mobile Money Agent Framework (2024) and PAYG Disclosure Standard (2025) are among the clearest in Africa. Mobile-money penetration at 73\% adults. PAYG sectors active: solar (PEG Africa, Solar Era), e-motos (Solar Taxi) and cookstoves (BURN Manufacturing). Not yet active in water.
+    \CPLabel{Policy} BoG Mobile Money Agent Framework 2024 + PAYG Disclosure Standard 2025. Consumer-protection enforcement by BoG's financial-stability directorate.
+    \CPLabel{Infrastructure} MTN MoMo dominates agent network (~180,000); AT Money, Vodafone Cash minor. Credit-bureau coverage ~45\% of adults.
+    \CPLabel{Willingness to pay} Group-guarantee uptake limited; individual lending dominant. Default rates slightly above Kenya due to thinner credit-bureau coverage.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{\$240 M}{PAYG ORIGINATIONS}{%
+      \LegendDot{sun} Solar + SHS 58\%\\
+      \LegendDot{sun!50} E-motos 24\%\\
+      \LegendDot{tlabink!40} Cookstoves 18\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,180)(2026,240)(2028,320)(2030,420)(2032,540)(2035,700)}%
+      {(2024,180)(2026,240)(2028,380)(2030,580)(2032,820)(2035,1150)}%
+      {(2024,180)(2026,240)(2028,460)(2030,780)(2032,1200)(2035,1750)}%
+      {1800}{\$M PAYG orig./yr}%
+      {PAYG originations reach \$580M by 2030 on base S-curve; e-mobility share rises from 24\% to 38\%.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {West Africa}
+  {Nigeria: large market, fragmented regulation}
+  {%
+    \CTile{41\%}{MM ADULTS}
+    \CTile{\$320 M}{PAYG ORIGS 2026}
+    \CTile{4}{SECTORS LIVE}
+    \CTile{22\%}{DEFAULT RATE}
+    \CTile{54}{SCORE}
+    \CTile{6 · fit 5}{RANK}
+  }
+  {%
+    Nigeria has the largest absolute PAYG market in Africa but at lowest per-user penetration. Mobile-money adoption lags (41\% adults) due to Payment Service Bank sector late to launch. Four live PAYG sectors but high default rates (22\%) reflect thin credit-bureau coverage and fragmented regulation between CBN and FCCPC. M-Kopa, Easy Solar, Arnergy, Spiro all active.
+    \CPLabel{Policy} CBN's 2026 PSB reform improved licensing but PAYG-specific disclosure still fragmented between CBN (banking) and FCCPC (consumer protection). State-level variance.
+    \CPLabel{Infrastructure} OPay + PalmPay + Moniepoint collectively have ~2.4m agents, but geographic concentration in SW + SE; northern states underserved.
+    \CPLabel{Willingness to pay} Price sensitivity acute (fuel-subsidy removal has compressed disposable income); PAYG product-category fit stronger for solar than e-moto.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{\$320 M}{PAYG ORIGINATIONS}{%
+      \LegendDot{sun} Solar + SHS 48\%\\
+      \LegendDot{sun!50} E-motos 18\%\\
+      \LegendDot{tlabink!40} Other 34\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,220)(2026,320)(2028,420)(2030,540)(2032,690)(2035,880)}%
+      {(2024,220)(2026,320)(2028,500)(2030,780)(2032,1150)(2035,1650)}%
+      {(2024,220)(2026,320)(2028,620)(2030,1100)(2032,1800)(2035,2800)}%
+      {3000}{\$M PAYG orig./yr}%
+      {PAYG originations reach \$780M by 2030 on base S-curve; growth binding on PSB rollout + credit-bureau coverage.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

@@ -201,6 +201,123 @@ Across the Lab's 22 Cluster 5 interviews five firm archetypes emerge. (A) The in
 
 ---
 
+## 2.7 Country profiles
+
+Country profiles apply the deployment-versus-absorption measurement to three European markets with different structural starting positions.
+
+```{=latex}
+\CountryProfile
+  {Western Europe}
+  {Netherlands: high deployment, mixed absorption}
+  {%
+    \CTile{27\%}{AI USE 2026}
+    \CTile{4.5 GW}{DATA CENTRES}
+    \CTile{82\%}{DIGITAL SKILLS}
+    \CTile{3.1\%}{R\&D / GDP}
+    \CTile{74}{SCORE}
+    \CTile{2 · fit 1}{RANK}
+  }
+  {%
+    27\% AI use among firms 10+ (vs. 20\% EU average), heavy data-centre concentration (Amsterdam) and top-quartile digital-skills workforce. Despite this, absorption lags: Lab Cluster 5 interviews in NL show deployment-to-absorption at roughly 3:1, consistent with the EU-wide pattern.
+    \CPLabel{Policy} AI Act fully implemented; AP (Dutch DPA) actively enforcing; NL AI Coalition has operationalised sector pilot programmes.
+    \CPLabel{Infrastructure} 4.5 GW of hyperscale + colocation data centres (Amsterdam AMS-IX is largest NL interconnect). Grid-constraint moratorium on new DC permits in Noord-Holland active since 2024.
+    \CPLabel{Willingness to pay} Dutch SMEs have the highest EU willingness-to-invest in AI tooling, but management-time constraint is binding.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{27\%}{FIRMS USING AI}{%
+      \LegendDot{sun} Deployed 27\%\\
+      \LegendDot{sun!50} Absorbed 9\%\\
+      \LegendDot{tlabink!40} Not using 73\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,22)(2026,27)(2028,34)(2030,42)(2032,51)(2035,60)}%
+      {(2024,22)(2026,27)(2028,38)(2030,52)(2032,65)(2035,76)}%
+      {(2024,22)(2026,27)(2028,44)(2030,65)(2032,80)(2035,90)}%
+      {95}{\% firms using AI}%
+      {base S-curve has 52\% of Dutch firms using some form of AI by 2030; the absorption share (restructured workflows) reaches only 18\%.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Central Europe}
+  {Germany: deep industrial base, slow absorption}
+  {%
+    \CTile{19\%}{AI USE 2026}
+    \CTile{2.9 GW}{DATA CENTRES}
+    \CTile{68\%}{DIGITAL SKILLS}
+    \CTile{3.1\%}{R\&D / GDP}
+    \CTile{66}{SCORE}
+    \CTile{4 · fit 3}{RANK}
+  }
+  {%
+    Germany has the EU's largest industrial AI-use market in absolute terms but is below average on relative penetration. Mittelstand (SME manufacturer) absorption is particularly slow: Lab Cluster 5 interviews in DE show roughly 4.5:1 deployment-to-absorption. Automotive leads; machine-tool sector lags.
+    \CPLabel{Policy} AI Act in force; KI-Strategie Deutschland 2030 funds sector-specific adoption. Länder-level data-protection regime complicates deployment.
+    \CPLabel{Infrastructure} Frankfurt (FRA) is the EU's largest data-centre hub (2.9 GW); hyperscale announcements in Hessen and Berlin contribute to a 2030 pipeline of ~6 GW.
+    \CPLabel{Willingness to pay} Large manufacturers signal strong interest; Mittelstand constrained by integration cost and limited AI-capable personnel.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{19\%}{FIRMS USING AI}{%
+      \LegendDot{sun} Deployed 19\%\\
+      \LegendDot{sun!50} Absorbed 4\%\\
+      \LegendDot{tlabink!40} Not using 81\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,14)(2026,19)(2028,26)(2030,34)(2032,42)(2035,52)}%
+      {(2024,14)(2026,19)(2028,29)(2030,42)(2032,54)(2035,65)}%
+      {(2024,14)(2026,19)(2028,34)(2030,54)(2032,70)(2035,82)}%
+      {90}{\% firms using AI}%
+      {base S-curve has 42\% of German firms using AI by 2030; the absorption share (deep workflow restructure) reaches only 11\%.}%
+  }
+```
+
+```{=latex}
+\CountryProfile
+  {Western Europe}
+  {Ireland: compute hub, absorption-measurement test case}
+  {%
+    \CTile{32\%}{AI USE 2026}
+    \CTile{1.8 GW}{DATA CENTRES}
+    \CTile{76\%}{DIGITAL SKILLS}
+    \CTile{1.8\%}{R\&D / GDP}
+    \CTile{72}{SCORE}
+    \CTile{3 · fit 2}{RANK}
+  }
+  {%
+    Ireland is the EU's data-centre and US-tech headquarters hub. AI use (32\%) is the highest in the EU. But the absorption-measurement question is distinctive: a large share of apparent AI use reflects imports of US-tech offerings and internal use at US-headquartered Dublin subsidiaries, not Irish firm absorption.
+    \CPLabel{Policy} AI Act implementation led by DPC, which operates as de facto EU-wide AI regulator by jurisdictional gravity.
+    \CPLabel{Infrastructure} Dublin hosts 1.8 GW of installed data-centre capacity (34\% of EU hyperscale); further permits paused until 2028 pending grid upgrades.
+    \CPLabel{Willingness to pay} Measurement distortion: AI-spend-per-firm in Ireland inflated by multinational operating structures; genuine Irish-SME absorption closer to EU average.
+  }
+  {%
+    {\titlefont\footnotesize The market today\par}
+    \vspace{3pt}
+    \MarketTodayStat{32\%}{FIRMS USING AI}{%
+      \LegendDot{sun} Deployed 32\%\\
+      \LegendDot{sun!50} Absorbed 11\%\\
+      \LegendDot{tlabink!40} Not using 68\%
+    }
+  }
+  {%
+    \OutlookChart
+      {(2024,25)(2026,32)(2028,42)(2030,52)(2032,62)(2035,70)}%
+      {(2024,25)(2026,32)(2028,45)(2030,58)(2032,70)(2035,80)}%
+      {(2024,25)(2026,32)(2028,50)(2030,68)(2032,82)(2035,92)}%
+      {95}{\% firms using AI}%
+      {base S-curve has 58\% of Irish firms using AI by 2030; absorption share 22\%. Measurement challenge: how to split domestic-firm absorption from multinational-subsidiary use.}%
+  }
+```
+
+---
+
 ---
 
 <span id="intro"></span>

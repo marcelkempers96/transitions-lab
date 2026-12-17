@@ -216,6 +216,149 @@
   \end{minipage}\hfill
 }
 
+% ── Charts and multi-column layout ─────────────────────────────────────
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepgfplotslibrary{fillbetween}
+\usepackage{multicol}
+\setlength{\columnsep}{1.4em}
+\setlength{\columnseprule}{0pt}
+
+% ── Country profile page (Roam-style) ──────────────────────────────────
+% See markdown papers for usage examples. Takes 6 args:
+% 1 region tag; 2 title; 3 tile row; 4 narrative; 5 market-today panel;
+% 6 outlook chart block.
+\newcommand{\CPLabel}[1]{\par\vspace{2pt}\textbf{#1:} }
+
+\newcommand{\CTile}[2]{%
+  \begin{minipage}[t]{0.155\linewidth}
+    \textcolor{sun}{\rule{0.8cm}{1.5pt}}\par\vspace{2pt}
+    {\titlefont\fontsize{14pt}{16pt}\selectfont\color{ink}#1\par}\vspace{1pt}
+    {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}#2\par}
+  \end{minipage}\hfill
+}
+
+\newcommand{\LegendDot}[1]{{\textcolor{#1}{\rule{7pt}{7pt}}}~}
+
+\newcommand{\MarketTodayStat}[3]{%
+  \begin{tcolorbox}[
+    enhanced,colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=10pt,right=10pt,top=8pt,bottom=8pt,
+  ]
+  \begin{center}
+    {\titlefont\fontsize{26pt}{28pt}\selectfont\color{ink}#1\par}
+    \vspace{2pt}
+    {\monofont\fontsize{7pt}{9pt}\selectfont\color{mute}#2\par}
+  \end{center}
+  \vspace{4pt}
+  {\footnotesize #3}
+  \end{tcolorbox}
+}
+
+% Country-profile page: 6 args
+\newcommand{\CountryProfile}[6]{%
+  \clearpage
+  \noindent{\monofont\footnotesize\color{mute}\textcolor{sun}{\rule{7pt}{7pt}}~MARKETS THAT MATTER~·~\MakeUppercase{#1}}\par
+  \vspace{4pt}
+  {\titlefont\fontsize{22pt}{26pt}\selectfont\color{ink}#2\par}
+  \vspace{10pt}
+  \noindent #3\par
+  \vspace{12pt}
+  % Two-column body: narrative left, market-today right
+  \noindent
+  \begin{minipage}[t]{0.63\linewidth}
+    \small #4
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.33\linewidth}
+    #5
+  \end{minipage}
+  \par\vspace{14pt}
+  % Outlook region (chart + base-case paragraph passed as #6)
+  #6
+  \par\vspace{6pt}
+}
+
+% Outlook chart: slow/base/fast line bands + S-curve base case.
+% Accepts three coord lists and axis config.
+% Usage: \OutlookChart{slow coords}{base coords}{fast coords}{ymax}{ylabelstr}{basenote}
+\newcommand{\OutlookChart}[6]{%
+  \par\noindent{\titlefont\footnotesize Electric sales outlook to 2035 and Lab scenarios}\par
+  \vspace{2pt}
+  {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}--- S-curve outlook: slow · base · fast~~·~~Lab's scenario band}\par
+  \vspace{4pt}
+  \begin{center}
+  \begin{tikzpicture}
+    \begin{axis}[
+      width=\linewidth,
+      height=5.5cm,
+      xmin=2024, xmax=2035,
+      ymin=0, ymax=#4,
+      axis lines=left,
+      tick style={draw=none},
+      xtick={2024,2026,2028,2030,2032,2034},
+      xticklabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      yticklabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      xlabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      ylabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      ylabel={#5},
+      every axis plot post/.style={line cap=round},
+    ]
+      \addplot[name path=fastline, color=sun, dashed, line width=0.6pt] coordinates {#3};
+      \addplot[name path=slowline, color=sun!60, dashed, line width=0.6pt] coordinates {#1};
+      \addplot[sun!15, draw=none] fill between[of=fastline and slowline];
+      \addplot[color=sun, line width=1.3pt] coordinates {#2};
+    \end{axis}
+  \end{tikzpicture}
+  \end{center}
+  \vspace{2pt}
+  \noindent{\small \textbf{Base case 2030:} #6}\par
+}
+
+% ── Company profile card (half-page) ───────────────────────────────────
+% Usage:
+% \CompanyProfile
+%   {Logo path (or empty)}{Company name}{Sector · HQ}
+%   {%  tile row (3 or 4 CTile calls)
+%     \CTile{USD 420M}{REVENUE 2026}
+%     \CTile{50+}{COUNTRIES}
+%     \CTile{4.2 M}{HOUSEHOLDS SERVED}
+%     \CTile{USD 1.3 Bn}{CAPITAL RAISED}
+%   }
+%   {Paragraph of case summary, with occasional \textbf{bold} highlights.}
+%   {Sources line.}
+\newcommand{\CompanyProfile}[6]{%
+  \par\vspace{14pt}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=14pt,top=10pt,bottom=12pt,
+    borderline west={3pt}{0pt}{sun},
+  ]
+  \noindent
+  \begin{minipage}[c]{0.25\linewidth}
+    \ifx\relax#1\relax
+      {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#2}
+    \else
+      \includegraphics[width=\linewidth,height=2.6cm,keepaspectratio]{#1}
+    \fi
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.72\linewidth}
+    {\monofont\footnotesize\color{mute}COMPANY PROFILE · \MakeUppercase{#3}}\par
+    \vspace{2pt}
+    {\titlefont\fontsize{18pt}{20pt}\selectfont\color{ink}#2\par}
+  \end{minipage}
+  \par\vspace{10pt}
+  \noindent #4\par
+  \vspace{10pt}
+  {\small #5\par}
+  \vspace{6pt}
+  {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}Sources: #6}
+  \end{tcolorbox}
+}
+
 % ── Figures and captions ───────────────────────────────────────────────
 \usepackage{graphicx}
 \setkeys{Gin}{width=\linewidth,height=0.45\textheight,keepaspectratio}
