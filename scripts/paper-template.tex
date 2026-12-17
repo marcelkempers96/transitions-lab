@@ -70,16 +70,21 @@
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}}
 
 % ── Section titles ─────────────────────────────────────────────────────
+% Our chapter / section headings in markdown already carry their own
+% numbers ("## 1. Industry & materials..."), so disable LaTeX's own
+% automatic numbering and the TOC numbering prefix. secnumdepth=-2 is
+% below \part level, so nothing is numbered automatically.
+\setcounter{secnumdepth}{-2}
 \usepackage{titlesec}
 \titleformat{\section}
   {\titlefont\LARGE\color{ink}}
-  {\thesection.}{0.6em}{}
+  {}{0em}{}
 \titleformat{\subsection}
   {\titlefont\large\color{ink}}
-  {\thesubsection}{0.6em}{}
+  {}{0em}{}
 \titleformat{\subsubsection}
   {\titlefont\normalsize\color{ink}}
-  {\thesubsubsection}{0.5em}{}
+  {}{0em}{}
 \titlespacing*{\section}{0pt}{2em}{0.7em}
 \titlespacing*{\subsection}{0pt}{1.2em}{0.4em}
 
@@ -234,8 +239,18 @@
 \newcommand{\CTile}[2]{%
   \begin{minipage}[t]{0.155\linewidth}
     \textcolor{sun}{\rule{0.8cm}{1.5pt}}\par\vspace{2pt}
-    {\titlefont\fontsize{14pt}{16pt}\selectfont\color{ink}#1\par}\vspace{1pt}
-    {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}#2\par}
+    {\titlefont\fontsize{12pt}{14pt}\selectfont\color{ink}\raggedright\sloppy #1\par}\vspace{1pt}
+    {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}\raggedright\sloppy #2\par}
+  \end{minipage}\hfill
+}
+
+% Wider tile for 3-4 tile rows (company profiles): 22% wide, slightly
+% larger number for the roomier column.
+\newcommand{\CTileW}[2]{%
+  \begin{minipage}[t]{0.22\linewidth}
+    \textcolor{sun}{\rule{0.9cm}{1.5pt}}\par\vspace{2pt}
+    {\titlefont\fontsize{14pt}{16pt}\selectfont\color{ink}\raggedright\sloppy #1\par}\vspace{1pt}
+    {\monofont\fontsize{6.5pt}{8pt}\selectfont\color{mute}\raggedright\sloppy #2\par}
   \end{minipage}\hfill
 }
 
@@ -298,8 +313,9 @@
       axis lines=left,
       tick style={draw=none},
       xtick={2024,2026,2028,2030,2032,2034},
-      xticklabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      xticklabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute,/pgf/number format/.cd,1000 sep={},precision=0},
       yticklabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
+      scaled x ticks=false,
       xlabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
       ylabel style={font=\monofont\fontsize{6pt}{7pt}\selectfont,color=mute},
       ylabel={#5},

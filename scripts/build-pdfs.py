@@ -118,11 +118,41 @@ def extract_cover(md: str):
     }
 
 
+def _strip_nested_div(md: str, opener_pattern: str) -> str:
+    """Remove a <div class=\"...\"> ... </div> block, counting nested divs."""
+    out = []
+    i = 0
+    while i < len(md):
+        m = re.search(opener_pattern, md[i:])
+        if not m:
+            out.append(md[i:])
+            break
+        out.append(md[i:i + m.start()])
+        j = i + m.end()
+        depth = 1
+        while j < len(md) and depth > 0:
+            o = md.find('<div', j)
+            c = md.find('</div>', j)
+            if c == -1:
+                break
+            if o != -1 and o < c:
+                depth += 1
+                j = o + 4
+            else:
+                depth -= 1
+                j = c + 6
+        # also eat the following newline
+        while j < len(md) and md[j] in '\n\r':
+            j += 1
+        i = j
+    return ''.join(out)
+
+
 def translate_body(md: str, slug: str) -> str:
     """Strip HTML scaffolding, keep text; translate structured blocks."""
 
     md = re.sub(r'^§[^\n]*\n', '', md, count=1)
-    md = re.sub(r'<div class="paper-cover[^"]*">.*?</div>\s*\n', '', md, count=1, flags=re.S)
+    md = _strip_nested_div(md, r'<div class="paper-cover[^"]*">')
     md = re.sub(r'^# .*\n', '', md, count=1, flags=re.M)
     md = re.sub(r'<p class="paper-meta">.*?</p>\s*\n', '', md, flags=re.S)
     md = re.sub(r'<p class="paper-download">.*?</p>\s*\n', '', md, flags=re.S)
@@ -165,6 +195,12 @@ def translate_body(md: str, slug: str) -> str:
         return '\n'.join(bits) + '\n'
     md = re.sub(r'<figure class="paper-figure">(.*?)</figure>', _figblock, md, flags=re.S)
 
+    # Drop the ## Abstract heading (the <p class="paper-abstract"> handler
+    # below adds its own LabelledHeading, so keeping the markdown heading
+    # too would render Abstract twice).
+    md = re.sub(r'^## Abstract\s*\n', '', md, flags=re.M)
+    md = re.sub(r'^## Contents\s*\n', '', md, flags=re.M)
+
     # Abstract: wrap in LabelledHeading
     def _abstract(m):
         txt = strip_html_entities(re.sub(r'<[^>]+>', '', m.group(1)).strip())
@@ -189,9 +225,9 @@ def translate_body(md: str, slug: str) -> str:
     # Drop the hand-rolled TOC nav (pandoc builds it)
     md = re.sub(r'<nav class="paper-toc"[^>]*>.*?</nav>\s*\n', '', md, flags=re.S)
 
-    # Facts strip
-    def _facts(m):
-        inner = m.group(1)
+    # Facts strip: scan with a nested-div walker so inner </div>s don't
+    # truncate the match.
+    def _render_facts(inner: str) -> str:
         rows = []
         for f in re.finditer(r'<div class="fact">(.*?)</div>', inner, re.S):
             parts = re.findall(r'<span[^>]*>(.*?)</span>', f.group(1), re.S)
@@ -210,7 +246,31 @@ def translate_body(md: str, slug: str) -> str:
         out.append(r'\end{factsbox}')
         out.append('```\n')
         return '\n'.join(out)
-    md = re.sub(r'<div class="facts-strip[^"]*">(.*?)</div>\s*\n', _facts, md, flags=re.S)
+
+    def _consume_facts_strips(src: str) -> str:
+        out = []
+        i = 0
+        pat = re.compile(r'<div class="facts-strip[^"]*">')
+        while True:
+            m = pat.search(src, i)
+            if not m:
+                out.append(src[i:]); break
+            out.append(src[i:m.start()])
+            j = m.end()
+            depth = 1
+            while j < len(src) and depth > 0:
+                o = src.find('<div', j)
+                c = src.find('</div>', j)
+                if c == -1: break
+                if o != -1 and o < c:
+                    depth += 1; j = o + 4
+                else:
+                    depth -= 1; j = c + 6
+            out.append(_render_facts(src[m.end(): j - 6]))
+            while j < len(src) and src[j] in '\n\r': j += 1
+            i = j
+        return ''.join(out)
+    md = _consume_facts_strips(md)
 
     # Key findings / case-study box with "IN SHORT"-style look.
     # Accepts either <ol>/<li> or a single <p> body; emits an itemize list
