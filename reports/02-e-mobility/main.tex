@@ -10,6 +10,14 @@
   credits={\tlabdraftnote},
   citation={Transitions Lab Research Team. (2026). E-Mobility \& Transport in 2026: Two-wheelers lead, the grid decides. Transitions Lab 2026 Report No. 02. Transitions Lab, Delft.}}
 \usepackage{needspace}
+\newcommand{\domlabel}[1]{\textsf{\footnotesize #1}}
+\tikzset{
+  rbox/.style={draw=ritaink, line width=0.5pt, fill=white, rounded corners=1.5pt, align=center, font=\sffamily\footnotesize, inner sep=4pt},
+  rfill/.style={rbox, fill=ritapaper},
+  rarrow/.style={-{Stealth[length=2.2mm]}, line width=0.6pt, color=ritaink},
+  rdash/.style={-{Stealth[length=2.2mm]}, line width=0.5pt, dashed, color=ritamute},
+}
+
 \setcounter{tocdepth}{1}
 \begin{document}
 \ritacover
@@ -54,7 +62,214 @@ The global transport transition split into three visible tracks in 2026. In \tex
 
 \ritachart[t]{Electric two-wheeler sales, 2026}{India sold about \ritanum{1.29 million} electric two-wheelers in 2026, close to nine times the African total}{\ritahowto{One bar per market; thousand units sold or registered in 2026. India in full colour.}}{figs/fig-e2w-sales-2026}{Note: the EU value is a full-year estimate from registrations to date; Africa covers all markets reporting electric two-wheeler sales. China is not shown because its two-wheeler market has been mostly electric since 2024 and is not counted on the same basis.}{SMEV, ACEM and Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:e2wsales}
 
+Two conditions underlie every track: whether people have electricity, and how clean it is (Figure~\ref{fig:worldaccess}).
+
+\ritachart[p]{World maps: power for charging}{Almost everyone outside sub-Saharan Africa has electricity; the cleanest grids are in Latin America, the Nordic countries and East Africa}{\ritahowto{Top: share of the population with access to electricity, 2024; darker means less access. Bottom: renewable share of electricity generated, 2024; darker means cleaner. Kenya, India and China are outlined.}}{figs/fig-world-access-renew}{Note: access is the World Bank series EG.ELC.ACCS.ZS; renewables include hydro, wind, solar, geothermal and bioenergy, as a share of domestic generation (imports not counted). Hatched: no 2024 value. Equal Earth projection. Borders as drawn by Natural Earth imply no judgement on their legal status.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; boundaries Natural Earth \citep{naturalearth2026}; 2024.}{fig:worldaccess}
+
 Africa follows a fourth track of its own. Its electric vehicles are motorcycles and three-wheelers that earn a daily income, financed weekly and charged by swapping batteries. The continent sold about \textbf{145,000} electric two-wheelers in 2026\unv \citep{tlab2026e2w}, concentrated in East Africa. Kenya's electric share of new motorcycle registrations rose from 0.5 per cent in 2021 to \textbf{15.3 per cent} in 2025 \citep{mktcleantechnica2026ken}, and Uganda reports about one in five \citep{mktchambers2026}. The rest of this report follows that track from the rider's wallet to the grid.
+
+%======================================================================
+\ritaicon{twowheel-02}
+\section{Africa's two-wheelers\ritasub{the continental picture}}
+\label{sec:context}
+
+\ritatakeaway{\item Kenya raised electricity access from 19 to 77 per cent between 2010 and 2024, yet 14 African countries, among them Chad, Niger and Malawi, remain below 50 per cent.
+\item Rural access trails urban access by a median of 41 percentage points, so grid-based charging is largely confined to towns.
+\item Ethiopia, Uganda and Kenya generate more than 90 per cent of their power from renewables; Kenya pairs this with 98 per cent urban access.}
+
+\ritaphotostwo{figs/photo-nairobi-rooftops.jpg}{Nairobi: the dense, fast-growing city in which most of Kenya's electric motorcycles work.}{figs/photo-electric-bus.jpg}{An electric bus assembled in Kenya: electrification of road transport extends beyond two-wheelers.}
+
+Africa's two-wheeler transition depends on conditions that vary sharply across the continent: whether people have electricity, how clean that electricity is, where the roads run and how fast the cities that motorcycle taxis serve are growing. This chapter sets out these conditions with public data for the 54 African countries before narrowing to East Africa and to Kenya, the setting of the case. The argument runs in three steps: where Africa stands on access and clean power, why East Africa is where electric two-wheelers have taken hold, and why Kenya is a revealing place to study what holds the switch back.
+
+\subsection{Electricity access\ritasub{rising, but unevenly}}
+An electric motorcycle is only as useful as the power within reach of its rider. Between 2010 and 2024, access to electricity in sub-Saharan Africa rose from 33 to 55 per cent of the population, against 92 per cent for the world (Figure~\ref{fig:access}). Rwanda and Kenya made the continent's two largest gains: Kenya raised access from \textbf{19 to 77 per cent}, Africa's second-largest gain \citep{worldbank2026wdi}. Yet \textbf{14 African countries} remain below 50 per cent.
+
+\ritachart[p]{Electricity access, 2010 and 2024}{Rwanda and Kenya made Africa's two largest gains in electricity access between 2010 and 2024}{\ritahowto{Grey dot: 2010. Green dot: 2024, with the 2024 value labelled. The six focus countries are bold and shaded; the five East African electric-motorcycle markets (Kenya, Uganda, Rwanda, Tanzania and Ethiopia) are named in green. The dashed vertical lines are 2024 averages to compare each country with: sub-Saharan Africa (55 per cent), Africa as a whole (62 per cent) and the world (92 per cent).}}{figs/fig-access-2010-2024}{Note: share of the population with access to electricity, all 54 African countries; latest available year 2024 for every country. Rwanda gained 62.3 and Kenya 57.8 percentage points; sub-Saharan Africa as a whole rose from 33.3 per cent in 2010 to 55.1 per cent in 2024, and the world from 83.5 to 91.9 per cent (World Bank aggregates). The Africa average (61.6 per cent) is our population-weighted mean of the 54 countries, using 2024 population (SP.POP.TOTL); the unweighted mean is 61.9 per cent. Libya (81.9 to 77.4) and Equatorial Guinea (66.1 to 65.1) are the only countries where access fell; the source does not document why.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS and SP.POP.TOTL, including the Sub-Saharan Africa and World aggregates \citep{worldbank2026wdi}; 2010 and 2024.}{fig:access}
+
+The gains are concentrated in towns. In 20 of 51 African countries at least 90 per cent of city dwellers have electricity, but rural access trails urban access by a median of \textbf{41 percentage points}, largely confining grid-based charging to towns (Figure~\ref{fig:urbanrural}). In Kenya, \textbf{98 per cent} of the urban and \textbf{67 per cent} of the rural population are connected \citep{worldbank2026wdi}.
+
+\ritachart[p]{Urban and rural access}{In \ritanum{20} of \ritanum{51} African countries at least \ritanum{90 per cent} of city dwellers have electricity; rural access trails by a median of \ritanum{41} percentage points}{\ritahowto{Yellow dot: rural population with access. Green dot: urban population with access, labelled. A long bar means a wide gap between town and countryside; focus countries are bold and shaded. Vertical lines give benchmarks for 2024: dashed for sub-Saharan Africa (urban 83, rural 36 per cent), dotted for the world (urban 98, rural 85 per cent), in green for urban and yellow for rural. The solid line at 100 per cent is the goal of SDG target 7.1, universal access to electricity by 2030.}}{figs/fig-urban-rural-access}{Note: 51 African countries with urban and rural values for 2024. Benchmarks are the World Bank's Sub-Saharan Africa and World aggregates. In 2024 rural access in 33 of the 51 countries was below 50 per cent, so the 2030 goal is furthest away in the countryside; no projection is shown. Chad is omitted because the source reports rural access of 100 per cent against 51 per cent urban and 13.4 per cent national access, an evident data error. Libya and Mauritania are also omitted because their latest rural values date from 2012. Kenya: urban 98.1, rural 67.1 per cent.}{World Bank, World Development Indicators, EG.ELC.ACCS.UR.ZS and EG.ELC.ACCS.RU.ZS, including the Sub-Saharan Africa and World aggregates \citep{worldbank2026wdi}; United Nations Sustainable Development Goal target 7.1; 2024.}{fig:urbanrural}
+
+Income explains much of the variation, but not all of it. Access rises with income, by about 49 percentage points for a tenfold difference in GDP per capita, yet Kenya's access rate is \textbf{11 percentage points} above what its income predicts and Rwanda's \textbf{18} (Figure~\ref{fig:gdpaccess}) \citep{worldbank2026wdi}. Both countries have done more with their income than most of the continent, which is one reason the region's electric-motorcycle markets have grown there.
+
+\ritachart[p]{Income and access}{Access rises with income, but Rwanda and Kenya sit \ritanum{18} and \ritanum{11} percentage points above the line}{\ritahowto{Each dot is a country, coloured by region; the six focus countries are outlined. Income and access are both for 2024. The dashed line shows the access a country would be expected to have at its income level, fitted across all the countries shown. A country above the line has more access than its income alone would predict; a country below it has less.}}{figs/fig-gdp-access}{Note: 52 African countries with both values for 2024 (Eritrea and South Sudan have no GDP value for 2024 and are omitted). GDP per capita in constant 2015 US dollars and access both for 2024, so that the two are compared in the same year. The line is an ordinary least-squares fit of access on the base-10 logarithm of GDP per capita; a tenfold difference in income is associated with about 49 percentage points of access. Comoros lies furthest above the line (92 per cent access at about \$1,400) and Chad furthest below (13 per cent at about \$860); the source does not document why.}{World Bank, World Development Indicators, NY.GDP.PCAP.KD and EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; 2024.}{fig:gdpaccess}
+
+\begin{ritasums}{l r r r r r r}{Per cent of population; gain in percentage points \citep{worldbank2026wdi}. Income fit: access = 48.5 × log$_{10}$(GDP per capita, 2024) + constant, so Kenya (\$1,859) would be expected at 77.0 $-$ 11.1 = 65.9 and Rwanda (\$1,043) at 72.0 $-$ 18.3 = 53.7 per cent. In 2024, 14 of 54 African countries were below 50 per cent; SDG target 7.1 is universal access, 100 per cent, by 2030.}
+\ritasumhead{Electricity access} & \ritasumhead{2010} & \ritasumhead{2024} & \ritasumhead{Gain} & \ritasumhead{Urban 2024} & \ritasumhead{Rural 2024} & \ritasumhead{Urban $-$ rural} \\ \midrule
+Rwanda & 9.7 & 72.0 & +62.3 & & & \\
+Kenya & 19.2 & 77.0 & +57.8 & 98.1 & 67.1 & 31.0 \\
+Uganda & 12.1 & 55.3 & +43.2 & & & \\
+Tanzania & 14.8 & 52.4 & +37.6 & 85.2 & 33.7 & 51.5 \\
+Ethiopia & 25.5 & 56.6 & +31.1 & 95.1 & 44.8 & 50.3 \\
+Nigeria & 48.0 & 62.5 & +14.5 & 85.5 & 23.5 & 62.0 \\
+\midrule
+Sub-Saharan Africa & & 55.1 & & 82.9 & 35.7 & \\
+Africa, population-weighted & & 61.6 & & & & \\
+World & & 91.9 & & 97.8 & 84.9 & \\
+\end{ritasums}
+
+On the map the pattern is regional (Figure~\ref{fig:mapaccess}). North Africa, South Africa and several island states have near-universal access, while access is lowest in a belt from Niger and Chad to Malawi, where \textbf{seven countries} remain below 25 per cent.
+
+\subsection{Clean power for charging}
+
+\ritachart[p]{Map: electricity access, 2024}{North Africa, South Africa and several island states have near-universal access; seven countries in a belt from Niger and Chad to Malawi remain below \ritanum{25 per cent}}{\ritahowto{Each country is shaded by the share of its population with access to electricity in 2024; darker green means more access. The six focus countries are outlined in black and labelled with their value. Circles mark small island states (Cabo Verde, S\~ao Tom\'e and Pr\'incipe, Comoros, Seychelles and Mauritius) whose territory is too small to see at this scale.}}{figs/fig-map-access}{Note: all 54 African countries. Class counts: 7 countries below 25 per cent, 7 from 25 to 50, 23 from 50 to 75, 6 from 75 to 90 and 11 at 90 or more. Somaliland is shown with Somalia, as in the World Bank data; Western Sahara has no value. Lambert azimuthal equal-area projection, so country areas are comparable. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:mapaccess}
+
+An electric motorcycle cuts emissions only as far as the grid behind it is clean. The cleanest grids lie in East and Central Africa, where hydro and geothermal dominate, while much of North Africa and the Sahel generates less than a tenth of its power from renewables (Figure~\ref{fig:maprenew}).
+
+\ritachart[p]{Map: renewable electricity, 2024}{Hydro and geothermal make grids in East and Central Africa among the continent's cleanest; much of North Africa and the Sahel generates less than a tenth of its power from renewables}{\ritahowto{Each country is shaded by the renewable share of its electricity generation in 2024 (hydro, geothermal, wind, solar and bioenergy); darker blue means cleaner power. The six focus countries are outlined in black and labelled. Hatched countries have no 2024 value; circles mark small island states.}}{figs/fig-map-renewables}{Note: 50 African countries with 2024 data; the Central African Republic, Comoros, Lesotho and S\~ao Tom\'e and Pr\'incipe have no value. Class counts: 10 countries below 10 per cent, 13 from 10 to 25, 10 from 25 to 50, 4 from 50 to 75, 5 from 75 to 90 and 8 at 90 or more. Shares refer to domestic generation, so imports are not counted (see Figure~\ref{fig:renew}). Somaliland is shown with Somalia. Lambert azimuthal equal-area projection.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:maprenew}
+
+Clean power and wide access do not always coincide: DR Congo and Ethiopia generate all their electricity from renewables, yet 23 and 57 per cent of their people have access \citep{worldbank2026wdi,owid2026energy}. \textbf{Ethiopia, Uganda and Kenya} generate \textbf{more than 90 per cent} of their electricity from renewables, against 25 per cent for Africa as a whole (Figure~\ref{fig:renew}).
+
+\ritachart[p]{Clean power for charging}{Ethiopia, Uganda and Kenya generate more than \ritanum{90 per cent} of their electricity from renewables; Africa as a whole generates \ritanum{25 per cent}}{\ritahowto{Each bar is a country's renewable share of electricity generation in 2024 (hydro, geothermal, wind, solar and bioenergy). Colours mark African regions; the six focus countries are in full colour and bold. The dashed line is Africa as a whole.}}{figs/fig-renewable-electricity}{Note: 50 African countries with 2024 data; the Central African Republic, Comoros, Lesotho and S\~ao Tom\'e and Pr\'incipe have no 2024 value and are omitted. Shares refer to domestic generation, so imported electricity is not counted. Eight countries reach 90 per cent or more. Ethiopia and DR Congo (100 per cent) generate almost entirely from hydro; Namibia (98 per cent) and Eswatini (97 per cent) are small systems whose net imports cover 59 and 63 per cent of demand, so their domestic shares overstate the cleanliness of the power they use. Libya, Gambia and Guinea-Bissau (0 per cent) generate almost entirely from fossil fuels.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; latest year 2024.}{fig:renew}
+
+In 2024, \textbf{91.5 per cent} of Kenya's electricity came from renewables, mostly geothermal (45 per cent), hydro (23 per cent) and wind (16 per cent) (Figure~\ref{fig:mix}) \citep{owid2026energy}. A motorcycle charged in Nairobi runs on one of the continent's cleanest grids; in Nigeria or South Africa it would draw on a grid that is three-quarters or more fossil.
+
+\ritachart[t]{Electricity mix of the focus countries}{Kenya's grid runs on geothermal, hydro and wind; its electricity emits \ritanum{85} grams of CO$_2$ per kWh, against \ritanum{544} grams for Africa as a whole}{\ritahowto{Each bar splits 2024 electricity generation by source; numbers inside the bars are shares of 7 per cent or more. The bold figure on the right is the carbon intensity of electricity in grams of CO$_2$ per kilowatt-hour.}}{figs/fig-electricity-mix}{Note: ``Geothermal and other'' is other renewables excluding bioenergy (geothermal, wave and tidal); in Kenya it is geothermal generation. Carbon intensity is life-cycle emissions per kilowatt-hour generated. Shares may not sum to exactly 100 because of rounding.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; data for 2024.}{fig:mix}
+
+\begin{ritasums}{l r r}{Kenya: 85 ÷ 544 = 16 per cent of the African average; renewables = geothermal and other 45.2 + hydro 23.4 + wind 16.4 + solar 5.0 + bioenergy 1.5 = 91.5 per cent, fossil fuels 8.5 \citep{owid2026energy}. Nairobi charging, KES per kWh: about 40 by day and 25 at night (case firm's fast chargers), about 19 off-peak at home \citep[Section 6.3.1]{kempers2026}; no World Bank price data for comparison.}
+\ritasumhead{2024} & \ritasumhead{Carbon intensity, gCO$_2$/kWh} & \ritasumhead{Generation, TWh} \\ \midrule
+Ethiopia & 23 & \\
+Uganda & 59 & 5.8 \\
+Kenya & 85 & 13.3 \\
+Tanzania & 345 & \\
+Rwanda & 354 & 1.1 \\
+Nigeria & 496 & \\
+South Africa & 717 & \\
+\midrule
+Africa & 544 & 961.8 \\
+\end{ritasums}
+
+A clean grid makes an electric motorcycle in Kenya a low-carbon vehicle, since each kilowatt-hour it draws carries about \textbf{a sixth} of the African average in emissions \citep{owid2026energy}. It does not by itself put that power within reach of riders. The gain is realised only where charging is close, quick and affordable enough to fit a working day, which is what the case study examines.
+
+\subsection{Roads and cities: where riders work}
+
+Roads add the setting in which riders work (Figures~\ref{fig:maproads} and~\ref{fig:maproadsea}). In the Natural Earth layer, a generalised map of main roads, about \textbf{a quarter} of Africa's principal road length (38,800 of 147,700 km) lies in the 14 countries where fewer than half the people have electricity, so an electric two-wheeler there cannot count on the grid for charging along the way \citep{naturalearth2026,worldbank2026wdi}.
+
+\ritachart[p]{Map: roads and electricity access}{A quarter of the principal roads in the Natural Earth layer run through the \ritanum{14} African countries where fewer than half the people have electricity}{\ritahowto{Lines are roads from Natural Earth: dark for principal roads, grey for other roads. Underneath, each country is shaded by electricity access in 2024, as in Figure~\ref{fig:mapaccess} but lighter so that the roads stay visible. The six focus countries are outlined in red and labelled with their access rate.}}{figs/fig-map-roads-access}{Note: Natural Earth shows a generalised network of major roads, not every road, and is not a measure of road quality or density. Roads are the 1:10m layer, features with continent Africa; in Africa its type field separates only major highways, roads and unknown, so the line weights follow its scale rank (3 to 4 principal, 5 to 10 other). Lengths are computed from the line geometry and assigned to the country containing each segment's midpoint: 147,700 km of principal and 269,200 km of other roads within African countries. The 14 countries below 50 per cent access (Burkina Faso, Burundi, the Central African Republic, Chad, DR Congo, Guinea-Bissau, Liberia, Madagascar, Malawi, Mali, Mozambique, Niger, Sierra Leone and South Sudan) hold 38,800 km of principal roads (26.3 per cent) and 65,800 km of other roads (24.4 per cent). All six focus countries are above 50 per cent. Small island states are not marked. Lambert azimuthal equal-area projection.}{Natural Earth, 1:10m roads and 1:50m countries, version 5 \citep{naturalearth2026}; World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; access 2024.}{fig:maproads}
+
+In East Africa the main roads join cities, and urban access in the five electric-motorcycle markets is \textbf{78 to 98 per cent} while rural access is \textbf{34 to 67 per cent}, so a rider who earns on these roads is likely to depend on charging in town.
+
+\ritachart[p]{Map: East Africa's roads and rural access}{East Africa's main roads join cities where \ritanum{78} to \ritanum{98 per cent} of people have electricity; in the same five countries \ritanum{34} to \ritanum{67 per cent} of rural people do}{\ritahowto{Roads as in Figure~\ref{fig:maproads}. Each country is shaded by the share of its rural population with electricity in 2024; labels give urban and rural access for the five East African electric-motorcycle markets, outlined in red. White circles are cities, with area proportional to population; blue squares are seaports.}}{figs/fig-map-roads-east-africa}{Note: shading is each country's national rural access, not access along the roads; values as in Figure~\ref{fig:urbanrural}. Natural Earth shows a generalised network of major roads, not every road, and is not a measure of road quality or density. Cities are the 43 Natural Earth populated places in the window with a maximum population estimate of 200,000 or more; named are the capitals of the focus countries, Mombasa, Dar es Salaam, Kisumu, Nakuru and Djibouti. Seaports (Mombasa, Dar es Salaam, Djibouti) from the Natural Earth ports layer. Rural access 2024: Kenya 67.1, Rwanda 65.2, Ethiopia 44.8, Uganda 44.8 and Tanzania 33.7 per cent. Lambert azimuthal equal-area projection.}{Natural Earth, 1:10m roads, populated places and ports, and 1:50m countries, version 5 \citep{naturalearth2026}; World Bank, World Development Indicators, EG.ELC.ACCS.RU.ZS and EG.ELC.ACCS.UR.ZS \citep{worldbank2026wdi}; access 2024.}{fig:maproadsea}
+
+Those towns are growing fast. Urban populations in \textbf{Rwanda, Tanzania, Uganda and Ethiopia} are among Africa's nine fastest-growing, at \textbf{4.6 to 5.6 per cent} a year, while Kenya (2.9 per cent) and Nigeria (3.3 per cent) are at or below the African median (Figure~\ref{fig:urbangrowth}) \citep{worldbank2026wdi}. Fast urban growth widens the places where motorcycle taxis work, and where charging would have to be found.
+
+\ritachart[!htbp]{Urban growth}{Rwanda, Tanzania, Uganda and Ethiopia have some of Africa's fastest-growing urban populations, at \ritanum{4.6} to \ritanum{5.6 per cent} a year}{\ritahowto{Left: urban share of the population in 2000 (grey) and 2025 (coloured by region). Right: annual growth of the urban population in 2025, with each country's rank among the 54 African countries; the dashed line is the African median.}}{figs/fig-urban-growth}{Note: growth rates cover all 54 African countries, latest year 2025; Rwanda ranks third, Tanzania sixth, Uganda seventh and Ethiopia ninth. Kenya (2.9 per cent) and Nigeria (3.3 per cent) are at or below the African median. Urban shares rest on national definitions of urban areas, which differ between countries.}{World Bank, World Development Indicators, SP.URB.TOTL.IN.ZS and SP.URB.GROW, based on the UN World Urbanization Prospects \citep{worldbank2026wdi}; 2000 and 2025.}{fig:urbangrowth}
+
+\subsection{Running costs, power supply and sales}
+\label{sec:market}
+
+Figure~\ref{fig:mktenergy} sets the fuel bill of a petrol motorcycle against the electricity bill of an electric one across 21 African markets and 12 comparators. At an assumed 2.5 litres or 5 kWh per 100 kilometres, electricity costs \textbf{between 6 per cent (Ethiopia) and 33 per cent (Benin)} of the petrol, with a median of 17 per cent \citep{mktgpp2026}. The running-cost case for electric two-wheelers therefore holds in every market shown; what varies is its size.
+
+\ritachart[t]{Running costs across markets}{In \ritanum{21} African markets, electricity for \ritanum{100} kilometres costs between \ritanum{6} and \ritanum{33 per cent} of the petrol; Kenya's saving of \ritanum{\$3.56} is the third largest}{\ritahowto{Each row is one market. The open circle is the cost of petrol for 100 kilometres, the filled circle the cost of electricity for the same distance; the figure on the right is the difference. African markets are coloured by region, non-African comparators are grey. Rows are sorted by the saving.}}{figs/fig-mkt-energy-cost}{Note: cost per 100 km = 2.5 litres $\times$ petrol price, and 5 kWh $\times$ electricity price, in US dollars. Both consumption rates are assumptions for a commuter motorcycle, not measurements. Electricity prices are business tariffs, not household tariffs, as a proxy for what charging and battery-swap operators pay; Angola's is a business tariff for June 2025 converted at AOA 923 per dollar. Prices are the latest updates for each country, dated 2025 to 2026, so they are not a single snapshot. Burkina Faso (no electricity price) and Malawi (prices converted at a parallel exchange rate, not a published one) are omitted. Purchase price, finance, maintenance and battery costs are not included.}{GlobalPetrolPrices.com, gasoline retail prices and business electricity prices \citep{mktgpp2026}; Kenya: petrol USD 1.736 a litre (9 November 2026), electricity USD 0.168 per kWh (1 March 2026).}{fig:mktenergy}
+
+Kenya sits near the top. Petrol at about \$1.76 a litre and business electricity at \$0.168 per kWh give \$4.40 against \$0.84 per 100 kilometres, a saving of \textbf{\$3.56}, the third largest of the 21 African markets after Zimbabwe (\$4.53) and Rwanda (\$3.72). The order agrees with the field evidence from Nairobi that riders know electric is cheaper to run \citep{kempers2026}: cost is not the barrier that holds the switch back.
+
+\begin{ritasums}[Energy cost per 100 km: the sums]{l r r r r}{Petrol = 2.5 litres $\times$ price per litre; electric = 5 kWh $\times$ business electricity price; saving = petrol $-$ electric. Kenya: 2.5 $\times$ 1.76 = 4.40; 5 $\times$ 0.168 = 0.84; 4.40 $-$ 0.84 = 3.56, so electricity costs 19 per cent of the petrol. Median saving across 21 African markets \$3.00. Prices: \citet{mktgpp2026}, latest updates 2025 to 2026.}
+\ritasumhead{US\$} & \ritasumhead{Petrol \$/l} & \ritasumhead{Power \$/kWh} & \ritasumhead{Petrol, 100 km} & \ritasumhead{Saving, 100 km} \\ \midrule
+Zimbabwe & 1.98 & 0.085 & 4.95 & 4.53 \\
+Rwanda & 1.99 & 0.250 & 4.98 & 3.72 \\
+Kenya & 1.76 & 0.168 & 4.40 & 3.56 \\
+Uganda & 1.63 & 0.131 & 4.08 & 3.42 \\
+South Africa & 1.52 & 0.139 & 3.80 & 3.10 \\
+Tanzania & 1.35 & 0.088 & 3.38 & 2.94 \\
+Ethiopia & 1.05 & 0.031 & 2.63 & 2.47 \\
+Nigeria & 1.00 & 0.150 & 2.50 & 1.75 \\
+Egypt & 0.45 & 0.021 & 1.13 & 1.02 \\
+Angola & 0.33 & 0.010 & 0.83 & 0.77 \\
+\end{ritasums}
+
+The saving is driven mainly by the petrol price. Where petrol is subsidised, as in Egypt (\$0.45 a litre) and Angola (\$0.33), it falls to about \$1 per 100 kilometres or less even with near-free electricity; Nigeria's \$1.75 reflects both cheap petrol and a relatively high business tariff. Kenya's advantage over these markets is a \emph{fiscal} artefact as much as a \emph{technical} one, and would narrow if pump prices fell.
+
+Figure~\ref{fig:mktpower} separates two conditions for charging that composite readiness scores tend to merge: whether people are \emph{connected}, and whether the power is \emph{clean}. Across 23 African markets the two pull against each other (correlation $-0.55$). Ethiopia, Uganda, Zambia, Mozambique and DR Congo generate at least 83 per cent of their electricity from renewables but connect 57 per cent of their populations or fewer; Egypt, Morocco, South Africa and Ghana connect 90 per cent or more on grids that are at most 36 per cent renewable \citep{worldbank2026wdi,owid2026energy}.
+
+\ritachart[t]{Power for charging}{Kenya is one of only two African markets, with Cameroon, where at least \ritanum{70 per cent} of people have electricity and at least \ritanum{70 per cent} of it is renewable}{\ritahowto{Left: share of the population with access to electricity in 2024. Right: renewable share of electricity generated, latest year. Each market keeps the same row in both panels, sorted by access. Dashed lines are the medians of the 23 African markets shown.}}{figs/fig-mkt-readiness}{Note: the two measures are shown side by side rather than as one score. Across these 23 markets they pull in opposite directions (correlation $-0.55$): hydro-rich Ethiopia, Uganda, Zambia, Mozambique and DR Congo have grids that are at least 83 per cent renewable but reach 57 per cent of the population or fewer, while Egypt, Morocco, South Africa and Ghana reach 90 per cent or more on grids that are at most 36 per cent renewable. Renewable shares are for 2025 where available, otherwise 2024, and refer to domestic generation. Namibia's high share hides large imports.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}.}{fig:mktpower}
+
+Kenya is one of only two markets, with Cameroon, at 70 per cent or more on both: \textbf{77 per cent access} in 2024 and \textbf{90 per cent renewable generation}, mostly geothermal and hydro \citep{owid2026energy}. Kenya thus combines the clean grid of the hydro economies with access above the African median of 62 per cent. The constraint that binds in Nairobi is the density and timing of charging points, not the grid behind them \citep{kempers2026}.
+
+We present the components rather than a single score because an equal-weight index would rank Ethiopia, with 57 per cent access, above every other African market on the strength of its hydro share and policy flags. That ordering says more about the weights than about where an electric motorcycle can be charged.
+
+Figure~\ref{fig:mktoutages} turns to reliability, which access rates do not capture. Firms in Kenya reported \textbf{3.8 outages} in a typical month in the 2018 Enterprise Survey, below the median of 6.3 across 19 African markets and far below \textbf{Nigeria (32.8 in 2014)} and Benin (28.0 in 2016) \citep{mktwbes2022}. Swap stations and depot chargers face the same grid, so frequent cuts raise the cost of keeping batteries charged.
+
+\ritachart[t]{Reliability of supply}{Firms in Kenya reported about four power cuts a month in 2018, against \ritanum{33} in Nigeria and \ritanum{28} in Benin}{\ritahowto{Each bar is the average number of electrical outages in a typical month reported by firms in the latest World Bank Enterprise Survey, with the survey year in brackets. Kenya is in full colour.}}{figs/fig-mkt-outages}{Note: 19 African markets with a survey in 2013 or later; Angola (2010), Botswana (2010), Burkina Faso (2009) and South Africa (2007) are omitted as too old. Survey years differ by up to seven years, and the measure covers formal firms, not households or charging stations. The median is 6.3 outages a month.}{World Bank Enterprise Surveys \citep{mktwbes2022}; surveys 2013 to 2020.}{fig:mktoutages}
+
+The comparison has limits. Surveys range from 2013 to 2020, cover formal firms rather than charging operators, and predate Kenya's recent expansion of electric fleets. It nonetheless shows that Kenya's grid is more reliable than most in the sample, which supports reading its charging problem as one of network density rather than supply \citep{kempers2026}.
+
+Figure~\ref{fig:mktshare} compares the latest electric share of two-wheeler sales in six markets with both an electric count and a total. Kenya's 25,277 electric registrations in 2025 were \textbf{15.0 per cent} of 168,286 (15.3 per cent as reported), up from 3.6 per cent in 2023 and 7.1 per cent in 2024 \citep{mktcleantechnica2024ken,mktcleantechnica2025ken,mktcleantechnica2026ken}. Only Uganda reports a higher share, \textbf{about 21 per cent}, and that figure joins an IEA sales count to a market-research total from a source that models far fewer electric sales \citep{mktchambers2026,mktmarqstatsuga}. South Africa (4.3 per cent in 2024), Egypt (3.9) and Nigeria (1.5) remain early, and the last two rest on modelled estimates \citep{mktcreamer2025,mkttimeslive2025,mktmarqstatsegy,mktmarqstatsnga}.
+
+\ritachart[t]{Electric share of sales}{One in seven new motorcycles in Kenya was electric in 2025; only Uganda, at about one in five, reports a higher share}{\ritahowto{Each bar is electric two-wheeler sales or registrations as a share of all two-wheeler sales in the latest year with both figures. The label gives the year and the source of the counts. Kenya is in full colour.}}{figs/fig-mkt-share}{Note: shares are computed as electric units divided by total units. Kenya: 25,277 of 168,286 registrations (15.0 per cent; reported 15.3). Uganda: 30,000 (IEA) of 140,000 (MarqStats), two sources that disagree. Rwanda: 1,150 of 14,030, a modelled figure that sits well below import and fleet evidence. South Africa: 1,635 of 37,693 (2024; 2025 electric figure is for the first half only). Egypt: 8,940 of 230,000. Nigeria: 5,100 of 340,000. Rwanda, Egypt and Nigeria are market-research estimates, not official counts.}{As for Figure~\ref{fig:mktoutlook}; Rwanda \citet{mktmarqstatsrwa}; data 2024 and 2025.}{fig:mktshare}
+
+\ritachart[p]{Electric two-wheeler sales, published and illustrative}{Kenya and Uganda already sell \ritanum{25,000} to \ritanum{30,000} electric two-wheelers a year; on the base S-curve Kenya would reach about \ritanum{91,000} in 2030}{\ritahowto{Black bars are published annual electric two-wheeler sales or registrations; the open bar is South Africa's first half of 2025 only. Lines start from the latest year with both an electric count and a total, and are three illustrative S-curves: base (solid), slow (dashed) and fast (dotted), with the band between slow and fast shaded. The panel title gives the electric share in the starting year. Vertical scales differ.}}{figs/fig-mkt-outlook}{Note: illustrative scenarios (RITA calculation), not forecasts. Electric sales in year $t$ = $T_0 \times 1.03^{\,t-t_0} \times c \,/\, (1 + (c/s_0 - 1)\,e^{-k(t-t_0)})$, where $T_0$ is total two-wheeler sales and $s_0$ the electric share in the starting year $t_0$ (2025; South Africa 2024), the market grows 3 per cent a year, $c$ is the ceiling share and $k$ the speed: slow $c$ = 40 per cent, $k$ = 0.25; base 70 per cent, 0.40; fast 90 per cent, 0.60. Starting shares: Kenya 25,277 of 168,286 (15.0 per cent; reported 15.3); Uganda 30,000 of 140,000 (21.4); South Africa 1,635 of 37,693 (4.3); Egypt 8,940 of 230,000 (3.9); Nigeria 5,100 of 340,000 (1.5). Egypt and Nigeria counts are modelled market-research estimates, and Uganda's combines an IEA sales figure with a market-research total that itself models far fewer electric sales. Ethiopia is omitted for lack of a published total.}{Kenya: EMAK, KNBS and NTSA via CleanTechnica \citep{mktcleantechnica2024ken,mktcleantechnica2025ken,mktcleantechnica2026ken}; Uganda: \citet{mktfundsforngos2026}, IEA via \citet{mktchambers2026}, total from \citet{mktmarqstatsuga}; South Africa: AMID via \citet{mktcreamer2025} and \citet{mkttimeslive2025}; Egypt and Nigeria: \citet{mktmarqstatsegy,mktmarqstatsnga}; data 2022 to 2025.}{fig:mktoutlook}
+
+Figure~\ref{fig:mktoutlook} sets the published history beside three illustrative S-curves (RITA calculation), not forecasts. Each starts from the observed share and assumes 3 per cent market growth a year; the curves differ only in ceiling (40, 70 or 90 per cent) and speed. On the base curve Kenya would sell about \textbf{91,000} electric two-wheelers in 2030 and \textbf{148,000 in 2035}, 66 per cent of the market. That 2035 share lies close to the 65 per cent for 2030 in the regulator's proposed roadmap, five years later, and below its proposed full phase-out of new petrol motorcycles by 2035 \citep{mktkenyans2026epra}.
+
+The scenarios show how much depends on the starting share. Kenya and Uganda start high enough that even the slow curve more than doubles sales by 2035 (Kenya 25,277 to about 80,000). Nigeria starts at 1.5 per cent, so the spread between slow and fast in 2035 is \textbf{sixfold} (59,000 to 359,000) and the base case reaches only 38 per cent; in Egypt the spread is almost fourfold. For such markets the range is a statement about uncertainty, not a projection, and early unit counts matter more than the curve parameters.
+
+\begin{ritasums}[Illustrative S-curves: starting points and results]{l r r r r r}{Illustrative scenarios (RITA calculation), not forecasts. $E(t) = T_0 \times 1.03^{\,t-t_0} \times c/(1+(c/s_0-1)e^{-k(t-t_0)})$; base $c$ = 0.70, $k$ = 0.40 (slow 0.40, 0.25; fast 0.90, 0.60). Kenya 2030 base: total 168,286 $\times$ 1.03$^5$ = 195,090; share 46.8 per cent; electric 91,323. Sources as in Figure~\ref{fig:mktoutlook}.}
+\ritasumhead{Market} & \ritasumhead{Start year} & \ritasumhead{Electric / total} & \ritasumhead{Share \%} & \ritasumhead{2030 base} & \ritasumhead{2035 slow to fast} \\ \midrule
+Kenya & 2025 & 25,277 / 168,286 & 15.0 & 91,323 & 79,599 to 201,058 \\
+Uganda & 2025 & 30,000 / 140,000 & 21.4 & 86,939 & 70,261 to 168,001 \\
+South Africa & 2024 & 1,635 / 37,693 & 4.3 & 13,275 & 13,680 to 45,730 \\
+Egypt & 2025 & 8,940 / 230,000 & 3.9 & 56,526 & 70,145 to 263,709 \\
+Nigeria & 2025 & 5,100 / 340,000 & 1.5 & 38,426 & 58,829 to 358,770 \\
+\end{ritasums}
+
+\subsection{Why East Africa, and why Kenya}
+
+The six focus countries differ on exactly the conditions this study finds binding: grid reach, clean power and the growth of the cities where motorcycle taxis work. The fact strips below summarise them.
+
+\begin{figure}[!htbp]
+{\ttfamily\scriptsize\color{ritamute}FOCUS COUNTRIES AT A GLANCE: POPULATION, URBAN SHARE AND GDP PER PERSON 2025; ACCESS AND RENEWABLE POWER 2024\par}\vspace{1.5mm}
+{\sffamily\small\bfseries Kenya}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{57.5m}\ritafact{Urban share}{32\%}\ritafact{Access}{77\%}\ritafact{Urban access}{98\%}\ritafact{Renewable power}{91\%}\ritafact{GDP per person}{\$1,908}\end{ritafacts}
+{\sffamily\small\bfseries Uganda}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{51.4m}\ritafact{Urban share}{32\%}\ritafact{Access}{55\%}\ritafact{Urban access}{78\%}\ritafact{Renewable power}{97\%}\ritafact{GDP per person}{\$1,021}\end{ritafacts}
+{\sffamily\small\bfseries Rwanda}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{14.6m}\ritafact{Urban share}{31\%}\ritafact{Access}{72\%}\ritafact{Urban access}{88\%}\ritafact{Renewable power}{50\%}\ritafact{GDP per person}{\$1,116}\end{ritafacts}
+{\sffamily\small\bfseries Tanzania}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{70.5m}\ritafact{Urban share}{37\%}\ritafact{Access}{52\%}\ritafact{Urban access}{85\%}\ritafact{Renewable power}{33\%}\ritafact{GDP per person}{\$1,153}\end{ritafacts}
+{\sffamily\small\bfseries Ethiopia}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{135.5m}\ritafact{Urban share}{24\%}\ritafact{Access}{57\%}\ritafact{Urban access}{95\%}\ritafact{Renewable power}{100\%}\ritafact{GDP per person}{\$945}\end{ritafacts}
+{\sffamily\small\bfseries Nigeria}\par\vspace{0.3mm}
+\begin{ritafacts}\ritafact{Population}{237.5m}\ritafact{Urban share}{64\%}\ritafact{Access}{62\%}\ritafact{Urban access}{86\%}\ritafact{Renewable power}{25\%}\ritafact{GDP per person}{\$2,369}\end{ritafacts}
+{\sffamily\scriptsize\color{ritamute}\raggedright Source: World Bank, World Development Indicators, SP.POP.TOTL, SP.URB.TOTL.IN.ZS, EG.ELC.ACCS.ZS, EG.ELC.ACCS.UR.ZS and NY.GDP.PCAP.KD (constant 2015 US\$) \citep{worldbank2026wdi}; renewable share of electricity generation from Our World in Data \citep{owid2026energy}. Access and urban access refer to the share of the total and of the urban population with electricity. Ethiopia's 100 per cent renewable power is almost all hydro (97 per cent).\par}
+\vspace{1mm}{\color{ritaline}\rule{\linewidth}{0.4pt}}
+\end{figure}
+
+Uganda and Ethiopia have almost entirely renewable power but reach only 55 and 57 per cent of their people; Nigeria, the most populous and most urban of the six, generates a quarter of its power from renewables. Kenya has the highest access of the five East African markets (\textbf{77 per cent}), near-universal urban access (98 per cent) and 91 per cent renewable power, and its electric share of new motorcycle registrations reached \textbf{15.3 per cent} in 2025 (Figure~\ref{fig:kenyareg}). Its conditions for electric two-wheelers are among the most favourable in the region, which makes the persistence of petrol there the more revealing: if the switch stalls in Kenya, the reasons lie less in national power supply than in charging close to riders and in how riders work, earn and borrow. The next chapter turns to that regime.
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-03}
+\section{Kenya\ritasub{the boda boda regime and the case}}
+\label{sec:case}
+
+\ritatakeaway{\item Kenya's boda boda sector runs informally on stages, SACCOs, roadside repair, fuel credit and daily-repayment finance, all built around petrol.
+\item A mostly renewable grid and a policy target of 30 per cent electric motorcycles by 2027 make the persistence of petrol more puzzling, not less.
+\item The case firm sells through pay-as-you-go finance and works with retailers, fuel stations, the national utility, mobile money and rider cooperatives.}
+
+\ritaphotostwo{figs/photo-boda-stage.jpg}{A boda boda stage, where riders wait for passengers under their own leadership and rules.}{figs/photo-boda-water-delivery.jpg}{Motorcycles carry goods as well as people, here water containers.}
+
+\subsection{Kenya's boda boda regime}
+Kenya's boda boda sector grew rapidly after tax cuts on small motorcycles around 2008 and now sustains mechanics, spare-parts traders, fuel retailers, mobile-money agents and stage leaders \citep{kempers2026}. It is organised informally: riders work from stages with their own leadership, fees and territorial norms, and commercial riders must belong to savings and credit cooperatives (\textbf{SACCOs}) \citep{ehebrecht2018,owino2024,kempers2026}. Asset finance and hire purchase with daily or weekly repayments are widely available for petrol motorcycles, and fuel vendors often give informal credit \citep{kempers2026}. The incumbent is thus an ensemble of institutions and practices that co-evolved with the petrol motorcycle \citep{unruh2000}.
+
+Riders describe SACCOs as a gate they must pass, a shield against the police, a source of loans and, for some, little more than a vest. In their words \citep[Section 5.2.5]{kempers2026}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.2em]
+\item Membership as a condition of work: \ritaquote{They introduced mandatory SACCO membership. You\ldots{} must have a driving license, valid insurance} (B.Elec).
+\item Protection: \ritaquote{When you go with a SACCO, if you get caught by a traffic cop, the possibilities of escaping without money are like\ldots{} out of 10, maybe three or four} (C.Elec).
+\item Credit: \ritaquote{The SACCO can help you access the loans\ldots{} if you have some problem within your family} (M.ICE); \ritaquote{Riders will put some money, and when they need it for a loan to repair, to pay for deposits\ldots{} the SACCO will help} (V.Firm).
+\item Limited value and a petrol frame: \ritaquote{I want to join the SACCO because of the policeman, but not to benefit me\ldots{} There's a reflector, and a number} (A.Elec); \ritaquote{If SACCO says go electric, [I would] need good reason\ldots{} I like quality. Honda is quality} (Q.ICE).
+\end{itemize}
+
+Electric firms pursue local assembly, battery swapping, battery-as-a-service, lease-to-own and home charging, often with ride-hailing platforms and pay-as-you-go financiers \citep{martin2023,kempers2026}. Kenya's grid has a high renewable share and spare off-peak capacity, though access and reliability vary locally (Section~\ref{sec:context}) \citep{lukuyu2024,kempers2026}. The \emph{Finance Act 2023} zero-rated value added tax on electric motorcycles until the Court of Appeal nullified it in 2024, and the \emph{National Electric Mobility Policy} of February 2026 targets \textbf{30 per cent} electric motorcycles by 2027 \citep{kempers2026}.
+
+\subsection{Case study\ritasub{a Nairobi electric-motorcycle maker}}
+
+\noindent\begin{minipage}[b]{0.7\linewidth}{\ttfamily\scriptsize\color{ritamute}CASE STUDY\par}\vspace{0.5mm}{\sffamily\scriptsize\color{ritamute}Based on MSc thesis research at Delft University of Technology \citep{kempers2026}\par}\end{minipage}%
+\hfill\includegraphics[height=7mm]{figs/logo-tudelft.png}\par\vspace{2mm}
+\noindent Besides country-level data for the six focus countries (Kenya, Uganda, Rwanda, Tanzania, Ethiopia and Nigeria; Section~\ref{sec:context}), one case study shows how barriers work and what one firm can move among riders, mechanics and a single provider. The firm designs and assembles electric motorcycles in Nairobi. Its motorcycles use two removable batteries with a combined range of about \textbf{160 kilometres} and are mostly sold on pay-as-you-go finance from a partner financier: a modest deposit, then daily mobile-money payments \citep{kempers2026}. Competing with petrol for commercial riders, it engages the whole legacy system: it builds hubs, works with retailers, fuel stations and the national utility, uses mobile money and cooperatives, and lobbies.
+
+%======================================================================
 
 %======================================================================
 \ritaicon{twowheel-10}
@@ -63,9 +278,6 @@ Africa follows a fourth track of its own. Its electric vehicles are motorcycles 
 \ritatakeaway{\item Electric motorcycles cost a fraction of petrol to run, in Kenya \$0.84 against \$4.40 per 100 kilometres. \item In the first year the weekly lease and swap plan still costs more than the petrol rider's fuel, and that gap decides the switch.}
 
 Running costs favour electric across Africa. In 21 African markets, electricity for 100 kilometres costs between 6 and 33 per cent of the petrol it replaces, and in Kenya the saving is about \textbf{\$3.56} per 100 kilometres (Figure~\ref{fig:mktenergy}). For a rider covering 80 to 100 kilometres a day, that is a large share of daily earnings.
-
-\ritachart[t]{Running costs across markets}{In \ritanum{21} African markets, electricity for \ritanum{100} kilometres costs between \ritanum{6} and \ritanum{33 per cent} of the petrol; Kenya's saving of \ritanum{\$3.56} is the third largest}{\ritahowto{Each row is one market. The open circle is the cost of petrol for 100 kilometres, the filled circle the cost of electricity for the same distance; the figure on the right is the difference. African markets are coloured by region, non-African comparators are grey. Rows are sorted by the saving.}}{figs/fig-mkt-energy-cost}{Note: cost per 100 km = 2.5 litres $\times$ petrol price, and 5 kWh $\times$ electricity price, in US dollars. Both consumption rates are assumptions for a commuter motorcycle, not measurements. Electricity prices are business tariffs, not household tariffs, as a proxy for what charging and battery-swap operators pay; Angola's is a business tariff for June 2025 converted at AOA 923 per dollar. Prices are the latest updates for each country, dated 2025 to 2026, so they are not a single snapshot. Burkina Faso (no electricity price) and Malawi (prices converted at a parallel exchange rate, not a published one) are omitted. Purchase price, finance, maintenance and battery costs are not included.}{GlobalPetrolPrices.com, gasoline retail prices and business electricity prices \citep{mktgpp2026}; Kenya: petrol USD 1.736 a litre (9 November 2026), electricity USD 0.168 per kWh (1 March 2026).}{fig:mktenergy}
-
 \subsection{What the rider actually pays}
 
 The rider does not buy electricity by the kilowatt-hour. A Nairobi petrol rider spends about \textbf{\$20 to \$25} a week on fuel and maintenance; an electric rider on a swap plan pays \$18 to \$24 a week for batteries, plus \textbf{\$6 to \$9} a week in lease payments in the first year\unv \citep{tlab2026ins11}. Year 1 therefore costs \$24 to \$33 a week, and only from Year 2 does the electric rider pay less than petrol. Across six markets, the first-year weekly gap runs from about \textbf{\$4} in Uganda, Rwanda and Tanzania to \textbf{\$10} in Nigeria\unv (Figure~\ref{fig:weeklycost}).
@@ -88,6 +300,12 @@ Ethiopia & 20 & 26 & $-$6 & 2 & 4\% \\
 
 Three arrangements close the gap: a lease that back-loads payments, credit through a savings and credit cooperative (\emph{SACCO}) that lowers the cost of capital, and a vehicle-and-battery bundle priced at parity with petrol from the first day\unv. The Nigerian case suggests the second matters most. Nigeria removed its fuel subsidy in May 2023, yet its electric share stays near 1.5 per cent\unv. Uganda, which has spent two decades building SACCOs, lets riders take leases that Nigerian riders cannot\unv. The binding constraint is the financial system around the vehicle, not the vehicle.
 
+\subsection{How riders pay}
+
+Most electric riders do not buy their motorcycles outright. They pay daily or weekly over mobile money, under pay-as-you-go contracts that the financier can lock remotely if payments stop. In Nairobi, instalments run to about \textbf{KES 530 to 850 a day}, and they stay due on days when a rider waits for batteries instead of carrying passengers \citep{rita2026s02}. The design lowers the entry price and makes repayment cheap to collect, which is why finance paid over \emph{M-Pesa} is among the most effective moves of the electric-motorcycle maker studied in the Lab case (Chapter~\ref{sec:strategies}). It also passes every lost working hour straight into arrears, the income loop of Chapter~\ref{sec:coupling}.
+
+The gap is temporary for most riders. The financier interviewed in Nairobi reported that \textbf{66 per cent} of financed riders earn more after switching \citep{kempers2026}. The risk sits in the first year, when the lease, the waiting and the occasional large repair bill arrive together, and that is where lease terms, SACCO credit and downtime cover can do most.
+
 %======================================================================
 \ritaicon{twowheel-08}
 \section{Charging and swapping\ritasub{Africa runs on swap}}
@@ -97,9 +315,6 @@ Three arrangements close the gap: a lease that back-loads payments, credit throu
 Three charging models compete at two-wheeler scale. Home charging works where the rider sleeps near a reliable grid; fast-charging stations work where direct-current power is cheap; battery swapping works where neither holds. In Africa's lead markets, the third has won. The number of swap stations rose from about \textbf{980} at the end of 2024 to about \textbf{2,340} in November 2026\unv \citep{tlab2026e2w}. Spiro runs about 1,340 of them across Benin, Togo, Rwanda, Uganda, Kenya and Nigeria, and Ampersand about 620 in Kigali, Nairobi and Kampala\unv \citep{spiro2026q3,ampersand2026}.
 
 \ritachart[t]{Swap stations}{Togo, Rwanda and Kenya have the most battery-swap stations; Tanzania and Ghana have under \ritanum{100}}{\ritahowto{Number of battery-swap stations by country, November 2026. Kenya in full colour.}}{figs/fig-swap-stations}{Note: the country figures sum to 2,840, more than the 2,340 stations the same compilation gives for the six lead markets; the difference is being checked. Operators count stations differently (cabinets, sites or kiosks).}{Company figures (Spiro, Ampersand and smaller operators) as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:swap}
-
-\ritachart[t]{Map: Spiro's footprint}{Spiro has launched in eight African countries since 2022; six run at scale}{\ritahowto{Each country is shaded by the year Spiro began operations there (launch, not announcement); darker green means earlier entry. Kenya, the focus country, is outlined in black. Hatched countries have no Spiro operations.}}{figs/fig-spiro-map}{Note: status as reported by 16 December 2026. Tanzania was launched in May 2025 but is described as a pilot and its rollout was deprioritised; Cameroon (May 2025) and Ghana (October 2026, 100 motorcycles) are at an early stage. Rwanda's exact launch date was not found; it was operating by May 2023. Uganda's deal was signed in April 2023 and operations began in July 2024. Spiro names Ethiopia, DR Congo, Malawi and Mali as next markets; none had launched. Lambert azimuthal equal-area projection. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{Company releases and press reports compiled in spiro/evidence.md \citep{spiroinfrahub,spirocleantech2023a,spirocleantech2023b,spirougandadebut,spirobloomberg2024,spirocameroon2025,spirocleantech2025,spirozawyatz,spirodisrupt2026}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}.}{fig:spiromap}
-
 \subsection{Station economics}
 
 A swap station is a small business. It costs \textbf{\$18,000 to \$32,000} to build, with 12 to 24 battery slots, and earns a margin of \$0.12 to \$0.18 per kilowatt-hour\unv. Cycling 40 to 60 batteries a day, it grosses \$90 to \$180 and nets \$40 to \$120 after running costs, which pays back the investment in \textbf{9 to 20 months} at 70 per cent utilisation\unv. Those sums assume the power is there.
@@ -108,7 +323,64 @@ A swap station is a small business. It costs \textbf{\$18,000 to \$32,000} to bu
 
 Grid reliability is the under-reported constraint. Firms in Kenya reported about \textbf{four} power cuts a month in 2018, against \textbf{33} in Nigeria and \textbf{28} in Benin (Figure~\ref{fig:mktoutages}). The Lab's station visits point the same way: four of twelve Nairobi stations reported at least one day a week of partial cycling in October and November 2026\unv. Operators respond by adding solar and storage, which adds \$8,000 to \$14,000 and 8 to 12 months of payback, by moving, or by closing\unv.
 
-\ritachart[t]{Reliability of supply}{Firms in Kenya reported about four power cuts a month in 2018, against \ritanum{33} in Nigeria and \ritanum{28} in Benin}{\ritahowto{Each bar is the average number of electrical outages in a typical month reported by firms in the latest World Bank Enterprise Survey, with the survey year in brackets. Kenya is in full colour.}}{figs/fig-mkt-outages}{Note: 19 African markets with a survey in 2013 or later; Angola (2010), Botswana (2010), Burkina Faso (2009) and South Africa (2007) are omitted as too old. Survey years differ by up to seven years, and the measure covers formal firms, not households or charging stations. The median is 6.3 outages a month.}{World Bank Enterprise Surveys \citep{mktwbes2022}; surveys 2013 to 2020.}{fig:mktoutages}
+\ritaphotostwo{figs/photo-swap-station.jpg}{A battery-swap station in Ruaka, on the edge of Nairobi: riders exchange a flat battery for a charged one in minutes.}{figs/photo-battery-hub-shed.jpg}{A charging hub built from sheet metal and locker cabinets, with motorcycles waiting outside.}
+
+Spiro is the clearest test of whether firm moves can carry a two-wheeler transition beyond one city. A firm operating in one city can densify charging where its riders work; it cannot show what happens when the same model meets different grids, tax regimes and governments. Spiro, the largest battery-swapping operator in Africa by every count we found, has tried exactly that, entering \textbf{eight countries in four years} and announcing about \textbf{USD 430 million} of finance since 2024. This section reconstructs the case from public sources only: news reports, government statements and the company's own releases. Spiro's figures are reported as company claims with their date; we have no access to its data, and most of its numbers cannot be checked independently.
+
+\subsection{Origins and footprint}
+
+Spiro began as M-Auto, a project started in 2019 that began operating electric motorcycles in Benin and Togo in May 2022 \citep{spiroinfrahub}. In the same month it was acquired by the Africa Transformation and Industrialization Fund, since renamed Equitane, and rebranded as Spiro \citep{spiroinfrahub}; sources give both 2019 and 2022 as its founding year. Equitane's chairman, Gagan Gupta, is described as Spiro's founder, and Kaushik Burman is chief executive \citep{spirosemafor2026a}. The West African start was helped by policy: Benin exempted electric motorcycles from VAT and customs duties so that they could compete with petrol machines \citep{spirofrance2022}.
+
+Expansion was fast and state-led (see the footprint box below). By May 2023 Spiro reported 6,000 motorcycles in three countries \citep{spirocleantech2023a}. Kenya's national launch, in Mombasa in September 2023 with the President present, came with a stated target of \textbf{one million motorcycles} and 3,000 swap stations \citep{spirocleantech2023b}. Uganda signed a deal in April 2023 for \textbf{140,000 motorcycles} and 3,000 stations over five years, with verified boda boda riders able to exchange petrol motorcycles at no cost and Spiro earning from swaps \citep{spirobloomberg2023,spirotechcabal2023}; operations launched only in July 2024 \citep{spirougandadebut}. Nigeria followed through a partnership with Ogun State in February 2024 \citep{spirobloomberg2024}, Cameroon and Tanzania were launched on the same day in May 2025 \citep{spirocameroon2025,spirocleantech2025}, and Ghana received its first 100 motorcycles in October 2026 \citep{spirodisrupt2026}.
+
+The country count depends on what counts as presence. Spiro claimed eight countries in May 2025 \citep{spirocleantech2025}, but its February 2026 financing releases listed six operating markets with pilots in Cameroon and Tanzania \citep{spiroap2026a}, and independent reports from mid-2026 list seven: Kenya, Uganda, Rwanda, Nigeria, Benin, Togo and Cameroon \citep{spiroap2026c,spirosemafor2026b}. Tanzania was later deprioritised in favour of Ethiopia and the Democratic Republic of Congo, citing slow policy and market development \citep{spirozawyatz}. With Ghana, \textbf{eight countries} had seen a launch by December 2026, of which \textbf{six} run at scale. We found no source for a count of fourteen; Spiro's stated targets are eleven countries by December 2026 and 25 eventually \citep{spirotecheconomy2026}.
+
+\begin{ritasums}[Spiro's footprint, December 2026]{l l l >{\raggedright\arraybackslash}p{0.47\linewidth}}{Status as reported by 16 December 2026. Operating = launched with a swap network; pilot = launched at small scale or described as a pilot by the company. Fleet figures are company claims and conflict across sources (Rwanda is given as more than 28,000 in July 2026 and more than 40,000 in September 2026). Stated next markets: Ethiopia, DR Congo, Malawi and Mali. Sources: \citet{spirocorpknights} (Kenya), \citet{spirozag2026} and \citet{spiroallafrica2026ug} (Uganda), \citet{spirotecheconomy2026} (Nigeria), other rows as cited in the text; full log in spiro/evidence.md.}
+\ritasumhead{Country} & \ritasumhead{Entry} & \ritasumhead{Status} & \ritasumhead{Notes (company claims unless stated)} \\ \midrule
+Benin & 2022 & Operating & First market (as M-Auto); VAT and duty exemption for electric motorcycles \\
+Togo & 2022 & Operating & First market with Benin; assembly plant planned for 2024 \\
+Rwanda & 2023 & Operating & Operating by May 2023; Kigali registers only electric moto-taxis from 2025 \\
+Kenya & 2023 & Operating & Launched Sept 2023; >22,000 bikes, >460 stations; about 60\% of 2025 electric registrations \\
+Uganda & 2024 & Operating & Deal April 2023, launch July 2024; >33,000 bikes (Sept 2026), >360 stations \\
+Nigeria & 2024 & Operating & Ogun State partner; 104 stations (Nov 2026) \\
+Cameroon & 2025 & Small & Douala launch May 2025; first fleet deployments \\
+Tanzania & 2025 & Pilot & Launched May 2025; rollout deprioritised \\
+Ghana & 2026 & Launch & First 100 motorcycles, Accra, October 2026 \\
+\end{ritasums}
+
+\ritachart[t]{Map: Spiro's footprint}{Spiro has launched in eight African countries since 2022; six run at scale}{\ritahowto{Each country is shaded by the year Spiro began operations there (launch, not announcement); darker green means earlier entry. Kenya, the focus country, is outlined in black. Hatched countries have no Spiro operations.}}{figs/fig-spiro-map}{Note: status as reported by 16 December 2026. Tanzania was launched in May 2025 but is described as a pilot and its rollout was deprioritised; Cameroon (May 2025) and Ghana (October 2026, 100 motorcycles) are at an early stage. Rwanda's exact launch date was not found; it was operating by May 2023. Uganda's deal was signed in April 2023 and operations began in July 2024. Spiro names Ethiopia, DR Congo, Malawi and Mali as next markets; none had launched. Lambert azimuthal equal-area projection. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{Company releases and press reports compiled in spiro/evidence.md \citep{spiroinfrahub,spirocleantech2023a,spirocleantech2023b,spirougandadebut,spirobloomberg2024,spirocameroon2025,spirocleantech2025,spirozawyatz,spirodisrupt2026}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}.}{fig:spiromap}
+
+\subsection{Scale and money}
+
+Spiro's reported fleet grew about two and a half times in two years, but every headline figure is its own. It reported about 60,000 motorcycles and more than 1,200 stations at the end of 2024 \citep{spiroap2026b}; more than 80,000 motorcycles, 2,500 stations, 300,000 batteries and 30 million swaps in February 2026 \citep{spiroap2026a}; more than 135,000 motorcycles and 50 million swaps in September 2026 \citep{spirozag2026}; and \textbf{160,000 motorcycles}, \textbf{60 million swaps} and about three billion kilometres in November 2026 \citep{spirotecheconomy2026}. Its first sustainability report, covering 2025, claims 6,000 direct and indirect jobs and more than 4,000 people trained in maintenance \citep{spirosustain2026}. Country figures do not always add up: Rwanda is reported at more than 28,000 motorcycles in July 2026 \citep{spirokt2026} and more than 40,000 two months later \citep{spirozag2026}, and its station count at 300 or close to 500 \citep{spirokt2026,spironewtimes2026}. The one figure resting on official data is Kenya's: of 25,277 electric motorcycles registered in 2025, 15.3 per cent of all new motorcycles, more than \textbf{15,000} were Spiro's \citep{spirocleantech2025kenya}, consistent with the 52 to 60 per cent shares quoted elsewhere \citep{spirotechcabal2025a}.
+
+Assembly is local but content is not yet. The Nairobi plant can assemble up to \textbf{50,000 motorcycles a year}, expandable to 100,000, from knock-down kits imported from China with some Indian parts \citep{spirotechcabal2025b,spiroallafrica2026coex}. Uganda's Namanve facility is said to assemble 400 to 450 a day, and the government has allocated land for a larger plant \citep{spiroindependent2026}. The Benin and Togo plants were planned in 2023 at 1,000 motorcycles and 2,000 batteries a day by 2024 \citep{spiroafbusiness2023}; we found no report of that output. In September 2026 Spiro agreed that Yadea, the largest electric two-wheeler maker, would supply and co-develop vehicles for its network \citep{spiroelectrive2026}, which deepens rather than replaces the Chinese supply chain.
+
+Development finance pays for the network. Afreximbank agreed a USD 50 million debt facility in May 2024 \citep{spirotechafrica2024}; its Fund for Export Development in Africa then provided USD 75 million of a USD 100 million round in October 2025 \citep{spirotechcrunch2025}. A further USD 50 million of debt came in February 2026 from Afreximbank, Nithio and the Africa Go Green Fund \citep{spiroap2026a}, USD 215 million of equity in June 2026 from investors including Equitane and a Danish impact fund \citep{spiroap2026c}, and USD 18 million of debt for Uganda and Rwanda in September 2026 \citep{spirozag2026}. Announced amounts since October 2025 sum to \textbf{USD 383 million} (100 + 50 + 215 + 18), or \textbf{USD 433 million} with the 2024 facility, whose drawdown is not reported; the split between debt and equity in the October 2025 round is not public. One report adds USD 55 million from a Chinese investor and a total of USD 502 million; we could not confirm either.
+
+\subsection{The model\ritasub{what swapping bypasses}}
+
+Spiro's model separates the motorcycle from its energy. The rider buys or leases the motorcycle, usually on instalments; Spiro owns the battery and sells charged ones at swap stations \citep{spirohapa2025}. In Kenya a swap cost \textbf{KES 290} for about 80 kilometres until 15 December 2026, when Spiro raised it to \textbf{KES 330}, citing electricity costs \citep{spirotechish2026}; at two swaps a day that is KES 660. Spiro compares one swap with two litres of petrol, about KES 454 in Nairobi, for the same distance \citep{spirotechish2026}. In Rwanda Spiro quotes about Rwf 2,450 for 75 to 80 kilometres against Rwf 2,938 for a litre of petrol that covers about 40 \citep{spironewtimes2026}. In Uganda the original state deal went further, offering free exchange of petrol motorcycles \citep{spirotechcabal2023}, although riders still cite a motorcycle price of about UGX 4.2 million as the main obstacle \citep{spiromonitor2026c}.
+
+Read through the framework (Section~\ref{sec:framework}), the model is a bundle of navigation moves aimed at the two hardest barriers. Swap stations \emph{bypass} the technological barrier of home and public charging by building a parallel energy network; batteries leaving the rider's balance sheet \emph{bypass} part of the economic barrier of upfront cost. Siting swap stations on fuel-station forecourts, as with Spiro's first automated Nairobi station at a Petrocity site in February 2024 \citep{spirostandard2024}, \emph{repurposes} the petrol regime's own real estate. State partnerships are a third kind of move that the framework treats as public action: Kigali's rule that new moto-taxi registrations must be electric from January 2025 \citep{spiroelectrive2024}, Kenya's zero-rated VAT and excise on electric motorcycles and lithium-ion batteries \citep{spirostar2025} and its national e-mobility policy of February 2026 \citep{spiroap2026policy}, and Uganda's land, presidential endorsement and procurement push \citep{spiroindependent2026}. These change the institutional domain directly, which a firm alone cannot do. Launch convoys, test rides and demonstrations, as in Accra \citep{spirodisrupt2026}, are \emph{weaken} moves against soft social and epistemic barriers.
+
+The moves line up with hardness as the framework expects: bypass and state action against hard barriers, demonstration against soft ones. Scale itself is the decisive difference. A single-city firm must build station density from one market's revenue; Spiro spreads network costs across countries and raises capital in amounts that, by the reports above, no other African e-mobility firm has matched.
+
+\subsection{What scale leaves in place}
+
+Scale relocates the coupling rather than removing it. The income loop that turns a station shortage into lock-in (Section~\ref{sec:coupling}) needs three things: lost hours, a fixed daily payment and an actor who cannot fix the shortage. Spiro's model keeps all three wherever its network is thin. In Tororo, eastern Uganda, more than 50 riders locked a Spiro agent in his office in November 2026 after a \textbf{three-day blackout} left the town's single swap station without charged batteries; riders said the station served more than 200 riders, and Spiro said \textbf{about 1,200} of its motorcycles operate within 20 kilometres \citep{spiromonitor2026a,spiromonitor2026b}. In West Nile Spiro reported about 20 applications a day but said deliveries were held back by the shortage of stations \citep{spiroallafrica2026wn}. In Kigali drivers named the thin spread of stations as their main concern \citep{spiroigc2025}, and Spiro itself acknowledged queues when demand outran capacity \citep{spironewtimes2026}. In Nairobi and Mombasa riders protested in November 2025 for more stations and open access, one reporting a loss of about KES 500 each time he found no battery \citep{spiroap2026b}.
+
+The closed network creates a new institutional and economic coupling. Because the battery is Spiro's, a rider who has paid off the motorcycle still depends on one firm's stations and one firm's price. Kenyan riders complained in December 2025 of remote immobilisation and battery repossession after periods of inactivity; Spiro replied that the bike belongs to the rider and the battery to Spiro, and that repossession protects battery integrity \citep{spirohapa2025,spirotechish2025}; TechCabal framed the dispute as a question of who owns Kenya's electric boda bodas \citep{spirotechcabal2025c}. The price rise of December 2026 showed the other side: riders bear changes in the operator's electricity costs without an alternative supplier \citep{spirotechish2026}. Burman has said he is open to sharing networks if batteries meet safety standards, while a rival in Kenya and Rwanda has begun opening its network to other makers \citep{spiroap2026b}. In the framework's terms, the bypass has created a parallel regime whose own hardness rises with its size: the more stations Spiro owns, the harder it is for an open standard to compete.
+
+Dependence on states and debt is the third risk. Spiro's entry in most countries rests on a government partnership, and its expansion on development-bank and impact-fund capital. Both can shift. Kenya's tax treatment was challenged in both the 2025 and 2026 Finance Bills, which proposed moving electric motorcycles from zero rating to exemption and then to 16 per cent VAT \citep{spirostar2025,spirotechcabal2026vat}; Uganda's 140,000-motorcycle target for 2028 stood at about \textbf{33,000} in September 2026 \citep{spirozag2026}; Tanzania stalled \citep{spirozawyatz}. If capital tightens, station building, the move that keeps the income loop closed, is the first to slow.
+
+Rider outcomes are the largest evidence gap. A World Bank estimate puts the saving of an electric over a petrol boda boda in Uganda at about \textbf{UGX 1 million} a year \citep{spiroworldbank2026}, but it is not specific to Spiro. We found no independent study of Spiro riders' incomes, waiting times or default rates, no audit of its fleet or swap figures, and no public data on repossessions. Its own figures, including the swap counts that underpin its climate claims, are self-reported.
+
+\subsection{What the case adds}
+
+Spiro shows the upper bound of what firm moves can do. It confirms the framework's first expectation: a well-financed firm can bypass the hard technological and economic barriers at national scale, faster where the state changes institutions alongside it, as in Kigali. It also confirms the second: bypass moves aimed at single domains leave couplings in place. Where stations are dense, the income loop is broken; where they are thin, it returns, and the closed network adds a coupling of its own between a rider's income and one firm's prices, coverage and solvency. The pathway diagnosis is therefore mixed. In the technological and economic domains the transition can leap within the footprint of Spiro's network. In the institutional domain it must still build: open battery standards, rider protections on immobilisation and repossession, and stable tax rules are collective goods no single operator will supply. Scale does not end bounded leapfrogging; it moves the boundary to the edge of the network.
+
+%======================================================================
 
 %======================================================================
 \ritaicon{em-04}
@@ -121,9 +393,6 @@ Kenya's electric motorcycle registrations went from 366 in 2022 to \textbf{25,27
 \ritachart[t]{Kenya: electric motorcycle registrations}{Electric motorcycles went from \ritanum{366} to \ritanum{25,277} new registrations a year between 2022 and 2025}{\ritahowto{Left: new electric motorcycles registered in Kenya each year. Right: electric share of all new motorcycle registrations, as reported. The latest year is in full colour.}}{figs/fig-kenya-registrations}{Note: shares are as reported by national statistics and industry data. For 2024 and 2025 they can be checked against unit counts: 4,862 of 68,804 is 7.1\%, and 25,277 of 168,286 is 15.0\% against a reported 15.3\%. The thesis text gives 25,277 electric registrations for 2025, but its Figure 4.4b, from the same industry source, shows 26,077 (15.5\% of 168,286); the discrepancy is not explained. The source gives no electric unit count for 2021 and no total for 2022 and 2023; the 2022 count (366) is from tax-authority data and the 2022 share (2.8\%) from national statistics, so they need not describe the same market. Total new registrations fell from 285,203 in 2021 to 68,804 in 2024 (attributed in the thesis to economic pressures) and reached 168,286 in 2025 in industry data; part of the rebound may reflect the change of source.}{Kenya National Bureau of Statistics (KNBS) Economic Survey 2025, Kenya Revenue Authority (KRA) and CleanTechnica (2026), as compiled in \citet{kempers2026}, Sections 4.1.2, 4.3.2 and 4.4.1; data 2021 to 2025.}{fig:kenyareg}
 
 \ritachart[t]{Map: electric share of sales}{Uganda, Kenya and Rwanda sell the highest electric shares in Africa; Nigeria about \ritanum{1.5 per cent}}{\ritahowto{Shading gives the electric share of new two-wheeler sales or registrations. Hatched: no published share. Outlined: Kenya, Uganda and Nigeria.}}{figs/fig-map-e2w-share}{Note: Kenya is the 2025 share of new registrations (15.3 per cent, national statistics via CleanTechnica); the other values are 2026 shares of sales from mixed sources and are not strictly comparable.}{Kenya: \citet{mktcleantechnica2026ken}; other countries: Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources; boundaries Natural Earth \citep{naturalearth2026}.}{fig:mape2w}
-
-\ritachart[t]{Electric share of sales}{One in seven new motorcycles in Kenya was electric in 2025; only Uganda, at about one in five, reports a higher share}{\ritahowto{Each bar is electric two-wheeler sales or registrations as a share of all two-wheeler sales in the latest year with both figures. The label gives the year and the source of the counts. Kenya is in full colour.}}{figs/fig-mkt-share}{Note: shares are computed as electric units divided by total units. Kenya: 25,277 of 168,286 registrations (15.0 per cent; reported 15.3). Uganda: 30,000 (IEA) of 140,000 (MarqStats), two sources that disagree. Rwanda: 1,150 of 14,030, a modelled figure that sits well below import and fleet evidence. South Africa: 1,635 of 37,693 (2024; 2025 electric figure is for the first half only). Egypt: 8,940 of 230,000. Nigeria: 5,100 of 340,000. Rwanda, Egypt and Nigeria are market-research estimates, not official counts.}{As for Figure~\ref{fig:mktoutlook}; Rwanda \citet{mktmarqstatsrwa}; data 2024 and 2025.}{fig:mktshare}
-
 The active fleet is concentrated in the same places: about \textbf{420,000} electric two-wheelers in Kenya and 260,000 in Uganda, against 38,000 in Nigeria\unv (Figure~\ref{fig:mapfleet}).
 
 \ritachart[t]{Map: the electric fleet}{Kenya and Uganda hold about \ritanum{680,000} of Africa's active electric two-wheelers}{\ritahowto{Circle area is proportional to the number of electric two-wheelers in use, by country. Labelled: the seven largest fleets.}}{figs/fig-map-fleet}{Note: fleet estimates combine registrations, operator figures and retirement assumptions; they are the least certain numbers in this report. Kenya's 420,000 implies more electric motorcycles in use than cumulative published registrations, and is being checked.}{Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources; boundaries Natural Earth \citep{naturalearth2026}.}{fig:mapfleet}
@@ -142,6 +411,10 @@ Electric cars reached \textbf{42 per cent} of new-car sales in China in 2026, 24
 
 In African cities, the electric car is a fleet asset first. Uber's Kenyan platform carried about \textbf{650} electric cars in the third quarter of 2026, up from 180 at the end of 2024, and Bolt runs 280 electric sedans in Nairobi in partnership with Spiro\unv. Fleets carry the purchase risk that households cannot, and they drive enough kilometres to turn lower running costs into profit.
 
+An electric car is only as clean as the grid that charges it. Where electricity comes from hydro, geothermal or wind, as in Kenya, Brazil or Norway, an electric kilometre emits a small fraction of a petrol one; on coal-heavy grids such as India's or South Africa's, the gain is much smaller (Figure~\ref{fig:worldcarbon}). Electricity use per person shows the other constraint: grids that supply a few hundred kilowatt-hours a person, as in much of Africa, have little slack for charging fleets.
+
+\ritachart[p]{World maps: how clean is an electric kilometre}{Electric vehicles cut most emissions where grids are clean, as in Kenya, Brazil or Norway, and least on coal-heavy grids such as India's or South Africa's}{\ritahowto{Top: grams of CO\textsubscript{2} emitted per kilowatt-hour of electricity generated, 2024; darker green means cleaner. Bottom: electricity used per person, 2024, in kilowatt-hours. Kenya, India and China are outlined.}}{figs/fig-world-carbon-use}{Note: carbon intensity is life-cycle emissions per kWh generated (Ember). Electricity use per person is total consumption divided by population, a proxy for how much spare grid capacity a country has to charge vehicles. Hatched: no 2024 value. Equal Earth projection.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; boundaries Natural Earth \citep{naturalearth2026}; 2024.}{fig:worldcarbon}
+
 %======================================================================
 \ritaicon{em-06}
 \section{Buses\ritasub{procurement decides}}
@@ -151,6 +424,10 @@ In African cities, the electric car is a fleet asset first. Uber's Kenyan platfo
 Electric buses spread through procurement, not through prices alone. Shenzhen has run an all-electric fleet of 16,000 buses since 2017; Santiago reached \textbf{66 per cent} through performance-based contracts and Bogotá 34 per cent\unv (Figure~\ref{fig:bus}). In Africa, Cape Town's MyCiTi runs 120 electric buses (13 per cent) and Nairobi \textbf{7 per cent}, where BasiGo's pay-as-you-drive model grew from 42 buses at the end of 2024 to 150\unv.
 
 \ritachart[t]{Electric city buses}{Shenzhen runs an all-electric bus fleet; Nairobi \ritanum{7 per cent} and Lagos almost none}{\ritahowto{Electric share of each city's public bus fleet, late 2026. African cities in full colour.}}{figs/fig-bus-share}{Note: fleets counted by operator reports; Santiago and Bogotá include buses under performance-based concession contracts.}{City operators (SPTrans, TransMilenio, MyCiTi, BasiGo and others) as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:bus}
+
+The case for electric buses rests on where cities grow. Africa and South Asia are the least urbanised regions, yet their urban populations grow fastest, many by more than 3.5 per cent a year, doubling in about 20 years (Figure~\ref{fig:worldurban}). The buses bought for those cities in the next decade will run for 15 years or more, so procurement choices made now set emissions and running costs well into the 2040s.
+
+\ritachart[p]{World maps: where cities grow}{Africa and South Asia are the least urbanised regions but have the fastest-growing cities, the markets where buses and two-wheelers must carry the growth}{\ritahowto{Top: share of the population living in urban areas. Bottom: annual growth of the urban population. Latest year of data for each country. Kenya, India and China are outlined.}}{figs/fig-world-urban}{Note: urban is defined by each country's statistical office, so definitions differ. Growth rates above 3.5 per cent a year double a city's population in about 20 years. Equal Earth projection.}{World Bank, World Development Indicators, SP.URB.TOTL.IN.ZS and SP.URB.GROW, based on the UN World Urbanization Prospects \citep{worldbank2026wdi}; boundaries Natural Earth \citep{naturalearth2026}.}{fig:worldurban}
 
 %======================================================================
 \ritaicon{em-07}
@@ -164,27 +441,526 @@ Global sales of zero-emission trucks rose from about 85,000 in 2024 to \textbf{1
 
 Heavy freight electrification has barely begun in Africa. The movement is at the last mile: about 420 delivery vehicles converted by Jumia in Lagos, Nairobi and Dakar, mostly three-wheelers and small vans, and 320 electric two-wheelers in a Glovo partnership with M-Kopa in Kenya\unv.
 
+Freight electrification in Africa will follow its corridors. Most container traffic passes through a few ports in Morocco, Egypt and South Africa, and the railways of landlocked countries run to a handful of seaports (Figure~\ref{fig:maptransport}). Electric trucks need charging along these corridors before they can carry long-haul freight; until then, the last mile is where African freight electrifies.
+
+\ritachart[p]{Map: ports and railways}{Morocco, Egypt and South Africa handle over half of Africa's recorded container traffic; the railways of landlocked Zambia and Zimbabwe connect to seaports in four other countries}{\ritahowto{Blue circles show each country's container port traffic in its latest year of data, in twenty-foot equivalent units (TEU); circle area is proportional to traffic. Circles are national totals, not the traffic of the port they are drawn on. Black lines are railways and small open circles are seaports. The 16 landlocked countries are shaded sand with a brown outline.}}{figs/fig-map-transport}{Note: container traffic for all 38 coastal African countries, latest year 2019--2024 (2024 for 19 countries, 2023 for 4, 2021 for Sudan and 2019 for 14), summing to 45.3 million TEU; Morocco 11.8 million (2024), Egypt 8.6 million and South Africa 4.3 million together 54.5\%. Because years differ, the shares are indicative. Each circle is drawn at the country's main container port (for example Durban for South Africa, Tin Can Island in Lagos for Nigeria, Tangier for Morocco, Tema for Ghana), elsewhere at its highest-ranked Natural Earth seaport, and at the nearest coastal point for the DRC, S\~ao Tom\'e and Pr\'incipe and Seychelles, which have no port in the layer. Seaports: the 79 Natural Earth ports with scale rank 7 or less in African countries (Ceuta, Melilla and Dakhla left out). Railways as drawn by Natural Earth at 1:10m, whatever their current operating status; the connections named in the headline follow the line geometry and do not show that services run. Landlocked countries are those whose Natural Earth outline has no coastline: Botswana, Burkina Faso, Burundi, the Central African Republic, Chad, Eswatini, Ethiopia, Lesotho, Malawi, Mali, Niger, Rwanda, South Sudan, Uganda, Zambia and Zimbabwe. No open data on road corridors or border crossings are shown. Lambert azimuthal equal-area projection. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{\citet{worldbank_wdi}, indicator IS.SHP.GOOD.TU; railways and ports from \citet{naturalearth10m2026}, 1:10m; country boundaries from \citet{naturalearth2026}, 1:50m; accessed December 2026.}{fig:maptransport}
+
+%======================================================================
+\ritaicon{twowheel-05}
+\section{Constraint or lock-in\ritasub{a pivotal distinction}}
+\label{sec:distinction}
+
+
+\ritatakeaway{\item A barrier is lock-in only when its effects loop back through another domain to strengthen it, and the affected actor cannot break the loop.
+\item A shortage of swap stations becomes lock-in for a rider repaying about KES 530 a day, as lost fares turn into arrears, delayed repairs and doubts at the stage.
+\item Otherwise it is a constraint that investment removes, as better sealing deals with rainy-season water ingress.}
+
+\noindent\emph{Chapters~\ref{sec:distinction} to~\ref{sec:bounded} present the Lab case: the Nairobi fieldwork behind this report, 23 semi-structured interviews in early 2026 with electric and petrol riders, mechanics, a financier, a policy expert and staff of an electric-motorcycle maker, coded into 330 extracts. The full study is published as RITA Study No.~02 \citep{rita2026s02}.}
+
+Not every obstacle is lock-in. A \textbf{constraint} raises the cost or difficulty of adopting an alternative without altering the conditions that produced it; investment or time removes it. \textbf{Lock-in} is a constraint whose consequences feed back, through other domains, to reproduce the incumbent's advantage. The difference is not \emph{severity} but a \emph{reinforcing loop}: one good investment can remove a severe constraint, while a mild obstacle inside a loop may survive several.
+
+Consider a rider who switches to electric in a district with few battery-swap stations. If the shortage only costs time until more stations open, it is a constraint. Suppose, however, that the rider pays a daily pay-as-you-go instalment of roughly \textbf{KES 530}, as several interviewed riders do \citep{kempers2026}. A \textbf{four-hour wait} now means fewer fares on a day the instalment is due, and missed instalments become arrears. If, as riders reported, repairs wait until arrears are cleared, a breakdown keeps the motorcycle off the road longer and income falls further. Riders at the stage see the downtime and judge electric unreliable, adoption slows and the case for new stations weakens. The shortage now protects petrol even after some stations are built, because the reputational and financial damage outlasts the gap (Figure~\ref{fig:worked}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=5mm and 6mm]
+% Panel A
+\node[font=\sffamily\small\bfseries, anchor=west] (ta) at (-0.2,0.9) {A. Constraint};
+\node[rbox, text width=24mm] (a1) at (1.3,0) {Few swap stations in district};
+\node[rbox, text width=24mm, below=of a1] (a2) {Rider waits longer for batteries};
+\node[rfill, text width=24mm, below=of a2] (a3) {Investment adds stations};
+\node[rbox, text width=24mm, below=of a3] (a4) {Waiting falls; obstacle removed};
+\draw[rarrow] (a1) -- (a2);
+\draw[rarrow] (a2) -- (a3);
+\draw[rarrow] (a3) -- (a4);
+% Panel B
+\node[font=\sffamily\small\bfseries, anchor=west] (tb) at (4.3,0.9) {B. Lock-in};
+\node[rfill, text width=26mm] (b1) at (6.3,0) {Few swap stations in district};
+\node[rbox, text width=26mm] (b2) at (11.0,0) {Lost working hours (technological)};
+\node[rbox, text width=26mm] (b3) at (11.0,-1.75) {Lower income; instalment still due (economic)};
+\node[rbox, text width=26mm] (b4) at (11.0,-3.5) {Arrears delay repairs; more downtime};
+\node[rbox, text width=26mm] (b5) at (6.3,-3.5) {Peers judge electric unreliable (social, epistemic)};
+\node[rbox, text width=26mm] (b6) at (6.3,-1.75) {Slower adoption; weak case for new stations};
+\draw[rarrow] (b1) -- (b2);
+\draw[rarrow] (b2) -- (b3);
+\draw[rarrow] (b3) -- (b4);
+\draw[rarrow] (b4) -- (b5);
+\draw[rarrow] (b5) -- (b6);
+\draw[rarrow] (b6) -- (b1);
+\draw[rdash] (b4.north west) .. controls (9.6,-2.6) .. (b3.south west);
+\node[font=\sffamily\scriptsize, text=ritamute, align=center] at (8.65,-2.62) {self-\\reinforcing};
+\end{tikzpicture}
+\caption{The same shortage read as a constraint (A) and as lock-in (B). In panel A the consequence of scarce stations ends when investment arrives; in panel B it travels through income, repayment and reputation and returns to weaken the case for new stations, so the shortage protects petrol even after some stations are built. Source: RITA, based on interview evidence in \citet{kempers2026}.}
+\label{fig:worked}
+\end{figure}
+
+The example yields a diagnostic. An obstacle is lock-in when \textbf{three conditions} hold: its consequence spreads into another domain; that spread returns to strengthen the obstacle or the incumbent's position; and the actor who experiences the loop cannot break it. The third condition matters in informal economies. A salaried car owner waiting for a charger loses leisure time; a boda boda rider loses fares, with neither savings to absorb the loss nor means to build a station (Table~\ref{tab:distinction}).
+
+\begin{table}[t]
+\centering\small
+\begin{threeparttable}
+\caption{Constraint and lock-in compared}
+\label{tab:distinction}
+\begin{tabularx}{\linewidth}{@{}p{2.9cm}XX@{}}
+\toprule
+ & Constraint & Lock-in \\
+\midrule
+Definition & Raises the cost of adopting the alternative; effects do not alter the conditions that produced it & Consequences feed back through other domains to reproduce the incumbent's advantage \\
+Diagnostic test & Would one targeted investment remove it? & Does its consequence return, via another domain, to strengthen it? Can the affected actor break the loop? \\
+Nairobi example & Rainy-season water ingress handled by better sealing; a rider without a home socket & Charging scarcity coupled with daily instalments, repair access and peer reputation \\
+What removes it & Investment or time in the domain where it sits & Interrupting the loop, often in several domains at once \\
+Typical unit of action & A firm or a single public programme & A coalition of firms, financiers and public bodies \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note:} The examples are illustrative readings of barriers documented in the fieldwork; whether a given barrier behaves as a constraint or as lock-in is an empirical question answered in Sections~\ref{sec:barriers} and~\ref{sec:coupling}. \textit{Source:} RITA, drawing on \citet{arthur1989}, \citet{unruh2000}, \citet{helmrich2023} and \citet{kempers2026}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+The distinction shapes what firms and governments should do. Constraints can be tackled one at a time by whoever has the resources. Lock-in requires interrupting the feedback, often in several domains at once, which means coordinating actors who would otherwise act alone. It also guards against two errors: treating every barrier as lock-in invites fatalism, and treating lock-in as separate constraints invites piecemeal programmes that leave the loop intact.
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-06}
+\section{Framework\ritasub{domains, couplings, hardness and navigation}}
+\label{sec:framework}
+
+The framework has five components (Figure~\ref{fig:framework}). It places the six-domain taxonomy of \citet{helmrich2023} at the regime level of the multi-level perspective \citep{geels2002} and adds a classification of niche strategy drawn from institutional change and regime destabilisation \citep{streeck2005,turnheim2012}, as developed in \citet{kempers2026}.
+
+\textbf{Lock-in domains} locate the incumbent's advantage: technological (infrastructure and artefacts), economic (costs, finance and supply chains), social (networks, norms and identities), individual (habits, skills and attachments), institutional (rules, organisations and their absence) and epistemic (knowledge, expertise and framings). They map where to look, not whether a barrier is self-reinforcing.
+
+\textbf{Couplings} are the feedback between domains that turns a constraint into lock-in (Section~\ref{sec:distinction}). A coupling is a causal pathway described by those who experience it, such as lost hours becoming lost income, not a correlation between barrier scores.
+
+\textbf{Hardness} sorts barriers by whether niche-level action can move them. \emph{Hard} barriers are material or collective: a station must be built, a financing product underwritten, a rule changed. \emph{Soft} barriers are perceptual, informational or habitual and erode through experience and demonstration. Hardness is not severity; we measure salience separately.
+
+\textbf{Navigation moves} classify what a niche firm does to a specific barrier. To \emph{bypass} is to build a parallel system around it, such as a battery-rental network. To \emph{repurpose} is to redirect an existing regime element to serve the niche, such as running instalments over mobile money or siting chargers at fuel stations. To \emph{weaken} is to erode the incumbent's advantage through demonstration and persuasion, such as test rides and peer testimony. They classify actions, not business models.
+
+\textbf{Pathway diagnosis} combines the other four into a judgement on the transition. If firm moves can neutralise the most salient couplings, the transition can leap; if not, it must build. The diagnosis can differ by domain and is not an adoption forecast.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[node distance=4mm and 5mm]
+\node[rfill, text width=31mm, minimum height=19mm] (dom) at (0,0) {\textbf{1. Lock-in domains}\\[1pt] technological, economic, social, individual, institutional, epistemic};
+\node[rbox, text width=27mm, minimum height=19mm] (cpl) at (3.85,0) {\textbf{2. Couplings}\\[1pt] feedback between domains (constraint vs lock-in)};
+\node[rbox, text width=27mm, minimum height=19mm] (hard) at (7.35,0) {\textbf{3. Hardness}\\[1pt] can niche-level action move the barrier?};
+\node[rfill, text width=31mm, minimum height=19mm] (nav) at (11.2,0) {\textbf{4. Navigation moves}\\[1pt] bypass, repurpose, weaken};
+\node[rbox, text width=60mm, minimum height=11mm] (path) at (5.6,-2.6) {\textbf{5. Pathway diagnosis}\\[1pt] leap where barriers are soft; build where they are hard};
+\draw[rarrow] (dom) -- (cpl);
+\draw[rarrow] (cpl) -- (hard);
+\draw[rarrow] (hard) -- (nav);
+\draw[rarrow] (nav.south) |- (path.east);
+\draw[rarrow] (hard.south) -- ($(path.north)+(1.75,0)$);
+\draw[rdash] (path.west) -| (dom.south);
+\node[font=\sffamily\scriptsize, text=ritamute, anchor=south] at (1.0,-2.55) {public action};
+\node[font=\sffamily\scriptsize, text=ritamute, anchor=north west, align=left] at (-1.7,1.62) {Regime level (MLP)};
+\node[font=\sffamily\scriptsize, text=ritamute, anchor=north east, align=right] at (12.9,1.62) {Niche level};
+\begin{scope}[on background layer]
+\draw[ritaline, line width=0.5pt, rounded corners=2pt] (-1.75,1.7) rectangle (9.0,-1.15);
+\draw[ritaline, line width=0.5pt, rounded corners=2pt, dashed] (9.25,1.7) rectangle (12.95,-1.15);
+\end{scope}
+\end{tikzpicture}
+\caption{Analytical framework. Domains locate the incumbent's advantage, couplings identify which barriers are self-reinforcing, hardness indicates whether niche action can move them, and navigation moves classify what a firm does to each barrier; together they yield a domain-specific pathway diagnosis. The dashed return arrow marks the public action needed where firm moves cannot break a coupling. Source: RITA, adapted from \citet{kempers2026}, building on \citet{geels2002} and \citet{helmrich2023}.}
+\label{fig:framework}
+\end{figure}
+
+The framework yields two testable expectations. If hardness is structural, firms should use bypass and repurpose moves mainly against hard barriers and weaken moves against soft ones, and aligned moves should be rated more effective. If couplings cause lock-in, single-domain interventions should leave coupled barriers in place. Sections~\ref{sec:barriers} to~\ref{sec:strategies} test both.
+
+%======================================================================
+
 %======================================================================
 \ritaicon{twowheel-07}
-\section{Lab case\ritasub{Nairobi riders and the switch}}
-\label{sec:case}
-\ritatakeaway{\item Charging scarcity is the barrier riders, mechanics, financiers and policymakers all name first. \item Waiting for batteries cuts earnings while daily repayments stay due, a loop no single rider can break.}
+\section{Research design\ritasub{interviews, documents and observation}}
+\label{sec:data}
+The fieldwork combined 23 semi-structured interviews (Table~\ref{tab:sample}) with documents and observation at charging hubs, stages and repair workshops \citep{kempers2026}. Coding was deductive by domain with inductive sub-codes, and cross-references captured couplings. Barriers were ranked by a \textbf{weighted salience score}: frequency (30 per cent), breadth across stakeholder groups (25 per cent), intensity (25 per cent) and corroboration (20 per cent), scaled to a maximum of 10. Hardness was assessed per domain from evidence on whether barriers had yielded to individual or firm action. Respondent codes such as A.Elec (electric rider), K.ICE (petrol rider) and S.Mech (mechanic) identify quotes.
 
-The Lab's fieldwork follows the switch from the rider's side. The evidence comes from \textbf{23 semi-structured interviews} in Nairobi in early 2026 with electric and petrol riders, mechanics, a financier, a policy expert and staff of an electric-motorcycle maker, coded into 330 extracts and published in full in RITA Study No.~02 \citep{rita2026s02,kempers2026}.
+\begin{table}[!htbp]
+\centering\small
+\begin{threeparttable}
+\caption{Interview sample and coded evidence}
+\label{tab:sample}
+\begin{tabularx}{\linewidth}{@{}lccrX@{}}
+\toprule
+Stakeholder group & $n$ & Codes & Extracts & Perspective contributed \\
+\midrule
+Electric riders & 10 & A--J & 130 & Battery waits, pay-as-you-go repayments, repairs, rider networks \\
+Petrol riders & 7 & K--Q & 86 & Fuel ubiquity, credit relationships, stage life, scepticism; two had ridden electric \\
+Mechanics & 3 & R--T & 36 & Repair economy, spare parts, access to electrical systems \\
+Financier & 1 & U & 14 & Pay-as-you-go finance across several brands \\
+Firm staff & 1 & V & 46 & Charging, product and partnership strategy \\
+Policy expert & 1 & W & 18 & Urban planning and e-mobility policy \\
+\midrule
+Total & 23 & & 330 & \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note:} Extracts are assigned to their primary lock-in domain. All ten electric riders rode the case firm's motorcycles. Extract counts follow Table 5.2 of the source; its Table I3 gives different domain totals (357 in all), a discrepancy the source does not explain. \textit{Source:} \citet{kempers2026}, Tables 5.1 and 5.2.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
 
-\subsection{What riders say}
+Riders supply most of the evidence, so the analysis foregrounds those most affected (Figure~\ref{fig:extracts}). Fewer epistemic extracts do not mean lower importance, since knowledge gaps are often implicit. The evidence supports analytical, not statistical, generalisation: it shows how mechanisms operate and interact, not how often.
 
-Riders who switch rarely regret the running costs. A financier put it simply: \ritaquote{The cost of 100 kilometers of fuel is about \$4, the cost of 100 kilometers of electricity is less than \$1} (U.Fin). Petrol's advantage lies elsewhere, in its ubiquity: \ritaquote{petrol stations are all over. So, I cannot run out\ldots{} not unless I don't have the cash} (K.ICE). Repairs work against electric too: \ritaquote{If I was using petrol\ldots{} with 5,000 I can manage. Electric you need 10,000, 20,000} (C.Elec).
+\ritachart[t]{Evidence base}{Riders supply \ritanum{216} of the \ritanum{330} coded extracts, and technological and economic material accounts for \ritanum{180}}{\ritahowto{Each bar is a lock-in domain; segments show which stakeholder group the extracts came from, and the bold figure is the domain total. Each extract is counted once, in its primary domain.}}{figs/fig-extracts}{Note: institutional material comes disproportionately from non-rider stakeholders (18 of 40 extracts, against 114 of 330 overall). Interviews: 10 electric riders, 7 petrol riders, 3 mechanics, 1 financier, 1 staff member of the case firm and 1 policy expert. Counts follow Table 5.2 of the source; its Table I3 reports other domain totals (for example 106 technological and 53 epistemic extracts, 357 in all).}{\citet{kempers2026}, Table 5.2; interviews in Nairobi, early 2026.}{fig:extracts}
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-08}
+\section{Barriers\ritasub{what holds the switch back}}
+\label{sec:barriers}
+
+\ritatakeaway{\item Charging scarcity tops 21 barriers and is the only one raised by all six stakeholder groups, from riders and mechanics to the financier and the policy expert.
+\item Upfront cost, costly repairs and petrol's 4,934 fuel stations make technological and economic barriers the most salient and the hardest.
+\item Habits, range anxiety and myths about electric yield once riders have tried it.}
+
+The analysis identified 21 barriers (Figure~\ref{fig:salience} and Table~\ref{tab:domains}). Technological and economic barriers have the highest domain averages (\textbf{7.1 and 6.8}), followed by epistemic (6.3), institutional (5.3), and social and individual (4.1 each) \citep{kempers2026}. For each domain we ask what the evidence does and does not show.
+
+\begin{ritastats}{4}
+\ritastat{21}{barriers in six domains}{Identified from 330 coded extracts and 23 interviews \citep{kempers2026}.}{ritaink}%
+\ritastat{10/10}{salience of charging scarcity}{The only barrier raised by all six stakeholder groups.}{malachite}%
+\ritastat{9--12}{working hours lost a week}{Waiting for batteries, as reported by electric riders.}{laterite}%
+\ritastat{2.7$\times$}{price of electric over petrol}{KES 390,000 against about KES 143,000 for a new petrol motorcycle.}{sun}%
+\end{ritastats}
+
+\subsection{Technological\ritasub{charging as the anchor barrier}}
+
+The evidence does not show that electric motorcycles are unsuited to commercial use. One rider completed 25 to 30 trips a day when batteries were available (H.Elec). It does show that \textbf{charging scarcity} anchors the lock-in system. It scored the maximum salience of \textbf{10} and was the only barrier raised by all six stakeholder groups \citep{kempers2026}. Peak-time waits ran to about four hours: \ritaquote{you'll go and wait around four hours\ldots{} If there is rental, it's about 10 seconds, you exchange, and you go} (A.Elec); \ritaquote{time wasted is money lost} (F.Elec). Electric riders lost \textbf{9 to 12 working hours a week}, and a long wait cost KES 1,000 to 2,000 in earnings \citep{kempers2026}. (The thesis reports this range as a loss per waiting episode in its analysis and as a daily loss in its summary.) Growth has made it worse: \ritaquote{At that time\ldots{} getting access to a rental battery\ldots{} was quite easy. Now it's quite hectic} (C.Elec). Firm staff conceded that \ritaquote{swapping is so chaotic\ldots{} It's not ideal, but it works} (V.Firm).
+
+\begin{ritasums}[Waiting cost: the numbers behind the anchor barrier]{p{0.36\linewidth} p{0.58\linewidth}}{Sources: \citet{kempers2026}; range and fast chargers \citep[Sections 6.1.3 and 6.3.1]{kempers2026}, chargers dated by the thesis both to November 2025 and to early 2026. The instalment ratio reads the loss per wait; the thesis summary instead gives the range as a daily loss.}
+\ritasumhead{Item} & \ritasumhead{Value} \\ \midrule
+Peak wait at battery hubs & about 3 to 4 hours \\
+Working hours lost, electric riders & 9 to 12 a week \\
+Earnings forgone in a long wait & KES 1,000 to 2,000 \\
+Daily pay-as-you-go instalment & about KES 530 (G.Elec) \\
+Long wait in daily instalments & 1,000 ÷ 530 = 1.9 to 2,000 ÷ 530 = 3.8 \\
+Range & 80 to 100 km per battery; about 160 km with two \\
+Fast-charger top-up & 10 to 20 km in under five minutes \\
+\end{ritasums}
+
+Two further barriers stem from the same gap. Petrol's ubiquity sets the benchmark: Kenya has \textbf{4,934} retail fuel stations \citep{kempers2026}, and \ritaquote{petrol stations are all over. So, I cannot run out\ldots{} not unless I don't have the cash} (K.ICE). Electric riders stay near hubs and decline long trips: \ritaquote{you cannot predict if there will be somewhere to swap} (A.Elec). The barrier is not \emph{range}, since two batteries give about 160 kilometres (J.Elec), but the spatial \emph{density} of energy access. The fourth barrier, weather vulnerability, mixes a real sensitivity to water with partly misinformed fears and borders the epistemic domain.
+
+\subsection{Economic\ritasub{upfront cost and the price of repairs}}
+
+The evidence does not show that electric motorcycles cost more to operate. \ritaquote{The cost of 100 kilometers of fuel is about \$4, the cost of 100 kilometers of electricity is less than \$1} (U.Fin), and financier data indicated that \textbf{66 per cent} of financed riders earn more after switching \citep{kempers2026}. It does show that the \textbf{capital structure} favours petrol. A new petrol motorcycle costs about KES 143,000 and a used one KES 40,000 to 70,000, against about \textbf{KES 390,000} for an electric one with batteries, and electric deposits run from KES 10,000 to 50,000 \citep{kempers2026}. \ritaquote{Deposit is big barrier for most riders\ldots{} daily payment manageable, 530 shillings} (G.Elec); one rider could switch only because \ritaquote{family helped with deposit} (G.Elec).
 
 \ritachart[t]{Rider economics}{An electric motorcycle costs \ritanum{2.7} times as much to buy as a new petrol one, but about a sixth as much to fuel}{\ritahowto{Left: purchase prices in Nairobi in Kenyan shillings; used petrol motorcycles sell across a range. Right: energy cost of 80 to 100 kilometres, one battery charge against three litres of petrol.}}{figs/fig-rider-economics}{Note: the energy comparison uses figures published by the case firm and the regulated pump price of KES 175 a litre, as reported in the thesis. Maintenance, finance charges, insurance and depreciation are not included.}{\citet{kempers2026}, Sections 5.2.2.1 and 6.1.3, from interviews, the case firm's published figures and Energy and Petroleum Regulatory Authority (EPRA) pump prices; 2025 to 2026.}{fig:economics}
 
-\subsection{Which barriers matter}
+\begin{ritasums}{l r r r}{Energy for 80 to 100 km: 3 litres × KES 175 = 525 against one battery charge of KES 80, a saving of KES 445 \citep[Section 6.1.3]{kempers2026}; per 100 km from the financier (U.Fin). Instalments are given elsewhere in the thesis as KES 530 to 850 a day (Section 7.1.1); 66 per cent of financed riders earn more after switching, according to the financier \citep[Section 6.3.2]{kempers2026}.}
+\ritasumhead{KES unless stated} & \ritasumhead{Petrol} & \ritasumhead{Electric} & \ritasumhead{Electric ÷ petrol} \\ \midrule
+Energy, 80 to 100 km & 525 & 80 & 15 per cent \\
+Energy, 100 km (financier) & about \$4 & less than \$1 & \\
+New motorcycle & 143,000 & 390,000 & 2.7 \\
+Used motorcycle & 40,000 to 70,000 & & \\
+Deposit & & 10,000 to 50,000 & \\
+Daily instalment & & about 300 to 500 & \\
+Daily fuel saving & & 300 to 750 & \\
+\end{ritasums}
 
-Of 21 barriers in six domains, \textbf{charging scarcity} ranks first, with the maximum salience score of 10, and is the only one raised by all six stakeholder groups (Figure~\ref{fig:salience}). Riders lose \textbf{9 to 12 working hours} a week waiting for batteries, while repayments of about KES 530 to 850 a day remain due \citep{rita2026s02}. Lower earnings strain repayments, arrears delay repairs, and the motorcycle spends more time off the road.
+Repair costs reveal a less visible asymmetry: petrol riders face frequent small repairs, electric riders rare but large ones. \ritaquote{If I was using petrol\ldots{} with 5,000 I can manage. Electric you need 10,000, 20,000} (C.Elec), and a replacement motor was reported at \textbf{KES 60,000} (C.Elec). Mature petrol parts chains reflect increasing returns \citep{arthur1989} that a small electric fleet cannot match. Informal fuel credit adds a switching cost: \ritaquote{Fuel on credit\ldots{} trust built over almost one year} (Q.ICE). It works like the sunk costs of carbon lock-in \citep{unruh2000}, except that the sunk asset is a relationship rather than a plant.
 
-\ritachart[t]{Barrier salience}{Charging scarcity is the only barrier to reach the maximum score; technological and economic barriers take six of the top ten places}{\ritahowto{Bars are coloured by lock-in domain. Each bar is split into its four weighted components, from dark to light: frequency (30\%), breadth across stakeholder groups (25\%), intensity of expression (25\%) and corroboration across sources (20\%). The bold figure is the total, scaled to a maximum of 10.}}{figs/fig-salience}{Note: domain abbreviations are T technological, E economic, S social, Ind individual, In institutional and Ep epistemic. Domain averages: technological 7.1, economic 6.8, epistemic 6.3, institutional 5.3, social 4.1 and individual 4.1. Two epistemic barriers rank in the top six.}{\citet{kempers2026}, Table 5.3; 23 interviews and 330 coded extracts, Nairobi, early 2026.}{fig:salience}
+\ritachart[p]{Barrier salience}{Charging scarcity is the only barrier to reach the maximum score; technological and economic barriers take six of the top ten places}{\ritahowto{Bars are coloured by lock-in domain. Each bar is split into its four weighted components, from dark to light: frequency (30\%), breadth across stakeholder groups (25\%), intensity of expression (25\%) and corroboration across sources (20\%). The bold figure is the total, scaled to a maximum of 10.}}{figs/fig-salience}{Note: domain abbreviations are T technological, E economic, S social, Ind individual, In institutional and Ep epistemic. Domain averages: technological 7.1, economic 6.8, epistemic 6.3, institutional 5.3, social 4.1 and individual 4.1. Two epistemic barriers rank in the top six.}{\citet{kempers2026}, Table 5.3; 23 interviews and 330 coded extracts, Nairobi, early 2026.}{fig:salience}
 
-Mechanics are willing but excluded: \ritaquote{Simple things I can do: tires, brakes, chains. Electrical, no} (S.Mech). Peers help in the other direction: \ritaquote{Petrol friends asking about switch\ldots{} tell them honestly, good and bad\ldots{} cost savings real} (I.Elec). The fieldwork confirms the Lab's market reading: the vehicle works, and the switch depends on the system of charging, finance and repair around it.
+% Table 3 is set in the figure float queue so that it follows the barrier-salience figure as the facing page
+\begin{figure}[p]
+\captionsetup{type=table}
+\centering\small
+\begin{threeparttable}
+\caption{Barriers, salience and hardness by lock-in domain}
+\label{tab:domains}
+\renewcommand{\arraystretch}{1.02}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}r>{\raggedright\arraybackslash}Xc>{\raggedright\arraybackslash}p{3.3cm}@{}}
+\toprule
+Domain, mean salience and hardness & Rank & Barrier & Salience & Linked domains \\
+\midrule
+\textbf{Technological} & 1 & Charging infrastructure scarcity and battery availability & 10.0 & Economic; institutional \\
+Mean 7.1 & 3 & Geographic operating constraints & 7.5 & Economic; individual \\
+Hard & 9 & Weather vulnerability and technical uncertainty & 5.6 & Epistemic; individual \\
+ & 11 & Ubiquity benchmark of petrol distribution & 5.3 & Economic; individual \\
+\midrule
+\textbf{Economic} & 2 & High upfront costs and deposit barriers & 9.0 & Institutional; social \\
+Mean 6.8 & 5 & Established petrol supply chains and cost structures & 7.1 & Technological; social \\
+Hard & 8 & Higher repair costs for electrical components & 6.3 & Epistemic; technological \\
+ & 16 & Informal credit relationships as switching costs & 4.8 & Social; individual \\
+\midrule
+\textbf{Epistemic} & 4 & Mechanic expertise concentrated in petrol technology & 7.2 & Technological; institutional \\
+Mean 6.3 & 6 & Misinformation and myths about electric & 6.8 & Individual; social \\
+Soft & 14 & Electric as an ``epistemically thin'' technology & 5.0 & Individual; social \\
+\midrule
+\textbf{Institutional} & 7 & SACCO membership as gatekeeping mechanism & 6.5 & Social; economic \\
+Mean 5.3 & 13 & SACCO quality variability and ambivalent value & 5.0 & Economic; social \\
+Hard to intermediate & 15 & Policy gaps and government neglect of the boda boda sector & 5.0 & Social; economic \\
+ & 17 & Insurance frameworks adapting to electric & 4.8 & Economic; epistemic \\
+\midrule
+\textbf{Social} & 10 & Stage-based community networks centred on petrol & 5.5 & Individual; institutional \\
+Mean 4.1 & 18 & Emerging social friction between technology groups & 3.7 & Individual; economic \\
+Intermediate & 21 & Family and intergenerational occupational identity & 3.0 & Individual; epistemic \\
+\midrule
+\textbf{Individual} & 12 & Embodied routines and operational adjustment & 5.2 & Technological; epistemic \\
+Mean 4.1 & 19 & Sensory and emotional attachment to petrol motorcycles & 3.6 & Social; epistemic \\
+Soft & 20 & Status quo bias and brand loyalty & 3.5 & Epistemic; economic \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note:} All 21 barriers, grouped by lock-in domain and ordered by rank. Salience is the weighted score out of 10 (frequency 30 per cent, breadth 25, intensity 25, corroboration 20); the domain mean is the average of its barriers. Linked domains are the primary interdependencies recorded for each barrier. Hardness corresponds to the tractability classification in the source: low tractability (technological, economic) is read as hard, low-to-medium (institutional) as hard to intermediate, medium (social) as intermediate and high (individual, epistemic) as soft. Within the epistemic domain, mechanic training behaves as harder than misinformation (Section~\ref{sec:strategies}). \textit{Source:} \citet{kempers2026}, Tables 5.3, 5.6 and I3.
+\end{tablenotes}
+\end{threeparttable}
+\end{figure}
+
+\subsection{Social and individual\ritasub{real but secondary}}
+
+The evidence does not show that riders are so attached to petrol that they reject a better tool. Social and individual barriers rank lowest \citep{kempers2026}. It does show that stages are social infrastructure organised around petrol, sharing information, mutual aid and trusted mechanics; some riders come from families where \ritaquote{father was boda boda, brother is boda boda} (L.ICE). Cheaper electric fares cause friction: \ritaquote{[petrol riders] don't like us because we are cheaper} (J.Elec). Yet \ritaquote{Electric or petrol, we help each other\ldots{} road is dangerous} (Q.ICE). Habits such as using \ritaquote{one petrol station only} (Q.ICE), and range anxiety, faded within weeks for those who switched. These barriers behave as \textbf{transition friction}, not durable obstacles.
+
+\subsection{Institutional\ritasub{enabling absence}}
+
+The evidence does not show that regulation blocks electric motorcycles. It does show institutions that constrain through absence. SACCO membership is required for stage access and valued mainly as protection from police harassment: \ritaquote{SACCO essential, cannot work without} (I.Elec). But cooperatives vary in quality and are organised around petrol \citep{kempers2026}. Insurance is not adapted to electric motorcycles, leaving questions about accident liability and repair cover (I.Elec). Policy gaps rank lower (score 5.0) yet let higher-ranked barriers persist. We call this \textbf{enabling absence}: the state neither obstructs electric motorcycles nor builds the scaffolding they need, consistent with accounts of Kenyan transitions shaped by the limited autonomy of state actors \citep{newell2016}.
+
+\subsection{Epistemic\ritasub{exclusion rather than resistance}}
+
+The evidence does not show that mechanics resist electric technology to protect their livelihoods, as the lock-in literature would predict. It does show that they are \emph{excluded} from electric knowledge. Mechanic expertise ranked \textbf{fourth of 21} barriers (score 7.2) and misinformation \textbf{sixth} (6.8). Yet mechanics asked to be trained: \ritaquote{I wish someone to teach us\ldots{} I'm ready} and \ritaquote{Has anyone come and teach you?\ldots{} Nobody} (S.Mech). Proprietary designs shut them out: \ritaquote{you don't have any access to the motor itself} (R.Mech); \ritaquote{Simple things I can do: tires, brakes, chains. Electrical, no} (S.Mech). One mechanic already did 40 per cent of his work on electric motorcycles (S.Mech). Epistemic lock-in here is a \textbf{supply-side training gap}. RITA's work argues that Africa's repair ecosystems are a neglected platform for green industrial learning, if access to parts, manuals and diagnostic tools is secured \citep{ndubuisi2026ins32,ndubuisi2026ins37}.
+
+Salience and hardness differ: the epistemic domain is salient yet soft, the institutional domain moderately salient yet hard. Several barriers also share one gap. Charging scarcity, the ubiquity benchmark and geographic limits are faces of energy-access density; upfront cost, repair costs and informal credit are faces of a capital structure built for cheap, repairable petrol motorcycles. Lock-in therefore depends on how barriers couple.
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-09}
+\section{The repair economy\ritasub{willing mechanics, closed machines}}
+\label{sec:repair}
+
+\ritatakeaway{\item Kenya's roadside mechanics are willing but locked out of electric repair, although one already does 40 per cent of his work on electric motorcycles.
+\item Closed motors and batteries, absent training and parts such as a KES 60,000 replacement motor keep repair with the manufacturer.
+\item Opening repair to independent mechanics would put the petrol system's densest service network to the electric transition's use.}
+
+\ritaphotosthree{figs/photo-repair-roadside.jpg}{Roadside motorcycle repair: service close to where riders work, without specialised tools.}{figs/photo-repair-electric-garage.jpg}{A workshop servicing electric motorcycles.}{figs/photo-roadside-workshop.jpg}{A roadside workshop near a rider stage: the petrol regime's repair network is dense, informal and close to where riders work.}
+
+The petrol motorcycle is kept on the road by a distributed repair economy, and the electric transition will be decided partly there. Kenya's boda boda fleet is serviced mostly by informal mechanics, known as \emph{fundis}, in the \emph{Jua Kali} (informal artisan) sector. Repair shops and spare-parts vendors cluster near rider stages, so a rider whose motorcycle fails can usually have it fixed nearby, quickly and without specialised diagnostic equipment \citep[Section 4.2.2]{kempers2026}. Parts arrive through import networks built over decades and sold in price tiers: \ritaquote{We have 2 types of spare parts. You have the ones from China. And we have the ones from maybe India\ldots{} the ones from India are more expensive} (R.Mech). Petrol riders keep personal ties with mechanics who come when called: \ritaquote{Personal mechanic, call him, he comes} (P.ICE). The thesis reads this installed base as working in three domains at once: it concentrates skills in petrol engines (epistemic), keeps service close and cheap (technological) and carries a cost advantage built at scale (economic) \citep{kempers2026}.
+
+\begin{ritastats}{4}
+\ritastat{7.2}{salience of the mechanic skills gap}{Ranked fourth of 21 barriers; raised by four of six stakeholder groups.}{malachite}%
+\ritastat{6.3}{salience of electric repair costs}{Ranked eighth; raised by electric riders, mechanics and firm staff.}{laterite}%
+\ritastat{40\%}{of one mechanic's work is electric}{Another mechanic put his electric share at about 20 per cent.}{sun}%
+\ritastat{60,000}{KES for a replacement motor}{About 42 per cent of the price of a new petrol motorcycle.}{ritaink}%
+\end{ritastats}
+
+The evidence does not show a repair economy that refuses electric work. It does show one that is kept at the edge of it. The three mechanics interviewed, with 4, 15 and 12 years in the trade, all service electric motorcycles alongside petrol ones \citep[Table 5.1]{kempers2026}. One sees \ritaquote{two, three, or even in a maximum of four} electric motorcycles a day among the 10 to 15 he repairs (R.Mech); another reports \ritaquote{now about 40\% work is electric bikes} (S.Mech); a third, \ritaquote{electric maybe 20\% of my work} (T.Mech). What they can do is confined to the parts the two technologies share: \ritaquote{The electric, you can only change the brakes, and the tire, and also the bearings only\ldots{} we also tackle the engines [for petrol]} (R.Mech). The motor and battery stay with the manufacturer: \ritaquote{The company\ldots{} is the one that has their access to the motor of the bike\ldots{} to me, as [a] mechanic, we don't have access to it} (R.Mech); \ritaquote{battery and motor problems go to company} (S.Mech). The new skill is electrical: \ritaquote{Fitting wires [is difficult]\ldots{} the electric component is difficult} (S.Mech).
+
+Demand for training exists; supply does not. \ritaquote{I wish\ldots{} [someone] to teach [us]\ldots{} I'm ready\ldots{} [employees] want to learn, because we are going with the changes} (S.Mech). \ritaquote{\ldots{} manufacturers should provide training, no training programs available} (T.Mech). Mechanics see what is at stake: \ritaquote{If you are not going to learn the repair of the electric motorcycle\ldots{} in the future, our income is going to [fall]} (R.Mech). They differ on how much training is needed. The college-trained mechanic holds that \ritaquote{basic mechanical skills transfer\ldots{} only motor and battery different} (T.Mech), but the thesis notes that most informal mechanics lack such a foundation, and one has already \ritaquote{invested in basic diagnostic tools} (S.Mech) while another finds them \ritaquote{expensive} (T.Mech) \citep[Section 5.2.6.1]{kempers2026}. This is the finding that most contradicts the lock-in literature: incumbent service providers are not \emph{resisting} the new technology but are \emph{excluded} from it.
+
+For riders, a closed repair system turns into a cost and an income risk. Repair costs rank \textbf{eighth of 21} barriers (salience 6.3) \citep[Table 5.3]{kempers2026}. Petrol riders face frequent small bills; electric riders face rare but large ones: \ritaquote{If I was using petrol\ldots{} with 5,000 I can manage [repairs]. Electric you need 10,000, 20,000\ldots{} it's like four times the price} (C.Elec). A replacement motor at KES 60,000 is 60,000 / 143,000 = \textbf{42 per cent} of the price of a new petrol motorcycle. (The thesis's Table I3 describes the motor as costing nearly as much as a new petrol motorcycle; its text and the prices it reports give the lower ratio.) Parts are dear and scarce: \ritaquote{The spare parts are much expensive that we cannot afford} (H.Elec); \ritaquote{spare parts are hard to get} (M.ICE). Repairs also feed the income loop of Section~\ref{sec:coupling}: where the financier requires arrears to be cleared before a repair is authorised, a rider needs a working motorcycle to earn the money that unlocks the repair \citep[Section 7.1.2]{kempers2026}.
+
+The case firm's answer is a partner service network that trains mechanics on components common to both technologies while the firm keeps control of electrical and battery systems \citep[Section 6.4.2]{kempers2026}. As one mechanic put it: \ritaquote{Simple things I can do: tires, brakes, chains. Electrical, no} (S.Mech). The thesis judges that this centralised model concentrates rather than distributes expertise and risks becoming a bottleneck as the fleet grows; it proposes tiered training, with basic maintenance for independent mechanics and advanced diagnostics for certified partners \citep[Sections 7.2 and 8.2]{kempers2026}. RITA's work makes the wider case that Africa's repair ecosystems are an overlooked green industrial advantage and a learning ecosystem for new technologies, provided repairers can obtain parts, manuals and diagnostic tools \citep{ndubuisi2026ins32,ndubuisi2026ins37}. For electric two-wheelers this is a question of access, often framed as a \emph{right to repair}: whether independent mechanics can open the motor, read the battery and buy the parts. The evidence here cannot say which rules would work best. It does suggest that a market which keeps repair inside each brand gives up the densest service network the petrol system has.
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-10}
+\section{Couplings\ritasub{the income feedback loop}}
+\label{sec:coupling}
+
+\ritatakeaway{\item Battery waits, instalments of KES 530 to 850 a day and repairs held back until arrears are cleared form an income feedback loop that no single rider can break.
+\item Word of mouth and rider clubs can tighten the loop, because each new rider lengthens the queue when charging capacity lags behind the fleet.}
+
+The strongest coupling links the technological and economic domains through the rider's daily income. Battery waits cut riding hours and fares, while pay-as-you-go obligations of roughly \textbf{KES 530 to 850 a day} remain due \citep{kempers2026}. Deficits become arrears, breakdowns exceed savings, and riders reported that repairs were authorised only once arrears were cleared: a catch-22, since they need a working motorcycle to earn the money that would release the repair. Technical shortfalls create financial stress, and financial stress delays the maintenance that would prevent further failures. No individual rider, however skilled, can break this \textbf{income feedback loop} (Figure~\ref{fig:loop}).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm]
+% vicious loop
+\node[font=\sffamily\small\bfseries, anchor=west] at (-0.4,2.35) {Vicious loop (hard domains)};
+\node[rfill, text width=24mm] (v1) at (0,1.2) {Too few batteries and chargers};
+\node[rbox, text width=24mm] (v2) at (4.3,1.2) {Hours lost waiting; fewer fares};
+\node[rbox, text width=24mm] (v3) at (4.3,-1.0) {Daily instalment still due; arrears};
+\node[rbox, text width=24mm] (v4) at (0,-1.0) {Repairs delayed; more days off road};
+\draw[rarrow] (v1) -- (v2);
+\draw[rarrow] (v2) -- (v3);
+\draw[rarrow] (v3) -- (v4);
+\draw[rarrow] (v4) -- (v1);
+\node[font=\sffamily\scriptsize, text=ritamute, align=center] at (2.15,0.1) {income\\squeeze};
+% virtuous loop
+\node[font=\sffamily\small\bfseries, anchor=west] at (7.2,2.35) {Virtuous loop (soft domains)};
+\node[rbox, text width=24mm] (g1) at (7.6,1.2) {Riders try electric; savings become visible};
+\node[rbox, text width=24mm] (g2) at (11.9,1.2) {Peer testimony; myths dispelled};
+\node[rbox, text width=24mm] (g3) at (11.9,-1.0) {More petrol riders willing to switch};
+\node[rbox, text width=24mm] (g4) at (7.6,-1.0) {Rider identity and clubs; ``cannot go back''};
+\draw[rarrow] (g1) -- (g2);
+\draw[rarrow] (g2) -- (g3);
+\draw[rarrow] (g3) -- (g4);
+\draw[rarrow] (g4) -- (g1);
+\node[font=\sffamily\scriptsize, text=ritamute, align=center] at (9.75,0.1) {experiential\\momentum};
+% interaction
+\draw[rdash] (g3.south) .. controls (11.9,-2.4) and (4.3,-2.4) .. (v3.south);
+\node[font=\sffamily\scriptsize, text=ritamute, fill=white, inner sep=1pt] at (8.1,-2.05) {more riders on a fixed network lengthen the queue};
+\end{tikzpicture}
+\caption{The income feedback loop and its counterpart. On the left, charging scarcity couples with daily repayments and repair access in a loop that no individual rider can break; on the right, experience and peer testimony erode soft barriers. The dashed link shows why demand-side success can intensify the hard-domain loop when charging capacity does not grow with the fleet. Source: RITA, based on \citet{kempers2026}, Sections 5.3.2 and 7.1.2.}
+\label{fig:loop}
+\end{figure}
+
+The loop explains the case's central paradox: riders strongly preferred electric motorcycles, yet some faced real threats to their livelihood. The binding constraint is not willingness to adopt but a \textbf{failure of system coordination}, the inability to deploy enough charging, downtime-tolerant finance and institutional support at the same time. Neither domain alone produces the threat. Ample charging with fragile finance would leave only ordinary repair risk; patient finance with scarce charging would cost riders time but not their motorcycles. This supports the argument of \citet{seto2016} that forms of lock-in co-evolve, and specifies a causal pathway for it in informal mobility.
+
+Of the 30 directed links between domains, \textbf{13 are rated strong}, 15 moderate and 2 weak (Figure~\ref{fig:coupling}). Beyond the two-way technological-economic link, the epistemic and social domains carry the most strong links, one reason soft barriers can weaken together.
+
+\ritachart[t]{Couplings between domains}{Technological and economic barriers reinforce each other in both directions; \ritanum{13} of \ritanum{30} links between domains are rated strong}{\ritahowto{Read across: each row is the domain in which a barrier originates and each column the domain it affects. Three dots and the darkest shade mark a strong link (several reinforcing mechanisms); two dots a moderate link; one dot a weak or indirect link.}}{figs/fig-coupling}{Note: strength is a qualitative assessment of the interview and document evidence, not a statistical correlation. Strong links per domain (out and in): epistemic 6, social 6, technological 4, individual 4, economic 3, institutional 3. The source defines a strong link as running both ways, yet its matrix rates some pairs differently by direction (epistemic to individual strong, individual to epistemic moderate).}{\citet{kempers2026}, Table 5.5.}{fig:coupling}
+
+The loop also reveals a mechanism that existing taxonomies do not name. Lock-in in industrialised infrastructure is usually described through sunk costs, incompatibilities and entrenched standards \citep{unruh2000,helmrich2023}. In the boda boda economy, the dominant technological mechanism is a \textbf{waiting cost}: time lost at a hub turns directly into lost fares for workers without buffers. \emph{Sunk-cost} lock-in rewards cutting upfront capital needs, as pay-as-you-go finance does; \emph{waiting-cost} lock-in rewards raising throughput through battery density, fast charging and decentralised swap points. The mechanism is likely to recur wherever operators earn daily from continuous use of an asset.
+
+Secondary couplings reinforce the loop. Exclusion from profitable stages tightens repayment pressure. Because SACCOs and stages overlap, switching means navigating institutional and social systems at once. And without deployment incentives and standards, charging investment stays commercially uncertain, perpetuating the scarcity the loop feeds on. Government inaction is less a barrier in itself than the condition that keeps others in place, echoing the coordination deficit that recurs in African green industrial policy \citep{ndubuisi2026ins14}.
+
+A countervailing loop operates in the soft domains. Riders who experience the savings and ride quality become witnesses for petrol riders: \ritaquote{Petrol friends asking about switch\ldots{} tell them honestly, good and bad\ldots{} cost savings real} (I.Elec). Staff of the case firm observed that \ritaquote{two, three years ago there were many misconceptions\ldots{} today almost all gone. Word of mouth changed everything} (V.Firm). Switching feels irreversible: \ritaquote{very hard for me to go back} (J.Elec). An electric rider identity is forming, visible in a rider club, the Electric Adventure Bikers, and its plans for a ride to Mombasa \citep{kempers2026}.
+
+The two loops interact, and that is the crux of the transition. Each rider the virtuous loop recruits adds demand to a charging network that grows in steps. If capacity lags, queues lengthen and the vicious loop tightens: \textbf{success in the soft domains can intensify lock-in in the hard ones}. Pay-as-you-go finance sits at the junction. It is the protective device that lets riders enter the niche \citep{kemp1998,smithraven2012}, but it is fragile because it depends on another domain: a rider who cannot charge cannot earn, cannot pay and risks losing the motorcycle. Without savings or safety nets, protection needs layered complements (finance, downtime cover and charging redundancy) rather than a single instrument.
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-11}
+\section{Firm strategies\ritasub{what one company can and cannot do}}
+\label{sec:strategies}
+
+\ritatakeaway{\item The case firm's moves work best where they ride on an existing system, such as M-Pesa mobile money, or on a real cost advantage, such as lower running costs.
+\item Charging density, downtime-tolerant finance and adapted regulation need investment and coordination beyond any one company.}
+
+\ritaphotoone{figs/photo-platform-electric-fleet-wide.jpg}{Electric motorcycles in a ride-hailing platform fleet: platform partnerships are one route by which electric firms reach riders.}
+
+The case firm deploys \textbf{16 strategies}: six bypass, five repurpose and five weaken moves (Table~\ref{tab:strategies}) \citep{kempers2026}.
+\begin{itemize}
+\item \textbf{Bypassing} builds what is missing: battery-rental hubs, a fast-charging network launched around the turn of 2026, home and solar charging, pay-as-you-go finance, and remote monitoring that opens credit to riders without credit histories.
+\item \textbf{Repurposing} plugs into what exists: retail and fuel-station sites, the national utility, M-Pesa mobile money, service centres with trained mechanics, and rider SACCOs.
+\item \textbf{Weakening} lets riders persuade riders: cost demonstration, word of mouth, reliability rides, policy advocacy and rider communities.
+\end{itemize}
+
+\begin{table}[t]
+\centering\small
+\begin{threeparttable}
+\caption{The case firm's 16 navigation strategies, targeted domains and assessed effectiveness}
+\label{tab:strategies}
+\begin{tabularx}{\linewidth}{@{}rXllX@{}}
+\toprule
+No. & Strategy & Move & Domain(s) & Effectiveness \\
+\midrule
+1 & Battery-rental network at hubs & Bypass & Tech & Partial: hub density too low to end long waits \\
+2 & Fast-charging network & Bypass & Tech & Potentially strong: design stage at time of study \\
+3 & Home charging with portable charger & Bypass & Tech & Strong but limited to overnight use \\
+4 & Solar-powered charging through partners & Bypass & Tech & Partial: localised deployment \\
+5 & Pay-as-you-go finance via a partner financier & Bypass & Econ & Strong for access; partial given downtime risk \\
+6 & Remote monitoring for credit assessment & Bypass & Econ, Inst & Strong: credit for riders without histories \\
+\addlinespace
+7 & Charging at retail and fuel-station sites & Repurpose & Tech, Soc & Partial: gaps beyond partner sites \\
+8 & Coordination with Kenya Power & Repurpose & Tech, Inst & Partial: depends on grid reliability \\
+9 & M-Pesa mobile-money integration & Repurpose & Econ, Inst & Strong: foundation of daily payments \\
+10 & Trained mechanics at service partners & Repurpose & Epist, Tech & Limited: centralised, excludes independents \\
+11 & Integration into rider SACCOs & Repurpose & Inst, Soc & Partial: uneven SACCO governance \\
+\addlinespace
+12 & Operating-cost demonstration & Weaken & Econ, Epist & Strong: savings made legible \\
+13 & Myth correction by word of mouth & Weaken & Epist, Soc & Strong: peer recommendation \\
+14 & Long-distance reliability rides & Weaken & Epist, Ind & Partial: limited audience \\
+15 & Policy advocacy & Weaken & Inst & Partial: VAT relief won, rules lag \\
+16 & Electric rider communities & Weaken & Soc, Ind & Strong: support and identity \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note:} Effectiveness uses the three-level rating (strong, partial, limited) of the source, derived from stakeholder evidence; the rating for strategy 2 is a design-stage assessment. Tech technological, Econ economic, Soc social, Ind individual, Inst institutional, Epist epistemic. \textit{Source:} \citet{kempers2026}, Tables 6.2 and 7.1.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\looseness=-1 The framework's first expectation holds as a \textbf{central tendency} (Figure~\ref{fig:alignment}). Bypass moves concentrate on the technological and economic domains, repurpose moves spread across five domains, and weaken moves concentrate on the epistemic, social and individual domains, with policy advocacy the institutional exception. No bypass move targets a soft barrier and no weaken move targets charging. Bypass builds what the regime cannot lend, repurpose borrows what it can, and weaken addresses perceptions and habits.
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1.95cm, y=1cm]
+% zones
+\foreach \i/\lab in {0/Technological,1/Economic,2/Institutional,3/Social,4/Individual,5/Epistemic}{
+  \fill[ritapaper] (\i+0.04,-0.15) rectangle (\i+0.96,3.15);
+  \node[font=\sffamily\scriptsize, anchor=north] at (\i+0.5,-0.2) {\lab};
+}
+% rows
+\foreach \r/\lab in {2.5/Bypass,1.5/Repurpose,0.5/Weaken}{
+  \node[font=\sffamily\footnotesize\bfseries, anchor=east] at (-0.05,\r) {\lab};
+  \draw[ritaline, line width=0.3pt] (0,\r) -- (6,\r);
+}
+\tikzset{strong/.style={circle, fill=chartblue, text=white, font=\sffamily\scriptsize\bfseries, inner sep=0pt, minimum size=4.1mm},
+         part/.style={circle, draw=chartblue, line width=0.8pt, fill=white, text=chartblue, font=\sffamily\scriptsize\bfseries, inner sep=0pt, minimum size=4.1mm}}
+% bypass (row 2.5)
+\node[part] at (0.15,2.5) {1};
+\node[strong, fill=chartblue!55] at (0.383,2.5) {2};
+\node[strong] at (0.617,2.5) {3};
+\node[part] at (0.85,2.5) {4};
+\node[strong] at (1.33,2.5) {5};
+\node[strong] at (1.67,2.5) {6};
+% repurpose (row 1.5)
+\node[part] at (0.30,1.5) {7};
+\node[part] at (0.72,1.5) {8};
+\node[strong] at (1.5,1.5) {9};
+\node[part, dashed] at (5.5,1.5) {10};
+\node[part] at (2.5,1.5) {11};
+% weaken (row 0.5)
+\node[strong] at (1.5,0.5) {12};
+\node[strong] at (5.3,0.5) {13};
+\node[part] at (5.72,0.5) {14};
+\node[part] at (2.5,0.5) {15};
+\node[strong] at (3.5,0.5) {16};
+% hardness arrow
+\draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, ritamute, line width=0.5pt] (0,-0.85) -- (6,-0.85);
+\node[font=\sffamily\scriptsize, text=ritamute, anchor=west] at (0,-1.1) {hard (material, collective)};
+\node[font=\sffamily\scriptsize, text=ritamute, anchor=east] at (6,-1.1) {soft (perceptual, habitual)};
+% legend
+\node[strong, minimum size=4mm] (l1) at (0.25,3.6) {};
+\node[font=\sffamily\scriptsize, anchor=west] at (0.35,3.6) {strong};
+\node[part, minimum size=4mm] (l2) at (1.2,3.6) {};
+\node[font=\sffamily\scriptsize, anchor=west] at (1.3,3.6) {partial};
+\node[part, dashed, minimum size=4mm] (l3) at (2.15,3.6) {};
+\node[font=\sffamily\scriptsize, anchor=west] at (2.25,3.6) {limited};
+\node[strong, fill=chartblue!55, minimum size=4mm] (l4) at (3.1,3.6) {};
+\node[font=\sffamily\scriptsize, anchor=west] at (3.2,3.6) {potentially strong (design stage)};
+\end{tikzpicture}
+\caption{The case firm's 16 strategies placed by move and by the primary domain they target, with domains ordered from hard to soft. Bypass moves cluster at the hard end and weaken moves at the soft end; partial ratings concentrate on charging and institutions, while strong ratings concentrate on finance that runs on mobile money and on soft barriers. Numbers refer to Table~\ref{tab:strategies}. Source: RITA, based on \citet{kempers2026}, Figure 7.1 and Table 7.1.}
+\label{fig:alignment}
+\end{figure}
+
+\looseness=-1 The second expectation, that aligned moves work better, holds with a qualification. Strong ratings fall on soft barriers, where word of mouth, cost demonstration and rider communities work, and on finance, where M-Pesa repayment and remote monitoring have opened credit to riders without collateral. Partial ratings concentrate on charging and institutions, the hard barriers that matter most. \textbf{Firm moves succeed where they can ride on an existing system}, such as near-universal mobile money, or on a real advantage, such as lower running costs. They fall short where they must create physical density or change collective rules.
+
+\textbf{Seven} strategies are rated strong, seven partial and one limited, with fast charging potentially strong at the design stage (Figure~\ref{fig:ratings}). Repurpose moves, which depend most on partners, have the fewest strong ratings.
+
+\looseness=-1 Four departures are informative \citep{kempers2026}. Operating-cost demonstration is a weaken move in the hard economic domain; it works because the economics already favour the niche. Mechanic partnerships are a repurpose move in the soft epistemic domain, and their limited effect shows that the mechanic gap needs structural remedies, such as open training and diagnostics, not the peer diffusion that dispels myths. Coordination with the national utility is a repurpose move deep in the hard technological domain, showing that some hard barriers yield to redirecting existing infrastructure. Policy advocacy is a weaken move whose partial effect suggests that rules needing codification resist persuasion. The alignment's boundaries are permeable.
+
+\looseness=-1 What one company cannot do is the more consequential finding. Charging networks, downtime-tolerant asset finance and adapted regulation need investment and coordination beyond any single firm. Firms such as the case firm and Ampersand build parallel networks around electricity constraints, but whether fragmented, firm-specific networks can carry a national transition is open \citep{ndubuisi2026ins41}. In Kenya, proprietary battery formats tie riders to one provider's hubs, so each network is too sparse to end waiting even where the combined network might suffice. Ampersand's opening of its swap network to other manufacturers points to one response \citep{kempers2026}. The wider constraint is the grid: more than \textbf{600 million people} in sub-Saharan Africa lack reliable electricity, which caps any electric-mobility strategy that ignores power \citep{ndubuisi2026ins41}, and access is spread unevenly (Section~\ref{sec:context}). Even in well-placed Nairobi, the location and timing of charging matter for transformer loading \citep{lukuyu2024}.
+
+\ritachart[!htbp]{Strategy effectiveness}{Seven of the case firm's \ritanum{16} strategies are rated strong; repurpose moves have the fewest strong ratings, one of five}{\ritahowto{Each bar is one navigation move; segments count the case firm's strategies by their assessed effectiveness. Strategy numbers refer to Table~\ref{tab:strategies}.}}{figs/fig-strategy-ratings}{Note: three-level rating (strong, partial, limited) derived from stakeholder evidence; the fast-charging network (strategy 2) was at design stage during fieldwork and is shown separately.}{\citet{kempers2026}, Tables 6.2 and 7.1.}{fig:ratings}
+
+%======================================================================
+
+%======================================================================
+\ritaicon{twowheel-13}
+\section{Discussion\ritasub{bounded leapfrogging}}
+\label{sec:bounded}
+
+\ritatakeaway{\item Kenya leaps where barriers are soft, through finance paid over mobile money and confidence spread by peers.
+\item It must build where they are hard: charging density, downtime-protected finance, mechanic training and institutions.
+\item Unlike mobile base stations, charging networks pay off only above a density at which waiting stops eating into fares, so bounded leapfrogging locates the leap rather than assuming it.}
+
+\subsection{Locating the leap}
+
+Africa does not leapfrog infrastructure wholesale; it leaps selectively and builds the rest. Where barriers are soft, Kenya leaps: finance arrives through mobile money without formal banking, and confidence spreads through peers without awareness campaigns. Where barriers are hard, it must build: charging density, asset finance with downtime protection, mechanic training and institutions. We call this \textbf{bounded leapfrogging}. Leapfrogging usually means skipping a stage of infrastructure altogether \citep{goldemberg1998}; bounded leapfrogging specifies which parts of a system can be skipped and predicts that the bounds lie where barriers are hard and coupled.
+
+The mobile-telephony analogy behind leapfrogging optimism \citep{aker2010,jack2014} fails at a specific point. Each base station earned revenue from day one. Charging networks for commercial riders deliver value only above a density at which waiting stops eating into fares; below it, extra riders lengthen queues. Mobile money appears in the case as an \textbf{enabling legacy}: the leap in finance was possible because an earlier leap had built a near-universal payment rail. The transition builds on regime infrastructure: grid connections, retail and fuel-station sites, and cooperatives. This resembles the layering and conversion of \citet{streeck2005} more than the displacement leapfrogging narratives imply.
+
+\subsection{Links to the literatures}
+
+For the leapfrogging literature, the case sharpens the critique that leapfrogging depends on capabilities and institutions \citep{perkins2003,murphy2001}: the question is where it occurs and what bounds it. The domain-level diagnosis complements accounts of coupled innovation systems and system-level valuation \citep{binz2012,yap2022}: in Kenya, peers and mobile money already do part of the valuation work of legitimacy and finance, but the material work of charging density remains undone. It also qualifies the leapfrog narrative of \emph{Policy Insights} No.~41 and No.~39 \citep{ndubuisi2026ins41,ndubuisi2026ins39}: two- and three-wheelers may be where electrification is already viable, but viability per kilometre does not become viability per working day until the hard domains are addressed.
+
+For the lock-in literature, the case extends the taxonomy of \citet{helmrich2023} with three propositions for testing. Lock-in severity emerges from couplings rather than summed barrier scores, so analyses that stop at classifying barriers understate resistance. Waiting cost is a distinct technological mechanism where operators earn daily. And lock-in can arise from informality itself: no manufacturers' association or fuel lobby defends the petrol regime in this account; it persists through practice, spatial ubiquity and institutional absence. This answers the call of \citet{goldstein2023} for lock-in analyses of granular, non-industrial settings.
+
+For the multi-level perspective, the case suggests that informal regimes may be \textbf{porous}. The perspective expects incumbents to defend regimes through lobbying and coordinated resistance, and niches to need socio-political work to secure protection \citep{geels2002,raven2016,turnheim2012}. Kenya's petrol regime shows little coordinated defence, only diffuse territorial friction at stages. The bottleneck then shifts from destabilising the incumbent to supplying infrastructure, finance and services fast enough for existing demand. The selection environment is \emph{indifferent}, not \emph{hostile}: protection collapses when complementary infrastructure fails. This fits \citet{geels2018} on low-carbon change as an alignment of multiple developments, and \citet{wieczorek2018} on adapting transitions theory to developing countries.
+
+For informal transport scholarship, the case adds electrification to accounts of motorcycle taxis as livelihood infrastructure \citep{ehebrecht2018,evans2018,owino2024}. It confirms that operators are central to electric transitions \citep{galuszka2021}, with their position shaped by energy access and daily finance, which platforms, financiers and manufacturers now mediate together \citep{cirolia2023}. For African EV policy, it supports the warning that policies copied from Europe or China without local adaptation risk incoherence, and the argument that well-sequenced policy can anchor battery assembly, harmonised standards and links between transport and renewable energy \citep{ndubuisi2026ins39}.
+
+\subsection{Scope\ritasub{how far the pathway travels}}
+
+The constraint and lock-in test and the matching of moves to hardness are portable to other informal transport systems, but the bounds of the leap need not fall where they fall in Nairobi. The comparison countries differ on exactly the conditions this study finds binding: grid reach, clean power and the growth of the cities where motorcycle taxis work (Section~\ref{sec:context}). Where rural access or the renewable share is low, the hard domains may extend beyond charging density to power supply itself; where cities grow fastest, as in Rwanda, Tanzania, Uganda and Ethiopia, charging density will be tested soonest.
+
+%======================================================================
 
 %======================================================================
 \ritaicon{em-09}
@@ -196,6 +972,21 @@ Mechanics are willing but excluded: \ritaquote{Simple things I can do: tires, br
 
 \textbf{Kenya} registered 25,277 electric motorcycles in 2025, 15.3 per cent of new registrations \citep{mktcleantechnica2026ken}, on a grid that is 77 per cent accessible and more than 90 per cent renewable (Figures~\ref{fig:mapaccess} and~\ref{fig:maprenew}). The Lab's compilation puts 2026 sales at about 45,000 units\unv. \textbf{Uganda} sold about 30,000 electric two-wheelers in 2025 \citep{mktchambers2026}; its 2024 duty structure exempts electric two-wheelers while petrol models pay 25 per cent\unv. \textbf{Nigeria} sells about 1.2 million motorcycles a year, of which about 1.5 per cent are electric\unv; without stronger rider finance, the Lab does not expect its share to pass 5 per cent before 2028.
 
+\begin{ritasums}[Nine markets at a glance]{l r r r r r r r}{Population, electricity access and GDP per capita (constant 2015 US dollars) for 2024 \citep{worldbank2026wdi}; renewable share and carbon intensity of electricity generated, 2024 \citep{owid2026energy}; urban population growth, 2025 \citep{worldbank2026wdi}. Electric share of new two-wheeler sales: Kenya 2025 registrations \citep{mktcleantechnica2026ken}; Uganda about one in five \citep{mktchambers2026}; others from the Lab's compilation\unv.}
+\ritasumhead{Country} & \ritasumhead{Pop.\ (m)} & \ritasumhead{Access} & \ritasumhead{Renew.} & \ritasumhead{gCO\textsubscript{2}} & \ritasumhead{Urban gr.} & \ritasumhead{GDP pc} & \ritasumhead{E-share} \\ \midrule
+Kenya & 56.4 & 77\% & 91\% & 85 & 2.9\% & \$1,859 & 15.3\% \\
+Uganda & 50.0 & 55\% & 97\% & 59 & 4.8\% & \$986 & $\sim$20\% \\
+Rwanda & 14.3 & 72\% & 50\% & 354 & 5.6\% & \$1,043 & 12\% \\
+Tanzania & 68.6 & 52\% & 33\% & 345 & 4.8\% & \$1,121 & 7\% \\
+Ethiopia & 132.1 & 57\% & 100\% & 23 & 4.6\% & \$883 & 4\% \\
+Nigeria & 232.7 & 62\% & 25\% & 496 & 3.3\% & \$2,325 & 1.5\% \\
+Togo & 8.4 & 61\% & 30\% & 423 & 3.5\% & \$1,054 & 8.1\% \\
+Benin & 14.5 & 59\% & 4\% & 584 & 3.9\% & \$1,325 & 7.2\% \\
+Ghana & 34.4 & 92\% & 36\% & 469 & 2.8\% & \$2,173 & 6.2\% \\
+\end{ritasums}
+
+The table shows why the lead markets differ. Kenya, Uganda and Ethiopia combine fast-growing cities with almost entirely renewable grids, so each electric kilometre there saves most of a petrol kilometre's emissions. Nigeria and Ghana are richer per person, but their grids are fossil-heavy and less reliable, and Nigeria's electric share is the lowest of the nine. Togo and Benin show that a small market can move early when an operator commits to it: both were Spiro's first markets in 2022.
+
 \subsection{Operators}
 
 \begin{ritasums}[Three operators at strategic scale]{>{\raggedright}p{20mm} >{\raggedright}p{50mm} >{\raggedright\arraybackslash}p{62mm}}{Footprints as reported by the companies; Spiro launch status as compiled in RITA Study No.~02, other details awaiting verification\unv.}
@@ -205,11 +996,6 @@ Ampersand & Rwanda, Kenya, Uganda & Swap density in Kigali; operational benchmar
 M-Kopa & Kenya, Uganda, Nigeria, Tanzania, Ghana & Pay-as-you-go finance across phones, solar and bikes \\
 \end{ritasums}
 
-\ritachart[t]{Map: electricity access, 2024}{North Africa, South Africa and several island states have near-universal access; seven countries in a belt from Niger and Chad to Malawi remain below \ritanum{25 per cent}}{\ritahowto{Each country is shaded by the share of its population with access to electricity in 2024; darker green means more access. The six focus countries are outlined in black and labelled with their value. Circles mark small island states (Cabo Verde, S\~ao Tom\'e and Pr\'incipe, Comoros, Seychelles and Mauritius) whose territory is too small to see at this scale.}}{figs/fig-map-access}{Note: all 54 African countries. Class counts: 7 countries below 25 per cent, 7 from 25 to 50, 23 from 50 to 75, 6 from 75 to 90 and 11 at 90 or more. Somaliland is shown with Somalia, as in the World Bank data; Western Sahara has no value. Lambert azimuthal equal-area projection, so country areas are comparable. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:mapaccess}
-
-\ritachart[t]{Map: renewable electricity, 2024}{Hydro and geothermal make grids in East and Central Africa among the continent's cleanest; much of North Africa and the Sahel generates less than a tenth of its power from renewables}{\ritahowto{Each country is shaded by the renewable share of its electricity generation in 2024 (hydro, geothermal, wind, solar and bioenergy); darker blue means cleaner power. The six focus countries are outlined in black and labelled. Hatched countries have no 2024 value; circles mark small island states.}}{figs/fig-map-renewables}{Note: 50 African countries with 2024 data; the Central African Republic, Comoros, Lesotho and S\~ao Tom\'e and Pr\'incipe have no value. Class counts: 10 countries below 10 per cent, 13 from 10 to 25, 10 from 25 to 50, 4 from 50 to 75, 5 from 75 to 90 and 8 at 90 or more. Shares refer to domestic generation, so imports are not counted. Somaliland is shown with Somalia. Lambert azimuthal equal-area projection.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:maprenew}
-
-
 %======================================================================
 \ritaicon{twowheel-14}
 \section{2027 and beyond\ritasub{three tests}}
@@ -217,9 +1003,6 @@ M-Kopa & Kenya, Uganda, Nigeria, Tanzania, Ghana & Pay-as-you-go finance across 
 \ritatakeaway{\item African lead markets could sell 215,000 to 260,000 electric two-wheelers in 2027, up from about 145,000. \item Growth will be tested by EU battery rules, African rules of origin and the capacity of Nairobi's distribution grid.}
 
 The base case is continued growth. On the published trend, Kenya and Uganda alone sell tens of thousands of electric two-wheelers a year, and the Lab's compilation expects \textbf{215,000 to 260,000} electric units across the African lead markets in 2027\unv (Figure~\ref{fig:mktoutlook}).
-
-\ritachart[t]{Electric two-wheeler sales, published and illustrative}{Kenya and Uganda already sell \ritanum{25,000} to \ritanum{30,000} electric two-wheelers a year; on the base S-curve Kenya would reach about \ritanum{91,000} in 2030}{\ritahowto{Black bars are published annual electric two-wheeler sales or registrations; the open bar is South Africa's first half of 2025 only. Lines start from the latest year with both an electric count and a total, and are three illustrative S-curves: base (solid), slow (dashed) and fast (dotted), with the band between slow and fast shaded. The panel title gives the electric share in the starting year. Vertical scales differ.}}{figs/fig-mkt-outlook}{Note: illustrative scenarios (RITA calculation), not forecasts. Electric sales in year $t$ = $T_0 \times 1.03^{\,t-t_0} \times c \,/\, (1 + (c/s_0 - 1)\,e^{-k(t-t_0)})$, where $T_0$ is total two-wheeler sales and $s_0$ the electric share in the starting year $t_0$ (2025; South Africa 2024), the market grows 3 per cent a year, $c$ is the ceiling share and $k$ the speed: slow $c$ = 40 per cent, $k$ = 0.25; base 70 per cent, 0.40; fast 90 per cent, 0.60. Starting shares: Kenya 25,277 of 168,286 (15.0 per cent; reported 15.3); Uganda 30,000 of 140,000 (21.4); South Africa 1,635 of 37,693 (4.3); Egypt 8,940 of 230,000 (3.9); Nigeria 5,100 of 340,000 (1.5). Egypt and Nigeria counts are modelled market-research estimates, and Uganda's combines an IEA sales figure with a market-research total that itself models far fewer electric sales. Ethiopia is omitted for lack of a published total.}{Kenya: EMAK, KNBS and NTSA via CleanTechnica \citep{mktcleantechnica2024ken,mktcleantechnica2025ken,mktcleantechnica2026ken}; Uganda: \citet{mktfundsforngos2026}, IEA via \citet{mktchambers2026}, total from \citet{mktmarqstatsuga}; South Africa: AMID via \citet{mktcreamer2025} and \citet{mkttimeslive2025}; Egypt and Nigeria: \citet{mktmarqstatsegy,mktmarqstatsnga}; data 2022 to 2025.}{fig:mktoutlook}
-
 Three dated events will test it:
 \begin{itemize}
 \item \textbf{EU battery due diligence, 18 August 2027.} The EU Battery Regulation \citep{eu2023battery} adds due-diligence obligations for battery supply chains, estimated at EUR 190 to 420 per two-wheeler battery imported into the EU\unv.
@@ -228,6 +1011,47 @@ Three dated events will test it:
 \end{itemize}
 
 None of the three is a technology problem. Each is about the institutions around the vehicle, the same lesson as the rider's Year-1 gap.
+
+\subsection{What to focus on}
+
+Five priorities follow from the findings, for public bodies, financiers and the sector as a whole.
+\begin{itemize}[leftmargin=1.4em,itemsep=0.3em]
+\item \textbf{Charging density.} Waiting is the anchor barrier, costing electric riders \textbf{9 to 12 working hours a week}. Pooled or open charging, sited with the utility where riders work, matters more than further proprietary hubs, because waiting depends on combined density.
+\item \textbf{Finance that tolerates downtime.} Pay-as-you-go finance opened the market, but instalments of \textbf{KES 530 to 850 a day} fall due while riders wait or await repair. Products that pause or smooth instalments would cut the link that drives the income loop.
+\item \textbf{Open repair.} Mechanics are willing but locked out. Repair information, diagnostic access and training for independent mechanics would put the petrol system's densest service network to work for electric motorcycles.
+\item \textbf{Rules that fill the institutional gap.} Delivering the commitments of the \emph{National Electric Mobility Policy}, insurance that fits electric motorcycles and interoperable battery standards would remove the absence that lets harder barriers persist.
+\item \textbf{Recovery, not only registrations.} A transition works for riders when \textbf{a rider who breaks down at noon can earn again by evening}; that is the measure of progress.
+\end{itemize}
+
+\subsection{Policy implications}
+
+The implications follow from where firm action falls short (Table~\ref{tab:implications}). Policymakers should first deliver the commitments already in Kenya's \emph{National Electric Mobility Policy} rather than add targets. Three instruments stand out: insurance that fits electric motorcycles; charging coordinated with Kenya Power so that capacity follows rider density; and standards for interoperable batteries and repair information for independent mechanics, which connects to RITA's case for right-to-repair and technician training \citep{ndubuisi2026ins32}.
+
+For investors and development finance institutions, money moves the transition in charging density and asset finance, not in awareness campaigns against barriers that are already falling; within finance the gap is \textbf{downtime}, when batteries are unavailable or a motorcycle is in repair. E-mobility companies in general should map barriers before spending: build where they must, plug in where they can, let riders persuade, and train mechanics beyond their own partners.
+
+Progress should be judged by more than registrations. Indicators of recovery time after a breakdown, a flat battery or a missed payment, and of waiting times at hubs, would capture livelihoods better than vehicle counts and show whether the income loop is breaking.
+
+\begin{table}[t]
+\centering\small
+\begin{threeparttable}
+\caption{Implications by actor and the barrier each addresses}
+\label{tab:implications}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.2cm}XX@{}}
+\toprule
+Actor & Priority action & Barrier and coupling addressed \\
+\midrule
+National government and regulators & Implement existing E-Mobility Policy commitments; adapted insurance; battery interoperability and repair-information standards & Institutional absence; repair access; fragmentation of charging \\
+Kenya Power and county governments & Coordinate charging sites and off-peak tariffs with rider density & Charging scarcity; grid constraints \\
+Development finance and investors & Finance charging density and open networks; downtime-tolerant asset finance & Technological-economic income loop \\
+E-mobility firms & Map barriers before spending; match moves to hardness; train independent mechanics & Misallocated effort; epistemic exclusion \\
+SACCOs and rider associations & Peer demonstration; collective negotiation of finance and insurance & Social friction; individual risk \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}\footnotesize
+\item \textit{Note:} The actions are derived from the barrier, coupling and strategy evidence and are proposals rather than evaluated interventions. \textit{Source:} RITA, based on \citet{kempers2026} and \citet{ndubuisi2026ins39,ndubuisi2026ins41}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
 
 \needspace{8\baselineskip}
 \printbibliography[heading=bibintoc,title={References}]

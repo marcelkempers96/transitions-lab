@@ -13,13 +13,13 @@ CORAL, CORAL_T, GREY = '#B4552F', '#E3B7A3', '#B9B6AE'
 
 # ---- reused, unchanged, from RITA Study 02 (verified sources named in each chart's source line) ----
 RITA = os.environ.get('RITA_S02', '/home/user/RITA/papers/bounded-leapfrogging-electrifying-africas-two-wheelers/figs')
-REUSED = ['fig-mkt-energy-cost', 'fig-mkt-outages', 'fig-spiro-map', 'fig-kenya-registrations', 'fig-salience',
-          'fig-rider-economics', 'fig-map-access', 'fig-map-renewables', 'fig-mkt-outlook', 'fig-mkt-share']
+WP02 = os.environ.get('RITA_WP02', '/home/user/RITA/papers/from-geology-to-value-chains-africas-transition-minerals/figs')
+# every chart, photo and logo of RITA Study 02, plus the ports-and-railways map of RITA White Paper 02
 if os.path.isdir(RITA):
-    for n in REUSED:
-        for ext in ('pdf', 'png', 'csv'):
-            p = os.path.join(RITA, f'{n}.{ext}')
-            if os.path.exists(p): shutil.copy(p, F(f'{n}.{ext}'))
+    for f in os.listdir(RITA):
+        if not f.startswith('numbers'): shutil.copy(os.path.join(RITA, f), F(f))
+if os.path.isdir(WP02):
+    for ext in ('pdf', 'png', 'csv'): shutil.copy(os.path.join(WP02, f'fig-map-transport.{ext}'), F(f'fig-map-transport.{ext}'))
 
 # ---- 1. Electric two-wheeler sales, 2026 (UNVERIFIED) ----
 d = pd.DataFrame({'market': ['India', 'EU-27 (est.)', 'Africa, all markets'], 'units': [1290, 96, 145]})
@@ -76,3 +76,33 @@ rc.donut([('China', 70), ('Europe', 18), ('United States', 9), ('Rest of world',
          centre='145k', centre_sub='trucks sold, 2026', colours=[CORAL, '#4A6C8C', '#D9A441', '#B9B6AE'])
 
 print('done')
+
+# ---- whole-world maps, two per page ----
+import worldmap as wm
+ALL = [rm.feat_iso(f['properties']) for f in rm.ne()['features']]
+def wbl(ind, year=None):
+    d = rc.wb(ind, ALL, start=year) if year else rc.wb(ind, ALL, mrnev=1)
+    return dict(zip(d.iso3, d.value)), d
+owid = rc.owid_energy(); ow = owid[(owid.year == 2024) & owid.iso_code.notna() & ~owid.iso_code.astype(str).str.startswith('OWID')]
+GREENS = ['#E6EEE9', '#BCD3C5', '#86B09A', '#4E8A6C', '#1D6B55']
+CORALS = ['#F4E1D7', '#E8B9A2', '#D58A6A', '#B4552F', '#7A3218']
+acc, _ = wbl('EG.ELC.ACCS.ZS', 2024)
+ren = dict(zip(ow.iso_code, ow.renewables_share_elec))
+wm.world_pair(dict(values=acc, bins=[0, 25, 50, 75, 90, 100], colours=['#7A3218', '#B4552F', '#D58A6A', '#E3AE94', '#E9CFC1'], title='% OF POPULATION, 2024', fmt=lambda b: f'{b:g}',
+                   heading='Access to electricity'),
+              dict(values=ren, bins=[0, 10, 25, 50, 75, 100], colours=GREENS, title='% OF ELECTRICITY GENERATED, 2024', fmt=lambda b: f'{b:g}',
+                   heading='Renewable share of electricity'), F('fig-world-access-renew'), highlight=('KEN', 'IND', 'CHN'))
+ci = dict(zip(ow.iso_code, ow.carbon_intensity_elec))
+pce = dict(zip(ow.iso_code, ow.per_capita_electricity))
+wm.world_pair(dict(values=ci, bins=[0, 100, 250, 400, 600, 1000], colours=GREENS[::-1], title='GRAMS OF CO2 PER KWH, 2024', fmt=lambda b: f'{b:g}',
+                   heading='Carbon intensity of electricity'),
+              dict(values=pce, bins=[0, 250, 1000, 3000, 7000, 60000], colours=['#E4E9F0', '#B7C6D6', '#86A0BA', '#4A6C8C', '#2B435C'],
+                   title='KWH PER PERSON, 2024', fmt=lambda b: f'{b/1000:g}k' if b >= 1000 else f'{b:g}', heading='Electricity use per person'),
+              F('fig-world-carbon-use'), highlight=('KEN', 'IND', 'CHN'))
+urb, _ = wbl('SP.URB.TOTL.IN.ZS'); ug, _ = wbl('SP.URB.GROW')
+wm.world_pair(dict(values=urb, bins=[0, 25, 40, 60, 80, 100], colours=['#F1E6CC', '#E7CF97', '#D9A441', '#B07E22', '#7A5512'],
+                   title='% OF POPULATION, LATEST YEAR', fmt=lambda b: f'{b:g}', heading='Urban share of the population'),
+              dict(values=ug, bins=[-5, 0, 1, 2, 3.5, 7], colours=['#E4E2DC'] + CORALS[1:], title='% A YEAR, LATEST YEAR',
+                   fmt=lambda b: f'{b:g}', heading='Urban population growth'),
+              F('fig-world-urban'), highlight=('KEN', 'IND', 'CHN'))
+print('world done')

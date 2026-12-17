@@ -67,6 +67,7 @@ or the figure must be changed or removed.
 | Countries and companies | The Lab's compilation puts 2026 sales at about 45,000 units. |
 | Countries and companies | its 2024 duty structure exempts electric two-wheelers while petrol models pay 25 per cent. |
 | Countries and companies | Nigeria sells about 1.2 million motorcycles a year, of which about 1.5 per cent are electric; |
+| Countries and companies | others from the Lab's compilation. |
 | Countries and companies | Spiro launch status as compiled in RITA Study No. 02, other details awaiting verification. |
 | 2027 and beyond | On the published trend, Kenya and Uganda alone sell tens of thousands of electric two-wheelers a year, and the Lab's compilation expects 215,000 to 260,000 electric units across the African lead markets in 2027 (Figure \reffig:mktoutlook). |
 | 2027 and beyond | EU battery due diligence, 18 August 2027. The EU Battery Regulation adds due-diligence obligations for battery supply chains, estimated at EUR 190 to 420 per two-wheeler battery imported into the EU. |
@@ -77,4 +78,4 @@ or the figure must be changed or removed.
 
 fig-e2w-sales-2026, fig-weekly-cost, fig-swap-stations, fig-map-e2w-share (except Kenya), fig-map-fleet, fig-car-ev-share, fig-bus-share, fig-ze-trucks, and the six-market and operator tables.
 
-Charts reused from RITA Study No. 02 (energy cost, outages, Spiro map, Kenya registrations, electric share of sales, sales outlook, rider economics, barrier salience, access and renewables maps) were verified there.
+Charts, maps, tables and text reused from RITA Study No. 02 and RITA White Paper No. 02 (all of chapters 2, 3 and 10 to 17, the Spiro section, policy table, energy cost, outages, Spiro map, Kenya registrations, electric share of sales, sales outlook, rider economics, barrier salience, access and renewables maps) were verified there. The three world-map pages use World Bank and Our World in Data series directly.

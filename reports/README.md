@@ -6,7 +6,7 @@ numbered citations and layout checks. Method: see the RITA playbook (`RITA/paper
 
 | Folder | Report | Programme colour | Status |
 |---|---|---|---|
-| `02-e-mobility/` | E-Mobility & Transport in 2026 | coral `#B4552F` | Pilot draft (41 pages). See `VERIFY.md` |
+| `02-e-mobility/` | E-Mobility & Transport in 2026 | coral `#B4552F` | Draft (97 pages): RITA Study 02 chapters, world maps, Lab chapters. See `VERIFY.md` |
 | 01, 03 to 06 | Industry, Energy & Water, Agriculture, AI & Digital, Financial Inclusion | cobalt, forest, sun, plum, teal | To do after the pilot is approved |
 
 ## Layout
