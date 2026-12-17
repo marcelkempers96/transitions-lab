@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="currentColor" stroke="none">
+    <circle cx="30" cy="25" r="1.4"/>
+    <circle cx="120" cy="15" r="1.4"/>
+    <circle cx="240" cy="20" r="1.4"/>
+    <circle cx="260" cy="95" r="1.4"/>
+    <circle cx="20" cy="80" r="1.4"/>
+    <circle cx="210" cy="135" r="1.4"/>
+  </g>
+  <line x1="20" y1="130" x2="260" y2="130"/>
+<g>
+  <path d="M 30 130 L 30 98 Q 30 90 38 90 L 52 90 Q 60 90 60 98 L 60 130"/>
+  <rect x="39.0" y="118" width="12" height="12"/>
+  <rect x="49.5" y="76" width="6" height="14"/>
+</g>
+<g>
+  <path d="M 80 130 L 80 98 Q 80 90 88 90 L 108 90 Q 116 90 116 98 L 116 130"/>
+  <rect x="92.0" y="118" width="12" height="12"/>
+  <rect x="103.4" y="76" width="6" height="14"/>
+</g>
+<g>
+  <path d="M 150 95 L 161.25 89 L 172.5 95 L 183.75 89 L 195.0 95 L 206.25 89 L 217.5 95 L 228.75 89 L 240.0 95"/>
+  <line x1="150" y1="95" x2="150" y2="130"/>
+  <line x1="240" y1="95" x2="240" y2="130"/>
+  <line x1="177.0" y1="130" x2="177.0" y2="109.0"/>
+  <line x1="177.0" y1="109.0" x2="195.0" y2="109.0"/>
+  <line x1="195.0" y1="109.0" x2="195.0" y2="130"/>
+</g>
+</svg>

@@ -334,6 +334,27 @@ def translate_body(md: str, slug: str) -> str:
     md = re.sub(r'</?(div|p|span|nav|section|ol|ul|li|blockquote|br|hr)[^>]*>', '', md)
 
     md = strip_html_entities(md)
+
+    # Prepend a chapter illustration PDF before each top-level numbered chapter.
+    # Looks for pre-rendered files in assets/papers/illustrations/chapters/
+    # named {slug}-{NN}.pdf. If missing, the chapter opens without one.
+    ill_dir = ROOT / 'assets' / 'papers' / 'illustrations' / 'chapters'
+    def _ch_ill(m):
+        num = int(m.group(1))
+        heading = m.group(0)
+        pdf = ill_dir / f'{slug}-{num:02d}.pdf'
+        if not pdf.exists():
+            return heading
+        # Use a raw LaTeX block so we control width and spacing (chapter
+        # illustrations sit flush-right, small, above the heading).
+        latex = (
+            '\n```{=latex}\n'
+            f'\\vspace{{0.4em}}\\noindent\\hfill\\includegraphics[width=4.2cm,height=2.6cm,keepaspectratio]{{{pdf}}}\\par\\vspace{{-2.0em}}\n'
+            '```\n\n'
+        )
+        return latex + heading
+    md = re.sub(r'^## (\d+)\. ', _ch_ill, md, flags=re.M)
+
     md = re.sub(r'\n{3,}', '\n\n', md)
     return md
 

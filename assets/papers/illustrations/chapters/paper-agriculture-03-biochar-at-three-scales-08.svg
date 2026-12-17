@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="currentColor" stroke="none">
+    <circle cx="30" cy="25" r="1.4"/>
+    <circle cx="120" cy="15" r="1.4"/>
+    <circle cx="240" cy="20" r="1.4"/>
+    <circle cx="260" cy="95" r="1.4"/>
+    <circle cx="20" cy="80" r="1.4"/>
+    <circle cx="210" cy="135" r="1.4"/>
+  </g>
+  <line x1="20" y1="130" x2="260" y2="130"/>
+<g>
+  <path d="M 30 85 L 41.25 79 L 52.5 85 L 63.75 79 L 75.0 85 L 86.25 79 L 97.5 85 L 108.75 79 L 120.0 85"/>
+  <line x1="30" y1="85" x2="30" y2="130"/>
+  <line x1="120" y1="85" x2="120" y2="130"/>
+  <line x1="57.0" y1="130" x2="57.0" y2="103.0"/>
+  <line x1="57.0" y1="103.0" x2="75.0" y2="103.0"/>
+  <line x1="75.0" y1="103.0" x2="75.0" y2="130"/>
+</g>
+<g>
+  <ellipse cx="175.0" cy="100" rx="25.0" ry="5"/>
+  <line x1="150" y1="100" x2="150" y2="130"/>
+  <line x1="200" y1="100" x2="200" y2="130"/>
+  <ellipse cx="175.0" cy="130" rx="25.0" ry="5"/>
+</g>
+<g>
+  <path d="M 220 130 L 220 93 Q 220 85 228 85 L 248 85 Q 256 85 256 93 L 256 130"/>
+  <rect x="232.0" y="118" width="12" height="12"/>
+  <rect x="243.4" y="71" width="6" height="14"/>
+</g>
+</svg>

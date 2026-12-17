@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="currentColor" stroke="none">
+    <circle cx="30" cy="25" r="1.4"/>
+    <circle cx="120" cy="15" r="1.4"/>
+    <circle cx="240" cy="20" r="1.4"/>
+    <circle cx="260" cy="95" r="1.4"/>
+    <circle cx="20" cy="80" r="1.4"/>
+    <circle cx="210" cy="135" r="1.4"/>
+  </g>
+  <line x1="20" y1="130" x2="260" y2="130"/>
+<g>
+  <rect x="50" y="100" width="50" height="30"/>
+  <path d="M 50 100 L 75.0 90 L 100 100"/>
+  <rect x="71.0" y="118" width="8" height="12"/>
+</g>
+<g>
+  <rect x="140" y="108" width="10" height="22"/>
+  <line x1="150" y1="114" x2="162" y2="114"/>
+  <line x1="162" y1="114" x2="162" y2="120"/>
+  <line x1="136" y1="108" x2="154" y2="102"/>
+</g>
+<g>
+  <rect x="190" y="102" width="50" height="28"/>
+  <path d="M 186 102 L 215.0 92 L 244 102"/>
+  <rect x="198" y="110" width="14" height="10"/>
+  <rect x="224" y="110" width="8" height="18"/>
+</g>
+</svg>
