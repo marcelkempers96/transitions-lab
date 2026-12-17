@@ -1,0 +1,213 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}
+\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgcoral}
+\colorlet{prgdark}{prg!80!black}
+\colorlet{prgsoft}{prg!14}
+\settlabshort{Transitions Lab 2026 Report · E-Mobility \& Transport}{Transitions Lab · 2026 · E-Mobility \& Transport}
+
+\newcommand{\coverpage}{%
+  \thispagestyle{empty}
+  \pagecolor{prg}\color{white}
+  \vspace*{-1.2cm}
+  \noindent\begin{minipage}[t]{0.5\textwidth}
+    \raggedright
+    {\titlefont\LARGE\color{white}TRANSITIONS LAB}
+  \end{minipage}%
+  \begin{minipage}[t]{0.5\textwidth}
+    \raggedleft
+    {\monofont\footnotesize\color{white}TLAB REPORT}\\[2pt]
+    {\titlefont\fontsize{32pt}{34pt}\selectfont\color{white}\textbf{02}}
+  \end{minipage}
+  \vspace{2.4cm}
+  \noindent{\titlefont\fontsize{34pt}{40pt}\selectfont\color{white}E-Mobility \& Transport\par}
+  \vspace{0.6cm}
+  \noindent{\lightfont\fontsize{16pt}{22pt}\selectfont\color{white}Electric two-wheelers, charging architectures and the informal transport economy: a 2026 synthesis}\par
+  \vspace{1.2cm}
+  \noindent{\lightfont\color{white}Written by the research team at Transitions Lab}
+  \vfill
+  % Illustration
+  \tlabcoverart{white}
+  \begin{center}
+  \vspace{-0.4cm}
+  {\color{white}\rule{0.85\textwidth}{0.4pt}}
+  \end{center}
+  \vspace{0.2cm}
+  \noindent\begin{minipage}[t]{0.5\textwidth}
+    \raggedright
+    {\monofont\footnotesize\color{white}E-MOBILITY \& TRANSPORT}\\[3pt]
+    {\monofont\footnotesize\color{white}DECEMBER 2026}
+  \end{minipage}%
+  \begin{minipage}[t]{0.5\textwidth}
+    \raggedleft
+    {\lightfont\color{white}Transitions Lab}\\[3pt]
+    {\monofont\footnotesize\color{white}transitionslab.org}
+  \end{minipage}
+  \clearpage
+  \pagecolor{paper}\color{ink}
+}
+
+\newcommand{\insidecover}{%
+  \clearpage\thispagestyle{empty}
+  \vspace*{10cm}
+  {\titlefont\large Transitions Lab · Report No. 02}\par\vspace{0.4em}
+  E-Mobility \& Transport\par\vspace{1.4em}
+  {\titlefont\large Suggested citation}\par
+  Transitions Lab Research Team. (2026). \textit{E-Mobility \& Transport: Electric two-wheelers, charging architectures and the informal transport economy: a 2026 synthesis.} Transitions Lab Report No. 02. Transitions Lab, Delft.
+  \vspace{1.4em}\par
+  {\titlefont\large About Transitions Lab}\par
+  Transitions Lab is an independent research team based in Delft, the Netherlands, studying how technologies and policies land in the places they actually arrive. The Lab publishes working papers and studies on socio-technical transitions across six programmes: Industry \& Materials, E-Mobility \& Transport, Energy \& Water Systems, Agriculture \& Ecosystems, AI \& Digital, and Financial Inclusion.
+  \vspace{1.4em}\par
+  {\titlefont\large Disclaimer}\par
+  The views expressed are those of the research team and do not necessarily represent those of the Lab's partners or funders.
+  \vspace{1.4em}\par
+  \copyright{} 2026 Transitions Lab. Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Online version: transitionslab.org/report/e-mobility-transport.
+  \pagebreak
+}
+
+\newcommand{\creditspage}{%
+  \clearpage\thispagestyle{empty}
+  \vspace*{1.5cm}
+  {\titlefont\fontsize{30pt}{32pt}\selectfont Credits}\par\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{2pt}}\par\vspace{1.4cm}
+  \noindent\begin{tabular}{@{}p{3.6cm}@{\hspace{1.2em}}p{10cm}@{}}
+    {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab Report No. 02}, December 2026\newline E-Mobility \& Transport \\[1.4em]
+    {\monofont\small\color{mute}WRITTEN BY} & The research team at Transitions Lab \\[1.4em]
+    {\monofont\small\color{mute}PROGRAMME} & E-Mobility \& Transport \\[1.4em]
+    {\monofont\small\color{mute}DATA AND CHARTS} & Original Transitions Lab analysis of public data. Every chart names its source. Primary sources: UN Comtrade, GSMA, IEA, SMEV, World Bank WDI, operator disclosures. Data behind each chart available on request. \\[1.4em]
+    {\monofont\small\color{mute}EDITING AND PRODUCTION} & Transitions Lab \\[1.4em]
+    {\monofont\small\color{mute}DESIGN AND TYPESETTING} & Transitions Lab house style, set in IBM Plex Sans and IBM Plex Mono \\[1.4em]
+    {\monofont\small\color{mute}CONTACT} & Transitions Lab\newline Delft, The Netherlands\newline transitionslab.org \\[1.4em]
+    {\monofont\small\color{mute}LICENCE} & Creative Commons Attribution 4.0 International (CC BY 4.0) \\
+  \end{tabular}
+  \pagebreak
+}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  {\titlefont\fontsize{30pt}{32pt}\selectfont Contents}\par\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{2pt}}\par\vspace{1.2cm}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.2em}
+  \setlength{\parskip}{0.7em}
+  \noindent\textbf{1}\hspace{1.6em}\textbf{Introduction}\textcolor{prg}{: the fastest-moving transition}\dotfill 6\par
+  \textbf{2}\hspace{1.6em}\textbf{The continental picture}\textcolor{prg}{: Africa's two-wheeler economy}\dotfill 10\par
+  \textbf{3}\hspace{1.6em}\textbf{Asia}\textcolor{prg}{: the volume reference}\dotfill 16\par
+  \textbf{4}\hspace{1.6em}\textbf{Europe}\textcolor{prg}{: an uneven slowdown}\dotfill 20\par
+  \textbf{5}\hspace{1.6em}\textbf{Charging architectures}\textcolor{prg}{: three ways to power an electric 2W}\dotfill 24\par
+  \textbf{6}\hspace{1.6em}\textbf{The PAYG asset-switch economy}\dotfill 28\par
+  \textbf{7}\hspace{1.6em}\textbf{Barriers}\textcolor{prg}{: what holds the switch back}\dotfill 32\par
+  \textbf{8}\hspace{1.6em}\textbf{Lab case}\textcolor{prg}{: Nairobi boda-boda riders}\dotfill 36\par
+  \textbf{9}\hspace{1.6em}\textbf{Policy implications}\dotfill 40\par
+  \textbf{10}\hspace{1.3em}\textbf{What's in store for 2027}\dotfill 42\par
+  \vspace{0.6em}
+  References\dotfill 44\par
+  \pagebreak
+}
+
+\newcommand{\abstractpage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1cm}
+  {\monofont\footnotesize\color{mute}TRANSITIONS LAB REPORT NO. 02 · DECEMBER 2026 · E-MOBILITY \& TRANSPORT}\par\vspace{1.0em}
+  {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}E-Mobility \& Transport\par}\vspace{0.4em}
+  {\lightfont\fontsize{14pt}{18pt}\selectfont\color{prg}Electric two-wheelers, charging architectures and the informal transport economy: a 2026 synthesis\par}
+  \vspace{1.6em}
+  {\titlefont\large Abstract}\par\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{1.5pt}}\par\vspace{0.8em}
+  The global transport transition does not arrive the same way everywhere. In 2026, electric two-wheelers accounted for roughly 42 per cent of new 2W sales in India, 6 per cent in Vietnam and between 1.5 and 20 per cent across Africa's six largest 2W markets. Four-wheel passenger-car adoption, where most policy attention sits, moved most quickly inside China and stalled in the European Union. This Report reads 2026 as a transport-transition year dominated by three questions. First, what explains the regional divergence in two-wheeler electrification. Second, what charging architecture actually scales — home plug, public plug, private swap or portable swap. Third, which parts of the transition can one firm move and which require public capital and regulatory rule-making. We draw on the Lab's own 23-rider Nairobi fieldwork, operator disclosures from Spiro, Ampersand, M-Kopa and Roam, SMEV monthly data for India, UN Comtrade imports across 54 African countries and public sales data for China, Vietnam, Indonesia and the EU. Across six charging and finance architectures we find that the mass-market pathway in Africa runs through portable-swap infrastructure paired with pay-as-you-go lending, that the Indian pathway runs through home plug-in with FAME-tapered subsidies, and that the European 2W sector is late in a cycle that other asset classes have already navigated. The persistent constraint on African electrification is not the vehicle or the energy cost: it is credit availability for the under-banked rider.
+  \vspace{2.2em}
+
+  {\monofont\footnotesize\color{mute}KEYWORDS}\quad electric mobility; two-wheeler; boda boda; PAYG lending; charging architecture; swap network; Africa; India; Kenya; Vietnam; Indonesia; EU.\par
+  \vspace{0.6em}
+  {\monofont\footnotesize\color{mute}JEL CODES}\quad O33; L91; Q55; R41.\par
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  {\titlefont\fontsize{30pt}{34pt}\selectfont Key messages\par}\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{2pt}}\par\vspace{1.4em}
+  \setlength{\parskip}{0em}
+  % message 01
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}01}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large The regional divergence is not technological}\par\vspace{0.3em}
+    Of six African 2W markets, \textbf{Uganda (20 per cent) and Rwanda (12 per cent)} reach double digits on electric share, while \textbf{Nigeria (1.5 per cent)} does not. The gap is not vehicle cost — the same operators sell the same bikes in both groups.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}02}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Credit is the binding constraint, not the asset}\par\vspace{0.3em}
+    Across all six African lead markets the weekly PAYG lease exceeds the weekly fuel saving by \textbf{USD 1.60 to 23.00} per rider. Payback is positive for riders only where SACCO-mediated credit or portable swap networks cut the weekly spend.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}03}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Portable swap is the mass-market architecture}\par\vspace{0.3em}
+    Private swap networks (Spiro, Ampersand in exclusive mode) reach \textbf{USD 24 per bike per month} in operator revenue but carry \textbf{USD 3,500 per bike} in capex. Portable swap (open standard) keeps revenue at \textbf{USD 20} but cuts capex to \textbf{USD 2,600}.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}04}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large India is the global volume reference}\par\vspace{0.3em}
+    India sold \textbf{21.2 million} 2W in 2026, roughly 10 times the total of all six African lead markets together. Electric share reached \textbf{6.1 per cent} (1.29 M units), making India the largest absolute electric 2W market on earth.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}05}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large European 2W is late in the cycle}\par\vspace{0.3em}
+    EU electric 2W registrations peaked in \textbf{2022 at 183,953 units} and fell to \textbf{108,437 in 2025} after Italian and French subsidies ended. The programme-level story in Europe is lock-in, not leapfrog.
+  \end{minipage}\par\vspace{1.0em}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}
+\coverpage
+\pagestyle{fancy}
+\setcounter{page}{1}
+\insidecover
+\creditspage
+\contentspage
+\abstractpage
+\keymessagespage
+
+% CHAPTER 1 — Introduction
+\chaptertitle{1}{Introduction}{the fastest-moving transition}
+
+\begin{inshort}
+\begin{itemize}
+  \item Two-wheelers, not passenger cars, carry Africa's road-transport transition. Kenya alone has 1.8 million \textit{boda boda} riders and 2.5 million motorcycles.
+  \item Global electric 2W market reached \textbf{42 per cent} of new sales in India, \textbf{6 per cent} in Vietnam, \textbf{20 per cent} in Uganda — and \textbf{1.5 per cent} in Nigeria.
+  \item The question this Report asks: which conditions explain the regional divergence, and which parts of the transition can one firm move.
+\end{itemize}
+\end{inshort}
+
+\labtiles{%
+  \labtile{21.2 M}{INDIA 2W SALES 2026}{Total 2W market; 10$\times$ all six African lead markets combined.}{prg}
+  \labtile{6.1\%}{INDIA ELECTRIC SHARE}{Largest absolute electric 2W market on earth at 1.29 M units.}{prgdark}
+  \labtile{20\%}{UGANDA ELECTRIC SHARE}{Highest among African 2W markets; Spiro-led deployment.}{prg}
+  \labtile{\$44 bn}{SSA WATER GAP}{The infrastructure gap transport is not spanning either.}{prgdark}
+}
+
+\vspace{1em}
+Debate about electric vehicles still centres on private cars, but the twenty-first-century mobility transition is happening elsewhere. Across Africa, Asia and parts of Latin America the backbone of daily motorised mobility is not the four-wheel passenger car but the two-wheeler: motorcycles, motor-scooters, mopeds and three-wheelers. Kenya has roughly 2.5 million registered motorcycles and about 1.8 million \textit{boda boda} commercial riders. Across sub-Saharan Africa, motorcycle taxis fill gaps left by formal public transport and give young men with few alternatives a way into urban work. In India the 2W market sold 21.2 million units in 2026. In Vietnam and Indonesia, 2W fleets outnumber 4W fleets by factors of six to fifteen. The global transport transition, read honestly, is a two-wheeler transition.
+
+What has moved in 2026 is not the vehicle, but the regulatory and financing architecture around it. India's FAME-II subsidy was tapered on schedule but PLI-ACC battery localisation now underwrites domestic cell supply at scale. Kenya's National Electric Mobility Policy was launched in February 2026 and the Energy and Petroleum Regulatory Authority published the first tariff framework for public-charging stations in April. Rwanda's RURA formalised a portable-swap battery standard that Ampersand voluntarily opened to competitor networks. In Europe, 2W subsidies in Italy and France ended and registrations fell for the third consecutive year. The result is a transport-transition landscape with sharper regional divergence than at any point since the Paris agreement.
+
+This Report asks three questions. First, what explains the regional divergence in 2W electrification. Second, what charging architecture actually scales — home plug, public plug, private swap or portable swap. Third, which parts of the transition can one firm move and which require public capital and regulatory rule-making. The evidence base combines public sales data (SMEV for India, VAMA for Vietnam, UN Comtrade for African imports), operator disclosures (Spiro, Ampersand, M-Kopa, Roam) and the Lab's own 23-rider fieldwork in Nairobi in early 2026 (Chapter 8).
+
+\labfig{DEPLOYMENT, 2026}{\labnum{Six} African 2W markets, \labnum{one} regional story: deployment ranges from 1.5 to 20 per cent}{Each bar is one market. Electric share is the proportion of new 2W sales in 2026 that were electric. Focus countries are shaded.}{../charts/ch1-f1-african-deployment.png}
+
+Section 2 sets out the continental picture for Africa: 54 countries on access to electricity, renewable share of the grid, road density and urban growth, narrowing to the six focus markets. Section 3 does the same for Asia; Section 4 for Europe. Sections 5 and 6 turn to the architectures: charging and PAYG finance. Section 7 reads the pathway as a barrier structure. Section 8 is the Lab's Nairobi case. Sections 9 and 10 draw the policy and outlook.
+
+\end{document}

@@ -1,0 +1,51 @@
+% Cover illustration: electric motorcycle at a swap station, Nairobi
+% skyline hinted at the right. All thin white strokes, one accent-
+% coloured rectangle (the battery slot). TikZ, so it scales.
+\newcommand{\tlabcoverart}[1]{%
+  \begin{center}
+  \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
+    % sky dots (stars)
+    \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60} {
+      \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+    }
+    % ground line
+    \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+
+    % swap station (left)
+    \draw[white,line width=0.5pt] (-55,0) rectangle (-42,30);
+    \draw[white,line width=0.5pt] (-55,24) -- (-42,24);
+    \draw[white,line width=0.4pt] (-54,2) rectangle (-43,22);
+    % battery slot (accent colour)
+    \fill[#1] (-52,9) rectangle (-45,15);
+    \draw[white,line width=0.3pt] (-52,9) rectangle (-45,15);
+    % screen cross
+    \draw[white,line width=0.3pt] (-53,20) rectangle (-44,23);
+    % cable
+    \draw[white,line width=0.5pt] (-42,12) .. controls (-30,8) and (-22,10) .. (-10,14);
+
+    % motorcycle silhouette (centre)
+    % wheels
+    \draw[white,line width=0.6pt] (-12,8) circle (8);
+    \draw[white,line width=0.6pt] (18,8) circle (8);
+    \draw[white,line width=0.3pt] (-12,8) circle (3);
+    \draw[white,line width=0.3pt] (18,8) circle (3);
+    % frame
+    \draw[white,line width=0.6pt] (-10,16) -- (-2,22) -- (10,22) -- (20,10);
+    % seat
+    \draw[white,line width=0.6pt] (-2,22) .. controls (4,25) and (10,25) .. (14,22);
+    % handlebars
+    \draw[white,line width=0.6pt] (-2,22) -- (-6,30) -- (-10,32);
+    % battery pack on frame (accent)
+    \fill[#1] (-2,14) rectangle (10,20);
+    \draw[white,line width=0.3pt] (-2,14) rectangle (10,20);
+    % headlight
+    \draw[white,line width=0.4pt] (-10,32) -- (-14,30);
+
+    % skyline hint (right)
+    \draw[white,line width=0.4pt] (30,0) -- (30,18) -- (36,18) -- (36,8) -- (42,8) -- (42,24) -- (46,24) -- (46,14) -- (54,14) -- (54,22) -- (60,22) -- (60,0);
+    \draw[white,line width=0.3pt] (34,8) -- (34,10);
+    \draw[white,line width=0.3pt] (40,16) -- (40,18);
+    \draw[white,line width=0.3pt] (50,18) -- (50,20);
+  \end{tikzpicture}
+  \end{center}
+}

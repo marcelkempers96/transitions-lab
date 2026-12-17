@@ -1,0 +1,180 @@
+% Transitions Lab 2026 Report style — modelled closely on the RITA
+% house style (ritafrica.org). IBM Plex throughout, programme colour,
+% editorial chapter pages, mono kickers, HOW TO READ panels, KEY
+% NUMBERS tables, IN SHORT boxes, big-number tile rows.
+\ProvidesPackage{tlab-paper}[2026/12/17 Transitions Lab paper style]
+
+% ── Geometry ────────────────────────────────────────────────────────────
+\RequirePackage[a4paper,inner=27mm,outer=27mm,top=26mm,bottom=26mm,
+                headsep=14pt,footskip=28pt]{geometry}
+
+% ── Fonts: IBM Plex Sans, Mono, Serif ──────────────────────────────────
+\RequirePackage{fontspec}
+\setmainfont{IBMPlexSans}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic,
+]
+\setsansfont{IBMPlexSans}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic,
+]
+\setmonofont{IBMPlexMono}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold,
+]
+\newfontfamily\bodyfont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\newfontfamily\monofont{IBMPlexMono}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\titlefont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
+\newfontfamily\lightfont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular]
+
+% ── Colours ─────────────────────────────────────────────────────────────
+\RequirePackage{xcolor}
+\definecolor{ink}{HTML}{111110}
+\definecolor{paper}{HTML}{FAF8F2}
+\definecolor{sand}{HTML}{F1EADA}
+\definecolor{rule}{HTML}{D8D3C3}
+\definecolor{mute}{HTML}{6E6A60}
+% Programme colours
+\definecolor{prgcoral}{HTML}{B4552F}   % E-Mobility & Transport
+\definecolor{prgcobalt}{HTML}{1F3A60}  % Industry & Materials
+\definecolor{prgforest}{HTML}{1D473A}  % Energy & Water Systems
+\definecolor{prgsun}{HTML}{C99531}     % Agriculture & Ecosystems
+\definecolor{prgplum}{HTML}{4A1F58}    % AI & Digital
+\definecolor{prgteal}{HTML}{255E6B}    % Financial Inclusion
+% Default programme colour (overridden per paper)
+\colorlet{prg}{prgcoral}
+\colorlet{prgdark}{prg!80!black}
+\colorlet{prgsoft}{prg!14}
+
+% ── Microtype + spacing ────────────────────────────────────────────────
+\RequirePackage{microtype}
+\RequirePackage{setspace}
+\setstretch{1.18}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\frenchspacing
+
+% ── Headers and footers ────────────────────────────────────────────────
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\tlabpaperno}{TRANSITIONS LAB 2026 REPORT}
+\newcommand{\tlabrunhead}{\textsc{\footnotesize\color{mute}\monofont TRANSITIONS LAB 2026 REPORT}}
+\newcommand{\tlablogo}{\titlefont\normalsize\color{ink}TLAB}
+\fancyhead[L]{{\monofont\footnotesize\color{mute}\MakeUppercase{\tlabshorttop}}}
+\fancyhead[R]{{\titlefont\footnotesize\color{ink}TRANSITIONS LAB}}
+\newcommand{\tlabshorttop}{Transitions Lab 2026 Report}
+\newcommand{\tlabshortfoot}{Transitions Lab · 2026}
+\fancyfoot[L]{{\monofont\footnotesize\color{mute}\MakeUppercase{\tlabshortfoot}}}
+\fancyfoot[R]{{\monofont\footnotesize\color{mute}\thepage}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}}
+
+% ── Section titles: each chapter forces a new page ─────────────────────
+\RequirePackage{titlesec}
+\RequirePackage{needspace}
+
+% Title + lighter deck (\labsub{...})
+\newcommand{\labsub}[1]{\nolinebreak[4]\ \ {\lightfont\color{prg}#1}}
+% Coloured number for chart/section titles
+\newcommand{\labnum}[1]{{\color{prg}#1}}
+
+% Manual chapter macro: \chaptertitle{N}{title}{deck}
+\newcommand{\chaptertitle}[3]{%
+  \clearpage
+  \refstepcounter{section}%
+  \vspace*{0pt}
+  {\monofont\footnotesize\color{mute}CHAPTER \expandafter\twodigits\expandafter{\the\value{section}}}\par\vspace{0.4em}
+  {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2}\labsub{#3}\par
+  \vspace{0.6em}
+  \noindent\textcolor{prg}{\rule{\textwidth}{1pt}}\par
+  \vspace{0.6em}
+}
+% Helper: two-digit section number ("01")
+\newcommand{\twodigits}[1]{\ifnum#1<10 0\fi#1}
+
+\titleformat{\subsection}[runin]
+  {\titlefont\large\color{ink}}
+  {\thesubsection}
+  {0.5em}
+  {}
+  []
+\titlespacing*{\subsection}{0pt}{1.4em}{0.4em}
+
+% ── Boxes: IN SHORT and KEY NUMBERS ────────────────────────────────────
+\RequirePackage[most]{tcolorbox}
+\tcbuselibrary{breakable,skins}
+
+\newenvironment{inshort}{%
+  \par\vspace{0.6em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=prgsoft,colframe=prgsoft,
+    boxrule=0pt,arc=1.5pt,
+    left=18pt,right=18pt,top=12pt,bottom=12pt,
+    borderline west={3pt}{0pt}{prg},
+  ]
+  {\monofont\footnotesize\color{prg}\textbf{IN SHORT}}\par\vspace{6pt}%
+  \setlength{\parskip}{0.3em}%
+  \fontsize{10.5pt}{14pt}\selectfont
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.6em}
+}
+
+\newenvironment{keynumbers}[1][KEY NUMBERS AND THE SUMS BEHIND THEM]{%
+  \par\vspace{0.4em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=12pt,right=12pt,top=10pt,bottom=10pt,
+  ]
+  {\monofont\footnotesize\color{mute}#1}\par\vspace{5pt}%
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.4em}
+}
+
+% ── Big-number tiles row ───────────────────────────────────────────────
+\newcommand{\labtiles}[1]{\par\vspace{0.6em}\noindent #1\par\vspace{0.4em}}
+% \labtile{number}{label}{footnote}{colour}
+\newcommand{\labtile}[4]{%
+  \begin{minipage}[t]{0.23\linewidth}
+    \textcolor{#4}{\rule{3.2cm}{2pt}}\par\vspace{3pt}
+    {\titlefont\fontsize{26pt}{30pt}\selectfont\color{#4}#1\par}\vspace{3pt}
+    {\monofont\scriptsize\color{mute}\MakeUppercase{#2}\par}\vspace{3pt}
+    {\fontsize{9pt}{12pt}\selectfont\color{ink}#3\par}
+  \end{minipage}\hfill
+}
+
+% ── Chart / figure block ───────────────────────────────────────────────
+\RequirePackage{graphicx}
+\RequirePackage{caption}
+\captionsetup{font={small,color=ink},labelfont={color=ink,bf},labelsep=none,justification=justified}
+
+\newcommand{\labkicker}[1]{\par\vspace{0.4em}{\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{0pt}}
+\newcommand{\labfig}[4]{%
+  % #1 kicker, #2 figure headline, #3 how-to-read, #4 image path
+  \refstepcounter{figure}%
+  \par\vspace{0.7em}
+  \labkicker{#1}
+  {\titlefont\normalsize\color{ink}\textbf{Figure \thefigure}\quad #2\par}\vspace{4pt}
+  {\monofont\footnotesize\color{mute}HOW TO READ THIS CHART}\par
+  {\fontsize{9.5pt}{13pt}\selectfont #3\par}\vspace{6pt}
+  \noindent\includegraphics[width=\textwidth]{#4}\par\vspace{6pt}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{0.4em}
+}
+
+% ── Suppress chapter numbering in headings ─────────────────────────────
+% Keep the counter so \thesection in the kicker works
+% nothing more to do
+
+% ── Running head short-form (set per paper) ────────────────────────────
+\newcommand{\settlabshort}[2]{\renewcommand{\tlabshorttop}{#1}\renewcommand{\tlabshortfoot}{#2}}
+
+\endinput
