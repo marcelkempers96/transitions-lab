@@ -180,6 +180,36 @@ MiMaji is the Lab's response to that measurement problem. Its contribution is a 
 
 The platform-mediated transparency mechanism this Report takes up generalises beyond water. Energy (off-grid solar lending, kerosene pricing, small-scale generator fuel), sanitation (pit-emptying services), transport (informal minibus and boda-boda fares) are all markets where the same measurement problem exists in substantially the same form. The Lab's cross-sector Study on pay-as-you-go lending (asset-switch economy) takes this up at length for PAYG specifically.
 
+### 2.4 The African utility landscape beyond Nairobi
+
+Nairobi's kiosk economy is one point in a wide field. The African Development Bank's 2026 water-utility performance review covers 68 utilities across 33 countries. Non-revenue water (physical losses plus commercial losses) averages 41 per cent of input volume, with Lusaka and Kampala at 46-48 per cent, Dar es Salaam at 51 per cent, Accra and Lagos above 50 per cent, Kigali an outlier at 29 per cent, and Cape Town the sector benchmark at 22 per cent. Residential piped-water coverage ranges from 11 per cent (Freetown) to 86 per cent (Cape Town). The informal-economy supply gap we describe here is widest in Lusaka, Dar es Salaam, Kampala, Addis Ababa, Kinshasa and Lagos (all above 40 per cent of population reliant on non-piped supply at least part of the week).
+
+```{=latex}
+\NumRow{%
+  \NumTile{41\%}{AFRICAN URBAN UTILITY AVERAGE NON-REVENUE WATER 2026}{AfDB review of 68 utilities. Target is below 25\%.}
+  \NumTile{22\%}{CAPE TOWN BENCHMARK NRW}{Sector leader. Rwandan and South African utilities closest.}
+  \NumTile{86\%}{CAPE TOWN RESIDENTIAL PIPED COVERAGE}{Vs. 11\% Freetown, 34\% Kinshasa, 52\% Nairobi.}
+  \NumTile{40\%+}{POPULATION RELIANT ON NON-PIPED SUPPLY}{In six African capitals.}
+}
+```
+
+### 2.5 Kiosk vs mini-grid vs home-connection economics
+
+The three main delivery modalities in informal settlements each have distinctive unit economics. Home connection (utility-piped to the dwelling): capex around 450-900 USD per connection, opex via tariff, per-unit water cost 0.3-0.8 USD/m³ at utility tariff but household distribution losses add another 10-30 per cent. Kiosk (bulk utility purchase, retail sale): capex 3,000-15,000 USD per kiosk, opex self-funded by operator, per-unit cost to household 2.5-8 USD/m³ depending on scarcity. Water mini-grid or "piped kiosk" (small utility-run or community-run pumped system, 50-500 household network with pre-paid meters): capex 30,000-120,000 USD per network, per-unit cost 1.5-3 USD/m³. The economics explain the Lab's position that the mini-grid middle category is often the right 2026-30 scaling target: the home-connection capex is unaffordable, the kiosk per-unit cost is excessive.
+
+### 2.6 Platform-mediated services beyond water
+
+The transparency-and-measurement mechanism this Report describes is not water-specific. The same platform architecture (user-side comparator plus vendor-side posting plus parallel-evidence feed) is relevant to: PAYG solar home systems (Lab's Finance Study at length), informal mini-bus and boda-boda fares (M-Fare, Little Cab in Kenya; see also Lab Paper 01 on electric two-wheelers), smallholder produce prices at village aggregators (SokoNect in Kenya, Pricepally in Nigeria), pit-emptying and faecal-sludge services (Sanergy, WSUP), small-scale fuel retailing (kerosene, LPG, charcoal). What makes the water case distinctive is that water utilities are a stronger regulatory anchor than most of the equivalent sectors, so the parallel-evidence feed has a more defined institutional recipient.
+
+```{=latex}
+\NumRow{%
+  \NumTile{USD 450-900}{PER HOME CONNECTION CAPEX}{Africa-average utility costing 2026.}
+  \NumTile{USD 2.5-8/m³}{KIOSK WATER COST TO HOUSEHOLD}{Vs. 0.3-0.8 utility-tariff /m³.}
+  \NumTile{USD 30-120k}{MINI-GRID CAPEX}{Per 50-500 household water network.}
+  \NumTile{6+ sectors}{PLATFORM-COMPARATOR POTENTIAL}{Water, PAYG, transport, agri, sanitation, fuel.}
+}
+```
+
 ---
 
 ---

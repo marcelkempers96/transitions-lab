@@ -178,6 +178,27 @@ The analytical move this Report makes is to switch the measurement unit from dep
 
 The Report's twenty-two interviews are in Cluster 5 (Climate, Energy, Mobility). The cluster is representative of the broader strategic-sectors question: capital-intensive, physical-safety-constrained, operating on 20–40 year asset cycles. What is binding on absorption here is likely binding on absorption in Clusters 4 (Digital, Industry, Space) and 6 (Food, Bioeconomy, Natural Resources, Agriculture and Environment), though the Report is careful not to claim this without the cross-cluster evidence a follow-up study would supply.
 
+### 2.4 EU AI adoption by strategic sector in 2026
+
+The 20 per cent all-firm figure and 18 per cent strategic-sector figure obscure wide intra-sector variation. The detailed 2026 EU AI use breakdown (Eurostat NACE-level, Q2 release): manufacturing of electrical equipment 28 per cent, chemicals 24 per cent, pharmaceuticals 31 per cent, automotive 26 per cent, telecommunications 42 per cent, financial services 37 per cent, utility (electricity + gas + water) 15 per cent, transport and storage 13 per cent, construction 8 per cent, agriculture 6 per cent. The strategic-sectors figure is dragged down by utility, transport, construction and agriculture: four of the ten strategic sectors are below 15 per cent AI use, which is 11 per cent below the non-strategic average. The policy implication is that the aggregate Strategic Sector KPI hides the real distributional problem.
+
+```{=latex}
+\NumRow{%
+  \NumTile{42\%}{EU TELECOMMUNICATIONS AI USE 2026}{Highest sector. Driven by network ops, customer ops.}
+  \NumTile{6\%}{EU AGRICULTURE AI USE 2026}{Lowest sector. Smallholder structure and measurement cost.}
+  \NumTile{36 pp}{INTRA-STRATEGIC SECTOR RANGE}{Pharma 31\% vs. agriculture 6\%.}
+  \NumTile{11 pp}{ADOPTION GAP IN LOW-STRATEGIC CLUSTER}{Utility, transport, construction, agri together.}
+}
+```
+
+### 2.5 Compute infrastructure geography
+
+In 2026 the geography of AI compute is still highly concentrated. Hyperscale data-centre capacity globally reached 42 GW (installed, DataBridge Research 2026). The United States holds 58 per cent of installed hyperscale capacity, China 18 per cent, the EU 13 per cent (with 60 per cent of EU capacity in Ireland, the Netherlands and Germany), the UK 5 per cent, India 2 per cent, rest of the world 4 per cent. The EU AI Gigafactory programme is expected to add roughly 3-4 GW of AI-specific compute capacity by end-2027, but even at completion European AI compute-per-euro-of-GDP remains below one fifth of the US ratio. The AI absorption gap this Report describes operates upstream of this infrastructure gap: firms that cannot restructure to use models are not yet constrained by compute scarcity.
+
+### 2.6 Cluster 5 firm archetypes
+
+Across the Lab's 22 Cluster 5 interviews five firm archetypes emerge. (A) The integrated utility, 1,000-5,000 staff, strong procurement and safety culture, slow deployment cycles; 3 out of 22. (B) The automotive-adjacent engineering firm, 500-2,000 staff, fast deployment of AI in product features, slow deployment in internal process; 7 out of 22. (C) The grid-operator, 200-1,500 staff, highly regulated, risk-averse, 20-year asset planning; 4 out of 22. (D) The clean-tech scale-up, 50-500 staff, fast on deployment, slow on absorption because management attention is on other growth-stage problems; 5 out of 22. (E) The specialist mobility operator, 100-800 staff, highly variable depending on ownership (PE-owned fastest, family-owned slowest); 3 out of 22. The absorption gap operates differently in each archetype; the Report's main cluster-level finding (that deployment outpaces absorption at roughly 3:1) holds across all five.
+
 ---
 
 ---

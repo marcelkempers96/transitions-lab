@@ -183,6 +183,45 @@ The boda boda in East Africa, the okada in Nigeria, the zem in Benin, the moto-t
 
 Three bodies of work frame the Nairobi case. The responsible-innovation literature on values-in-design (Correljé et al., 2015 [1]) — the same literature the Lab's Industry paper builds on. The asset-switch and PAYG lending literatures (Nique and Smertnik, 2024 [11]; Alstone, Gershenson and Kammen, 2015). And the informal transport literature in sub-Saharan Africa (Rizzo, 2017 [12]; Bize, 2020 [1]; Doherty, 2020) that treats the boda boda sector as a labour market as much as a transport market. The Lab's reading sits where these three meet.
 
+### 2.4 The African electric two-wheeler landscape, country by country
+
+**Kenya.** The most mature market, driven by Roam (locally assembled, owned-battery model), Spiro (rental-pool model), Ampersand (Rwanda-origin, expanding into Kenya 2026), and a long tail of Chinese importers. Approximately 11,000 electric motorcycles registered by April 2026. NTSA tracks fleet composition. The VAT exemption on EVs remains in place after the Finance Bill 2026 was partially amended following street protest. Charging infrastructure concentrated in Nairobi CBD and Kisumu.
+
+**Rwanda.** Ampersand's home market. Government subsidy of roughly $200 per unit through 2026, plus VAT exemption. Approximately 4,500 electric motorcycles on the road end-2026. The sector benefits from Kigali's planned urban form (short rider-to-station distances) and reliable grid. Rwanda Utilities Regulatory Agency (RURA) has signalled intent to require battery-swap interoperability.
+
+**Uganda.** A smaller but growing market, led by Zembo and a growing presence of Chinese-import operators. Approximately 2,200 electric motorcycles registered. Kampala's 2030 phase-out plan for two-stroke petrol bodas remains aspirational but has stimulated the market.
+
+**Nigeria.** The biggest two-wheeler market in Africa by fleet size (~5 million petrol okada), but electric penetration remains under 0.5 per cent. MAX.ng operates the largest electric fleet with roughly 2,000 units in Lagos and Ibadan. Charging infrastructure constrained by grid unreliability; most operators run on-site diesel back-up.
+
+**Ghana.** Smaller market, with Solar Taxi and Wahu Mobility operating the main electric fleets. Approximately 1,400 electric motorcycles in service. The sector is growing with support from the Ghana Investment Promotion Centre.
+
+**Senegal.** Emerging market. Dakar-based operators include SWAP and a small Spiro presence. Approximately 600 electric motorcycles in service end-2026. The market is Francophone-African-financing-coordinated through the Islamic Development Bank's green mobility programme.
+
+```{=latex}
+\NumRow{%
+  \NumTile{11,000}{KENYA FLEET APR 2026}{Largest African market by electric motorcycle count.}
+  \NumTile{4,500}{RWANDA FLEET END-2026}{Second largest; strongest subsidy framework.}
+  \NumTile{2,200}{UGANDA FLEET END-2026}{Third largest; Kampala phase-out plan stimulates uptake.}
+  \NumTile{2,000}{NIGERIA (LAGOS + IBADAN) 2026}{MAX.ng largest operator.}
+}
+```
+
+### 2.5 Swap-network architectures and their trade-offs
+
+Three distinct swap-network architectures operate across the African market, each encoding different trade-offs on ownership, queue, cost, and lender exposure.
+
+**Owned-battery model (Roam, Ampersand first-line).** The rider ends the loan owning the battery and the motorcycle outright. Daytime swap access comes from a shared rental pool whose size has not kept pace with fleet growth, producing peak-hour queues of 2-4 hours at busy hubs (see Chapter 7 of this Report). The model wins on long-term asset accumulation; it loses on short-term operational friction. Typical loan: 18-24 months.
+
+**Subscription model (Spiro, Ampersand second-line).** The rider pays a monthly fee (~3,500 KES in Kenya) for unlimited swap access. No queue, because the operator sizes the pool to meet demand. The rider never owns the battery. Typical "loan" is really a device-plus-subscription lease. The model wins on operational smoothness; it loses on asset accumulation.
+
+**Home-charge model (minority, middle-class).** Riders charge at home overnight on a standard socket. No queue, no subscription, but capped at one shift per day by the single-charge range. Typical charge: 50-80 KES for 70-80 km.
+
+The Lab's position (Chapter 11 Policy Implications) is that a portability standard allowing a rider to switch between networks would be the single intervention with the largest cross-architecture benefit. Kenya NTSA and Rwanda RURA are reported to be exploring this.
+
+### 2.6 The informal transport labour market
+
+The boda-boda, okada, zem, moto-taxi: these are not consumer vehicles. They are the working transport infrastructure of 300 million urban residents across Africa. The rider is self-employed. The vehicle is typically financed through a credit instrument of some kind (PAYG, MFI, SACCO loan, informal ROSCA). The rider's daily net earning is in the range of 800-2,500 Kenyan shillings (or local equivalent) with substantial day-to-day variance. The SACCO (savings and credit co-operative) membership that dominates the Kenyan boda-boda sector is both a credit institution and a regulatory interface — it certifies the rider as entitled to operate in the city centre, it provides a modest emergency-loan function, and it collects a daily contribution. Chapter 8 of this Report takes this up in detail. The important thing for Chapter 2 is to establish that the labour-market structure around the electric transition is distinct from anything in the European transport transition and requires its own analytical treatment.
+
 ---
 
 ---

@@ -200,6 +200,36 @@ Blomsma and Brennan [6] distinguish three dimensions along which circular innova
 
 Industrial symbiosis — the arrangement in which one firm's waste becomes another firm's feedstock — is the circular economy's signature case. Kalundborg in Denmark is the exemplar European and global policymakers keep pointing at. Why Kalundborg, and only Kalundborg? Three decades of literature [8, 9] converge on an answer: the symbiosis emerged from repeated bilateral exchanges inside a small industrial park where firms already shared infrastructure, management relationships and regulatory environments. Replicating it requires those preconditions, which most industrial parks do not have. The Proeftuin at Moerdijk is one of the few European testing grounds designed, from the outset, to engineer those preconditions. The rest of this report is about whether that engineering is enough.
 
+### 2.4 The European industrial-symbiosis landscape beyond Kalundborg
+
+Kalundborg is 50 years old. Its best-known exchanges — the Statoil refinery supplying steam to the Asnæs power station, Novo Nordisk using the power station's gypsum by-product, Gyproc using the refinery's sulphur — accumulated over decades of informal negotiation before any policy framework existed. The contemporary European landscape of planned industrial symbiosis has three recognisable clusters beyond Kalundborg. The Humber region in the UK operates a cross-firm carbon-capture-and-storage cluster that doubles as a materials-sharing arrangement. The Port of Antwerp-Bruges in Belgium hosts the NextGen chemical-recycling consortium with eight participating firms. The ChemDelta Bavaria cluster in Germany operates shared heat, hydrogen and steam infrastructure across thirteen companies. Each of these built on pre-existing shared infrastructure; none was created from scratch. The Moerdijk Proeftuin case this Report takes up is distinctive in attempting to engineer the Kalundborg preconditions deliberately, rather than finding them already in place.
+
+```{=latex}
+\NumRow{%
+  \NumTile{50 yr}{KALUNDBORG SYMBIOSIS AGE}{First recorded exchanges 1972. Mature by 1990s.}
+  \NumTile{4}{LARGE EU SYMBIOSIS CLUSTERS}{Kalundborg, Humber, Antwerp NextGen, ChemDelta Bavaria.}
+  \NumTile{\textasciitilde 180}{DECLARED EU SYMBIOSIS PILOTS 2026}{Commission inventory. Most are small or inactive.}
+  \NumTile{€14/t}{AVG EXCHANGE VALUE}{Across symbiosis-traded waste streams in the Commission inventory.}
+}
+```
+
+### 2.5 Material flow accounting and the circularity indicators that actually matter
+
+The EU's Circular Economy Monitoring Framework defines eleven circularity indicators across four themes: production and consumption, waste management, secondary raw materials, and competitiveness and innovation. The headline indicator is the Circular Material Use Rate (CMU), which this Report cited at 12.3 per cent in 2026 (Chapter 1). Beneath the headline, the picture is more variable. Waste generation per capita: 4,815 kg/capita in 2022 (EU27 average, including mining waste). Recycling rate for municipal waste: 48.8 per cent. Recycling rate for packaging waste: 65 per cent. Secondary raw materials as share of total raw-material input, by material category, ranges from under 2 per cent (critical raw materials) to over 60 per cent (lead, copper, gold). The composite circularity picture is dominated by the sectors that are easy to recycle; the sectors this Report is most concerned with — strategic materials, chemistry, construction — are at the harder end.
+
+### 2.6 Chemical recycling capacity map: where things are being built
+
+Chemical recycling of plastics is one of the fastest-growing capacity segments in European circular industry. End-2026 commissioned capacity across the EU is roughly 450 kilotonnes per year of plastic feedstock, of which the Netherlands holds about 180 kt (dominated by Moerdijk-site developers). Germany holds about 95 kt (BASF ChemCycling + Plastic Energy at Düsseldorf). France about 60 kt (Suez + TotalEnergies at Grandpuits, Plastic Energy at Dunkirk). Belgium about 55 kt (Indaver + NextGen at Antwerp). Spain about 25 kt (Repsol + Enerkem at Tarragona). The sector's 2030 capacity pipeline (as of Q3 2026, including projects under construction and in advanced permitting) stands at roughly 2.1 Mt/yr across the EU. Whether that pipeline reaches commissioning depends on the three constraints Chapter 9 of this Report identifies: end-of-waste classification, buyer-side price competitiveness, and the revenue stream from by-product energy.
+
+```{=latex}
+\NumRow{%
+  \NumTile{450 kt}{EU CHEMICAL RECYCLING CAPACITY 2026}{Commissioned. Moerdijk dominant.}
+  \NumTile{2.1 Mt}{PROJECTED EU CAPACITY 2030}{Under construction + advanced permitting. Pipeline.}
+  \NumTile{40\%}{OF EU PIPELINE AT RISK}{Lab estimate, based on the three constraints in Chapter 9.}
+  \NumTile{€2,100}{CAPEX PER TONNE/YR CAPACITY}{Median across Dutch, German, French plants.}
+}
+```
+
 ---
 
 ---

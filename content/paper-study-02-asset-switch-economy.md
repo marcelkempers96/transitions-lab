@@ -185,6 +185,36 @@ The PAYG innovation substitutes the lender's right to seize the asset with the l
 
 To test whether the mechanism's effects are uniform across asset classes, this Report compares four PAYG product categories: off-grid solar (comfort asset), electric motorcycles (livelihood asset), water-platform subscriptions (informational asset), and clean cookstoves (health asset). The switch cost to the borrower varies substantially across the four. Chapters 6–9 take each in turn.
 
+### 2.4 Mobile money infrastructure geography in 2026
+
+Mobile-money infrastructure is the pre-condition for PAYG at scale. GSMA 2026 "State of the Industry on Mobile Money" reports 1.75 billion registered mobile-money accounts globally, with Sub-Saharan Africa at 58 per cent of the global total (1.02 billion accounts), South Asia at 18 per cent, East Asia and the Pacific at 14 per cent, Latin America at 6 per cent, Middle East and North Africa at 3 per cent, and other regions at 1 per cent. Within Sub-Saharan Africa, Kenya (82 per cent of adults active on mobile money), Ghana (73 per cent), Tanzania (69 per cent), Rwanda (64 per cent) and Uganda (57 per cent) lead on infrastructure depth. The 90-day active rate across all markets is 51 per cent, meaning that only about half of all registered accounts are genuinely transacting. Agent networks globally number 24 million active agents, up from 19 million in 2024.
+
+```{=latex}
+\NumRow{%
+  \NumTile{1.75 bn}{GLOBAL MOBILE-MONEY ACCOUNTS}{GSMA 2026. Up from 1.5 bn in 2024.}
+  \NumTile{58\%}{SSA SHARE OF MOBILE-MONEY ACCOUNTS}{1.02 bn accounts. Kenya 82\% of adults active.}
+  \NumTile{24 M}{ACTIVE MOBILE-MONEY AGENTS GLOBALLY}{Up from 19 M in 2024. The retail channel for PAYG.}
+  \NumTile{51\%}{GLOBAL 90-DAY ACTIVE RATE}{Registered vs. genuinely transacting.}
+}
+```
+
+### 2.5 PAYG product-category economics
+
+The four PAYG product categories this Report compares have very different unit economics. Off-grid solar home system: ticket 80-350 USD, repayment 18-36 months, annualised effective interest 32-48 per cent, default rate 8-14 per cent, gross margin 22-28 per cent. Electric motorcycle: ticket 1,200-2,800 USD, repayment 24-36 months, annualised effective interest 28-42 per cent, default rate 6-11 per cent, gross margin 18-24 per cent. Water-platform subscription: ticket 2-6 USD/month, repayment month-by-month, no explicit interest rate, default equivalent (drop-off) 30-60 per cent at 90 days, gross margin 12-18 per cent. Clean cookstove: ticket 40-180 USD, repayment 6-18 months, annualised effective interest 25-55 per cent, default rate 12-22 per cent, gross margin 14-22 per cent. The livelihood asset (motorcycle) has the lowest default rate because repayment capacity is directly tied to asset use; the health asset (cookstove) has the highest default rate because the asset's economic return is indirect.
+
+### 2.6 Regulatory maturity across the four lead African markets
+
+The regulatory conditions for PAYG scale depend on four distinct policy windows: mobile-money licensing, consumer-protection disclosure, non-bank credit regulation, and data-portability. Kenya: CBK's non-bank credit regulation (Digital Credit Providers framework 2022, strengthened 2024) now covers PAYG with explicit disclosure and interest-rate ceilings; mobile-money the most mature framework. Ghana: Bank of Ghana's 2024 Mobile Money Agent Framework and 2025 PAYG Disclosure Standard provide reasonable clarity; consumer-protection enforcement improving. Rwanda: single-sandbox approach; BNR licenses PAYG providers directly under a specific framework; small market but clean regulation. Nigeria: CBK's 2026 Payment Service Bank reform re-opened the sector but PAYG-specific regulation remains fragmented between CBN and FCCPC; large market but most difficult operating environment. The regulatory-sophistication gap between Kenya/Rwanda and Nigeria/DRC/Ethiopia is roughly five years and widening as the lead markets build on their frameworks.
+
+```{=latex}
+\NumRow{%
+  \NumTile{USD 80-350}{OFF-GRID SOLAR TICKET SIZE}{18-36 month repayment. Default 8-14\%.}
+  \NumTile{USD 1,200-2,800}{E-MOTORCYCLE TICKET SIZE}{Livelihood asset. Lowest default rate.}
+  \NumTile{30-60\%}{90-DAY DROP-OFF, PAYG WATER}{Information-asset weakest retention.}
+  \NumTile{5+ yrs}{REGULATORY GAP}{Between Kenya/Rwanda and Nigeria/DRC/Ethiopia.}
+}
+```
+
 ---
 
 ---

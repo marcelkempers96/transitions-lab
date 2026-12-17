@@ -175,6 +175,27 @@ The joint Leiden-Delft MSc in Industrial Ecology has produced a sustained line o
 
 The rest of this Report takes one chemistry (slow pyrolysis to biochar) and compares its landing at three distinctly different operating scales: smallholder kilns in Lombok (Pyropower), pilot-scale pyrolysis in the Netherlands (Charcotec at the Pyrolyse Proeftuin), and industrial-scale pyrolysis of contaminated waste streams (Waste4ME at the same Dutch site). The comparison is what reveals that biochar is not a single technology trying to scale; it is one chemistry attached to three different economic instruments.
 
+### 2.4 The global biochar market in 2026: supply, demand, price
+
+Certified biochar production globally reached roughly 320,000 tonnes in 2026 (European Biochar Industry Consortium plus puro.earth plus comparable Asian and North American certification bodies). About 60 per cent is produced in Europe, 25 per cent in North America, 10 per cent in East Asia, and the remaining 5 per cent distributed across Latin America, Africa and Oceania. Price per tonne of CO₂-equivalent removal credit ranges from 90 euro (industrial-scale European producers) to 260 euro (smaller certified operations with higher transaction costs per tonne). Demand is dominated by voluntary corporate buyers: Microsoft, Stripe, Frontier, Google, Shopify, JPMorgan, and a growing list of Scope-3-driven corporate purchasers. The 2026 total value of the certified biochar removal market is roughly 50 million euro globally.
+
+```{=latex}
+\NumRow{%
+  \NumTile{320 kt}{GLOBAL CERTIFIED BIOCHAR PRODUCTION 2026}{Up from ~85 kt in 2024. EBC + puro.earth + equivalent.}
+  \NumTile{60\%}{EUROPEAN SHARE OF PRODUCTION}{Dominated by Scandinavia, Germany, the Netherlands.}
+  \NumTile{€50M}{TOTAL GLOBAL CERTIFIED BIOCHAR MARKET VALUE}{Modest but growing fast.}
+  \NumTile{~\$8bn}{MICROSOFT CDR PURCHASING COMMITMENT}{Through 2030, across all CDR pathways. Biochar ~15\%.}
+}
+```
+
+### 2.5 Carbon-farming economics: the per-tonne verification cost
+
+The constraint on scaling carbon farming to smallholder geographies is not the chemistry or the demand; it is the per-tonne verification cost. For a 10,000-ha industrial farm in the US Midwest, per-tonne verification costs are in the range of 4-8 US dollars. For a 2-ha smallholder farm in East Africa, naive application of the same measurement protocol produces per-tonne verification costs of 60-110 USD, which exceeds the market price of the credit. The Lab's response, developed through the Pyropower Lombok work, is association-level aggregation: a farmers'-association pools 200-500 smallholder operations and runs one measurement protocol across the pool, driving per-tonne verification cost down to 8-15 USD. This is the specific mechanism that would allow smallholder geographies to participate in carbon-removal markets at scale.
+
+### 2.6 Smallholder cooperative aggregation: the field's main innovation for 2026-28
+
+The Lab's position (Chapter 11 Policy Implications) is that smallholder cooperative aggregation is the field's main organisational innovation for the 2026-28 window. The architecture: a farmers' association, often already in existence for other purposes (bulk fertiliser purchase, extension, savings), takes on measurement-and-verification responsibility for carbon farming or biochar production across its members. Quality control runs through the association; price negotiation runs through the association; carbon-market platform integration runs through the association. The individual farmer sees a simpler transaction. The market sees a lower-cost supplier. Donor and development-finance programmes targeting carbon farming at smallholder scale should, on this reading, funnel their programme design through existing association structures rather than reinventing them.
+
 ---
 
 ---
