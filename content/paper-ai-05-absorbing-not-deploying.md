@@ -121,7 +121,42 @@ Global mobile-internet penetration crossed 60 per cent in 2026. Sub-Saharan Afri
 - **UK** continued "pro-innovation" sector-regulator approach; no horizontal AI Act.
 - **China** continued application of its 2023 generative-AI regulation and its 2024 national-security-focused model provisioning rules.
 
-### 1.7 What stayed stable
+### 1.7 Enterprise generative AI adoption by sector
+
+The McKinsey State of AI 2025 survey (fieldwork Q3 2025, published early 2026) found that 71 per cent of organisations globally reported regularly using generative AI in at least one business function, up from 65 per cent in 2024. Adoption by function: marketing and sales (34 per cent of surveyed firms), product/service development (23 per cent), IT (20 per cent), operations (13 per cent), HR (12 per cent). Adoption by sector: technology and telecoms (84 per cent), financial services (78 per cent), business and professional services (74 per cent), manufacturing (62 per cent), energy and materials (54 per cent), agriculture (41 per cent). The sectors at the bottom of that distribution — energy, materials, agriculture — are exactly the Cluster 5 and Cluster 6 strategic sectors the EU AI Continent Plan is trying to accelerate. The gap this Report takes up has a direct correlate in the survey data.
+
+```{=latex}
+\NumRow{%
+  \NumTile{71\%}{ORGS USING GENAI IN AT LEAST ONE FUNCTION}{McKinsey 2025. Up from 65\% in 2024.}
+  \NumTile{84\%}{TECH \& TELECOM USING GENAI}{Top sector. 42 pp ahead of agriculture (41\%).}
+  \NumTile{34\%}{USING IN MARKETING \& SALES}{Most-adopted function. Lowest-risk, highest-visibility use.}
+  \NumTile{6\%}{AVG REVENUE IMPACT FROM AI}{Of firms citing ``material impact''; up from 3\% in 2024.}
+}
+```
+
+### 1.8 Compute concentration and the model economics
+
+Training-compute for frontier models continued its roughly 4x-per-year growth through 2026. GPT-5 (OpenAI, released Q2 2026), Claude 5 (Anthropic, Q3 2026), Gemini 2.5 (Google DeepMind, Q4 2026) each used reported training compute of 10^26-10^27 FLOPS. The capital required for a single frontier-model training run passed 500 million USD (model weights, compute hours, operational overhead). The result is that frontier-model capability is concentrated in a small number of firms, and the economics of competitive pressure from European or Chinese labs (Mistral, DeepSeek, Alibaba's Qwen) become increasingly difficult to sustain at the top of the capability curve.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, 2026</span>
+  <p>"The asymmetry nobody is metering: which firms have the absorptive capacity to turn a frontier AI model into measurable productivity, and which do not." On why absorption-side investment distinguishes the firms that get value from AI from those that merely deploy it. Full article at <a href="/insight-ai-absorptive-capacity">/insight-ai-absorptive-capacity</a>.</p>
+</div>
+
+### 1.9 Open vs proprietary models: Meta, Mistral, DeepSeek
+
+The open-weights model ecosystem gained ground through 2026. Meta's Llama 4 (released September 2026) competed with proprietary models on several mid-tier benchmarks. Mistral's Large 3 narrowed the gap with Claude and GPT. DeepSeek's R2 released in December 2025 produced disproportionate attention for its training cost (reportedly ~$12M, well below frontier). The strategic implication for European enterprise adoption: for a growing fraction of use cases, open-weights models hosted on-premise or in European-sovereign clouds are economically and functionally viable, and this changes the risk profile of absorption decisions in regulated sectors.
+
+```{=latex}
+\NumRow{%
+  \NumTile{10e26}{TRAINING COMPUTE FRONTIER MODELS}{FLOPS. GPT-5, Claude 5, Gemini 2.5 2026.}
+  \NumTile{\$500M+}{COST OF A FRONTIER TRAINING RUN}{Including weights, compute, overhead. Up from \$100M 2023.}
+  \NumTile{\$12M}{DEEPSEEK R2 TRAINING COST (REPORTED)}{Disproportionate attention for the gap vs \$500M frontier.}
+  \NumTile{31\%}{SHARE OF ENTERPRISE LLM INFERENCE USING OPEN MODELS}{IDC 2026. Up from 15\% in 2024.}
+}
+```
+
+### 1.10 What stayed stable
 
 The dominance of US and Chinese model providers in the base-model segment. The dependence of European AI deployment on infrastructure owned elsewhere. The EU AI Office's slow build-out. The gap between EU-wide AI adoption and the ambition of EU-funded flagship initiatives. And, specifically for this Report, the underlying absorption question the strategic-sector gap exposes: it is management time, as Chapter 6 argues, that is binding.
 

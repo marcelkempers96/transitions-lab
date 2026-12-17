@@ -143,7 +143,42 @@ Chemical recycling capacity in the Netherlands grew from roughly 40,000 tonnes p
 }
 ```
 
-### 1.8 Where the year leaves Industry &amp; Materials
+### 1.8 Recycled content mandates: the pull-side instrument Europe has been slow to use
+
+Recycled content mandates set a floor on the share of recycled material in new products. They are the <em>pull-side</em> instrument that makes recycled feedstock competitive with virgin material, even when the recycled route is more expensive to process. The EU's 2025 Packaging and Packaging Waste Regulation introduced the first continent-wide mandates: 30 per cent recycled content in PET beverage bottles by 2030, 10 per cent in plastic packaging by 2030, rising thereafter. In 2026 the Commission signalled that similar mandates would be considered for steel and construction materials under the Clean Industrial Deal.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, October 2026</span>
+  <p>"Recycled content mandates are a promise to the recycler, not to the user. The question is whether the promise ever cashes." On why mandates produce different effects for plastics, steel and aluminium, and what the rollout tells us about the limits of pull-side policy. Full article at <a href="/insight-recycled-is-a-promise">/insight-recycled-is-a-promise</a>.</p>
+</div>
+
+### 1.9 The Clean Industrial Deal and the Net-Zero Industry Act
+
+In early 2026 the Commission published the Clean Industrial Deal communication, consolidating the existing patchwork of instruments (Green Deal Industrial Plan, Net-Zero Industry Act, Critical Raw Materials Act) into a unified industrial-policy frame. The Deal's six priorities include critical raw materials access, electricity price competitiveness, materials circularity, skills, markets and innovation. The Net-Zero Industry Act's "strategic project" designation (distinct from the CRMA list) covers solar PV manufacturing, wind components, batteries, heat pumps, electrolysers, grid technologies and grid-scale storage. By end-2026, 23 Net-Zero Strategic Projects had been designated, covering collectively about 54 GW of pledged annual manufacturing capacity across these categories by 2030.
+
+```{=latex}
+\NumRow{%
+  \NumTile{23}{NET-ZERO STRATEGIC PROJECTS 2026}{Across solar, wind, batteries, heat pumps, electrolysers, grid tech.}
+  \NumTile{54 GW}{PLEDGED ANNUAL MANUFACTURING CAPACITY 2030}{Combined across the 23 projects, if all reach FID.}
+  \NumTile{40\%}{EU DOMESTIC MANUFACTURING TARGET}{For clean-tech, by 2030, under the Net-Zero Industry Act.}
+  \NumTile{25\%}{EU STRATEGIC-MATERIAL RECYCLING TARGET}{Of annual consumption, by 2030, under the CRMA.}
+}
+```
+
+### 1.10 Northvolt, Verkor, ACC: the European battery-manufacturing bind
+
+Northvolt's late-2024 bankruptcy and reorganisation echoed through 2026. The Swedish plant, acquired in part by a consortium, resumed partial production in Q2 2026 at well below original nameplate. Verkor commissioned its first battery cells at Dunkirk in March 2026. ACC (Stellantis / Mercedes / TotalEnergies) brought its Billy-Berclau plant up through the year with cell quality still trailing Asian benchmarks. Freyr Battery exited European manufacturing entirely. The pattern is of European battery-manufacturing capacity emerging slowly, expensively and with recurring quality friction, against a backdrop of continued Chinese dominance. CATL's Erfurt plant and BYD's Hungarian plant are both in operation. The gap between the EU 40 per cent domestic clean-tech target and observable trajectory on batteries specifically is material.
+
+### 1.11 Industrial Ecology scholarship in 2026
+
+The joint Leiden-Delft MSc in Industrial Ecology is one node in a European research network that produced notable 2026 outputs on the circular economy question. The <em>Journal of Industrial Ecology</em> published 94 articles in 2026, with substantive thematic focus on urban metabolism, battery recycling, critical raw material substitution, and the quantification of secondary-material markets. ETH Zurich's Industrial Ecology group released a continental-scale material-flow accounting dataset in Q3 covering 54 material categories for 27 EU countries from 2010 to 2024. Cambridge's Resource Efficiency Collective continued its work on building-sector material intensity. EPFL's Industrial Processes and Energy Systems group published new work on heat integration across industrial parks relevant to the Moerdijk case.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, 2026</span>
+  <p>"Evidence arrives too early, policy arrives too late: how industrial-policy windows close before the evidence that would guide them is gathered." The structural mismatch between academic timelines and industrial-policy timelines, with specific reference to the critical-raw-materials window. Full article at <a href="/insight-evidence-arrives-too-early">/insight-evidence-arrives-too-early</a>.</p>
+</div>
+
+### 1.12 Where the year leaves Industry &amp; Materials
 
 A one-line summary of 2026 in this programme: the policy architecture is in place and the material flows are starting to respond, but the gap between stated 2030 targets and observable trajectory remains unclosed. The rest of this report takes one testing-ground case (the Pyrolyse Proeftuin at Moerdijk) and uses it to show how the gap looks on the ground: four technology developers, fourteen parties, six million euros of combined funding, and the conflicts that any niche of its kind will have to resolve to scale. The <em>Moerdijk case</em> is a tractable microcosm of the EU-wide question.
 

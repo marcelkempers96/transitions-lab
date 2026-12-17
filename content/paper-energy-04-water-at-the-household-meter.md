@@ -123,7 +123,42 @@ Kiosk-based water supply in sub-Saharan African informal settlements operates la
 
 The MiMaji deployment answers a question that generalises: what can a utility see about its informal-sector customers without reaching them through its own metering infrastructure? The answer, as developed in this Report, is: with a cost-shared sample observational channel, substantially more than any formal utility reporting captures today. The implication for large utilities operating in geographies with significant informal-sector shares is direct: platform-mediated transparency is a measurement input that costs a utility near-nothing per observation, and produces data at a resolution the utility has never had.
 
-### 1.7 What stayed stable
+### 1.7 Mini-grids and off-grid solar: the distributed-energy story
+
+Off-grid and mini-grid solar deployment in sub-Saharan Africa continued its growth through 2026, with roughly 1.9 million off-grid solar home systems and 820 mini-grids added during the year across the region. Cumulative off-grid solar home systems passed 32 million. The Africa Mini-Grid Programme (co-funded by AfDB and the Clean Energy Transition Partnership) commissioned roughly 180 new mini-grids in 2026. Pay-as-you-go lending remains the dominant financing mechanism for home systems; capex grants plus revenue-floor guarantees dominate mini-grids.
+
+```{=latex}
+\NumRow{%
+  \NumTile{32M}{CUMULATIVE OFF-GRID SOLAR HOME SYSTEMS}{Sub-Saharan Africa, 2011--2026. GOGLA figures.}
+  \NumTile{820}{MINI-GRIDS ADDED 2026}{Sub-Saharan Africa. Up from ~500 in 2023.}
+  \NumTile{600M}{PEOPLE WITHOUT ACCESS TO ELECTRICITY}{Sub-Saharan Africa, 2026. Essentially flat for a decade.}
+  \NumTile{\$15/mo}{TYPICAL PAYG SOLAR HOME SYSTEM PAYMENT}{Across East African markets. 18-24 month terms.}
+}
+```
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, 2026</span>
+  <p>"Three in four firms face power outages. Median lending rate 13.6 per cent in the median country. Medium- and high-tech industries: 9.4 per cent of manufacturing." On how the energy conditions lag the industrial opportunity across most African countries. Full article at <a href="/insight-load-that-grows-when-hot">/insight-load-that-grows-when-hot</a>.</p>
+</div>
+
+### 1.8 SDG 6 progress by region
+
+The 2026 Joint Monitoring Programme update disaggregates the SDG 6 safely-managed drinking water indicator by region. Sub-Saharan Africa: 30 per cent (up from 25 per cent in 2015). Central and Southern Asia: 65 per cent (up from 54 per cent). Latin America and the Caribbean: 77 per cent (up from 72 per cent). Europe and Northern America: 96 per cent (flat). The absolute global gap remains ~2.2 billion people. The rate of progress is on track to reach only 90 per cent global coverage by 2050, not 2030. The Commission's EU Water Partnership and the US State Department's Global Water Strategy both committed additional funding in 2026; disbursement remains the bottleneck.
+
+### 1.9 Grid build-out: the physical constraint
+
+Transmission build-out is the binding physical constraint on renewable deployment globally. The IEA's 2026 Grids Outlook reported 2,500 GW of renewable capacity in interconnection queues worldwide, up from 2,000 GW in 2023. US FERC and Southwest Power Pool interconnection reforms through 2025-2026 reduced queue times marginally. In the EU the Commission's Grids Package (adopted November 2024) started to produce visible pipeline acceleration by Q4 2026. In China, where state-planned transmission investment has outpaced generation, the opposite problem (stranded transmission) emerged in selected provinces.
+
+```{=latex}
+\NumRow{%
+  \NumTile{2,500 GW}{RENEWABLES IN GRID QUEUES GLOBALLY}{Up from 2,000 GW in 2023. US, EU, India dominant.}
+  \NumTile{€584B}{EU TRANSMISSION INVESTMENT NEEDED 2024--30}{Commission estimate. Actual pace ~55\% of required.}
+  \NumTile{3.4 yr}{AVG US INTERCONNECTION QUEUE TIME}{Down from 4.1 years 2023. Still well above 1.8-year 2015 figure.}
+  \NumTile{130 GW}{CHINESE UHVDC TRANSMISSION ADDED 2015--26}{World's largest planned transmission build-out.}
+}
+```
+
+### 1.10 What stayed stable
 
 The share of the world without safely-managed water. The structural under-funding of water infrastructure relative to energy infrastructure. The institutional separation between utility measurement and informal-sector pricing. And the specific geography where the problem concentrates: urban informal settlements across sub-Saharan Africa, South Asia and parts of Latin America. 2027 will not solve these. The MiMaji approach can narrow the measurement gap this year; the infrastructure gap takes decades of investment.
 

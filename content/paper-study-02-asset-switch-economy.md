@@ -128,7 +128,42 @@ PAYG lending is geographically concentrated. Kenya, Tanzania and Uganda account 
 
 Northvolt's late-2024 bankruptcy and reorganisation echoed through the battery-pack supply chain that PAYG electric-mobility lenders depend on. The 2026 secondary effect: battery-pack prices for African e-two-wheeler lenders rose by roughly 12 per cent through H1 2026, forcing a short-term tightening of loan underwriting. By Q4 2026 alternative suppliers (CATL, BYD, EVE) had filled the gap and prices eased back. The episode illustrates the supply-chain vulnerability of the asset-switch economy's upstream.
 
-### 1.7 What stayed stable
+### 1.7 Microfinance institutions in 2026: the sector shift
+
+The microfinance sector transitioned materially through 2026. Traditional MFIs (Grameen, BRAC, Equity Group, Compartamos, Bancamia) continued consolidating. Growth in gross loan portfolio averaged 7 per cent across the sector globally. The sector's Portfolio at Risk 30 days (PAR30) stabilised at around 5.4 per cent across the top 100 MFIs. Simultaneously, the digital-credit segment (branchless lenders, PAYG providers, mobile-money-embedded credit) grew by roughly 28 per cent. The structural shift: a borrower who 10 years ago would have gone to an MFI branch now takes a mobile-money loan, receives a PAYG-financed asset, or both. The MFI sector's response has been to partner with digital lenders rather than compete, which has implications for the regulatory architecture.
+
+```{=latex}
+\NumRow{%
+  \NumTile{\$183B}{MFI GROSS LOAN PORTFOLIO 2026}{Up from \$170B in 2024. Growth has slowed.}
+  \NumTile{+28\%}{DIGITAL-CREDIT YOY GROWTH}{Branchless + PAYG + mobile-money-embedded.}
+  \NumTile{5.4\%}{MFI PAR30 ACROSS TOP 100}{Portfolio-at-risk 30 days. Stable since 2023.}
+  \NumTile{140M}{DIGITAL-CREDIT ACTIVE BORROWERS}{Globally. Growing 25-30\% per year.}
+}
+```
+
+### 1.8 Mobile money account depth: ownership vs active use
+
+Active-use rates vary substantially across the 1.4 billion mobile-money accounts globally. Across sub-Saharan Africa, roughly 68 per cent of accounts are "active 30 days" (transacted in the last 30 days). In South Asia the figure is 52 per cent; in Latin America 73 per cent. The structural problem for PAYG lending is that it assumes the borrower's mobile-money account remains active throughout the loan tenure. Inactive accounts (closed by operator for non-use, replaced after SIM loss, blocked for KYC reasons) are a measurable fraction of PAYG lockout cases that would otherwise be valid payments. The Lab's companion Study Chapter 8 (Case 1) picks this up.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, 2026</span>
+  <p>"When the agent pays": on who actually transmits the final shilling in the PAYG payment chain, and what happens to the loan when the agent is where the money gets lost. Full article at <a href="/insight-when-the-agent-pays">/insight-when-the-agent-pays</a>.</p>
+</div>
+
+### 1.9 Sovereign-wrapped securitisation: the structured-finance story
+
+PAYG receivables have historically been financed by commercial lenders, development finance institutions and increasingly impact investors. In 2026 the structured-finance side began to formalise. M-KOPA closed a $120M securitisation of its Kenyan solar receivables with an IFC guarantee in Q2. Lendable, SunFunder and Nithio each closed smaller structured facilities during the year. The implications for the sector: lower cost of capital for the issuers (down from 14-18 per cent commercial debt to 9-12 per cent on securitised tranches), and a longer duration-match that reduces liquidity pressure. The downstream borrower benefit — lower loan interest rates — is slower to materialise.
+
+```{=latex}
+\NumRow{%
+  \NumTile{\$120M}{M-KOPA SECURITISATION 2026}{Kenyan solar receivables. IFC-guaranteed. Precedent transaction.}
+  \NumTile{9-12\%}{COST OF STRUCTURED CAPITAL FOR PAYG 2026}{Down from 14-18\% unsecured commercial debt.}
+  \NumTile{\$400M}{TOTAL SECTOR STRUCTURED FACILITIES 2026}{Across 8 known transactions.}
+  \NumTile{3.5 yr}{AVG DURATION OF STRUCTURED TRANCHE}{Matches typical 18-30 month PAYG loan book duration.}
+}
+```
+
+### 1.10 What stayed stable
 
 The informal-sector income volatility that is the specific risk the switchable-collateral mechanism was designed to intermediate. The regulatory gap between formal consumer-credit protection and PAYG lending, which remains wide. The fact that no PAYG lender publishes a disputed-lockout rate alongside the default rate. And the structural concentration of PAYG lending in a small number of mobile-money-infrastructure-mature countries. 2027 will test whether the Kenya CMA consultation produces the first formal disclosure regime.
 

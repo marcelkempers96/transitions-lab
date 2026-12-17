@@ -126,7 +126,42 @@ Pay-as-you-go lending is what makes the electric motorcycle buyable at Nairobi i
 - **Uganda** announced plans to phase out two-stroke petrol boda bodas from Kampala by 2030; implementation unclear.
 - **EU CBAM** came into full operation in October 2026, affecting imported steel and aluminium used by European EV manufacturers; downstream price effects expected through 2027.
 
-### 1.7 What stayed stable
+### 1.7 Battery supply chain and the Chinese dominance in 2026
+
+Lithium-iron-phosphate (LFP) chemistry dominates the e-two-wheeler and small-EV battery segment in 2026, with roughly 73 per cent of African e-two-wheeler packs using LFP by Q3. CATL, BYD, EVE and Gotion supply the overwhelming majority of cells. Pack assembly happens closer to the market — Spiro operates a pack assembly line in Benin; Roam assembles in Nairobi. The import duty on cells remains below 10 per cent across most African markets, well below the 25-35 per cent some domestic-manufacturing advocates have sought.
+
+```{=latex}
+\NumRow{%
+  \NumTile{73\%}{AFRICAN E-TWO-WHEELER PACKS USING LFP 2026}{Up from ~35\% in 2022. Safer, cheaper, lower energy density.}
+  \NumTile{\$95/kWh}{LFP CELL PRICE 2026}{Down from \$140 in 2023. BloombergNEF estimate.}
+  \NumTile{3.3 kWh}{AVG PACK SIZE FOR AFRICAN E-TWO-WHEELER}{Range: 2.1 kWh (budget models) to 5.5 kWh (long-range).}
+  \NumTile{76\%}{GLOBAL LITHIUM REFINING IN CHINA 2026}{Despite CRMA, the share increased slightly from 2023.}
+}
+```
+
+### 1.8 Charging and swap network economics across African cities
+
+The economics of charging infrastructure in sub-Saharan African cities is shaped by three variables: grid reliability, land cost at viable sites, and fleet density. Nairobi, with reliable grid in most daytime hours but high land cost in the central business district, favours a distributed swap-station architecture with ~400 m typical rider-to-station distance. Lagos, with unreliable grid but low land cost, favours larger charging hubs with on-site diesel backup. Kigali, with reliable grid and planned urban form, favours integrated hub-and-swap networks modelled on European best practice. Spiro's network across six countries shows this architectural variance by city.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, Nairobi 2026</span>
+  <p>"A hidden battery-charging cabinet in Nairobi's Industrial Area, protected by riders who will not even tell a familiar researcher where it is, is what the shortage of charged batteries looks like when someone decides to sell a solution to it." On the informal backup economy that runs around the formal swap network. Full article at <a href="/insight-hidden-energy-economy">/insight-hidden-energy-economy</a>.</p>
+</div>
+
+### 1.9 PAYG financing models: who lends, who guarantees
+
+The financing stack behind African electric two-wheelers in 2026 has three layers. At the base: PAYG lenders (M-KOPA, Spiro Finance, Roam Finance) that write the loans directly to riders with 10-20,000 shilling deposits and 18-30 month repayment schedules. In the middle: wholesale lenders (Ecobank, KCB, Oikocredit) providing the book-building capital. At the top: development finance institutions (IFC, Proparco, CDC, EIB) providing first-loss guarantees and concessional capital. A single electric motorcycle sold in Nairobi in 2026 is financed, directly or indirectly, by all three.
+
+```{=latex}
+\NumRow{%
+  \NumTile{~3,000}{PAYG LOANS WRITTEN AGAINST ELECTRIC BIKES, KENYA 2024--26}{One lender's book. Not sector total.}
+  \NumTile{10-15k KES}{TYPICAL DEPOSIT}{~\$75-115 USD. Low enough for first-time boda-boda rider access.}
+  \NumTile{18-30 mo}{TYPICAL LOAN TERM}{Daily repayment of 530-750 KES.}
+  \NumTile{86-91\%}{COMPLETION RATE ACROSS PAYG BOOK 2024}{Default rate 9-14\%. High vs formal consumer credit.}
+}
+```
+
+### 1.10 What stayed stable
 
 The informal transport labour force that owns and operates the overwhelming majority of African two-wheelers. The jua kali fundi repair economy (Chapter 7 of this report takes up what happens when electric meets it). The SACCO-based city-centre permit structures (Chapter 8). And, critically, the fuel economics argument: every rider the Lab interviewed, including the ones still on petrol, conceded that electric costs less to run. That argument is settled. The remaining five of the six decisions this paper is built around are where the variance now sits.
 

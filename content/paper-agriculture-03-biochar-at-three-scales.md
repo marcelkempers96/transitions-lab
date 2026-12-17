@@ -120,7 +120,38 @@ The Netherlands' pyrolysis pilot programme at Moerdijk (the Pyrolyse Proeftuin Z
 
 Amazon deforestation hit its lowest annual rate since 2015 (INPE provisional figures for 2026). Congo Basin deforestation remained roughly stable. South-East Asian deforestation (Indonesia, Malaysia, Myanmar) declined marginally. Globally, the net forest-loss figure for 2026 is expected to be around 7 million hectares, down from 10 million in 2022. The EU Deforestation Regulation (EUDR), originally scheduled for implementation in 2024 and twice postponed, is now due to enter full operation in 2026 Q4 for large companies and 2027 for SMEs. Whether its traceability regime reduces deforestation materially is the measurement question of 2027.
 
-### 1.7 What stayed stable, and what to watch
+### 1.7 Food systems transition: price pass-through and the farmer's share
+
+The 2026 FAO Food Price Index averaged 128 (base 2014-16 = 100), slightly below the 2022 peak of 143 but materially above the pre-COVID baseline. Within the global food system, the farmer's share of the retail food dollar — the share of what consumers pay that reaches the farm gate — continued its long decline, averaging around 14 per cent in OECD countries in 2026, down from 31 per cent in 1980. The structural implication: price-based incentives at the retail end translate increasingly weakly into on-farm change. Carbon payments and ecosystem-service payments, which bypass the retail channel and reach the farmer directly, have more traction per dollar than price-based signals, but their volumes remain small relative to the subsidy flows.
+
+```{=latex}
+\NumRow{%
+  \NumTile{128}{FAO FOOD PRICE INDEX 2026}{Base 2014--16 = 100. Down from 143 peak, up from 95 pre-COVID.}
+  \NumTile{~14\%}{FARMER'S SHARE OF RETAIL FOOD DOLLAR, OECD}{Down from 31\% in 1980. Varies 7--22\% across categories.}
+  \NumTile{\$540B}{GLOBAL AGRICULTURAL SUBSIDIES 2024}{OECD total. ~70\% is production-linked, not environmental.}
+  \NumTile{3\%}{SHARE PAID FOR ENVIRONMENTAL OUTCOMES}{Of global subsidies. Rising slowly through EU CAP eco-schemes.}
+}
+```
+
+### 1.8 Carbon farming in practice: adoption and the measurement cost gap
+
+Carbon farming — paying farmers for soil carbon accumulation, reduced methane, and other ecosystem services — reached roughly 2.3 million hectares under contract globally by end-2026, up from 400,000 ha in 2021. Dominant platforms include Indigo Ag (US), Nori (US), Soil Capital (Europe), and climate-corporate aggregators. The constraint remains measurement cost: verifying soil carbon accumulation at farm-scale is expensive per tonne, and the economics work only on larger farms or on aggregated smallholder cohorts. The EU's Carbon Removal and Carbon Farming Regulation (CRCF) methodology work through 2026 and 2027 is explicitly designed to lower per-tonne verification cost through standardisation.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, September 2026</span>
+  <p>"A farmer produces six outputs, one has a price, and the other five beneficiaries are not on the invoice." The Commission's carbon-farming buyers club identifies the right problem; the question is whether the buying mechanism is enough to close the five-out-of-six gap. Full article at <a href="/insight-who-buys-the-outcome">/insight-who-buys-the-outcome</a>.</p>
+</div>
+
+### 1.9 Smallholder adaptation in 2026
+
+The 2026 IPCC Working Group II interim assessment reiterated that adaptation investment reaching smallholder farmers in low- and middle-income countries remains well below the volume required. Per-capita adaptation finance flowing to sub-Saharan African smallholders in 2026 is estimated at roughly $15, against an estimated need of $85-120. The Loss and Damage Fund, operational from 2024, disbursed roughly $280 million in its first two operational years — a small fraction of the need and heavily weighted toward large, visible events rather than slow-onset agricultural adaptation.
+
+<div class="key-findings">
+  <span class="key-findings-label">Case study · the Lab, July 2026</span>
+  <p>"Adaptation is assessed one event at a time. New JRC work on the Philippines and Vietnam points at the variable that decides outcomes: whether recovery finishes before the next storm starts." The specific measurement question that distinguishes adaptation from disaster response. Full article at <a href="/insight-doesnt-wait-for-you-to-rebuild">/insight-doesnt-wait-for-you-to-rebuild</a>.</p>
+</div>
+
+### 1.10 What stayed stable, and what to watch
 
 The number of smallholder farms. The per-hectare fertiliser gap between high- and low-income countries (139 kg/ha world average vs. 17 kg/ha in sub-Saharan Africa). The political fragility of Common Agricultural Policy reform in the EU. The gap between carbon-market prices and the social cost of avoided emissions (still roughly 10x). And, most consequentially for this Report, the gap between the chemistry of biochar (well-settled) and its economic landing on the field (still binding).
 
