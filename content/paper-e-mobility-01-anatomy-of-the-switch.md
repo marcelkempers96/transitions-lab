@@ -26,11 +26,6 @@
 
 <p class="paper-download"><a class="btn btn-ink" href="/assets/papers/tlab-2026-report-e-mobility-and-transport.pdf" download>Download PDF &darr;</a><span class="pdf-size">PDF &middot; 3.7 MB</span></p>
 
-<figure class="paper-photo paper-photo--bleed">
-  <img src="/assets/img/insight-the-saving-is-agreed-hero.jpg" alt="Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk.">
-  <figcaption>A battery-swap station in Nairobi, April 2026. The visible pattern at the kiosk, who rides up, who waits, who leaves, is what twenty-three interviews turn into a frame.</figcaption>
-</figure>
-
 ## Abstract
 
 <p class="paper-abstract">Nairobi now has eleven thousand electric motorcycles on its roads and a lender who will put one in the hands of a rider for a fifteen thousand shilling deposit. Those two numbers are routinely used to argue that the switch to electric is <em>under way</em>. They settle less than they appear to. This paper sets out what twenty-three in-depth interviews with riders, mechanics, a lender's agent, a manufacturer and a policy adviser show about the decision as the receiving end experiences it: which rider switches, who the lender serves, and why the one rider who went back to petrol says payment pressure, not technology, broke him. We argue that the switch is better read as six overlapping decisions rather than one, taken at different points in time, by actors with different information. The paper identifies the six, locates where each one is binding today, and matches each to a policy intervention that would move it. The contribution is methodological as well as empirical: a procedure for counting switch decisions at the rider level that any field programme measuring e-mobility uptake can replicate, with baselines that cost less than ten per cent of what the typical Horizon-scale monitoring and evaluation line carries.</p>
