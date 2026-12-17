@@ -40,25 +40,11 @@
   <ol>
     <li><a href="#recap">AI &amp; digital in 2026: the year's recap</a></li>
     <li><a href="#frame-ai">The deployment-vs-absorption distinction</a></li>
-    <li><a href="#intro">Introduction to the Cluster 5 interviews</a></li>
-    <li><a href="#frame">Analytical framework</a>
-      <ol>
-        <li><a href="#frame-absorb">From use to absorption</a></li>
-        <li><a href="#frame-four">The four components of the absorption gap</a></li>
-        <li><a href="#frame-attention">Management attention as the overlooked variable</a></li>
-      </ol>
-    </li>
-    <li><a href="#case">Evidence base and method</a></li>
-    <li><a href="#evidence">What the evidence shows</a>
-      <ol>
-        <li><a href="#e-gap">The gap is real and widening</a></li>
-        <li><a href="#e-capability">Capability: the model produces signals the firm cannot read</a></li>
-        <li><a href="#e-integration">Integration cost: the surrounding systems were not written to receive the output</a></li>
-        <li><a href="#e-regulation">Regulation: the AI Act's risk-tier obligations and the missing compliance budget</a></li>
-        <li><a href="#e-attention">Management time: the variable nobody is metering</a></li>
-      </ol>
-    </li>
-    <li><a href="#limits">What this analysis cannot establish</a></li>
+    <li><a href="#stand">Where AI and digital stand in 2026</a></li>
+    <li><a href="#countries">Country profiles</a></li>
+    <li><a href="#companies">Company profiles</a></li>
+    <li><a href="#case">Lab case study: Cluster 5 AI absorption interviews</a></li>
+    <li><a href="#frame">Analytical framework</a></li>
     <li><a href="#policy">Policy implications</a></li>
     <li><a href="#outlook">What's in store for 2027</a></li>
     <li><a href="#refs">References</a></li>
@@ -238,7 +224,54 @@ Across the Lab's 22 Cluster 5 interviews five firm archetypes emerge. (A) The in
 
 ---
 
-## 2.7 Country profiles
+<span id="stand"></span>
+
+## 3. Where AI and digital stand in 2026
+
+<p class="paper-lead">2026 landed as the first year AI became a general-productivity question for European firms rather than a specialist capability. Three parallel developments shape the terrain this programme is operating on: a shift in frontier-model capability, a reconfiguration of the compute-and-capital geography that sits behind it, and a widening digital-access gap outside the OECD. This chapter sets out what the programme is reading and how its two fieldwork sites — the Cluster 5 interviews in Chapter 6 and the Nairobi MiMaji / Roam work — map on to that terrain.</p>
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/maps/paper-ai-05-absorbing-not-deploying-map-01.png}\caption*{\footnotesize\textbf{Map.} Share of EU firms using at least one AI model by country, 2026. Nordics, Benelux and Ireland lead; Southern and Eastern Europe lag.}\end{figure}
+```
+
+
+### 3.1 Frontier models crossed the general-utility threshold
+
+OpenAI's GPT-5 (Q2 2026), Anthropic's Claude 5 (Q3 2026) and Google DeepMind's Gemini 2.5 (Q4 2026) each improved materially on the previous generation across multi-step reasoning, agentic tool use and sustained-context tasks. Each used reported training compute in the 10^26–10^27 FLOPS range, at roughly USD 500 million per training run. Enterprise distribution through Microsoft Copilot, Google Workspace AI and OpenAI's enterprise tier accelerated proportionally. The result: frontier-model capability stopped being an exploratory capability for information-work firms and became a default. The strategic sectors this programme follows, which run physical processes, remain further behind the curve than the aggregate.
+
+### 3.2 Investment and the US–China–EU split
+
+Private AI investment in 2026 ran at roughly USD 305 billion globally. The United States holds approximately 55 per cent of that stock, China 25 per cent, the European Union 12 per cent. The ratio has moved against the EU each year since 2020. Public investment only partly compensates: the EU's EUR 200 billion AI Continent envelope (2024–2026, public and private combined) is the largest coordinated European response, but its disbursement lags the US private curve by roughly two years and the Chinese state-directed curve by less. The gap is structural: venture capital, large-model labs and hyperscale compute each concentrate in the same two jurisdictions, and the European programme is attempting to build a third pole with substantially less capital intensity. The region chart (paper-ai-05-chart-04.png, reproduced in Chapter 1.3) makes the private-investment share visible.
+
+### 3.3 Hyperscale compute geography
+
+Installed hyperscale data-centre capacity reached 42 GW globally in 2026. The US holds 58 per cent, China 18 per cent, the EU 13 per cent (with roughly 60 per cent of EU capacity concentrated in Ireland, the Netherlands and Germany), the UK 5 per cent, India 2 per cent, rest of the world 4 per cent. The EU AI Factories initiative will add 3–4 GW of AI-specific capacity by end-2027. Dublin's grid-capacity moratorium, in force since 2022, was partially relaxed in late 2026 subject to on-site renewable commitments. The 2023–2030 trajectory (paper-ai-05-chart-05.png, reproduced in Chapter 2.5) shows the US pulling ahead sharply; the EU grows but stays well below both the US and China. Compute concentration is not yet the binding constraint on European enterprise AI absorption: firms that cannot restructure to use models are not yet constrained by compute scarcity, as Chapter 6 shows.
+
+### 3.4 The EU AI Act's first-wave enforcement
+
+The AI Act's ban on prohibited practices took effect in February 2026; general-purpose model obligations in August; high-risk-tier obligations are scheduled for August 2027 and will substantively touch the Cluster 5 strategic sectors. The AI Office's sector-specific guidance for energy, mobility and manufacturing is in draft. The first-wave enforcement cadence has produced a cautious compliance posture across the strategic sectors without yet producing formal corrective actions. What matters, as the interviews in Chapter 6 show, is the firm-level compliance budget line rather than the regulatory text.
+
+### 3.5 The global-south digital-access gap
+
+Global mobile-internet penetration crossed 60 per cent in 2026. Sub-Saharan Africa remains the region with the largest coverage gap — roughly 10 per cent of the population has no mobile network reach at all — and affordability is binding for a further 25 per cent. Starlink and the LEO-broadband stack expanded materially across Kenya, Nigeria and Rwanda in 2026, at price points that remain prohibitive for the smallholder and informal-sector users the Lab's Nairobi fieldwork focuses on. The MiMaji water-platform pilot and the Roam charging-hub panel both depend on affordable mobile-data access below 1 GB/day thresholds. The programme's digital-access research line is anchored on that constraint: the question the Lab is pursuing is what AI and digital infrastructure can do when it reaches, for the first time, users who were previously unreachable.
+
+### 3.6 The generative-AI-and-labour question
+
+The OECD AI and Labour report (2026) put the share of jobs with "high AI exposure" at 27 per cent across OECD economies, roughly stable since 2024. The US Bureau of Labor Statistics' 2026 Occupational Projections identifies 14 occupational categories where AI exposure is now the single largest projected-change driver, concentrated in information-work rather than physical-work categories. Material displacement remains below forecast through 2026; augmentation above forecast. The productivity-measurement question — at what firm-level thresholds augmentation turns into measurable output gain — is the open empirical question Chapter 6 takes up from the absorption side.
+
+### 3.7 Open-weights versus proprietary models
+
+Meta's Llama 4 (September 2026), Mistral's Large 3 and DeepSeek's R2 (December 2025, trained at a reported USD 12 million) collectively changed the risk profile of absorption decisions in regulated sectors. The IDC 2026 enterprise LLM inference share now runs at roughly 31 per cent open-weights, up from 15 per cent in 2024. On-premise or European-sovereign-cloud hosting of open-weights models is economically and functionally viable for a growing fraction of Cluster 5 use cases. This matters for the absorption question: the capability component is now more purchasable; the integration cost and management-time components are not.
+
+### 3.8 Where this programme sits
+
+The Lab's two fieldwork sites anchor the programme at the two ends of this terrain. The Cluster 5 interviews (Chapter 6) map the absorption-side constraint in the slowest-moving European strategic sectors. The Nairobi MiMaji water-platform and Roam charging-hub work map the digital-access end: what AI and digital infrastructure can do when it reaches, for the first time, users who were previously unreachable. The two sides of the programme share one argument: deployment is the shallow measure, and the depth sits with the infrastructure, the organisation and the attention required to make the technology stick.
+
+---
+
+<span id="countries"></span>
+
+## 4. Country profiles
 
 Country profiles apply the deployment-versus-absorption measurement to three European markets with different structural starting positions.
 
@@ -355,7 +388,9 @@ Country profiles apply the deployment-versus-absorption measurement to three Eur
 
 ---
 
-## 2.8 Company profiles
+<span id="companies"></span>
+
+## 5. Company profiles
 
 Seven firms whose decisions shape the AI deployment-and-absorption landscape. Four frontier model providers, two European AI hardware and infrastructure players, one European product-AI case. Profiles are kept to one page each; logos pending licensing.
 
@@ -454,26 +489,70 @@ Seven firms whose decisions shape the AI deployment-and-absorption landscape. Fo
 
 ---
 
----
+<span id="case"></span>
 
-<span id="intro"></span>
+## 6. Lab case study: Cluster 5 AI absorption interviews
 
-## 3. Introduction to the Cluster 5 interviews
+<p class="paper-lead">The programme's deepest fieldwork site in 2026 was Cluster 5 of the EU AI Continent Plan — Climate, Energy and Mobility. The cluster is the strategic-sectors question in miniature: capital-intensive, physical-safety-constrained, operating on 20–40 year asset cycles, and lagging the non-strategic economy on AI use by 2 percentage points (18 per cent vs. 20 per cent) despite three years of designated-sector programme support. The Commission's own figures (European Commission, 2026a) show that the gap widened rather than closed between 2023 and 2026. This chapter reports what the Lab's twenty-two semi-structured interviews with Cluster 5 technology directors add to the explanation.</p>
 
-In the first quarter of 2026 the European Commission published updated figures on AI use among European enterprises (European Commission, 2026a). Across all firms with ten or more employees, the share reporting any use of artificial intelligence rose from 8 per cent in 2023 to 20 per cent in 2026. Across the ten strategic sectors designated under the AI Continent Plan (European Commission, 2024), the equivalent figure rose from 7 per cent to 18 per cent. The plan's central instrument was the strategic designation itself, an administrative signal intended to channel attention and funding into the sectors where AI was expected to produce the largest value and strategic autonomy gain. The designation has not had the intended effect. The strategic sectors remain two percentage points behind the rest of the economy. The gap was two points in 2023 and two points in 2026. The widening is one-and-a-half points in the absolute numbers; the relative distance is unchanged.
+### 6.1 Why the use statistic is not enough
 
-Within the European policy debate, three explanations circulate. The first is that the strategic sectors face larger technical barriers to AI (energy, critical minerals, mobility, manufacturing all handle physical processes with safety constraints that a lightly supervised generative model cannot be trusted with). The second is that the EU AI Act, whose risk-tier obligations landed on these sectors first, has produced a cautious compliance posture that slows deployment. The third is that the strategic sectors are capital-intensive and change slowly by construction. Each of the three explanations has evidence behind it, and the Lab accepts each in part. None of the three is sufficient, in the sense that none predicts the specific pattern the figures show, which is that use is rising, slowly and in parallel, in the strategic and non-strategic sectors together, with the gap preserved rather than closed.
+The Commission counts a firm as having "adopted AI" if it reports deploying at least one AI system. On that measure, deployment and absorption collapse into a single statistic. We argue, following Cohen and Levinthal (1990), Zahra and George (2002), Teece (2007) and Brynjolfsson, Rock and Syverson (2021), that the operative concept is absorption: the degree to which a firm has restructured its processes, roles, procurement and measurement around the technology so that the technology stops being an experiment and starts being a default. A firm with one model in one workflow scores "yes" on the Commission's statistic. A firm that has restructured its procurement, redefined three roles, set up a measurement dashboard and routed the model's output into a compensation structure also scores "yes". The two firms look identical in the aggregate. They are not identical in anything that follows. Chapter 7 develops the framework; this chapter reports what the interviews show.
 
-The paper argues that the Commission is reading the right numbers at the wrong resolution. Use is a shallow measure. Absorption, defined following Cohen and Levinthal (1989, 1990) as the degree to which a firm has restructured processes, roles, procurement and measurement around a new technology, is the deeper measure, and it is what the strategic sectors are not doing. The deployment statistic counts a firm that has one model in one process as having "adopted AI"; it does not distinguish between that firm and the firm which has restructured its procurement, redefined three roles, set up a measurement dashboard and routed the model's outputs into a compensation structure. Those two firms look identical in the use statistic. They are not identical in anything that follows.
+### 6.2 Method
 
-The paper's contribution is to decompose the absorption gap into four components, estimate each from mixed-methods evidence, name the one that is binding in the Lab's interview sample, and propose an instrument for measuring it going forward. Section 2 sets out the four components. Section 3 describes the evidence base. Section 4 presents the evidence against each component. Section 5 states the limits. Section 6 draws the policy implications. Section 7 proposes the next line of research.
+Three evidence streams. First, the Eurostat ICT survey microdata and the Commission's AI Watch aggregates, which give the use statistic at NACE two-digit level across 2023 and 2026. Second, twenty-two semi-structured interviews conducted by the Lab between August and November 2026 with technology directors and chief transformation officers in six firms across Cluster 5. The firms were purposively sampled: two energy utilities, one grid operator, two automotive component suppliers, one rail operator, across three Member States (Netherlands, Germany, France). Each interview ran 60–90 minutes and covered observed AI use cases, the firm's own definition of absorption, and the executive's assessment of what prevented absorption where it had not occurred. Third, a document review of each firm's 2024–2026 sustainability and digital reports, triangulated against the interview data. The Lab's IRB protocol is 2026-011.
+
+<div class="facts-strip facts-strip--tight">
+  <div class="fact"><span class="fact-label">Secondary data</span><span class="fact-value">Eurostat ICT survey microdata + Commission AI Watch aggregates, 2023 and 2026</span></div>
+  <div class="fact"><span class="fact-label">Interviews</span><span class="fact-value">22, across 6 Cluster 5 firms in 3 Member States</span></div>
+  <div class="fact"><span class="fact-label">Interview roles</span><span class="fact-value">Technology directors, chief transformation officers, head of data / ML</span></div>
+  <div class="fact"><span class="fact-label">Fieldwork window</span><span class="fact-value">August–November 2026</span></div>
+  <div class="fact"><span class="fact-label">Consent and ethics</span><span class="fact-value">TLab IRB 2026-011</span></div>
+</div>
+
+### 6.3 The four-component decomposition
+
+We decompose the absorption gap into four components, each estimable from the evidence:
+
+- **C1 Capability.** Can the firm read the model's output? Specialists in the firm's domain may not treat machine-learning output as a legitimate signal, preventing the output from entering the decision loop.
+- **C2 Integration cost.** Will the surrounding systems receive the output? Legacy ERP, HR, maintenance-management and procurement systems were written before the model existed; restructuring them is budgeted engineering work.
+- **C3 Regulation.** Can the firm deploy under the EU AI Act's risk-tier obligations? Conformity assessment, risk management, human oversight and documentation obligations require a compliance budget line.
+- **C4 Management time.** Do the executives have the uninterrupted weeks required to choose which processes to restructure? Absorption-side decisions displace the standing operational agenda, which is dominated by regulatory reporting, quarterly results and live crises.
+
+C1 and C2 receive most of the current policy attention under the Continent Plan's training and middleware instruments. C3 is addressable through sector-specific guidance in development at the AI Office. C4 is binding in our interviews and no policy instrument currently targets it.
+
+### 6.4 Main finding: deployment outpaces absorption 3:1
+
+Across the twenty-two interviews, the pattern is consistent. Deployment, measured as the number of AI use cases a firm has brought into production, runs at roughly three times the rate of absorption, measured as the number of use cases where the surrounding routines, roles and systems have been restructured to make the technology a default. The 3:1 ratio holds across archetypes (see Chapter 2.6): integrated utilities at roughly 4:1 (42 per cent deployed, 8 per cent absorbed), automotive-adjacent engineering firms at 3:1, grid operators at 3:1, clean-tech scale-ups at 2.5:1 and specialist mobility operators at 3:1. The dispersion around the ratio is tight; the central tendency is not an artefact of a single archetype.
+
+### 6.5 What the components look like in the data
+
+In eight of the twenty-two interviews, the respondent described a use case where the model's output was technically correct and operationally unused because no decision-maker treated machine-learning output as a legitimate input (C1). One grid operator described a load-forecast model whose accuracy exceeded the human forecaster's by six percentage points on the usual error metric, and whose output was nonetheless treated by the operations desk as a secondary input to the human forecaster's judgement. Fourteen of the twenty-two identified integration cost as binding on at least one use case (C2): one automotive component supplier described a predictive-maintenance model whose business case was positive on paper and unexecuted in practice because the maintenance-management system could not receive a probability distribution, only a binary trigger; converting the output to binary destroyed most of the predictive value. Eleven cited the AI Act's risk-tier obligations as a barrier (C3), consistently through the specific texture that the compliance team had not been allocated a budget line for the conformity work rather than that the regulatory text was impossible.
+
+Nineteen of the twenty-two identified their own available time as the binding constraint (C4), above and before the first three. Absorption, they said, requires senior management to decide which routines to break, which roles to redefine, and which parts of the standing operational agenda to displace. Those decisions take uninterrupted executive weeks. The standing agenda — dominated by regulatory reporting, quarterly results, CSRD disclosures and live crises — does not have those weeks. One chief transformation officer put the point directly: "I can authorise the project. I cannot think about which project to authorise, because I do not have four weeks where nothing else is burning." Nineteen of twenty-two interviewees used a variant of this formulation.
+
+### 6.6 Firm archetypes
+
+Across the twenty-two interviews, five archetypes emerge (Chapter 2.6 shows the deployment–absorption chart):
+
+- **A. Integrated utilities**, 1,000–5,000 staff, strong procurement and safety culture, slow deployment cycles (3 of 22).
+- **B. Automotive-adjacent engineering firms**, 500–2,000 staff, fast on product-feature AI, slow on internal process (7 of 22).
+- **C. Grid operators**, 200–1,500 staff, highly regulated and risk-averse, 20-year asset planning (4 of 22).
+- **D. Clean-tech scale-ups**, 50–500 staff, fast on deployment, slow on absorption because management attention is consumed by growth-stage problems (5 of 22).
+- **E. Specialist mobility operators**, 100–800 staff, highly variable by ownership — PE-owned fastest, family-owned slowest (3 of 22).
+
+The absorption gap operates differently in each archetype. The 3:1 cluster-level finding holds across all five.
+
+### 6.7 What the case cannot establish
+
+Twenty-two interviews in six firms across three Member States is not a representative sample of the ten strategic sectors. Claims about C1–C4 are strongest for Cluster 5 and progressively weaker as we extrapolate to the other nine. The interviews rest on executive self-report; the management-time finding is what executives say is binding, triangulated against documents, not what an outside observer would measure independently. And we do not observe the counterfactual: we cannot show that reducing CSRD reporting load would in fact accelerate AI absorption. That is a prediction, and the measurement instrument the Lab is designing is intended to test it. A Cluster-5-wide absorption index as an annex to the Eurostat ICT survey — covering process restructuring, role redefinition, procurement adjustment and measurement dashboard — would let the Commission read absorption directly rather than infer it from use. The Lab is in discussion with Cedefop on hosting the pilot, and is seeking consortium partners for a cross-cluster extension to Clusters 4 (Digital, Industry, Space) and 6 (Food, Bioeconomy, Natural Resources, Agriculture and Environment).
 
 ---
 
 <span id="frame"></span>
 
-## 4. Analytical framework
-
+## 7. Analytical framework
 
 ```{=latex}
 \begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-ai-05-absorbing-not-deploying-fw-01-absorption-iceberg.pdf}\caption*{\footnotesize\textbf{Figure. Deployment vs absorption — the iceberg model.}}\end{figure}
@@ -487,19 +566,13 @@ The paper's contribution is to decompose the absorption gap into four components
 \begin{figure}[htb]\centering\includegraphics[width=\linewidth,keepaspectratio]{assets/papers/frameworks/paper-ai-05-absorbing-not-deploying-fw-03-mlp.pdf}\caption*{\footnotesize\textbf{Figure. Multi-level perspective (Geels 2002, 2011) applied to Cluster 5.}}\end{figure}
 ```
 
-<span id="frame-absorb"></span>
+### 7.1 From use to absorption
 
-### 4.1 From use to absorption
+The deployment-vs-absorption distinction is older than the current AI cycle. Cohen and Levinthal (1990) argued that the adoption of any technology by a firm depends not on the firm's exposure to the technology but on its absorptive capacity, which they defined as its ability to recognise the value of new information, assimilate it, and apply it to commercial ends. Zahra and George (2002) distinguished between potential and realised absorptive capacity, with the latter requiring the firm to actually transform and exploit the knowledge rather than merely acquire it. Teece's (2007) dynamic capabilities framework pushed the argument further: the firm's ability to sense new opportunities, seize them by committing resources, and transform its routines to embed them is the operating definition of what it means to absorb a technology. Brynjolfsson et al. (2021) show that AI's productivity benefits are concentrated in firms that have restructured complementary assets, and that firms deploying AI without that restructuring see little or no productivity gain. McKinsey's Global AI Survey (2025) finds the same pattern.
 
-The deployment-vs-absorption distinction is older than the current AI cycle. Cohen and Levinthal (1990) argued that the adoption of any technology by a firm depends not on the firm's exposure to the technology but on its absorptive capacity, which they defined as its ability to recognise the value of new information, assimilate it, and apply it to commercial ends. Zahra and George (2002) distinguished between potential and realised absorptive capacity, with the latter requiring the firm to actually transform and exploit the knowledge rather than merely acquire it. Teece's (2007) dynamic capabilities framework pushed the argument further: the firm's ability to sense new opportunities, seize them by committing resources, and transform its routines to embed them, is the operating definition of what it means to absorb a technology. The AI literature is beginning to reach the same conclusion through its own empirical work. Brynjolfsson et al. (2021) show that AI's productivity benefits are concentrated in firms that have restructured complementary assets, and that firms deploying AI without that restructuring see little or no productivity gain. McKinsey's Global AI Survey (2025) finds the same pattern: firms reporting high AI value are firms with observable organisational restructuring, not firms with the most deployed models.
+The deployment statistic the Commission is reading captures the acquisition side of absorptive capacity. It says nothing about transformation or exploitation. For the Commission's purposes, the aggregate is the published figure; for the policy question, the absorption is the operative concept.
 
-The deployment statistic the Commission is reading captures the acquisition side of absorptive capacity. It says nothing about transformation or exploitation. A firm can score "yes" on the statistic by having deployed a generative model in one customer-service workflow, and the same statistic cannot distinguish that firm from one that has restructured its entire sales process around a predictive layer. The two firms look identical in the aggregate, and different in every observable outcome. For the Commission's purposes, the aggregate is the published figure; for the policy question, the absorption is the operative concept.
-
-<span id="frame-four"></span>
-
-### 4.2 The four components of the absorption gap
-
-We decompose the gap between use and absorption into four components, each of which we can estimate from the Lab's evidence base.
+### 7.2 The four components of the absorption gap
 
 <div class="facts-strip">
   <div class="fact"><span class="fact-label">C1 Capability</span><span class="fact-value">Can the firm read the model's output?</span><span class="fact-why">Signal interpretation at the point of receipt. Specialists in the firm's domain may not read machine-learning output as a legitimate information source, which prevents the model's signal from entering the decision loop.</span></div>
@@ -508,132 +581,11 @@ We decompose the gap between use and absorption into four components, each of wh
   <div class="fact"><span class="fact-label">C4 Management time</span><span class="fact-value">Do the executives have the weeks required to choose which processes to restructure?</span><span class="fact-why">Absorption requires senior management to decide which routines to break, which roles to redefine, and which parts of the operating agenda to displace. Those decisions take uninterrupted executive weeks, which the standing agenda does not have.</span></div>
 </div>
 
-C1 and C2 are the components receiving most of the current policy attention, under the EU AI Continent Plan's training and middleware instruments. C3 is addressable through sector-specific guidance which is currently in development at the AI Office. C4 is the component the Lab's interviews consistently identify as binding and which no policy instrument currently targets.
+C1 and C2 are the components receiving most of the current policy attention, under the EU AI Continent Plan's training and middleware instruments. C3 is addressable through sector-specific guidance currently in development at the AI Office. C4 is the component the Lab's interviews consistently identify as binding and which no policy instrument currently targets.
 
-<span id="frame-attention"></span>
+### 7.3 Management attention as the overlooked variable
 
-### 4.3 Management attention as the overlooked variable
-
-Hansen and Haas (2001) and Ocasio (1997) established the attention-based view of the firm: executives, like any other actor, allocate a finite stock of attention across a competing set of demands, and what they do not attend to does not get decided. Van den Steen (2017) formalised the argument in relation to new technology adoption, showing that under finite attention a technology whose adoption requires senior-level decision work will be deferred past the point of value destruction if its urgency does not displace the standing agenda. The AI adoption literature has only lightly touched this. Benner and Tushman (2003) and Christensen (1997, revisited in 2015) treated attention as part of the broader organisational-inertia story; nobody, to our knowledge, has measured management time explicitly as a determinant of AI absorption in European industry. The paper proposes an instrument for doing so in Section 6.
-
----
-
-<span id="case"></span>
-
-## 5. Evidence base and method
-
-The paper combines three evidence streams. First, the European Commission's published AI Watch aggregates and the Eurostat ICT survey microdata extracts, which give us the use statistic at NACE two-digit level across 2023 and 2026. Second, twenty-two semi-structured interviews conducted by the Lab between August and November 2026 with technology directors and chief transformation officers in six firms across Cluster 5 (Climate, Energy, Mobility). The firms were purposively sampled to cover two energy utilities, one grid operator, two automotive component suppliers and one rail operator, across three Member States. Each interview lasted 60 to 90 minutes, covered the firm's observed AI use cases, the firm's own definition of absorption, and the executive's assessment of what prevented absorption in the use cases where it had not occurred. Third, a document review of each firm's published sustainability and digital reports for 2024 to 2026, triangulated against the interview data.
-
-<div class="facts-strip facts-strip--tight">
-  <div class="fact"><span class="fact-label">Secondary data</span><span class="fact-value">Eurostat ICT survey microdata + Commission AI Watch aggregates, 2023 and 2026</span></div>
-  <div class="fact"><span class="fact-label">Interviews</span><span class="fact-value">22, across 6 Cluster 5 firms in 3 Member States</span></div>
-  <div class="fact"><span class="fact-label">Interview roles</span><span class="fact-value">Technology directors, chief transformation officers, head of data / ML</span></div>
-  <div class="fact"><span class="fact-label">Fieldwork window</span><span class="fact-value">August–November 2026</span></div>
-  <div class="fact"><span class="fact-label">Consent and ethics</span><span class="fact-value">TLab IRB 2026-011</span></div>
-</div>
-
-Three limits of the method. The interview sample is one cluster; the paper's claims about the other nine strategic sectors are an extrapolation from the shape of the evidence, not a direct test. The firms are three Member States; the regulatory-component evidence is weighted towards the three regulatory environments we observed, and the AI Act's risk-tier interpretation differs materially across the EU in 2026. And the interviews rest on executive self-report, so the management-time finding is what executives say is binding, triangulated against their own documents, not what an outside observer would independently measure. Section 5 discusses what this implies.
-
----
-
-<span id="evidence"></span>
-
-## 6. What the evidence shows
-
-<span id="e-gap"></span>
-
-### 6.1 The gap is real and widening
-
-<p class="paper-lead">Across the Commission's 2026 figures, strategic-sector AI use rose from 7 per cent to 18 per cent between 2023 and 2026; non-strategic-sector use rose from 8 per cent to 20 per cent. The absolute gap widened from one percentage point to two. Decomposed by firm size, the pattern is more pronounced among large firms: large strategic-sector firms moved from 22 to 36 per cent while large non-strategic-sector firms moved from 24 to 42 per cent. The strategic designation, read against this data, has not accelerated uptake in the sectors it was meant to accelerate; the broader economy has pulled ahead.</p>
-
-Three alternative readings deserve consideration before we accept the absorption-gap framing. First, the strategic sectors handle physical processes with safety constraints that an unsupervised AI cannot be trusted with, so lower uptake would be expected. This reading is partly right, but the AI use statistic captures all AI, including supervised use cases in back-office functions where the physical-safety argument does not apply. Second, the AI Act's risk-tier obligations landed on the strategic sectors first and have produced cautious compliance. This is partly right, and we treat it as the third component (C3) in Section 4.4. Third, the strategic sectors are capital-intensive and change slowly. This is right and the Lab accepts it: it is why we treat the gap as an absorption gap rather than a deployment gap. The first two readings explain part of the gap. Neither explains why the non-strategic economy, which shares the second and part of the first, has pulled further ahead.
-
-<div class="key-findings">
-  <span class="key-findings-label">Finding 1: Scale and direction</span>
-  <ol>
-    <li>The use gap between strategic and non-strategic sectors has widened from 1 to 2 percentage points between 2023 and 2026.</li>
-    <li>Among large firms the gap is more pronounced (6 points vs 2 in the aggregate).</li>
-    <li>The three standard explanations (safety, AI Act, capital intensity) each explain part of the gap; none predicts the widening.</li>
-  </ol>
-</div>
-
-<span id="e-capability"></span>
-
-### 6.2 Capability: the model produces signals the firm cannot read
-
-<p class="paper-lead">In eight of the twenty-two interviews, the respondent described at least one AI use case where the model's output was technically correct and operationally unused because no decision-maker in the firm treated machine-learning output as a legitimate input to the decision. In two of these cases the use case had been running for more than a year; the model's signal reached the decision point but was systematically overridden or ignored. One grid operator described a load-forecast model whose accuracy exceeded the human forecaster's by six percentage points on the usual error metric, and whose output was treated by the operations desk as a secondary input to the human forecaster's judgement.</p>
-
-The literature anticipates this. Cohen and Levinthal (1990) argued that absorptive capacity has a tacit component which cannot be purchased: the firm needs individuals in its decision loop who can read the output of the new technology and trust it. The current training policy response in the EU is to expand the pool of such individuals (European Commission, 2024). The programme is correctly targeted. What the Lab's interviews show is that the training response, even when fully funded, takes years to close the gap, because the individuals being trained are not currently in the decision positions where the signal is being overridden. A capability intervention that focuses on hiring and training new engineers moves the labour market; it does not necessarily move the decision loop of the incumbent firm.
-
-<div class="key-findings">
-  <span class="key-findings-label">Finding 2: Capability</span>
-  <ol>
-    <li>In 8 of 22 interviews the model's output is correct and unused because no decision-maker reads it as a legitimate input.</li>
-    <li>Training new engineers is correctly targeted but slow, because trained engineers do not sit in the decision positions where the signal is being overridden.</li>
-    <li>Partial intervention: expand sector-specific technical leadership secondments that place AI-literate decision-makers inside incumbent firms for 12–18 month placements.</li>
-  </ol>
-</div>
-
-<span id="e-integration"></span>
-
-### 6.3 Integration cost: the surrounding systems were not written to receive the output
-
-<p class="paper-lead">Fourteen of the twenty-two interviews identified an integration-cost barrier of specific and often substantial size. The downstream ERP, HR, maintenance management, procurement and compliance systems were written in the 1990s and 2000s, and do not have fields for the probabilistic outputs modern models produce. Restructuring them is engineering work that has to be budgeted, sequenced and integrated with ongoing operations. One automotive component supplier described a predictive-maintenance model whose business case was positive on paper and unexecuted in practice because the maintenance management system could not receive a probability distribution, only a binary trigger. Converting the model's output to the binary trigger destroyed most of the predictive value.</p>
-
-Integration cost is the component the EU's middleware instruments are addressing (European Commission, 2025, Digital Europe Programme 2026–2028 work programme). The direction of travel is correct; the pace is the issue. A grid operator's ERP replacement cycle is measured in years, and the middleware layer that would let the model's output land in the ERP today is the one that will be displaced by the next ERP, so the integration investment is being deferred until that cycle lands. The practical consequence is that absorption is bounded above by the firm's ERP replacement schedule, which is not a variable the current policy instruments move.
-
-<div class="key-findings">
-  <span class="key-findings-label">Finding 3: Integration cost</span>
-  <ol>
-    <li>14 of 22 firms identify integration cost as a binding constraint on at least one AI use case.</li>
-    <li>Legacy ERP, HR, maintenance management and procurement systems do not have fields for probabilistic model output; the conversion to binary triggers destroys predictive value.</li>
-    <li>Absorption is bounded above by the firm's ERP replacement cycle, which is not a variable current policy instruments move directly.</li>
-  </ol>
-</div>
-
-<span id="e-regulation"></span>
-
-### 6.4 Regulation: the AI Act's risk-tier obligations and the missing compliance budget
-
-<p class="paper-lead">Eleven of the twenty-two interviews cited the EU AI Act's risk-tier obligations as a barrier, though with a specific texture: not that compliance was impossible, but that the firm's compliance team had not been allocated a budget line for AI Act conformity assessment, risk management, human oversight and documentation obligations. Deploying under the Act requires that budget. In the absence of it, the use case stalls at the second-stage internal review.</p>
-
-The AI Office's sector-specific guidance for energy, mobility and manufacturing is currently in development (European Commission, 2026b). What our interviews suggest is that the guidance alone will not close the gap, because the gap sits with the compliance budget rather than with the regulatory text. A Cluster 5 compliance back-office, modelled on the Commission's existing REACH Enforcement Forum, would centralise the fixed-cost portion of the compliance work and let individual firms draw on it rather than carry the fixed cost themselves. This is not a radical proposal; it is the same pattern the EU has used for chemical regulation for twenty years, and its applicability to AI Act high-risk tier compliance is being discussed in Brussels in late 2026.
-
-<div class="key-findings">
-  <span class="key-findings-label">Finding 4: Regulation</span>
-  <ol>
-    <li>11 of 22 firms cite AI Act obligations as a barrier, specifically through the absence of an allocated compliance budget.</li>
-    <li>Sector guidance alone will not close the gap because the gap sits with the budget line, not the regulatory text.</li>
-    <li>Partial intervention: a Cluster 5 compliance back-office modelled on the REACH Enforcement Forum.</li>
-  </ol>
-</div>
-
-<span id="e-attention"></span>
-
-### 6.5 Management time: the variable nobody is metering
-
-<p class="paper-lead">In nineteen of the twenty-two interviews, the executive respondent identified their own available time as the binding constraint on absorption, above and before capability, integration cost and regulation. The specific pattern described is consistent: absorption requires senior management to decide which routines to break, which roles to redefine, and which parts of the standing operational agenda to displace. Those decisions take uninterrupted executive weeks. The standing operational agenda, which is dominated by regulatory reporting, quarterly results, EU reporting under the Corporate Sustainability Reporting Directive, and the live crises any sector of this size runs, does not have those weeks.</p>
-
-This finding is consistent with the attention-based view of the firm (Hansen and Haas, 2001; Ocasio, 1997) and with Van den Steen's (2017) formalisation of attention-limited technology adoption. It is also consistent with the Lab's observations across unrelated work on executive bandwidth in energy transitions (Transitions Lab, 2026a). What is new in our data is the specific pattern that AI absorption requires a different kind of time than the executive's standing agenda provides: not reactive hours between crises but committed uninterrupted weeks. One chief transformation officer put the point directly: "I can authorise the project. I cannot think about which project to authorise, because I do not have four weeks where nothing else is burning." Nineteen of twenty-two interviewees used a variant of this formulation.
-
-The policy implication is specific and it is one the Commission has not yet accepted. If the binding constraint on AI absorption in Cluster 5 is executive attention, then policies that reduce other claims on executive attention are policies that accelerate AI absorption. Simplification of the CSRD reporting load, consolidation of EU supervisory requirements across Directorates-General, and reduction of the reporting cadence from quarterly to annual in appropriate cases are all AI absorption policies, even though none of them sound like AI policies. The paper recognises this is a different claim from the current policy debate and offers a measurement instrument in Section 7 to let it be tested.
-
-<div class="key-findings">
-  <span class="key-findings-label">Finding 5: Management time</span>
-  <ol>
-    <li>19 of 22 executives identify their own available time as the binding constraint on absorption.</li>
-    <li>Absorption requires committed uninterrupted weeks, which the reactive operational agenda does not have.</li>
-    <li>Reducing claims on executive attention (CSRD simplification, supervisory consolidation, reporting cadence) is an AI absorption policy, even though it does not sound like one.</li>
-  </ol>
-</div>
-
----
-
-<span id="limits"></span>
-
-## 7. What this analysis cannot establish
-
-Three limits. First, twenty-two interviews in six firms across three Member States is not a representative sample of the ten strategic sectors. The paper's claims about C1 to C4 are strongest for Cluster 5 (Climate, Energy and Mobility) and progressively weaker as we extrapolate to the other nine. Second, the interviews rest on executive self-report. Executives have reasons to name management time as binding (it transfers responsibility to the EU's regulatory environment rather than to their own choices). We triangulate against firm documents where we can, and the pattern survives triangulation, but the self-report direction of the bias is worth naming. Third, we do not observe the counterfactual. We cannot show that reducing CSRD reporting load would in fact accelerate AI absorption. That is a prediction, and the measurement instrument proposed in Section 7 is designed to test it.
+Hansen and Haas (2001) and Ocasio (1997) established the attention-based view of the firm: executives, like any other actor, allocate a finite stock of attention across a competing set of demands, and what they do not attend to does not get decided. Van den Steen (2017) formalised the argument in relation to new technology adoption, showing that under finite attention a technology whose adoption requires senior-level decision work will be deferred past the point of value destruction if its urgency does not displace the standing agenda. The AI adoption literature has only lightly touched this. Benner and Tushman (2003) and Christensen (1997, revisited in 2015) treated attention as part of the broader organisational-inertia story; nobody, to our knowledge, has measured management time explicitly as a determinant of AI absorption in European industry. The measurement instrument proposed in the next chapter follows directly from this gap.
 
 ---
 
@@ -653,46 +605,35 @@ Four implications, one per component plus one on the measurement question.
 
 ---
 
-<span id="further"></span>
-
-## 9. Further research
-
-Three lines extend the paper. First, the Lab proposes a Cluster-5-wide absorption index as an annex to the Eurostat ICT survey, covering process restructuring, role redefinition, procurement adjustment and measurement dashboard, which would let the Commission read absorption directly rather than infer it from use. We are in discussion with the European Centre for the Development of Vocational Training (Cedefop) on hosting the pilot. Second, the Lab is in design on an attention measurement study for Cluster 5 executives, borrowing instruments from the clinical attention literature (Robertson et al., 1997) adapted for executive weekly diaries, which would test the Section 4.5 hypothesis against observable measurement rather than self-report. Third, a comparative extension to Clusters 4 (Digital, Industry, Space) and 6 (Food, Bioeconomy, Natural Resources, Agriculture and Environment) is needed to test whether the C1–C4 decomposition travels across the nine remaining strategic sectors. The Lab is actively seeking consortium partners for all three lines; see <a href="/for-consortia">For Consortia</a>.
-
----
-
-<span id="refs"></span>
-
-
----
-
 <span id="outlook"></span>
 
-## 10. What's in store for 2027
+## 9. What's in store for 2027
 
 <p class="paper-lead">Four developments that will shape AI &amp; Digital through 2027.</p>
 
-### 10.1 EU AI Act high-risk tier enforcement begins
+### 9.1 EU AI Act high-risk tier enforcement begins
 
 August 2026 was the formal start date for high-risk AI system obligations under the EU AI Act. 2027 is the first full operational year of enforcement. Expect: the first formal AI Office compliance notices, the first corrective actions against named firms, and the first formal sector-specific guidance for energy, mobility and manufacturing (per Commission draft timelines). The compliance-budget constraint this Report identifies becomes acutely visible in Q2–Q3 2027.
 
-### 10.2 EU AI adoption gap closes slightly, or widens further
+### 9.2 EU AI adoption gap closes slightly, or widens further
 
 The Commission's 2027 AI Watch figures (released roughly March 2028) will show whether the strategic-sectors gap narrowed or widened further. Our prior, based on the four-component decomposition in Chapter 6, is that it widens further absent policy intervention on the management-time constraint. Expect: a 2027 gap of 3-4 percentage points (vs. 2 points in 2026). This would be an uncomfortable result for the Commission but a vindication of the Report's framework.
 
-### 10.3 Generative AI enterprise adoption passes an inflection point
+### 9.3 Generative AI enterprise adoption passes an inflection point
 
 Enterprise adoption of generative AI tools (Copilot, Workspace AI, OpenAI enterprise) through 2026 was broad but shallow. In 2027 the shallow becomes deep for the firms that have made the absorption-side investments (process restructuring, role redefinition, measurement dashboards). Expect the first clearly-measured productivity gains at specific firms (Walmart, JPMorgan, Siemens are the most-watched). The macro productivity statistic probably moves measurably in 2028 or 2029, not 2027.
 
-### 10.4 Data-centre electricity consumption becomes a policy issue
+### 9.4 Data-centre electricity consumption becomes a policy issue
 
 By end-2027 data centres and AI are expected to account for roughly 3.5 per cent of global electricity consumption, up from about 2 per cent today. In jurisdictions where grid capacity is tight (Ireland, Netherlands, parts of Virginia), this becomes a political question. Expect new siting moratoria, on-site renewable requirements, and the first state-level AI-specific electricity tariffs. The Lab's tracker on "More than it can plug in" will follow this; see <a href="/insight-more-than-it-can-plug-in">/insight-more-than-it-can-plug-in</a>.
 
-### 10.5 Direction: management-time as a policy variable
+### 9.5 Direction: management-time as a policy variable
 
 The Report's binding finding — that management time is the binding constraint on absorption in Cluster 5 strategic sectors — will, if the follow-up measurement instrument the Lab is designing proves it out, enter the policy vocabulary in 2027. Expect the first explicit Commission-level recognition that CSRD simplification, Directorate-General supervisory consolidation and reporting cadence reduction are AI-adoption policies. This is a slow shift; call it directional rather than near-certain.
 
 ---
+
+<span id="refs"></span>
 
 ## References
 
@@ -708,6 +649,7 @@ The Report's binding finding — that management time is the binding constraint 
   <p>European Commission. (2026b). <em>Sector-specific guidance for high-risk AI systems: Energy, mobility, manufacturing</em>. AI Office draft, December 2026.</p>
   <p>Hansen, M. T., &amp; Haas, M. R. (2001). <em>Competing for attention in knowledge markets</em>. Administrative Science Quarterly, 46(1), 1–28.</p>
   <p>McKinsey &amp; Company. (2025). <em>The state of AI in 2025: Global Survey</em>. McKinsey Global Institute.</p>
+  <p>OECD. (2026). <em>AI and the labour market: Exposure, augmentation and displacement</em>. OECD Publishing, Paris.</p>
   <p>Ocasio, W. (1997). <em>Towards an attention-based view of the firm</em>. Strategic Management Journal, 18(S1), 187–206.</p>
   <p>Robertson, I. H., Manly, T., Andrade, J., Baddeley, B. T., &amp; Yiend, J. (1997). <em>"Oops!": Performance correlates of everyday attentional failures in traumatic brain injured and normal subjects</em>. Neuropsychologia, 35(6), 747–758.</p>
   <p>Teece, D. J. (2007). <em>Explicating dynamic capabilities: The nature and microfoundations of (sustainable) enterprise performance</em>. Strategic Management Journal, 28(13), 1319–1350. https://doi.org/10.1002/smj.640</p>
