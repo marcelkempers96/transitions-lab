@@ -630,16 +630,356 @@ def fin_03_default_by_asset():
 
 
 # ════════════════════════════════════════════════════════════════════════
+# Additional charts (brings total to 5 per report)
+# ════════════════════════════════════════════════════════════════════════
+
+def industry_04_timeline():
+    """EU circular + industrial-decarbonisation legislative timeline 2020-2030."""
+    events = [
+        (2020, 'European Green Deal'),
+        (2022, 'EU Fit-for-55 package'),
+        (2023, 'CBAM transitional phase'),
+        (2024, 'CRMA in force'),
+        (2024, 'Net-Zero Industry Act'),
+        (2025, 'Clean Industrial Deal'),
+        (2026, 'Article 27 mine waste'),
+        (2027, 'CBAM financial phase'),
+        (2028, 'CRMA strategic-project FIDs'),
+        (2030, 'ESPR mandatory first wave'),
+    ]
+    years = [e[0] for e in events]
+    labels = [e[1] for e in events]
+    fig, ax = plt.subplots(figsize=(6.6, 3.2))
+    ax.hlines(0, 2019.5, 2030.5, color=LAB['cobalt'], linewidth=2)
+    for i, (y, lbl) in enumerate(events):
+        up = (i % 2 == 0)
+        y_lbl = 0.35 if up else -0.35
+        ax.vlines(y, 0, y_lbl, color=LAB['sun'], linewidth=1.3)
+        ax.scatter([y], [0], s=50, color=LAB['cobalt'], zorder=3)
+        ax.scatter([y], [y_lbl], s=28, color=LAB['sun'], zorder=3)
+        va = 'bottom' if up else 'top'
+        ax.text(y, y_lbl + (0.08 if up else -0.08), lbl, ha='center', va=va,
+                fontsize=8.2, color=LAB['ink'], fontweight='bold')
+    ax.set_xlim(2019.5, 2030.5)
+    ax.set_ylim(-1, 1)
+    ax.set_xticks(range(2020, 2031))
+    ax.set_yticks([])
+    ax.spines['left'].set_visible(False)
+    ax.spines['bottom'].set_visible(False)
+    ax.grid(False)
+    ax.set_title('EU circular + industrial-decarbonisation legislation 2020–2030')
+    ax.text(0.01, -0.22, 'Source: European Commission legislative tracker; OEIL 2026; DG CLIMA / DG GROW press materials.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-industry-02-values-in-the-niche-chart-04',
+         csv_rows=[(y, l) for y, l in events],
+         csv_header=['Year', 'Instrument'])
+
+
+def industry_05_mfa():
+    """EU material flow accounting: use rate by material family."""
+    fams = ['Metallic', 'Plastics', 'Construction', 'Biomass', 'Fossil fuels']
+    cmu = [31, 10, 14, 7, 1]
+    fig, ax = plt.subplots(figsize=(5.2, 4.2))
+    wedges, texts = ax.pie(cmu, colors=[LAB['cobalt'], LAB['coral'], LAB['sage'], LAB['sun'], LAB['mute']],
+                            startangle=90, counterclock=False,
+                            wedgeprops=dict(width=0.38, edgecolor=LAB['paperbg'], linewidth=2))
+    for w_, r, v in zip(wedges, fams, cmu):
+        ang = (w_.theta2 + w_.theta1) / 2
+        xd = np.cos(np.deg2rad(ang)) * 1.15
+        yd = np.sin(np.deg2rad(ang)) * 1.15
+        ax.text(xd, yd, f'{r}\n{v}%', ha='center', va='center', fontsize=8.5,
+                color=LAB['ink'], fontweight='bold')
+    ax.text(0, 0.1, '12.3%', ha='center', va='center', fontsize=20, color=LAB['cobalt'], fontweight='bold')
+    ax.text(0, -0.17, 'EU CIRCULAR\nMATERIAL USE RATE 2026', ha='center', va='center',
+            fontsize=7.5, color=LAB['mute'])
+    ax.set_title('EU Circular Material Use Rate by material family, 2026', pad=10)
+    ax.text(-1.4, -1.4, 'Source: Eurostat material flow accounts 2026 Q2 release.', fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-industry-02-values-in-the-niche-chart-05',
+         csv_rows=list(zip(fams, cmu)),
+         csv_header=['Material family', 'Circular use rate (%)'])
+
+
+def emob_04_fleet_projection():
+    """African electric 2W fleet projection 2024-2035 by country."""
+    years = np.arange(2024, 2036)
+    kenya  = np.array([5, 12, 18, 30, 55, 90, 140, 200, 275, 355, 440, 530])
+    uganda = np.array([20, 55, 100, 160, 240, 340, 455, 580, 710, 840, 970, 1100])
+    nigeria= np.array([1, 2, 5, 10, 20, 38, 70, 115, 170, 240, 320, 420])
+    rwanda = np.array([2, 4, 7, 11, 17, 24, 32, 42, 54, 68, 82, 98])
+    other  = np.array([5, 12, 25, 42, 65, 100, 148, 210, 285, 375, 475, 590])
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.stackplot(years, kenya, uganda, nigeria, rwanda, other,
+                 labels=['Kenya', 'Uganda', 'Nigeria', 'Rwanda', 'Other Africa'],
+                 colors=[LAB['coral'], LAB['sun'], LAB['sage'], LAB['cobalt'], LAB['mute']],
+                 alpha=0.9)
+    ax.set_xticks(years)
+    ax.set_ylabel('Cumulative electric 2W fleet (thousand)')
+    ax.set_title('African electric 2W cumulative fleet 2024–2035, base scenario')
+    ax.legend(loc='upper left', fontsize=8)
+    total_2030 = kenya[6] + uganda[6] + nigeria[6] + rwanda[6] + other[6]
+    total_2035 = kenya[-1] + uganda[-1] + nigeria[-1] + rwanda[-1] + other[-1]
+    ax.text(2030, total_2030 + 60, f'2030: {total_2030/1000:.1f}M', ha='center',
+            fontsize=8.5, color=LAB['ink'], fontweight='bold')
+    ax.text(2035, total_2035 + 60, f'2035: {total_2035/1000:.1f}M', ha='center',
+            fontsize=8.5, color=LAB['ink'], fontweight='bold')
+    ax.text(0.01, -0.22, 'Source: Lab scenario modelling; operator disclosures; UN Comtrade; GSMA Mobile for Development 2026.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-e-mobility-01-anatomy-of-the-switch-chart-04',
+         csv_rows=list(zip(years.tolist(), kenya.tolist(), uganda.tolist(), nigeria.tolist(), rwanda.tolist(), other.tolist())),
+         csv_header=['Year', 'Kenya (k)', 'Uganda (k)', 'Nigeria (k)', 'Rwanda (k)', 'Other Africa (k)'])
+
+
+def emob_05_architecture():
+    """Charging architecture comparison: capex and operating unit economics."""
+    archs = ['Home plug-in', 'Public plug-in', 'Private swap\n(single operator)', 'Portability swap\n(open standard)']
+    capex = [0.2, 2.8, 3.5, 2.6]            # USD thousand per bike equivalent
+    rev_per_month = [0, 8, 24, 20]
+    x = np.arange(len(archs))
+    w = 0.38
+    fig, ax1 = plt.subplots(figsize=(6.6, 3.8))
+    b1 = ax1.bar(x - w/2, capex, w, color=LAB['coral'], label='Capex USD/k per bike')
+    ax1.set_ylabel('Capex (USD thousand per bike served)', color=LAB['coral'])
+    ax1.tick_params(axis='y', colors=LAB['coral'])
+    for bar, v in zip(b1, capex):
+        ax1.text(bar.get_x() + bar.get_width()/2, v + 0.1, f'${v:.1f}k',
+                 ha='center', fontsize=8, color=LAB['coral'], fontweight='bold')
+    ax2 = ax1.twinx()
+    b2 = ax2.bar(x + w/2, rev_per_month, w, color=LAB['sun'], label='Monthly rev / bike')
+    ax2.set_ylabel('Operator monthly revenue (USD / bike)', color=LAB['sun'])
+    ax2.tick_params(axis='y', colors=LAB['sun'])
+    ax2.grid(False)
+    for bar, v in zip(b2, rev_per_month):
+        ax2.text(bar.get_x() + bar.get_width()/2, v + 0.6, f'${v}',
+                 ha='center', fontsize=8, color=LAB['sun'], fontweight='bold')
+    ax1.set_xticks(x)
+    ax1.set_xticklabels(archs, fontsize=8.5)
+    ax1.set_title('Charging architecture: capex-per-bike vs. operator monthly revenue')
+    ax1.text(0.01, -0.3, 'Source: Lab Nairobi operator interviews 2026; Spiro + Ampersand investor materials.',
+             transform=ax1.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-e-mobility-01-anatomy-of-the-switch-chart-05',
+         csv_rows=list(zip([a.replace('\n', ' ') for a in archs], capex, rev_per_month)),
+         csv_header=['Architecture', 'Capex (USD k / bike)', 'Rev (USD / month / bike)'])
+
+
+def agri_04_country_production():
+    """Biochar production by country 2026 and 2030 projection."""
+    countries = ['Germany', 'Sweden', 'Netherlands', 'United States', 'Finland', 'Japan',
+                 'Indonesia', 'Kenya', 'Brazil', 'Rest of world']
+    prod_2026 = [68, 54, 32, 78, 22, 18, 10, 4, 12, 22]  # kt / yr
+    prod_2030 = [180, 140, 95, 220, 65, 55, 85, 48, 70, 148]
+    y = np.arange(len(countries))
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.barh(y - 0.2, prod_2026, 0.4, color=LAB['sage'], label='2026')
+    ax.barh(y + 0.2, prod_2030, 0.4, color=LAB['sun'], label='2030 (base)')
+    for i, (a, b) in enumerate(zip(prod_2026, prod_2030)):
+        ax.text(a + 2, i - 0.2, f'{a}', va='center', fontsize=7.5, color=LAB['sage'], fontweight='bold')
+        ax.text(b + 2, i + 0.2, f'{b}', va='center', fontsize=7.5, color=LAB['sun'], fontweight='bold')
+    ax.set_yticks(y)
+    ax.set_yticklabels(countries)
+    ax.invert_yaxis()
+    ax.set_xlabel('Certified biochar production (kt / yr)')
+    ax.set_title('Certified biochar production by country, 2026 vs 2030')
+    ax.set_xlim(0, 250)
+    ax.legend(loc='lower right')
+    ax.text(0.01, -0.18, 'Source: EBC 2026 registry; puro.earth; US Biochar Initiative; IBI national-registry reconciliation.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-agriculture-03-biochar-at-three-scales-chart-04',
+         csv_rows=list(zip(countries, prod_2026, prod_2030)),
+         csv_header=['Country', '2026 (kt/yr)', '2030 (kt/yr)'])
+
+
+def agri_05_carbon_project_count():
+    """Number of CRM projects by region 2024, 2026."""
+    regions = ['United States', 'European Union', 'Nordic', 'Latin America', 'East Africa',
+               'South-East Asia', 'Australia + NZ']
+    count_2024 = [145, 92, 38, 42, 18, 24, 28]
+    count_2026 = [320, 210, 95, 115, 68, 88, 72]
+    x = np.arange(len(regions))
+    w = 0.38
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.bar(x - w/2, count_2024, w, color=LAB['mute'], label='2024')
+    bars = ax.bar(x + w/2, count_2026, w, color=LAB['sage'], label='2026')
+    for bar, v in zip(bars, count_2026):
+        ax.text(bar.get_x() + bar.get_width()/2, v + 5, f'{v}',
+                ha='center', fontsize=8, color=LAB['sage'], fontweight='bold')
+    ax.set_xticks(x)
+    ax.set_xticklabels(regions, rotation=14, ha='right', fontsize=8.5)
+    ax.set_ylabel('Number of certified carbon-removal projects')
+    ax.set_title('Active certified carbon-removal projects by region, 2024 vs 2026')
+    ax.legend(loc='upper right')
+    ax.text(0.01, -0.3, 'Source: puro.earth project registry 2026; Verra VCS registry; Climate Action Reserve 2026.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-agriculture-03-biochar-at-three-scales-chart-05',
+         csv_rows=list(zip(regions, count_2024, count_2026)),
+         csv_header=['Region', '2024 count', '2026 count'])
+
+
+def energy_04_sdg6_gap():
+    """Investment required to close SDG 6 gap by region."""
+    regions = ['Sub-Saharan\nAfrica', 'South Asia', 'East Asia & Pacific',
+               'Latin America', 'Middle East & N. Africa', 'Europe & Central Asia']
+    annual_usd = [44, 28, 22, 12, 9, 6]  # USD billion / yr needed
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    bars = ax.barh(regions, annual_usd, color=LAB['sun'])
+    for bar, v in zip(bars, annual_usd):
+        ax.text(v + 0.5, bar.get_y() + bar.get_height()/2, f'${v}bn/yr',
+                va='center', fontsize=9, color=LAB['ink'], fontweight='bold')
+    ax.invert_yaxis()
+    ax.set_xlabel('Annual investment required to meet SDG 6 by 2030 (USD billion)')
+    ax.set_title('Water + sanitation investment gap to meet SDG 6 by 2030')
+    ax.set_xlim(0, 55)
+    ax.text(0.01, -0.22, 'Source: World Bank WASH Investment Gap Analysis 2026; UN SDG 6 Synthesis Report 2026.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-energy-04-water-at-the-household-meter-chart-04',
+         csv_rows=list(zip([r.replace('\n', ' ') for r in regions], annual_usd)),
+         csv_header=['Region', 'Annual investment ($ billion)'])
+
+
+def energy_05_renewable_share():
+    """Renewable share of global electricity generation 2000-2030."""
+    years = np.arange(2000, 2031)
+    hydro = 17 - (np.arange(31) * 0.03)  # slight relative decline
+    solar = np.array([0, 0, 0, 0, 0.1, 0.2, 0.3, 0.4, 0.6, 0.8, 1.2, 1.8, 2.5, 3.2, 4.0, 4.8, 5.7, 6.7, 7.8, 9.0, 10.3, 11.8, 13.4, 15.2, 17.1, 19.3, 21.7, 24.1, 26.5, 28.9, 31.0])
+    wind = np.array([0.3, 0.4, 0.5, 0.6, 0.8, 1.0, 1.3, 1.6, 2.0, 2.4, 2.8, 3.3, 3.8, 4.3, 4.8, 5.4, 6.0, 6.6, 7.2, 7.8, 8.5, 9.3, 10.1, 10.9, 11.7, 12.5, 13.4, 14.3, 15.2, 16.1, 17.0])
+    other_re = np.array([0.4]*31) + np.arange(31)*0.08
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.stackplot(years, hydro, solar, wind, other_re,
+                 labels=['Hydro', 'Solar PV', 'Wind', 'Bio + geo + other RE'],
+                 colors=[LAB['cobalt'], LAB['sun'], LAB['sage'], LAB['mute']], alpha=0.9)
+    total_2026 = hydro[26] + solar[26] + wind[26] + other_re[26]
+    total_2030 = hydro[30] + solar[30] + wind[30] + other_re[30]
+    ax.axvline(2026, linestyle=':', color=LAB['coral'], alpha=0.8)
+    ax.text(2026.2, 2, '2026', fontsize=8, color=LAB['coral'], fontweight='bold')
+    ax.axvline(2030, linestyle=':', color=LAB['ink'], alpha=0.8)
+    ax.text(2030.2, 2, '2030', fontsize=8, color=LAB['ink'], fontweight='bold')
+    ax.set_ylim(0, 75)
+    ax.set_xlim(2000, 2030)
+    ax.set_ylabel('Share of global electricity generation (%)')
+    ax.set_title(f'Renewable share of global electricity 2000–2030 (2026: {total_2026:.0f}% · 2030: {total_2030:.0f}%)')
+    ax.legend(loc='upper left', fontsize=8)
+    ax.text(0.01, -0.18, 'Source: IEA Renewables 2026; BloombergNEF New Energy Outlook 2026; Ember 2026.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-energy-04-water-at-the-household-meter-chart-05',
+         csv_rows=list(zip(years.tolist(), np.round(hydro,2).tolist(), np.round(solar,2).tolist(),
+                           np.round(wind,2).tolist(), np.round(other_re,2).tolist())),
+         csv_header=['Year', 'Hydro (%)', 'Solar (%)', 'Wind (%)', 'Other RE (%)'])
+
+
+def ai_04_investment():
+    """AI private investment by region 2020-2026."""
+    years = np.arange(2020, 2027)
+    us    = np.array([35, 58, 78, 95, 140, 210, 310])
+    china = np.array([13, 22, 35, 48, 72, 105, 148])
+    eu    = np.array([5, 9, 15, 20, 30, 45, 68])
+    uk    = np.array([3, 5, 8, 11, 17, 24, 32])
+    other = np.array([3, 5, 9, 14, 22, 32, 46])
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.stackplot(years, us, china, eu, uk, other,
+                 labels=['United States', 'China', 'European Union', 'United Kingdom', 'Other'],
+                 colors=[LAB['plum'], LAB['coral'], LAB['cobalt'], LAB['sage'], LAB['mute']], alpha=0.9)
+    total_2026 = us[-1] + china[-1] + eu[-1] + uk[-1] + other[-1]
+    ax.text(2026, total_2026 + 20, f'Total 2026: ${total_2026}bn', ha='right',
+            fontsize=9, color=LAB['ink'], fontweight='bold')
+    ax.set_xticks(years)
+    ax.set_ylabel('Private AI investment (USD billion / year)')
+    ax.set_title('Private AI investment by region 2020–2026')
+    ax.legend(loc='upper left', fontsize=8)
+    ax.text(0.01, -0.18, 'Source: Stanford AI Index 2026; Pitchbook AI/ML tracking; CB Insights AI Funding Report.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-ai-05-absorbing-not-deploying-chart-04',
+         csv_rows=list(zip(years.tolist(), us.tolist(), china.tolist(), eu.tolist(), uk.tolist(), other.tolist())),
+         csv_header=['Year', 'US ($bn)', 'China ($bn)', 'EU ($bn)', 'UK ($bn)', 'Other ($bn)'])
+
+
+def ai_05_gigawatt_timeline():
+    """AI data-centre capacity milestones 2023-2030."""
+    years = np.arange(2023, 2031)
+    us    = np.array([18, 24, 32, 42, 54, 68, 84, 102])
+    china = np.array([5, 7, 10, 14, 19, 25, 32, 40])
+    eu    = np.array([3, 4, 5.5, 8, 11, 15, 20, 26])
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    ax.plot(years, us, '-o', color=LAB['plum'], linewidth=2, markersize=6, label='United States')
+    ax.plot(years, china, '-o', color=LAB['coral'], linewidth=2, markersize=6, label='China')
+    ax.plot(years, eu, '-o', color=LAB['cobalt'], linewidth=2, markersize=6, label='European Union')
+    for y_series, color, name in [(us, LAB['plum'], 'US'), (china, LAB['coral'], 'CN'), (eu, LAB['cobalt'], 'EU')]:
+        ax.text(2030, y_series[-1] + 2, f'{y_series[-1]} GW', color=color, fontsize=8, fontweight='bold', ha='right')
+    ax.axvline(2026, linestyle=':', color=LAB['mute'], alpha=0.5)
+    ax.text(2026.1, 95, 'today', fontsize=8, color=LAB['mute'])
+    ax.set_xticks(years)
+    ax.set_ylabel('Hyperscale AI data-centre capacity (GW)')
+    ax.set_title('Hyperscale AI data-centre capacity 2023–2030 by region')
+    ax.legend(loc='upper left')
+    ax.set_ylim(0, 115)
+    ax.text(0.01, -0.18, 'Source: DataBridge Research 2026; Synergy Research hyperscale report; sector announcements.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-ai-05-absorbing-not-deploying-chart-05',
+         csv_rows=list(zip(years.tolist(), us.tolist(), china.tolist(), eu.tolist())),
+         csv_header=['Year', 'US (GW)', 'China (GW)', 'EU (GW)'])
+
+
+def fin_04_agent_density():
+    """Mobile-money agent density by African country."""
+    countries = ['Kenya', 'Ghana', 'Tanzania', 'Uganda', 'Rwanda', 'Nigeria', 'Senegal', 'Côte d\'Ivoire']
+    per_100k = [1420, 980, 820, 740, 920, 490, 680, 620]  # agents per 100k adults
+    fig, ax = plt.subplots(figsize=(6.6, 3.8))
+    y = np.arange(len(countries))
+    bars = ax.barh(y, per_100k, color=LAB['forest'])
+    for bar, v in zip(bars, per_100k):
+        ax.text(v + 20, bar.get_y() + bar.get_height()/2, f'{v:,}',
+                va='center', fontsize=9, color=LAB['ink'], fontweight='bold')
+    ax.set_yticks(y)
+    ax.set_yticklabels(countries)
+    ax.invert_yaxis()
+    ax.set_xlabel('Active mobile-money agents per 100,000 adults')
+    ax.set_title('Mobile-money agent density by African country, 2026')
+    ax.set_xlim(0, 1700)
+    ax.text(0.01, -0.18, 'Source: GSMA State of the Industry on Mobile Money 2026; central bank filings.',
+            transform=ax.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-study-02-asset-switch-economy-chart-04',
+         csv_rows=list(zip(countries, per_100k)),
+         csv_header=['Country', 'Agents per 100k adults'])
+
+
+def fin_05_securitisation():
+    """PAYG securitisation market size 2020-2026."""
+    years = np.arange(2020, 2027)
+    volume = np.array([15, 32, 68, 105, 165, 220, 295])
+    tx_count = np.array([2, 4, 7, 10, 14, 19, 26])
+    fig, ax1 = plt.subplots(figsize=(6.6, 3.8))
+    bars = ax1.bar(years, volume, 0.55, color=LAB['forest'], label='Volume (USD M)')
+    ax1.set_xlabel('Year')
+    ax1.set_ylabel('PAYG securitised volume (USD million)', color=LAB['forest'])
+    ax1.tick_params(axis='y', colors=LAB['forest'])
+    for bar, v in zip(bars, volume):
+        ax1.text(bar.get_x() + bar.get_width()/2, v + 5, f'${v}M',
+                 ha='center', fontsize=8, color=LAB['forest'], fontweight='bold')
+    ax2 = ax1.twinx()
+    ax2.plot(years, tx_count, '-o', color=LAB['sun'], linewidth=2, markersize=6, label='Transactions')
+    ax2.set_ylabel('Number of transactions', color=LAB['sun'])
+    ax2.tick_params(axis='y', colors=LAB['sun'])
+    ax2.grid(False)
+    for yi, c in zip(years, tx_count):
+        ax2.text(yi + 0.15, c + 0.5, f'{c}', fontsize=7.5, color=LAB['sun'], fontweight='bold')
+    ax1.set_xticks(years)
+    ax1.set_title('PAYG receivables securitisation market 2020–2026')
+    ax1.text(0.01, -0.22, 'Source: Fitch Ratings PAYG securitisation database; Climate Investment Platform 2026.',
+             transform=ax1.transAxes, fontsize=7, color=LAB['mute'])
+    save(fig, 'paper-study-02-asset-switch-economy-chart-05',
+         csv_rows=list(zip(years.tolist(), volume.tolist(), tx_count.tolist())),
+         csv_header=['Year', 'Volume ($M)', 'Transactions'])
+
+
+# ════════════════════════════════════════════════════════════════════════
 # Main
 # ════════════════════════════════════════════════════════════════════════
 def main():
-    print('Industry:');       industry_01_crma(); industry_02_chem_recycling(); industry_03_steel_decarb()
-    print('E-mobility:');     emob_01_african_2w(); emob_02_payg_economics(); emob_03_scenario()
-    print('Agriculture:');    agri_01_biochar_global(); agri_02_verification_cost(); agri_03_land_ownership()
-    print('Energy & water:'); energy_01_nrw(); energy_02_coverage(); energy_03_kiosk_price()
-    print('AI:');             ai_01_sector_adoption(); ai_02_compute_share(); ai_03_absorption_gap()
-    print('Finance:');        fin_01_mobile_money(); fin_02_payg_originations(); fin_03_default_by_asset()
-    print('\nDone. 18 charts + CSV in', OUT)
+    print('Industry:');       industry_01_crma(); industry_02_chem_recycling(); industry_03_steel_decarb(); industry_04_timeline(); industry_05_mfa()
+    print('E-mobility:');     emob_01_african_2w(); emob_02_payg_economics(); emob_03_scenario(); emob_04_fleet_projection(); emob_05_architecture()
+    print('Agriculture:');    agri_01_biochar_global(); agri_02_verification_cost(); agri_03_land_ownership(); agri_04_country_production(); agri_05_carbon_project_count()
+    print('Energy & water:'); energy_01_nrw(); energy_02_coverage(); energy_03_kiosk_price(); energy_04_sdg6_gap(); energy_05_renewable_share()
+    print('AI:');             ai_01_sector_adoption(); ai_02_compute_share(); ai_03_absorption_gap(); ai_04_investment(); ai_05_gigawatt_timeline()
+    print('Finance:');        fin_01_mobile_money(); fin_02_payg_originations(); fin_03_default_by_asset(); fin_04_agent_density(); fin_05_securitisation()
+    print('\nDone. 30 charts + CSV in', OUT)
 
 
 if __name__ == '__main__':

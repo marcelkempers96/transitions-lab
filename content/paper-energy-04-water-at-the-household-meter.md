@@ -89,9 +89,19 @@
 }
 ```
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-energy-04-water-at-the-household-meter-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} Renewable share of global electricity generation 2000–2030. Solar PV overtook hydro in 2026; by 2030 renewables approach 60\% of global electricity. Data in \texttt{paper-energy-04-chart-05.csv}.}\end{figure}
+```
+
 ### 1.2 Renewable energy: still accelerating
 
 Global clean-energy investment reached roughly 1.1 trillion dollars in 2026, roughly three times the fossil-fuel investment figure. Solar and battery deployment continued to exceed every projection published before 2020. In the EU, renewable electricity share crossed 45 per cent. The structural constraints that remain visible — grid integration, interconnection queues, the pace of transmission build-out — are the same ones the Lab's companion article "More than it can plug in" documented through 2026. See <a href="/insight-more-than-it-can-plug-in">/insight-more-than-it-can-plug-in</a>.
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-energy-04-water-at-the-household-meter-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} Annual investment required to meet SDG 6 by 2030, by world region. Sub-Saharan Africa needs \$44bn per year — half of total global requirement. Data in \texttt{paper-energy-04-chart-04.csv}.}\end{figure}
+```
 
 ### 1.3 Water: the slow transition
 

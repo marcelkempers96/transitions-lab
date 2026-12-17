@@ -95,6 +95,11 @@ The constraint is not demand; voluntary buyers (Microsoft, Stripe, Frontier) hav
   <p>A Pyropower kiln on Lombok produces 30–80 kg of biochar per run from woody residues and coconut shells. The binding constraint is not the chemistry or the capital; it is a lemons problem in the village-level transaction, which the Lab is addressing through an association-led certification protocol run by local farmers' cooperatives. Full case at <a href="/case-pyropower">/case-pyropower</a>.</p>
 </div>
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} Certified biochar production by country, 2026 vs 2030 base scenario. US, Germany and Sweden lead today; smallholder-origin growth comes from Indonesia and Kenya. Data in \texttt{paper-agriculture-03-chart-04.csv}.}\end{figure}
+```
+
 ### 1.3 The Carbon Removal and Carbon Farming Regulation
 
 The CRCF, adopted in late 2024 and operational in 2026, is Europe's first attempt to put a regulatory floor under carbon-removal and carbon-farming certification. Four methodologies were certified first: permanent carbon removal (DACS, biochar, enhanced rock weathering), carbon farming (soil carbon accumulation), carbon storage in products (long-lived wood), and carbon-farming through reduced emissions (methane in livestock, nitrous oxide in fertiliser). The methodology-writing committees are the operative bodies through 2027. A biochar farmer in Poland and a biochar kiln operator in Lombok will eventually, in principle, be able to sell into the same system — though the per-tonne transaction costs remain prohibitive for the smaller operator without the cooperative aggregation the Lab is piloting.
@@ -194,6 +199,11 @@ Certified biochar production globally reached roughly 320,000 tonnes in 2026 (Eu
 
 ```{=latex}
 \begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} Global certified biochar production 2022–2030, scenario band. Base case reaches ~1.2 Mt by 2030, over 3× the 2026 level; Lab modelling pins the upper bound at ~1.75 Mt if smallholder aggregation matures. Data in \texttt{paper-agriculture-03-chart-01.csv}.}\end{figure}
+```
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} Active certified carbon-removal projects by region, 2024 vs 2026. US and EU still dominate project counts; East Africa and SE Asia nearly triple in two years. Data in \texttt{paper-agriculture-03-chart-05.csv}.}\end{figure}
 ```
 
 ### 2.5 Carbon-farming economics: the per-tonne verification cost

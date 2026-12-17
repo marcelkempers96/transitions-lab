@@ -106,6 +106,11 @@ Global hyperscale data-centre capacity grew approximately 22 per cent in 2026. M
 }
 ```
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} Private AI investment by region 2020–2026. The US holds roughly 55\% of global AI investment; China 25\%; the EU 12\%. Data in \texttt{paper-ai-05-chart-04.csv}.}\end{figure}
+```
+
 ### 1.4 Generative AI: the labour-market question
 
 OpenAI, Anthropic and Google DeepMind each released materially more capable models through 2026 (GPT-5, Claude 5, Gemini 2.5). Enterprise adoption through API and partnership channels (Microsoft Copilot, Google Workspace AI, OpenAI's enterprise products) accelerated. The labour-market question — which tasks are being displaced, which augmented, which unchanged — is actively measured by the OECD, BLS and ONS. The 2026 OECD AI and Labour report put the share of jobs with "high AI exposure" at 27 per cent across OECD economies, roughly stable since 2024.
@@ -201,6 +206,11 @@ In 2026 the geography of AI compute is still highly concentrated. Hyperscale dat
 
 ```{=latex}
 \begin{figure}[htb]\centering\includegraphics[width=0.78\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} Global hyperscale AI compute capacity by region, 2026 (42 GW installed). US and China together hold 76\%; the EU holds 13\%. Data in \texttt{paper-ai-05-chart-02.csv}.}\end{figure}
+```
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} Hyperscale AI data-centre capacity 2023–2030 by region. US pulls ahead sharply; EU grows but stays well below the US and China. Data in \texttt{paper-ai-05-chart-05.csv}.}\end{figure}
 ```
 
 ### 2.6 Cluster 5 firm archetypes

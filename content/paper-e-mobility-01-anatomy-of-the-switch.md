@@ -175,6 +175,11 @@ The informal transport labour force that owns and operates the overwhelming majo
 
 ## 2. The electric two-wheeler as the fastest-moving transition
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} African electric 2W cumulative fleet 2024–2035 under the base scenario. Uganda-led today; Kenya and Nigeria catch up by 2030; total fleet reaches ~2.7M by 2035. Data in \texttt{paper-e-mobility-01-chart-04.csv}.}\end{figure}
+```
+
 ### 2.1 Why the two-wheeler, and not the car
 
 In the global south, the transport transition is a two-wheeler story before it is a car story. India added about 1.9 million electric two-wheelers in 2026 against roughly 145,000 electric passenger cars. Vietnam's share of two-wheeler electrification exceeds its share of car electrification by more than an order of magnitude. Indonesia, Thailand, the Philippines follow the same pattern. The reason is structural: two-wheelers in the global south are fleet-owned by livelihoods, driven intensively (90-150 km per day), fuelled from retail outlets, and renewed every 3-5 years. The electric case closes faster against their operating profile than against any other vehicle class.
@@ -221,6 +226,11 @@ Three distinct swap-network architectures operate across the African market, eac
 **Home-charge model (minority, middle-class).** Riders charge at home overnight on a standard socket. No queue, no subscription, but capped at one shift per day by the single-charge range. Typical charge: 50-80 KES for 70-80 km.
 
 The Lab's position (Chapter 11 Policy Implications) is that a portability standard allowing a rider to switch between networks would be the single intervention with the largest cross-architecture benefit. Kenya NTSA and Rwanda RURA are reported to be exploring this.
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} Charging-architecture economics: capex per bike vs. operator monthly revenue. Portability swap wins on capex-efficiency; private swap wins on revenue per bike. Data in \texttt{paper-e-mobility-01-chart-05.csv}.}\end{figure}
+```
 
 ### 2.6 The informal transport labour market
 

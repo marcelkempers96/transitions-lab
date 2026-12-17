@@ -163,6 +163,11 @@ PAYG receivables have historically been financed by commercial lenders, developm
 }
 ```
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} PAYG receivables securitisation market 2020–2026. Volume grew from \$15M (2020) to \$295M (2026). M-Kopa Q3 2026 facility (\$250M) nearly doubles 2025 volume. Data in \texttt{paper-study-02-chart-05.csv}.}\end{figure}
+```
+
 ### 1.10 What stayed stable
 
 The informal-sector income volatility that is the specific risk the switchable-collateral mechanism was designed to intermediate. The regulatory gap between formal consumer-credit protection and PAYG lending, which remains wide. The fact that no PAYG lender publishes a disputed-lockout rate alongside the default rate. And the structural concentration of PAYG lending in a small number of mobile-money-infrastructure-mature countries. 2027 will test whether the Kenya CMA consultation produces the first formal disclosure regime.
@@ -202,6 +207,11 @@ Mobile-money infrastructure is the pre-condition for PAYG at scale. GSMA 2026 "S
 \begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} Registered mobile-money accounts by region 2020–2026. Sub-Saharan Africa dominates the global count and is still the fastest-growing region in absolute terms. Data in \texttt{paper-study-02-chart-01.csv}.}\end{figure}
 
 \begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} PAYG loan originations by African country 2024–2026. Kenya is the lead market (\$890M in 2026); Nigeria and Ghana follow. Data in \texttt{paper-study-02-chart-02.csv}.}\end{figure}
+```
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} Mobile-money agent density by African country, 2026. Kenya leads with 1,420 agents per 100,000 adults; Nigeria the lowest of the eight at 490. Data in \texttt{paper-study-02-chart-04.csv}.}\end{figure}
 ```
 
 ### 2.5 PAYG product-category economics

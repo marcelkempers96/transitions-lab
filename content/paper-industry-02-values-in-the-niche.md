@@ -196,6 +196,11 @@ A one-line summary of 2026 in this programme: the policy architecture is in plac
 
 ## 2. The circular economy as unifying frame
 
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} EU circular + industrial-decarbonisation legislation 2020–2030. Ten anchor instruments between the European Green Deal (2020) and the ESPR first wave (2030). Timeline in \texttt{paper-industry-02-chart-04.csv}.}\end{figure}
+```
+
 ### 2.1 From waste hierarchy to material flows
 
 The modern European framing of the circular economy traces to three sources. The waste hierarchy, formalised in the Netherlands as Lansink's Ladder in 1979, prioritises prevention and reuse over recycling, with energy recovery and landfill as final steps. The industrial-ecology tradition at Leiden-Delft and in the <em>Journal of Industrial Ecology</em> puts material and energy flows between firms at the centre of analysis. The Ellen MacArthur Foundation's 2013 report "Towards the Circular Economy" translated these ideas into a consultancy-ready framework that European and national policy then adopted. The Commission's 2016 Government-wide Programme for a Circular Economy in the Netherlands [4] and the 2020 EU Circular Economy Action Plan [5] are direct descendants.
@@ -224,6 +229,11 @@ Kalundborg is 50 years old. Its best-known exchanges — the Statoil refinery su
 ### 2.5 Material flow accounting and the circularity indicators that actually matter
 
 The EU's Circular Economy Monitoring Framework defines eleven circularity indicators across four themes: production and consumption, waste management, secondary raw materials, and competitiveness and innovation. The headline indicator is the Circular Material Use Rate (CMU), which this Report cited at 12.3 per cent in 2026 (Chapter 1). Beneath the headline, the picture is more variable. Waste generation per capita: 4,815 kg/capita in 2022 (EU27 average, including mining waste). Recycling rate for municipal waste: 48.8 per cent. Recycling rate for packaging waste: 65 per cent. Secondary raw materials as share of total raw-material input, by material category, ranges from under 2 per cent (critical raw materials) to over 60 per cent (lead, copper, gold). The composite circularity picture is dominated by the sectors that are easy to recycle; the sectors this Report is most concerned with — strategic materials, chemistry, construction — are at the harder end.
+
+
+```{=latex}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} EU Circular Material Use Rate broken down by material family, 2026. Metallic materials lead at 31\%; plastics and construction trail. Data in \texttt{paper-industry-02-chart-05.csv}.}\end{figure}
+```
 
 ### 2.6 Chemical recycling capacity map: where things are being built
 
