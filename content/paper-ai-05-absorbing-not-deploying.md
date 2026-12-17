@@ -192,7 +192,7 @@ The 20 per cent all-firm figure and 18 per cent strategic-sector figure obscure 
 ```
 
 ```{=latex}
-\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} EU AI adoption by sector 2023 vs 2026, Eurostat NACE-level. Telecommunications leads at 42\%; agriculture at 6\%. Four strategic sectors (utility, transport, construction, agriculture) sit below the 20\% EU average. Data in \texttt{paper-ai-05-chart-01.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} EU AI adoption by sector 2023 vs 2026, Eurostat NACE-level. Telecommunications leads at 42\%; agriculture at 6\%. Four strategic sectors (utility, transport, construction, agriculture) sit below the 20\% EU average. Data in \texttt{paper-ai-05-chart-01.csv}.}\end{figure}
 ```
 
 ### 2.5 Compute infrastructure geography
@@ -200,7 +200,7 @@ The 20 per cent all-firm figure and 18 per cent strategic-sector figure obscure 
 In 2026 the geography of AI compute is still highly concentrated. Hyperscale data-centre capacity globally reached 42 GW (installed, DataBridge Research 2026). The United States holds 58 per cent of installed hyperscale capacity, China 18 per cent, the EU 13 per cent (with 60 per cent of EU capacity in Ireland, the Netherlands and Germany), the UK 5 per cent, India 2 per cent, rest of the world 4 per cent. The EU AI Gigafactory programme is expected to add roughly 3-4 GW of AI-specific compute capacity by end-2027, but even at completion European AI compute-per-euro-of-GDP remains below one fifth of the US ratio. The AI absorption gap this Report describes operates upstream of this infrastructure gap: firms that cannot restructure to use models are not yet constrained by compute scarcity.
 
 ```{=latex}
-\begin{figure}[H]\centering\includegraphics[width=0.78\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} Global hyperscale AI compute capacity by region, 2026 (42 GW installed). US and China together hold 76\%; the EU holds 13\%. Data in \texttt{paper-ai-05-chart-02.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=0.78\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} Global hyperscale AI compute capacity by region, 2026 (42 GW installed). US and China together hold 76\%; the EU holds 13\%. Data in \texttt{paper-ai-05-chart-02.csv}.}\end{figure}
 ```
 
 ### 2.6 Cluster 5 firm archetypes
@@ -208,7 +208,7 @@ In 2026 the geography of AI compute is still highly concentrated. Hyperscale dat
 Across the Lab's 22 Cluster 5 interviews five firm archetypes emerge. (A) The integrated utility, 1,000-5,000 staff, strong procurement and safety culture, slow deployment cycles; 3 out of 22. (B) The automotive-adjacent engineering firm, 500-2,000 staff, fast deployment of AI in product features, slow deployment in internal process; 7 out of 22. (C) The grid-operator, 200-1,500 staff, highly regulated, risk-averse, 20-year asset planning; 4 out of 22. (D) The clean-tech scale-up, 50-500 staff, fast on deployment, slow on absorption because management attention is on other growth-stage problems; 5 out of 22. (E) The specialist mobility operator, 100-800 staff, highly variable depending on ownership (PE-owned fastest, family-owned slowest); 3 out of 22. The absorption gap operates differently in each archetype; the Report's main cluster-level finding (that deployment outpaces absorption at roughly 3:1) holds across all five.
 
 ```{=latex}
-\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 4.} The AI deployment–absorption gap by Cluster 5 firm archetype (Lab interview sample, n=22). Deployment runs roughly 3× absorption across all archetypes; the gap is widest at integrated utilities (42\% deployed, 8\% absorbed). Data in \texttt{paper-ai-05-chart-03.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-ai-05-absorbing-not-deploying-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 4.} The AI deployment–absorption gap by Cluster 5 firm archetype (Lab interview sample, n=22). Deployment runs roughly 3× absorption across all archetypes; the gap is widest at integrated utilities (42\% deployed, 8\% absorbed). Data in \texttt{paper-ai-05-chart-03.csv}.}\end{figure}
 ```
 
 ---

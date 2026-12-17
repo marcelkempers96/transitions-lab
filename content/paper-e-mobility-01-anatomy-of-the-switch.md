@@ -107,7 +107,7 @@ The African electric two-wheeler story in 2026 is driven by three forces: urban 
 ```
 
 ```{=latex}
-\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} African 2W market by country 2026: total new units sold (bars, LHS) and electric share of new sales (line, RHS). Uganda has the highest electric share driven by the government-backed Spiro programme; Nigeria has the largest absolute market but the lowest electric uptake. Data in \texttt{paper-e-mobility-01-chart-01.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} African 2W market by country 2026: total new units sold (bars, LHS) and electric share of new sales (line, RHS). Uganda has the highest electric share driven by the government-backed Spiro programme; Nigeria has the largest absolute market but the lowest electric uptake. Data in \texttt{paper-e-mobility-01-chart-01.csv}.}\end{figure}
 ```
 
 ### 1.4 Charging infrastructure: three architectures compete
@@ -227,9 +227,9 @@ The Lab's position (Chapter 11 Policy Implications) is that a portability standa
 The boda-boda, okada, zem, moto-taxi: these are not consumer vehicles. They are the working transport infrastructure of 300 million urban residents across Africa. The rider is self-employed. The vehicle is typically financed through a credit instrument of some kind (PAYG, MFI, SACCO loan, informal ROSCA). The rider's daily net earning is in the range of 800-2,500 Kenyan shillings (or local equivalent) with substantial day-to-day variance. The SACCO (savings and credit co-operative) membership that dominates the Kenyan boda-boda sector is both a credit institution and a regulatory interface — it certifies the rider as entitled to operate in the city centre, it provides a modest emergency-loan function, and it collects a daily contribution. Chapter 8 of this Report takes this up in detail. The important thing for Chapter 2 is to establish that the labour-market structure around the electric transition is distinct from anything in the European transport transition and requires its own analytical treatment.
 
 ```{=latex}
-\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} PAYG e-motorcycle unit economics by country, 24-month lease: weekly rider payment vs. weekly petrol-fuel saving. Positive net benefit where saving exceeds payment; in South Africa the gap is largest against the rider. Data in \texttt{paper-e-mobility-01-chart-02.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} PAYG e-motorcycle unit economics by country, 24-month lease: weekly rider payment vs. weekly petrol-fuel saving. Positive net benefit where saving exceeds payment; in South Africa the gap is largest against the rider. Data in \texttt{paper-e-mobility-01-chart-02.csv}.}\end{figure}
 
-\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 4.} Global 2W market 2024–2035 with scenario band (slow/fast) and electric share trajectory. Base case: 42M units sold in 2035, 50\% electric share. Data in \texttt{paper-e-mobility-01-chart-03.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-e-mobility-01-anatomy-of-the-switch-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 4.} Global 2W market 2024–2035 with scenario band (slow/fast) and electric share trajectory. Base case: 42M units sold in 2035, 50\% electric share. Data in \texttt{paper-e-mobility-01-chart-03.csv}.}\end{figure}
 ```
 
 ---

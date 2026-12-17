@@ -244,6 +244,7 @@
 \usepackage{multicol}
 \setlength{\columnsep}{1.4em}
 \setlength{\columnseprule}{0pt}
+\usepackage{needspace}
 
 % ── Country profile page (Roam-style) ──────────────────────────────────
 % See markdown papers for usage examples. Takes 6 args:
@@ -288,7 +289,10 @@
 
 % Country-profile page: 6 args
 \newcommand{\CountryProfile}[6]{%
-  \clearpage
+  % No forced page break; profiles flow with the surrounding text. This
+  % lets short intros stay on the same page as the first profile,
+  % removing the blank-page gap users reported.
+  \par\vspace{14pt}
   \noindent{\monofont\footnotesize\color{mute}\textcolor{sun}{\rule{7pt}{7pt}}~MARKETS THAT MATTER~·~\MakeUppercase{#1}}\par
   \vspace{4pt}
   {\titlefont\fontsize{22pt}{26pt}\selectfont\color{ink}#2\par}
