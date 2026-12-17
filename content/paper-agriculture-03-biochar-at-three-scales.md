@@ -97,7 +97,7 @@ The constraint is not demand; voluntary buyers (Microsoft, Stripe, Frontier) hav
 
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} Certified biochar production by country, 2026 vs 2030 base scenario. US, Germany and Sweden lead today; smallholder-origin growth comes from Indonesia and Kenya. Data in \texttt{paper-agriculture-03-chart-04.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-04.png}\caption*{\footnotesize\textbf{Figure.} Certified biochar production by country, 2026 vs 2030 base scenario. US, Germany and Sweden lead today; smallholder-origin growth comes from Indonesia and Kenya. Data in \texttt{paper-agriculture-03-chart-04.csv}.}\end{figure}
 ```
 
 ### 1.3 The Carbon Removal and Carbon Farming Regulation
@@ -109,7 +109,7 @@ The CRCF, adopted in late 2024 and operational in 2026, is Europe's first attemp
 Of roughly 570 million farms worldwide, approximately 90 per cent are smallholdings under 2 hectares. These small farms produce about 35 per cent of the world's food on roughly 12 per cent of agricultural land, and they are disproportionately concentrated in sub-Saharan Africa, South Asia and South-East Asia. The climate-adaptation and carbon-farming instruments the EU and global voluntary markets have built in 2026 are largely incompatible with sub-2 ha smallholdings because the transaction cost per hectare is too high. This is the measurement-cost gap that the Lab's association-led certification approach is designed to close.
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 1.} Farm-size distribution by world region. Sub-Saharan Africa and South Asia are smallholder-dominated; North America and the EU are at the industrial end. Policies calibrated to one end often do not travel. Data in \texttt{paper-agriculture-03-chart-03.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-03.png}\caption*{\footnotesize\textbf{Figure 1.} Farm-size distribution by world region. Sub-Saharan Africa and South Asia are smallholder-dominated; North America and the EU are at the industrial end. Policies calibrated to one end often do not travel. Data in \texttt{paper-agriculture-03-chart-03.csv}.}\end{figure}
 ```
 
 ```{=latex}
@@ -213,12 +213,12 @@ Certified biochar production globally reached roughly 320,000 tonnes in 2026 (Eu
 ```
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} Global certified biochar production 2022–2030, scenario band. Base case reaches ~1.2 Mt by 2030, over 3× the 2026 level; Lab modelling pins the upper bound at ~1.75 Mt if smallholder aggregation matures. Data in \texttt{paper-agriculture-03-chart-01.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-01.png}\caption*{\footnotesize\textbf{Figure 2.} Global certified biochar production 2022–2030, scenario band. Base case reaches ~1.2 Mt by 2030, over 3× the 2026 level; Lab modelling pins the upper bound at ~1.75 Mt if smallholder aggregation matures. Data in \texttt{paper-agriculture-03-chart-01.csv}.}\end{figure}
 ```
 
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} Active certified carbon-removal projects by region, 2024 vs 2026. US and EU still dominate project counts; East Africa and SE Asia nearly triple in two years. Data in \texttt{paper-agriculture-03-chart-05.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-05.png}\caption*{\footnotesize\textbf{Figure.} Active certified carbon-removal projects by region, 2024 vs 2026. US and EU still dominate project counts; East Africa and SE Asia nearly triple in two years. Data in \texttt{paper-agriculture-03-chart-05.csv}.}\end{figure}
 ```
 
 ### 2.5 Carbon-farming economics: the per-tonne verification cost
@@ -226,7 +226,7 @@ Certified biochar production globally reached roughly 320,000 tonnes in 2026 (Eu
 The constraint on scaling carbon farming to smallholder geographies is not the chemistry or the demand; it is the per-tonne verification cost. For a 10,000-ha industrial farm in the US Midwest, per-tonne verification costs are in the range of 4-8 US dollars. For a 2-ha smallholder farm in East Africa, naive application of the same measurement protocol produces per-tonne verification costs of 60-110 USD, which exceeds the market price of the credit. The Lab's response, developed through the Pyropower Lombok work, is association-level aggregation: a farmers'-association pools 200-500 smallholder operations and runs one measurement protocol across the pool, driving per-tonne verification cost down to 8-15 USD. This is the specific mechanism that would allow smallholder geographies to participate in carbon-removal markets at scale.
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} Carbon-farming verification cost by setting. Association-level aggregation for smallholders brings cost from \$85/tCO₂e (unviable at prevailing \$90/t market price) down to \$12/tCO₂e — the structural shift that opens smallholder participation. Data in \texttt{paper-agriculture-03-chart-02.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-agriculture-03-biochar-at-three-scales-chart-02.png}\caption*{\footnotesize\textbf{Figure 3.} Carbon-farming verification cost by setting. Association-level aggregation for smallholders brings cost from \$85/tCO₂e (unviable at prevailing \$90/t market price) down to \$12/tCO₂e — the structural shift that opens smallholder participation. Data in \texttt{paper-agriculture-03-chart-02.csv}.}\end{figure}
 ```
 
 ### 2.6 Smallholder cooperative aggregation: the field's main innovation for 2026-28

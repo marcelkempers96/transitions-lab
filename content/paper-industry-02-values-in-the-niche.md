@@ -102,7 +102,7 @@ The Lab's reading, published in July 2026, is that 23 of those 47 projects face 
 </div>
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} EU self-sufficiency in six critical raw materials, 2026 actual vs. 2030 CRMA target. The 10\% self-extraction target is a step change for every material covered. Data in \texttt{paper-industry-02-chart-01.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-01.png}\caption*{\footnotesize\textbf{Figure 2.} EU self-sufficiency in six critical raw materials, 2026 actual vs. 2030 CRMA target. The 10\% self-extraction target is a step change for every material covered. Data in \texttt{paper-industry-02-chart-01.csv}.}\end{figure}
 ```
 
 ### 1.3 Mine waste as a secondary resource: Article 27 goes live
@@ -135,7 +135,7 @@ Three signals dominated the heavy-industry transition story through 2026:
 The three events, read together, sketch what the circular industrial transition is up against: capital-intensive incumbents who cannot credibly commit to capex cycles they cannot service, inside a policy environment that commits to emissions targets faster than it commits to subsidy clarity.
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 3.} European H2-DRI green-steel capacity ramp-up by firm, 2024–2030. Stegra's greenfield site is the single largest contributor to the 2030 total. Data in \texttt{paper-industry-02-chart-03.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-03.png}\caption*{\footnotesize\textbf{Figure 3.} European H2-DRI green-steel capacity ramp-up by firm, 2024–2030. Stegra's greenfield site is the single largest contributor to the 2030 total. Data in \texttt{paper-industry-02-chart-03.csv}.}\end{figure}
 ```
 
 ### 1.7 Chemical recycling and pyrolysis: capacity being built
@@ -213,7 +213,7 @@ A one-line summary of 2026 in this programme: the policy architecture is in plac
 
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-04.pdf}\caption*{\footnotesize\textbf{Figure.} EU circular + industrial-decarbonisation legislation 2020–2030. Ten anchor instruments between the European Green Deal (2020) and the ESPR first wave (2030). Timeline in \texttt{paper-industry-02-chart-04.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-04.png}\caption*{\footnotesize\textbf{Figure.} EU circular + industrial-decarbonisation legislation 2020–2030. Ten anchor instruments between the European Green Deal (2020) and the ESPR first wave (2030). Timeline in \texttt{paper-industry-02-chart-04.csv}.}\end{figure}
 ```
 
 ### 2.1 From waste hierarchy to material flows
@@ -247,7 +247,7 @@ The EU's Circular Economy Monitoring Framework defines eleven circularity indica
 
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-05.pdf}\caption*{\footnotesize\textbf{Figure.} EU Circular Material Use Rate broken down by material family, 2026. Metallic materials lead at 31\%; plastics and construction trail. Data in \texttt{paper-industry-02-chart-05.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-05.png}\caption*{\footnotesize\textbf{Figure.} EU Circular Material Use Rate broken down by material family, 2026. Metallic materials lead at 31\%; plastics and construction trail. Data in \texttt{paper-industry-02-chart-05.csv}.}\end{figure}
 ```
 
 ### 2.6 Chemical recycling capacity map: where things are being built
@@ -264,7 +264,7 @@ Chemical recycling of plastics is one of the fastest-growing capacity segments i
 ```
 
 ```{=latex}
-\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 4.} EU chemical-recycling capacity by country, 2026 commissioned vs. 2030 pipeline. Pipeline is roughly 4.7× commissioned capacity; Chapter 9 describes the three constraints that may prevent it from being realised. Data in \texttt{paper-industry-02-chart-02.csv}.}\end{figure}
+\begin{figure}[htb]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-02.png}\caption*{\footnotesize\textbf{Figure 4.} EU chemical-recycling capacity by country, 2026 commissioned vs. 2030 pipeline. Pipeline is roughly 4.7× commissioned capacity; Chapter 9 describes the three constraints that may prevent it from being realised. Data in \texttt{paper-industry-02-chart-02.csv}.}\end{figure}
 ```
 
 ---

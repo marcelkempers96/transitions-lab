@@ -20,51 +20,64 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'assets' / 'papers' / 'charts'
 OUT.mkdir(parents=True, exist_ok=True)
 
-# ─── Palette: matches Lab programme colours + sun accent ────────────────
+# ─── Palette: editorial / lighter programme tints ───────────────────────
+# Softer, less saturated than the cover-brand palette. Designed to work
+# at chart density without overwhelming the page.
 LAB = {
-    'ink':     '#111110',
-    'paperbg': '#F6F5F2',
-    'sand':    '#F5EFE1',
-    'rule':    '#DCDAD4',
-    'mute':    '#6B6963',
-    'sun':     '#E2A93B',
-    'cobalt':  '#1F3A60',
-    'forest':  '#1D473A',
-    'coral':   '#9C3718',
-    'butter':  '#E2A93B',
-    'plum':    '#4A1F58',
-    'sage':    '#4D6049',
+    'ink':     '#2A2A28',    # text, softer than pure ink
+    'paperbg': '#FAF9F5',    # chart page background, slightly warmer
+    'sand':    '#F3EEE0',
+    'rule':    '#E4E1D9',
+    'mute':    '#8A8780',
+    'sun':     '#E8B968',    # soft amber
+    'cobalt':  '#6B8CB8',    # soft slate blue
+    'forest':  '#7FA38F',    # soft sage green
+    'coral':   '#D18F72',    # soft terracotta
+    'butter':  '#F0D69B',    # pale butter
+    'plum':    '#B19FC4',    # soft lilac
+    'sage':    '#9CB29B',    # soft sage
+    # darker variants, used only for primary lines
+    'cobalt_d':'#4E72A0',
+    'forest_d':'#5E8873',
+    'coral_d': '#B47258',
+    'sun_d':   '#C99A4B',
+    'plum_d':  '#8B74A0',
+    'sage_d':  '#7E9C7D',
 }
 
-# Matplotlib defaults
 plt.rcParams.update({
     'font.family': 'sans-serif',
-    'font.size': 9,
-    'axes.edgecolor': LAB['mute'],
+    'font.size': 10,
+    'axes.edgecolor': LAB['rule'],
     'axes.labelcolor': LAB['ink'],
     'axes.titlecolor': LAB['ink'],
-    'axes.titlesize': 10.5,
+    'axes.titlesize': 12,
     'axes.titleweight': 'bold',
+    'axes.titlepad': 14,
     'axes.spines.top': False,
     'axes.spines.right': False,
     'axes.grid': True,
     'grid.color': LAB['rule'],
     'grid.linestyle': '-',
-    'grid.linewidth': 0.5,
-    'grid.alpha': 0.8,
+    'grid.linewidth': 0.6,
+    'grid.alpha': 0.5,
     'xtick.color': LAB['mute'],
     'ytick.color': LAB['mute'],
+    'xtick.labelsize': 9,
+    'ytick.labelsize': 9,
     'figure.facecolor': LAB['paperbg'],
     'axes.facecolor': LAB['paperbg'],
     'savefig.facecolor': LAB['paperbg'],
     'legend.frameon': False,
+    'legend.fontsize': 9,
 })
 
 
 def save(fig, slug, csv_rows=None, csv_header=None):
-    path = OUT / f'{slug}.pdf'
-    fig.tight_layout()
-    fig.savefig(path, bbox_inches='tight', pad_inches=0.08)
+    # Render as high-DPI PNG for crisper, lighter look at report scale.
+    path = OUT / f'{slug}.png'
+    fig.tight_layout(pad=1.6)
+    fig.savefig(path, bbox_inches='tight', pad_inches=0.12, dpi=220)
     plt.close(fig)
     if csv_rows and csv_header:
         with (OUT / f'{slug}.csv').open('w', newline='') as f:
