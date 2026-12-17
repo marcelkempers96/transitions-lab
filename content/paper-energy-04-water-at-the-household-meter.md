@@ -193,6 +193,12 @@ Nairobi's kiosk economy is one point in a wide field. The African Development Ba
 }
 ```
 
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-energy-04-water-at-the-household-meter-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} African urban water utilities, non-revenue water rate 2026. Cape Town and Kigali are at or near the SDG 6 target of <25\%; Kinshasa, Dar es Salaam and Lagos are above 50\%. Data in \texttt{paper-energy-04-chart-01.csv}.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-energy-04-water-at-the-household-meter-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} Urban water-supply modality by African city 2026: piped home connection vs. kiosk/mini-grid vs. tanker/vendor. Kiosk dominates in Lagos, Dar es Salaam and Addis Ababa. Data in \texttt{paper-energy-04-chart-02.csv}.}\end{figure}
+```
+
 ### 2.5 Kiosk vs mini-grid vs home-connection economics
 
 The three main delivery modalities in informal settlements each have distinctive unit economics. Home connection (utility-piped to the dwelling): capex around 450-900 USD per connection, opex via tariff, per-unit water cost 0.3-0.8 USD/m³ at utility tariff but household distribution losses add another 10-30 per cent. Kiosk (bulk utility purchase, retail sale): capex 3,000-15,000 USD per kiosk, opex self-funded by operator, per-unit cost to household 2.5-8 USD/m³ depending on scarcity. Water mini-grid or "piped kiosk" (small utility-run or community-run pumped system, 50-500 household network with pre-paid meters): capex 30,000-120,000 USD per network, per-unit cost 1.5-3 USD/m³. The economics explain the Lab's position that the mini-grid middle category is often the right 2026-30 scaling target: the home-connection capex is unaffordable, the kiosk per-unit cost is excessive.
@@ -486,6 +492,10 @@ Three limits of the method are worth stating. The deployment runs in one sub-cou
 ### 6.1 Price variance larger than the literature records
 
 <p class="paper-lead">Across 138,642 posted prices over six months, the within-day interquartile range at a given kiosk type (standard twenty-litre jerrycan, not tanker) runs at twelve Kenyan shillings. The across-kiosk interquartile range at any single hour runs at eighteen shillings. Compared with Nganyi and Mwangi's (2024) earlier survey finding of a within-day coefficient of variation above 0.25, our platform-recorded coefficient of variation is 0.31 across a full day and 0.22 within a one-hour window. The literature undercounts the variance because it samples few kiosks at few moments; the platform samples many kiosks continuously.</p>
+
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-energy-04-water-at-the-household-meter-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 5.} Nairobi water-kiosk price variance by sub-county, from 180,000 MiMaji price observations April–October 2026. Korogocho prices sit furthest above the piped utility tariff; Kawangware closest. Data in \texttt{paper-energy-04-chart-03.csv}.}\end{figure}
+```
 
 What does that variance mean for the household? A twelve-shilling within-day range on a twenty-litre jerrycan is between a sixth and a third of a daily water spend for a household buying three to five jerrycans. For the households in our interview sample, median daily water spend was 165 shillings, with the lowest quartile at 95 and the highest at 290. A household that consistently buys at the top of the hourly distribution instead of the median pays, over a month, roughly 540 shillings more than a household that consistently buys at the median: a seventh of the monthly rent for the typical structure in our sub-county. The gap between buying at the median and buying at the bottom quartile is similar in size. These are not negligible sums at the household level, and they are not visible in utility records.
 

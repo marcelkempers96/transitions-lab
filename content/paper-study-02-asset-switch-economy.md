@@ -198,9 +198,19 @@ Mobile-money infrastructure is the pre-condition for PAYG at scale. GSMA 2026 "S
 }
 ```
 
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} Registered mobile-money accounts by region 2020–2026. Sub-Saharan Africa dominates the global count and is still the fastest-growing region in absolute terms. Data in \texttt{paper-study-02-chart-01.csv}.}\end{figure}
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 3.} PAYG loan originations by African country 2024–2026. Kenya is the lead market (\$890M in 2026); Nigeria and Ghana follow. Data in \texttt{paper-study-02-chart-02.csv}.}\end{figure}
+```
+
 ### 2.5 PAYG product-category economics
 
 The four PAYG product categories this Report compares have very different unit economics. Off-grid solar home system: ticket 80-350 USD, repayment 18-36 months, annualised effective interest 32-48 per cent, default rate 8-14 per cent, gross margin 22-28 per cent. Electric motorcycle: ticket 1,200-2,800 USD, repayment 24-36 months, annualised effective interest 28-42 per cent, default rate 6-11 per cent, gross margin 18-24 per cent. Water-platform subscription: ticket 2-6 USD/month, repayment month-by-month, no explicit interest rate, default equivalent (drop-off) 30-60 per cent at 90 days, gross margin 12-18 per cent. Clean cookstove: ticket 40-180 USD, repayment 6-18 months, annualised effective interest 25-55 per cent, default rate 12-22 per cent, gross margin 14-22 per cent. The livelihood asset (motorcycle) has the lowest default rate because repayment capacity is directly tied to asset use; the health asset (cookstove) has the highest default rate because the asset's economic return is indirect.
+
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-study-02-asset-switch-economy-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 4.} PAYG default risk by asset class, 2026. E-motorcycles (livelihood asset, 8\% default) are the lowest-risk category; water platforms (information asset, 42\% 90-day drop-off) the highest. Bubble size scales with ticket size. Data in \texttt{paper-study-02-chart-03.csv}.}\end{figure}
+```
 
 ### 2.6 Regulatory maturity across the four lead African markets
 

@@ -7023,6 +7023,15 @@ body[data-page^="paper-"] section.light{padding-top:28px;}
   border-bottom:1px solid var(--butter-ink);padding-bottom:1px;
 }
 .research-catalog .paper-card-download:hover{color:var(--ink);border-bottom-color:var(--ink);}
+.research-catalog .paper-card-data{
+  display:inline-flex;align-items:center;gap:6px;
+  margin:4px 0 20px 14px;
+  font-family:'Hanken Grotesk','Inter',sans-serif;
+  font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--mute);text-decoration:none;
+  border-bottom:1px dotted var(--mute);padding-bottom:1px;
+}
+.research-catalog .paper-card-data:hover{color:var(--ink);border-bottom-color:var(--ink);}
 
 /* ─────────────────────────────────────────────────────────────
    Research catalogue, reorganised around the six programmes.

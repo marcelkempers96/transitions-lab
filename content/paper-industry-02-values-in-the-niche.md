@@ -101,6 +101,10 @@ The Lab's reading, published in July 2026, is that 23 of those 47 projects face 
   <p>"Twenty-three of sixty EU strategic critical mineral projects may not reach a final investment decision. Instruments that raise the mean and instruments that narrow the distribution are not the same thing." Full article at <a href="/insight-strategic-not-financeable">/insight-strategic-not-financeable</a>.</p>
 </div>
 
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-01.pdf}\caption*{\footnotesize\textbf{Figure 2.} EU self-sufficiency in six critical raw materials, 2026 actual vs. 2030 CRMA target. The 10\% self-extraction target is a step change for every material covered. Data in \texttt{paper-industry-02-chart-01.csv}.}\end{figure}
+```
+
 ### 1.3 Mine waste as a secondary resource: Article 27 goes live
 
 Article 27 of the CRMA requires every member state to inventory closed extractive-waste facilities with potential critical-raw-material content, by 24 November 2027. Finland's Geological Survey (GTK) took the mandate from 1 November 2026. Spain's IGME, Portugal's LNEG, Sweden's SGU and Poland's PIG followed with equivalent assignments through autumn. Each country faces thousands of legacy sites and a finite field budget. The question is which minority of sites to characterise in person, and which to screen from above.
@@ -129,6 +133,10 @@ Three signals dominated the heavy-industry transition story through 2026:
 - **BASF** confirmed further scope cuts at Ludwigshafen, its largest site, through August 2026. The scope cuts are linked to natural-gas price persistence after the 2022 crisis and to trade exposure to subsidised Chinese chemicals.
 
 The three events, read together, sketch what the circular industrial transition is up against: capital-intensive incumbents who cannot credibly commit to capex cycles they cannot service, inside a policy environment that commits to emissions targets faster than it commits to subsidy clarity.
+
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-03.pdf}\caption*{\footnotesize\textbf{Figure 3.} European H2-DRI green-steel capacity ramp-up by firm, 2024–2030. Stegra's greenfield site is the single largest contributor to the 2030 total. Data in \texttt{paper-industry-02-chart-03.csv}.}\end{figure}
+```
 
 ### 1.7 Chemical recycling and pyrolysis: capacity being built
 
@@ -228,6 +236,10 @@ Chemical recycling of plastics is one of the fastest-growing capacity segments i
   \NumTile{40\%}{OF EU PIPELINE AT RISK}{Lab estimate, based on the three constraints in Chapter 9.}
   \NumTile{€2,100}{CAPEX PER TONNE/YR CAPACITY}{Median across Dutch, German, French plants.}
 }
+```
+
+```{=latex}
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{assets/papers/charts/paper-industry-02-values-in-the-niche-chart-02.pdf}\caption*{\footnotesize\textbf{Figure 4.} EU chemical-recycling capacity by country, 2026 commissioned vs. 2030 pipeline. Pipeline is roughly 4.7× commissioned capacity; Chapter 9 describes the three constraints that may prevent it from being realised. Data in \texttt{paper-industry-02-chart-02.csv}.}\end{figure}
 ```
 
 ---

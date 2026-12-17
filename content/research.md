@@ -28,6 +28,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-industry-and-materials.pdf" download>Download PDF &darr; <span>2.2 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-industry-02-values-in-the-niche-data.xlsx" download>Download data (XLSX) &darr;</a>
 
   <a class="paper-card paper-card--extra" href="/paper-study-03-mine-waste-from-above">
     <div class="paper-card-head c-ink">
@@ -64,6 +65,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-e-mobility-and-transport.pdf" download>Download PDF &darr; <span>3.7 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-e-mobility-01-anatomy-of-the-switch-data.xlsx" download>Download data (XLSX) &darr;</a>
 
   <a class="paper-card paper-card--extra" href="/paper-study-01-four-hours-at-the-hub">
     <div class="paper-card-head c-sage">
@@ -100,6 +102,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-energy-and-water-systems.pdf" download>Download PDF &darr; <span>3.6 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-energy-04-water-at-the-household-meter-data.xlsx" download>Download data (XLSX) &darr;</a>
 </section>
 
 <section class="research-programme">
@@ -122,6 +125,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-agriculture-and-ecosystems.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-agriculture-03-biochar-at-three-scales-data.xlsx" download>Download data (XLSX) &darr;</a>
 </section>
 
 <section class="research-programme">
@@ -144,6 +148,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-ai-and-digital.pdf" download>Download PDF &darr; <span>1.7 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-ai-05-absorbing-not-deploying-data.xlsx" download>Download data (XLSX) &darr;</a>
 </section>
 
 <section class="research-programme">
@@ -166,6 +171,7 @@
     </div>
   </a>
   <a class="paper-card-download" href="/assets/papers/tlab-2026-report-financial-inclusion.pdf" download>Download PDF &darr; <span>2.3 MB</span></a>
+  <a class="paper-card-data" href="/assets/papers/data/paper-study-02-asset-switch-economy-data.xlsx" download>Download data (XLSX) &darr;</a>
 </section>
 
 </div>
