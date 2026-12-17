@@ -114,7 +114,16 @@
 \setlength{\cftbeforesecskip}{0.85em}
 \setlength{\cftbeforesubsecskip}{0.2em}
 \cftsetindents{section}{0pt}{0em}
-\cftsetindents{subsection}{1.2em}{2.5em}
+\cftsetindents{subsection}{1.2em}{0em}
+\cftsetindents{subsubsection}{2.4em}{0em}
+
+% Our headings already carry their own numbers (e.g. "1. Industry...",
+% "4.3 The binding-constraint..."), so strip LaTeX's auto number prefix
+% from TOC entries. Without this, pandoc writes \numberline{\thesection}
+% into the .toc even though secnumdepth hides numbering in the body.
+\makeatletter
+\renewcommand{\numberline}[1]{}
+\makeatother
 
 % ── Hyperlinks ─────────────────────────────────────────────────────────
 \usepackage[hidelinks,unicode,bookmarks=true]{hyperref}
