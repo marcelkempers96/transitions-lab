@@ -1,0 +1,235 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{../shared/tlab-paper}
+\addbibresource{refs.bib}
+\ritasetup{coverart=twowheel, kind=Report, number=02, programme=EM, date=December 2026,
+  title={E-Mobility \& Transport in 2026},
+  subtitle={Two-wheelers lead, the grid decides: the year across riders, swap networks, buses and freight},
+  authors={the research team at Transitions Lab},
+  shorttitle={E-Mobility \& Transport},
+  slug=reports/e-mobility-2026,
+  credits={\tlabdraftnote},
+  citation={Transitions Lab Research Team. (2026). E-Mobility \& Transport in 2026: Two-wheelers lead, the grid decides. Transitions Lab 2026 Report No. 02. Transitions Lab, Delft.}}
+\usepackage{needspace}
+\setcounter{tocdepth}{1}
+\begin{document}
+\ritacover
+
+\ritaabstract{The transport transition is not arriving the same way everywhere. In 2026 India sold about \textbf{1.29 million} electric two-wheelers\unv, China's market was largely electric already, and Europe's electric two-wheeler registrations kept falling after subsidies ended\unv. In Africa the transition runs through motorcycle taxis: one in seven new motorcycles registered in Kenya in 2025 was electric, and Uganda reports about one in five. This report reads the year across six segments: rider economics, charging and battery swapping, two- and three-wheelers, cars and shared fleets, buses, and freight. It adds the Lab's fieldwork with Nairobi riders and profiles of the leading markets and operators. Three findings run through it. The rider's decision is a cash-flow decision: what blocks the switch is the weekly gap in the first year, not the price of the vehicle. African electric two-wheelers are a swap story, and swap networks are only as reliable as the grid under them. And the 2027 tests are institutional: battery due-diligence rules, rules of origin and distribution-grid capacity, rather than technology.}
+{electric mobility; two-wheelers; three-wheelers; battery swapping; charging; pay-as-you-go finance; boda boda; buses; freight; Africa; India; Europe}
+{O33; L91; Q55; R41}
+
+\begin{ritakeymessages}
+\ritamsg{India sells most of the world's new electric two-wheelers outside China}{India sold about \textbf{1.29 million} electric two-wheelers in 2026\unv, close to nine times the African total\unv.}{%
+  \ritapoint{Africa, all markets: about \textbf{145,000} units in 2026\unv}
+  \ritapoint{EU-27: down from \textbf{183,953} registrations in 2022 to \textbf{108,437} in 2025\unv}}{}
+\ritamsg{Africa's lead markets are in the east}{Kenya and Uganda sell \textbf{25,000 to 30,000} electric two-wheelers a year; Nigeria, the continent's largest motorcycle market, barely registers.}{%
+  \ritapoint{Kenya: \textbf{15.3\%} of new motorcycle registrations in 2025, up from 7.1\% in 2024}
+  \ritapoint{Uganda about one in five; Nigeria about \textbf{1.5\%}\unv}}{\ritapair{1.5}{Nigeria}{15.3}{Kenya}{\%}}
+\ritamsg{The switch is a cash-flow decision}{Electric motorcycles are cheaper to run, but in the first year the weekly lease and swap plan costs riders more than petrol.}{%
+  \ritapoint{Electricity for 100 km in Kenya: \textbf{\$0.84} against \textbf{\$4.40} for petrol}
+  \ritapoint{Year-1 weekly gap of \textbf{\$4 to \$10} across six markets\unv}
+  \ritapoint{Riders lose \textbf{9 to 12 hours} a week waiting for batteries}}{}
+\ritamsg{Swap networks run on the grid under them}{Swap stations multiplied in 2026, but their uptime depends on the local grid: Kenyan firms report about \textbf{four} power cuts a month, Nigerian firms \textbf{33}.}{%
+  \ritapoint{About \textbf{2,340} swap stations in the lead markets, November 2026\unv}
+  \ritapoint{Spiro: launched in \textbf{eight} countries since 2022, six at scale}}{}
+\ritamsg{2027 tests institutions, not technology}{Three dates will shape the next year: EU battery due diligence, African rules of origin and distribution-grid capacity in Nairobi.}{%
+  \ritapoint{EU battery due-diligence obligations from \textbf{18 August 2027}\unv}
+  \ritapoint{African lead markets: \textbf{215,000 to 260,000} electric units expected in 2027\unv}}{}
+\end{ritakeymessages}
+
+%======================================================================
+\ritaicon{em-01}
+\section{E-mobility in 2026\ritasub{three tracks, one transition}}
+\label{sec:year}
+\ritatakeaway{\item India leads the world's electric two-wheeler sales outside China, while Europe's market shrinks after subsidies ended. \item In Africa the transition is led by motorcycle taxis in Kenya, Uganda and Rwanda, not by private cars.}
+
+\begin{ritastats}{4}
+\ritastat{1.29m}{electric two-wheelers sold in India, 2026}{TVS, Ola, Bajaj, Ather and Hero lead\unv.}{ritaprog}%
+\ritastat{65\%}{of new bus orders in China are electric}{Against 18\% in Latin America and under 5\% in Africa\unv.}{chartblue}%
+\ritastat{108k}{EU electric two-wheeler registrations, 2025}{Down from 184,000 in 2022, after subsidies ended\unv.}{sun}%
+\ritastat{15.3\%}{electric share of new motorcycles in Kenya, 2025}{Up from 7.1\% in 2024 \citep{mktcleantechnica2026ken}.}{malachite}%
+\end{ritastats}
+
+The global transport transition split into three visible tracks in 2026. In \textbf{India}, electric two-wheelers became a mass market: about 1.29 million units, led by TVS iQube, Ola S1, Bajaj Chetak, Ather 450 and Hero Vida\unv \citep{smev2026}. In \textbf{China}, the transition is close to saturation: more than 85 per cent of new two-wheelers have been electric since 2024, 42 per cent of new cars were electric through November 2026, and 65 per cent of new bus orders were electric\unv \citep{caam2026}. In \textbf{Europe}, the two-wheeler market moved backwards: registrations peaked at 183,953 in 2022 and fell to 108,437 in 2025 after Italian and French purchase subsidies ended, with 2026 tracking towards about 96,000\unv \citep{acem2026}.
+
+\ritachart[t]{Electric two-wheeler sales, 2026}{India sold about \ritanum{1.29 million} electric two-wheelers in 2026, close to nine times the African total}{\ritahowto{One bar per market; thousand units sold or registered in 2026. India in full colour.}}{figs/fig-e2w-sales-2026}{Note: the EU value is a full-year estimate from registrations to date; Africa covers all markets reporting electric two-wheeler sales. China is not shown because its two-wheeler market has been mostly electric since 2024 and is not counted on the same basis.}{SMEV, ACEM and Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:e2wsales}
+
+Africa follows a fourth track of its own. Its electric vehicles are motorcycles and three-wheelers that earn a daily income, financed weekly and charged by swapping batteries. The continent sold about \textbf{145,000} electric two-wheelers in 2026\unv \citep{tlab2026e2w}, concentrated in East Africa. Kenya's electric share of new motorcycle registrations rose from 0.5 per cent in 2021 to \textbf{15.3 per cent} in 2025 \citep{mktcleantechnica2026ken}, and Uganda reports about one in five \citep{mktchambers2026}. The rest of this report follows that track from the rider's wallet to the grid.
+
+%======================================================================
+\ritaicon{twowheel-10}
+\section{Rider economics\ritasub{the Year-1 gap}}
+\label{sec:economics}
+\ritatakeaway{\item Electric motorcycles cost a fraction of petrol to run, in Kenya \$0.84 against \$4.40 per 100 kilometres. \item In the first year the weekly lease and swap plan still costs more than the petrol rider's fuel, and that gap decides the switch.}
+
+Running costs favour electric across Africa. In 21 African markets, electricity for 100 kilometres costs between 6 and 33 per cent of the petrol it replaces, and in Kenya the saving is about \textbf{\$3.56} per 100 kilometres (Figure~\ref{fig:mktenergy}). For a rider covering 80 to 100 kilometres a day, that is a large share of daily earnings.
+
+\ritachart[t]{Running costs across markets}{In \ritanum{21} African markets, electricity for \ritanum{100} kilometres costs between \ritanum{6} and \ritanum{33 per cent} of the petrol; Kenya's saving of \ritanum{\$3.56} is the third largest}{\ritahowto{Each row is one market. The open circle is the cost of petrol for 100 kilometres, the filled circle the cost of electricity for the same distance; the figure on the right is the difference. African markets are coloured by region, non-African comparators are grey. Rows are sorted by the saving.}}{figs/fig-mkt-energy-cost}{Note: cost per 100 km = 2.5 litres $\times$ petrol price, and 5 kWh $\times$ electricity price, in US dollars. Both consumption rates are assumptions for a commuter motorcycle, not measurements. Electricity prices are business tariffs, not household tariffs, as a proxy for what charging and battery-swap operators pay; Angola's is a business tariff for June 2025 converted at AOA 923 per dollar. Prices are the latest updates for each country, dated 2025 to 2026, so they are not a single snapshot. Burkina Faso (no electricity price) and Malawi (prices converted at a parallel exchange rate, not a published one) are omitted. Purchase price, finance, maintenance and battery costs are not included.}{GlobalPetrolPrices.com, gasoline retail prices and business electricity prices \citep{mktgpp2026}; Kenya: petrol USD 1.736 a litre (9 November 2026), electricity USD 0.168 per kWh (1 March 2026).}{fig:mktenergy}
+
+\subsection{What the rider actually pays}
+
+The rider does not buy electricity by the kilowatt-hour. A Nairobi petrol rider spends about \textbf{\$20 to \$25} a week on fuel and maintenance; an electric rider on a swap plan pays \$18 to \$24 a week for batteries, plus \textbf{\$6 to \$9} a week in lease payments in the first year\unv \citep{tlab2026ins11}. Year 1 therefore costs \$24 to \$33 a week, and only from Year 2 does the electric rider pay less than petrol. Across six markets, the first-year weekly gap runs from about \textbf{\$4} in Uganda, Rwanda and Tanzania to \textbf{\$10} in Nigeria\unv (Figure~\ref{fig:weeklycost}).
+
+\ritachart[t]{Weekly running cost, Year 1}{In the first year, an electric rider pays \ritanum{\$4} to \ritanum{\$10} a week more than a petrol rider spends on fuel}{\ritahowto{Grey: weekly fuel for a petrol motorcycle. Coral: weekly lease plus battery-swap plan for an electric motorcycle in its first year. US dollars a week.}}{figs/fig-weekly-cost}{Note: the comparison sets the electric lease against petrol fuel only; petrol riders repaying a motorcycle loan face a smaller gap. From Year 2, once the lease ends, electric costs \$18 to \$24 a week in Kenya.}{Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources; Transitions Lab Insight No.~11 \citep{tlab2026ins11}.}{fig:weeklycost}
+
+The comparison is deliberately rough. It sets the electric rider's lease against the petrol rider's fuel only, and many petrol riders also repay a motorcycle loan, so the true gap may be smaller. What matters is how riders see it: a shortfall of \$6 a week is about \$312 a year, close to a month of gross takings for a Nairobi rider\unv. That is not catastrophic, but it is the margin on which the switch is decided.
+
+\begin{ritasums}[Six markets compared, 2026]{l r r r r r}{Weekly values in US dollars. Year-1 gap = petrol weekly fuel minus electric weekly lease and swap plan. SACCO availability is the Lab's rating, 0 (none) to 5 (dense and lending)\unv. Kenya's 15\% share is the 2025 registration share; the other shares await verification.}
+\ritasumhead{Market} & \ritasumhead{Petrol fuel} & \ritasumhead{Electric, Year 1} & \ritasumhead{Year-1 gap} & \ritasumhead{SACCOs (0--5)} & \ritasumhead{Electric share} \\ \midrule
+Kenya & 22 & 29 & $-$7 & 4 & 15\% \\
+Uganda & 19 & 23 & $-$4 & 5 & 20\% \\
+Rwanda & 18 & 22 & $-$4 & 5 & 12\% \\
+Tanzania & 17 & 21 & $-$4 & 3 & 7\% \\
+Nigeria & 14 & 24 & $-$10 & 2 & 1.5\% \\
+Ethiopia & 20 & 26 & $-$6 & 2 & 4\% \\
+\end{ritasums}
+
+\subsection{What closes the gap}
+
+Three arrangements close the gap: a lease that back-loads payments, credit through a savings and credit cooperative (\emph{SACCO}) that lowers the cost of capital, and a vehicle-and-battery bundle priced at parity with petrol from the first day\unv. The Nigerian case suggests the second matters most. Nigeria removed its fuel subsidy in May 2023, yet its electric share stays near 1.5 per cent\unv. Uganda, which has spent two decades building SACCOs, lets riders take leases that Nigerian riders cannot\unv. The binding constraint is the financial system around the vehicle, not the vehicle.
+
+%======================================================================
+\ritaicon{twowheel-08}
+\section{Charging and swapping\ritasub{Africa runs on swap}}
+\label{sec:swap}
+\ritatakeaway{\item African electric two-wheelers run mostly on battery swapping, led by Spiro and Ampersand. \item Swap stations are only as reliable as the grid behind them: power cuts are rare in Kigali and Nairobi and frequent in Lagos.}
+
+Three charging models compete at two-wheeler scale. Home charging works where the rider sleeps near a reliable grid; fast-charging stations work where direct-current power is cheap; battery swapping works where neither holds. In Africa's lead markets, the third has won. The number of swap stations rose from about \textbf{980} at the end of 2024 to about \textbf{2,340} in November 2026\unv \citep{tlab2026e2w}. Spiro runs about 1,340 of them across Benin, Togo, Rwanda, Uganda, Kenya and Nigeria, and Ampersand about 620 in Kigali, Nairobi and Kampala\unv \citep{spiro2026q3,ampersand2026}.
+
+\ritachart[t]{Swap stations}{Togo, Rwanda and Kenya have the most battery-swap stations; Tanzania and Ghana have under \ritanum{100}}{\ritahowto{Number of battery-swap stations by country, November 2026. Kenya in full colour.}}{figs/fig-swap-stations}{Note: the country figures sum to 2,840, more than the 2,340 stations the same compilation gives for the six lead markets; the difference is being checked. Operators count stations differently (cabinets, sites or kiosks).}{Company figures (Spiro, Ampersand and smaller operators) as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:swap}
+
+\ritachart[t]{Map: Spiro's footprint}{Spiro has launched in eight African countries since 2022; six run at scale}{\ritahowto{Each country is shaded by the year Spiro began operations there (launch, not announcement); darker green means earlier entry. Kenya, the focus country, is outlined in black. Hatched countries have no Spiro operations.}}{figs/fig-spiro-map}{Note: status as reported by 16 December 2026. Tanzania was launched in May 2025 but is described as a pilot and its rollout was deprioritised; Cameroon (May 2025) and Ghana (October 2026, 100 motorcycles) are at an early stage. Rwanda's exact launch date was not found; it was operating by May 2023. Uganda's deal was signed in April 2023 and operations began in July 2024. Spiro names Ethiopia, DR Congo, Malawi and Mali as next markets; none had launched. Lambert azimuthal equal-area projection. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{Company releases and press reports compiled in spiro/evidence.md \citep{spiroinfrahub,spirocleantech2023a,spirocleantech2023b,spirougandadebut,spirobloomberg2024,spirocameroon2025,spirocleantech2025,spirozawyatz,spirodisrupt2026}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}.}{fig:spiromap}
+
+\subsection{Station economics}
+
+A swap station is a small business. It costs \textbf{\$18,000 to \$32,000} to build, with 12 to 24 battery slots, and earns a margin of \$0.12 to \$0.18 per kilowatt-hour\unv. Cycling 40 to 60 batteries a day, it grosses \$90 to \$180 and nets \$40 to \$120 after running costs, which pays back the investment in \textbf{9 to 20 months} at 70 per cent utilisation\unv. Those sums assume the power is there.
+
+\subsection{The grid under the station}
+
+Grid reliability is the under-reported constraint. Firms in Kenya reported about \textbf{four} power cuts a month in 2018, against \textbf{33} in Nigeria and \textbf{28} in Benin (Figure~\ref{fig:mktoutages}). The Lab's station visits point the same way: four of twelve Nairobi stations reported at least one day a week of partial cycling in October and November 2026\unv. Operators respond by adding solar and storage, which adds \$8,000 to \$14,000 and 8 to 12 months of payback, by moving, or by closing\unv.
+
+\ritachart[t]{Reliability of supply}{Firms in Kenya reported about four power cuts a month in 2018, against \ritanum{33} in Nigeria and \ritanum{28} in Benin}{\ritahowto{Each bar is the average number of electrical outages in a typical month reported by firms in the latest World Bank Enterprise Survey, with the survey year in brackets. Kenya is in full colour.}}{figs/fig-mkt-outages}{Note: 19 African markets with a survey in 2013 or later; Angola (2010), Botswana (2010), Burkina Faso (2009) and South Africa (2007) are omitted as too old. Survey years differ by up to seven years, and the measure covers formal firms, not households or charging stations. The median is 6.3 outages a month.}{World Bank Enterprise Surveys \citep{mktwbes2022}; surveys 2013 to 2020.}{fig:mktoutages}
+
+%======================================================================
+\ritaicon{em-04}
+\section{Two- and three-wheelers\ritasub{where the transition moves fastest}}
+\label{sec:twowheel}
+\ritatakeaway{\item Kenya, Uganda and Rwanda hold most of Africa's electric two-wheelers; Togo and Benin lead in West Africa. \item Electric three-wheelers are growing from a small base, with local assembly starting in Nairobi and Kampala.}
+
+Kenya's electric motorcycle registrations went from 366 in 2022 to \textbf{25,277} in 2025 (Figure~\ref{fig:kenyareg}). East Africa leads the continent, and two West African markets, Togo and Benin, follow at 7 to 8 per cent of sales\unv (Figure~\ref{fig:mape2w}).
+
+\ritachart[t]{Kenya: electric motorcycle registrations}{Electric motorcycles went from \ritanum{366} to \ritanum{25,277} new registrations a year between 2022 and 2025}{\ritahowto{Left: new electric motorcycles registered in Kenya each year. Right: electric share of all new motorcycle registrations, as reported. The latest year is in full colour.}}{figs/fig-kenya-registrations}{Note: shares are as reported by national statistics and industry data. For 2024 and 2025 they can be checked against unit counts: 4,862 of 68,804 is 7.1\%, and 25,277 of 168,286 is 15.0\% against a reported 15.3\%. The thesis text gives 25,277 electric registrations for 2025, but its Figure 4.4b, from the same industry source, shows 26,077 (15.5\% of 168,286); the discrepancy is not explained. The source gives no electric unit count for 2021 and no total for 2022 and 2023; the 2022 count (366) is from tax-authority data and the 2022 share (2.8\%) from national statistics, so they need not describe the same market. Total new registrations fell from 285,203 in 2021 to 68,804 in 2024 (attributed in the thesis to economic pressures) and reached 168,286 in 2025 in industry data; part of the rebound may reflect the change of source.}{Kenya National Bureau of Statistics (KNBS) Economic Survey 2025, Kenya Revenue Authority (KRA) and CleanTechnica (2026), as compiled in \citet{kempers2026}, Sections 4.1.2, 4.3.2 and 4.4.1; data 2021 to 2025.}{fig:kenyareg}
+
+\ritachart[t]{Map: electric share of sales}{Uganda, Kenya and Rwanda sell the highest electric shares in Africa; Nigeria about \ritanum{1.5 per cent}}{\ritahowto{Shading gives the electric share of new two-wheeler sales or registrations. Hatched: no published share. Outlined: Kenya, Uganda and Nigeria.}}{figs/fig-map-e2w-share}{Note: Kenya is the 2025 share of new registrations (15.3 per cent, national statistics via CleanTechnica); the other values are 2026 shares of sales from mixed sources and are not strictly comparable.}{Kenya: \citet{mktcleantechnica2026ken}; other countries: Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources; boundaries Natural Earth \citep{naturalearth2026}.}{fig:mape2w}
+
+\ritachart[t]{Electric share of sales}{One in seven new motorcycles in Kenya was electric in 2025; only Uganda, at about one in five, reports a higher share}{\ritahowto{Each bar is electric two-wheeler sales or registrations as a share of all two-wheeler sales in the latest year with both figures. The label gives the year and the source of the counts. Kenya is in full colour.}}{figs/fig-mkt-share}{Note: shares are computed as electric units divided by total units. Kenya: 25,277 of 168,286 registrations (15.0 per cent; reported 15.3). Uganda: 30,000 (IEA) of 140,000 (MarqStats), two sources that disagree. Rwanda: 1,150 of 14,030, a modelled figure that sits well below import and fleet evidence. South Africa: 1,635 of 37,693 (2024; 2025 electric figure is for the first half only). Egypt: 8,940 of 230,000. Nigeria: 5,100 of 340,000. Rwanda, Egypt and Nigeria are market-research estimates, not official counts.}{As for Figure~\ref{fig:mktoutlook}; Rwanda \citet{mktmarqstatsrwa}; data 2024 and 2025.}{fig:mktshare}
+
+The active fleet is concentrated in the same places: about \textbf{420,000} electric two-wheelers in Kenya and 260,000 in Uganda, against 38,000 in Nigeria\unv (Figure~\ref{fig:mapfleet}).
+
+\ritachart[t]{Map: the electric fleet}{Kenya and Uganda hold about \ritanum{680,000} of Africa's active electric two-wheelers}{\ritahowto{Circle area is proportional to the number of electric two-wheelers in use, by country. Labelled: the seven largest fleets.}}{figs/fig-map-fleet}{Note: fleet estimates combine registrations, operator figures and retirement assumptions; they are the least certain numbers in this report. Kenya's 420,000 implies more electric motorcycles in use than cumulative published registrations, and is being checked.}{Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources; boundaries Natural Earth \citep{naturalearth2026}.}{fig:mapfleet}
+
+Electric three-wheelers, the tuk-tuks and cargo carriers of East African towns, are smaller but growing fast: about \textbf{47,000} units in Kenya, Uganda, Ethiopia and Tanzania in 2026, up from 11,000 in 2023\unv. Imported Indian models (Mahindra Treo Zor, Bajaj RE Electric, TVS King EV Max) lead, and local assembly began in 2026 at Mobius Motors in Nairobi and Spiro in Kampala\unv.
+
+%======================================================================
+\ritaicon{em-05}
+\section{Cars and shared mobility\ritasub{fleets before households}}
+\label{sec:cars}
+\ritatakeaway{\item China sells most of the world's electric cars and its cheapest models cost under \$10,000 at the factory gate. \item In Africa, electric cars arrive through ride-hailing fleets rather than household purchases.}
+
+Electric cars reached \textbf{42 per cent} of new-car sales in China in 2026, 24 per cent in Europe and 13 per cent in the United States, and remain under 2 per cent in Africa and South Asia outside fleet niches\unv \citep{iea2026gevo} (Figure~\ref{fig:carev}). BYD exported more than 1.1 million electric cars by November 2026 and leads electric sales in Mexico, Brazil and Colombia; in Africa it sold about 18,000, entering through partners in Egypt and South Africa\unv.
+
+\ritachart[t]{Electric share of new cars}{Electric cars took \ritanum{42 per cent} of new-car sales in China in 2026, against under 2 per cent in Africa and South Asia}{\ritahowto{Share of new passenger cars sold that are battery-electric or plug-in hybrid, 2026. China in full colour.}}{figs/fig-car-ev-share}{Note: China to November 2026; Africa and South Asia shown at 2 per cent as an upper bound (``under 2 per cent).}{IEA Global EV Outlook 2026 \citep{iea2026gevo} and CAAM \citep{caam2026}, as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:carev}
+
+In African cities, the electric car is a fleet asset first. Uber's Kenyan platform carried about \textbf{650} electric cars in the third quarter of 2026, up from 180 at the end of 2024, and Bolt runs 280 electric sedans in Nairobi in partnership with Spiro\unv. Fleets carry the purchase risk that households cannot, and they drive enough kilometres to turn lower running costs into profit.
+
+%======================================================================
+\ritaicon{em-06}
+\section{Buses\ritasub{procurement decides}}
+\label{sec:buses}
+\ritatakeaway{\item City bus fleets range from fully electric in Shenzhen to 7 per cent in Nairobi and almost none in Lagos. \item The leaders changed how they buy buses, paying for performance and kilometres rather than for vehicles.}
+
+Electric buses spread through procurement, not through prices alone. Shenzhen has run an all-electric fleet of 16,000 buses since 2017; Santiago reached \textbf{66 per cent} through performance-based contracts and Bogotá 34 per cent\unv (Figure~\ref{fig:bus}). In Africa, Cape Town's MyCiTi runs 120 electric buses (13 per cent) and Nairobi \textbf{7 per cent}, where BasiGo's pay-as-you-drive model grew from 42 buses at the end of 2024 to 150\unv.
+
+\ritachart[t]{Electric city buses}{Shenzhen runs an all-electric bus fleet; Nairobi \ritanum{7 per cent} and Lagos almost none}{\ritahowto{Electric share of each city's public bus fleet, late 2026. African cities in full colour.}}{figs/fig-bus-share}{Note: fleets counted by operator reports; Santiago and Bogotá include buses under performance-based concession contracts.}{City operators (SPTrans, TransMilenio, MyCiTi, BasiGo and others) as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:bus}
+
+%======================================================================
+\ritaicon{em-07}
+\section{Trucks and freight\ritasub{a Chinese and European market}}
+\label{sec:freight}
+\ritatakeaway{\item Zero-emission truck sales reached about 145,000 in 2026, seven in ten of them in China. \item In Africa, freight electrifies at the last mile, with three-wheelers and small vans for delivery platforms.}
+
+Global sales of zero-emission trucks rose from about 85,000 in 2024 to \textbf{145,000} in 2026 \citep{icct2026trucks}\unv. China accounted for 70 per cent, Europe 18 per cent and the United States 9 per cent (Figure~\ref{fig:trucks}). In Europe, Volvo held 38 per cent of battery-electric heavy-truck sales in the third quarter of 2026 and Mercedes-Benz 24 per cent, and 47 megawatt charging sites were operating at the end of the year, up from 12\unv.
+
+\ritachart[t]{Zero-emission trucks}{About \ritanum{145,000} zero-emission trucks were sold in 2026, seven in ten of them in China}{\ritahowto{Share of global zero-emission truck sales by region, 2026.}}{figs/fig-ze-trucks}{Note: includes battery-electric and fuel-cell medium and heavy trucks; 2024 sales were about 85,000.}{ICCT \citep{icct2026trucks}, as compiled in Transitions Lab research compilation, 17 December 2026 \citep{tlab2026e2w}; awaiting verification against primary sources.}{fig:trucks}
+
+Heavy freight electrification has barely begun in Africa. The movement is at the last mile: about 420 delivery vehicles converted by Jumia in Lagos, Nairobi and Dakar, mostly three-wheelers and small vans, and 320 electric two-wheelers in a Glovo partnership with M-Kopa in Kenya\unv.
+
+%======================================================================
+\ritaicon{twowheel-07}
+\section{Lab case\ritasub{Nairobi riders and the switch}}
+\label{sec:case}
+\ritatakeaway{\item Charging scarcity is the barrier riders, mechanics, financiers and policymakers all name first. \item Waiting for batteries cuts earnings while daily repayments stay due, a loop no single rider can break.}
+
+The Lab's fieldwork follows the switch from the rider's side. The evidence comes from \textbf{23 semi-structured interviews} in Nairobi in early 2026 with electric and petrol riders, mechanics, a financier, a policy expert and staff of an electric-motorcycle maker, coded into 330 extracts and published in full in RITA Study No.~02 \citep{rita2026s02,kempers2026}.
+
+\subsection{What riders say}
+
+Riders who switch rarely regret the running costs. A financier put it simply: \ritaquote{The cost of 100 kilometers of fuel is about \$4, the cost of 100 kilometers of electricity is less than \$1} (U.Fin). Petrol's advantage lies elsewhere, in its ubiquity: \ritaquote{petrol stations are all over. So, I cannot run out\ldots{} not unless I don't have the cash} (K.ICE). Repairs work against electric too: \ritaquote{If I was using petrol\ldots{} with 5,000 I can manage. Electric you need 10,000, 20,000} (C.Elec).
+
+\ritachart[t]{Rider economics}{An electric motorcycle costs \ritanum{2.7} times as much to buy as a new petrol one, but about a sixth as much to fuel}{\ritahowto{Left: purchase prices in Nairobi in Kenyan shillings; used petrol motorcycles sell across a range. Right: energy cost of 80 to 100 kilometres, one battery charge against three litres of petrol.}}{figs/fig-rider-economics}{Note: the energy comparison uses figures published by the case firm and the regulated pump price of KES 175 a litre, as reported in the thesis. Maintenance, finance charges, insurance and depreciation are not included.}{\citet{kempers2026}, Sections 5.2.2.1 and 6.1.3, from interviews, the case firm's published figures and Energy and Petroleum Regulatory Authority (EPRA) pump prices; 2025 to 2026.}{fig:economics}
+
+\subsection{Which barriers matter}
+
+Of 21 barriers in six domains, \textbf{charging scarcity} ranks first, with the maximum salience score of 10, and is the only one raised by all six stakeholder groups (Figure~\ref{fig:salience}). Riders lose \textbf{9 to 12 working hours} a week waiting for batteries, while repayments of about KES 530 to 850 a day remain due \citep{rita2026s02}. Lower earnings strain repayments, arrears delay repairs, and the motorcycle spends more time off the road.
+
+\ritachart[t]{Barrier salience}{Charging scarcity is the only barrier to reach the maximum score; technological and economic barriers take six of the top ten places}{\ritahowto{Bars are coloured by lock-in domain. Each bar is split into its four weighted components, from dark to light: frequency (30\%), breadth across stakeholder groups (25\%), intensity of expression (25\%) and corroboration across sources (20\%). The bold figure is the total, scaled to a maximum of 10.}}{figs/fig-salience}{Note: domain abbreviations are T technological, E economic, S social, Ind individual, In institutional and Ep epistemic. Domain averages: technological 7.1, economic 6.8, epistemic 6.3, institutional 5.3, social 4.1 and individual 4.1. Two epistemic barriers rank in the top six.}{\citet{kempers2026}, Table 5.3; 23 interviews and 330 coded extracts, Nairobi, early 2026.}{fig:salience}
+
+Mechanics are willing but excluded: \ritaquote{Simple things I can do: tires, brakes, chains. Electrical, no} (S.Mech). Peers help in the other direction: \ritaquote{Petrol friends asking about switch\ldots{} tell them honestly, good and bad\ldots{} cost savings real} (I.Elec). The fieldwork confirms the Lab's market reading: the vehicle works, and the switch depends on the system of charging, finance and repair around it.
+
+%======================================================================
+\ritaicon{em-09}
+\section{Countries and companies\ritasub{who leads, and how}}
+\label{sec:profiles}
+\ritatakeaway{\item Kenya and Uganda are the volume markets, Rwanda the operational benchmark and Nigeria the large market still waiting. \item Three operators set the pace: Spiro on footprint, Ampersand on swap density and M-Kopa on consumer finance.}
+
+\subsection{Markets}
+
+\textbf{Kenya} registered 25,277 electric motorcycles in 2025, 15.3 per cent of new registrations \citep{mktcleantechnica2026ken}, on a grid that is 77 per cent accessible and more than 90 per cent renewable (Figures~\ref{fig:mapaccess} and~\ref{fig:maprenew}). The Lab's compilation puts 2026 sales at about 45,000 units\unv. \textbf{Uganda} sold about 30,000 electric two-wheelers in 2025 \citep{mktchambers2026}; its 2024 duty structure exempts electric two-wheelers while petrol models pay 25 per cent\unv. \textbf{Nigeria} sells about 1.2 million motorcycles a year, of which about 1.5 per cent are electric\unv; without stronger rider finance, the Lab does not expect its share to pass 5 per cent before 2028.
+
+\subsection{Operators}
+
+\begin{ritasums}[Three operators at strategic scale]{>{\raggedright}p{20mm} >{\raggedright}p{50mm} >{\raggedright\arraybackslash}p{62mm}}{Footprints as reported by the companies; Spiro launch status as compiled in RITA Study No.~02, other details awaiting verification\unv.}
+\ritasumhead{Operator} & \ritasumhead{Footprint} & \ritasumhead{What it does best} \\ \midrule
+Spiro & Launched in 8 countries, 6 at scale & Footprint; local assembly in Rwanda and Uganda \\
+Ampersand & Rwanda, Kenya, Uganda & Swap density in Kigali; operational benchmark \\
+M-Kopa & Kenya, Uganda, Nigeria, Tanzania, Ghana & Pay-as-you-go finance across phones, solar and bikes \\
+\end{ritasums}
+
+\ritachart[t]{Map: electricity access, 2024}{North Africa, South Africa and several island states have near-universal access; seven countries in a belt from Niger and Chad to Malawi remain below \ritanum{25 per cent}}{\ritahowto{Each country is shaded by the share of its population with access to electricity in 2024; darker green means more access. The six focus countries are outlined in black and labelled with their value. Circles mark small island states (Cabo Verde, S\~ao Tom\'e and Pr\'incipe, Comoros, Seychelles and Mauritius) whose territory is too small to see at this scale.}}{figs/fig-map-access}{Note: all 54 African countries. Class counts: 7 countries below 25 per cent, 7 from 25 to 50, 23 from 50 to 75, 6 from 75 to 90 and 11 at 90 or more. Somaliland is shown with Somalia, as in the World Bank data; Western Sahara has no value. Lambert azimuthal equal-area projection, so country areas are comparable. Borders are shown as drawn by Natural Earth and imply no judgement on their legal status.}{World Bank, World Development Indicators, EG.ELC.ACCS.ZS \citep{worldbank2026wdi}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:mapaccess}
+
+\ritachart[t]{Map: renewable electricity, 2024}{Hydro and geothermal make grids in East and Central Africa among the continent's cleanest; much of North Africa and the Sahel generates less than a tenth of its power from renewables}{\ritahowto{Each country is shaded by the renewable share of its electricity generation in 2024 (hydro, geothermal, wind, solar and bioenergy); darker blue means cleaner power. The six focus countries are outlined in black and labelled. Hatched countries have no 2024 value; circles mark small island states.}}{figs/fig-map-renewables}{Note: 50 African countries with 2024 data; the Central African Republic, Comoros, Lesotho and S\~ao Tom\'e and Pr\'incipe have no value. Class counts: 10 countries below 10 per cent, 13 from 10 to 25, 10 from 25 to 50, 4 from 50 to 75, 5 from 75 to 90 and 8 at 90 or more. Shares refer to domestic generation, so imports are not counted. Somaliland is shown with Somalia. Lambert azimuthal equal-area projection.}{Our World in Data energy dataset, based on Ember and the Energy Institute \citep{owid2026energy}; country boundaries from Natural Earth, 1:50m \citep{naturalearth2026}; 2024.}{fig:maprenew}
+
+
+%======================================================================
+\ritaicon{twowheel-14}
+\section{2027 and beyond\ritasub{three tests}}
+\label{sec:outlook}
+\ritatakeaway{\item African lead markets could sell 215,000 to 260,000 electric two-wheelers in 2027, up from about 145,000. \item Growth will be tested by EU battery rules, African rules of origin and the capacity of Nairobi's distribution grid.}
+
+The base case is continued growth. On the published trend, Kenya and Uganda alone sell tens of thousands of electric two-wheelers a year, and the Lab's compilation expects \textbf{215,000 to 260,000} electric units across the African lead markets in 2027\unv (Figure~\ref{fig:mktoutlook}).
+
+\ritachart[t]{Electric two-wheeler sales, published and illustrative}{Kenya and Uganda already sell \ritanum{25,000} to \ritanum{30,000} electric two-wheelers a year; on the base S-curve Kenya would reach about \ritanum{91,000} in 2030}{\ritahowto{Black bars are published annual electric two-wheeler sales or registrations; the open bar is South Africa's first half of 2025 only. Lines start from the latest year with both an electric count and a total, and are three illustrative S-curves: base (solid), slow (dashed) and fast (dotted), with the band between slow and fast shaded. The panel title gives the electric share in the starting year. Vertical scales differ.}}{figs/fig-mkt-outlook}{Note: illustrative scenarios (RITA calculation), not forecasts. Electric sales in year $t$ = $T_0 \times 1.03^{\,t-t_0} \times c \,/\, (1 + (c/s_0 - 1)\,e^{-k(t-t_0)})$, where $T_0$ is total two-wheeler sales and $s_0$ the electric share in the starting year $t_0$ (2025; South Africa 2024), the market grows 3 per cent a year, $c$ is the ceiling share and $k$ the speed: slow $c$ = 40 per cent, $k$ = 0.25; base 70 per cent, 0.40; fast 90 per cent, 0.60. Starting shares: Kenya 25,277 of 168,286 (15.0 per cent; reported 15.3); Uganda 30,000 of 140,000 (21.4); South Africa 1,635 of 37,693 (4.3); Egypt 8,940 of 230,000 (3.9); Nigeria 5,100 of 340,000 (1.5). Egypt and Nigeria counts are modelled market-research estimates, and Uganda's combines an IEA sales figure with a market-research total that itself models far fewer electric sales. Ethiopia is omitted for lack of a published total.}{Kenya: EMAK, KNBS and NTSA via CleanTechnica \citep{mktcleantechnica2024ken,mktcleantechnica2025ken,mktcleantechnica2026ken}; Uganda: \citet{mktfundsforngos2026}, IEA via \citet{mktchambers2026}, total from \citet{mktmarqstatsuga}; South Africa: AMID via \citet{mktcreamer2025} and \citet{mkttimeslive2025}; Egypt and Nigeria: \citet{mktmarqstatsegy,mktmarqstatsnga}; data 2022 to 2025.}{fig:mktoutlook}
+
+Three dated events will test it:
+\begin{itemize}
+\item \textbf{EU battery due diligence, 18 August 2027.} The EU Battery Regulation \citep{eu2023battery} adds due-diligence obligations for battery supply chains, estimated at EUR 190 to 420 per two-wheeler battery imported into the EU\unv.
+\item \textbf{African rules of origin, late 2027.} A 40 per cent regional-content threshold for vehicles under the African Continental Free Trade Area would favour operators that assemble locally\unv.
+\item \textbf{Distribution-grid capacity in Nairobi.} Two of the four distribution zones that host the densest swap clusters were at 94 per cent of peak loading in November 2026, with no new 11-kV feeders planned before late 2027\unv. Growth above about 70,000 units a year in Nairobi alone would test that limit.
+\end{itemize}
+
+None of the three is a technology problem. Each is about the institutions around the vehicle, the same lesson as the rider's Year-1 gap.
+
+\needspace{8\baselineskip}
+\printbibliography[heading=bibintoc,title={References}]
+
+\end{document}
