@@ -15,34 +15,40 @@
   \thispagestyle{empty}
   \pagecolor{prg}\color{white}
   \vspace*{-1.2cm}
+  % Top row: Transitions Lab logo (left) + 2026 REPORT kicker and big report
+  % number (right). The logo is the white-transparent horizontal lockup so it
+  % sits cleanly on the programme-coloured cover.
   \noindent\begin{minipage}[t]{0.5\textwidth}
     \raggedright
-    {\titlefont\LARGE\color{white}TRANSITIONS LAB}
+    \includegraphics[height=14mm]{../../assets/brand/logo-stacked-white-trim.png}
   \end{minipage}%
   \begin{minipage}[t]{0.5\textwidth}
     \raggedleft
-    {\monofont\footnotesize\color{white}TLAB REPORT}\\[2pt]
-    {\titlefont\fontsize{32pt}{34pt}\selectfont\color{white}\textbf{\tlabreportno}}
+    {\monofont\footnotesize\color{white}2026 REPORT}\\[4pt]
+    {\titlefont\fontsize{56pt}{58pt}\selectfont\color{white}\textbf{\tlabreportno}}
   \end{minipage}
-  \vspace{2.4cm}
-  \noindent{\titlefont\fontsize{34pt}{40pt}\selectfont\color{white}\tlabtitle\par}
+  \vspace{1.8cm}
+  % Title + deck
+  \noindent{\titlefont\fontsize{38pt}{44pt}\selectfont\color{white}\raggedright\tlabtitle\par}
   \vspace{0.6cm}
-  \noindent{\lightfont\fontsize{15pt}{20pt}\selectfont\color{white}\tlabsubtitle\par}
-  \vspace{1.0cm}
-  \noindent{\lightfont\color{white}Written by the research team at Transitions Lab}
+  \noindent{\lightfont\fontsize{15pt}{20pt}\selectfont\color{white}\raggedright\tlabsubtitle\par}
+  \vspace{0.8cm}
+  \noindent{\monofont\footnotesize\color{white}WRITTEN BY THE RESEARCH TEAM AT TRANSITIONS LAB}
   \vfill
+  % Hero illustration
   \tlabcoverart{\tlabaccent}{\tlabsceneslug}
-  \begin{center}\vspace{-0.4cm}{\color{white}\rule{0.85\textwidth}{0.4pt}}\end{center}
+  \vspace{0.3cm}
+  \begin{center}{\color{white!70}\rule{0.9\textwidth}{0.4pt}}\end{center}
   \vspace{0.2cm}
-  \noindent\begin{minipage}[t]{0.5\textwidth}
+  % Bottom bar: programme name + date (left) + url (right)
+  \noindent\begin{minipage}[t]{0.6\textwidth}
     \raggedright
     {\monofont\footnotesize\color{white}\MakeUppercase{\tlabprgname}}\\[3pt]
     {\monofont\footnotesize\color{white}DECEMBER 2026}
   \end{minipage}%
-  \begin{minipage}[t]{0.5\textwidth}
+  \begin{minipage}[t]{0.4\textwidth}
     \raggedleft
-    {\lightfont\color{white}Transitions Lab}\\[3pt]
-    {\monofont\footnotesize\color{white}transitionslab.org}
+    {\monofont\footnotesize\color{white}TRANSITIONSLAB.ORG}
   \end{minipage}
   \clearpage
   \pagecolor{paper}\color{ink}
@@ -69,6 +75,7 @@
 \newcommand{\creditspage}{%
   \clearpage\thispagestyle{empty}
   \vspace*{1.5cm}
+  \noindent\includegraphics[height=12mm]{../../assets/brand/logo-horizontal-black-trim.png}\par\vspace{1.4em}
   \sectionheading{Credits}
   \noindent\begin{tabular}{@{}p{3.6cm}@{\hspace{1.2em}}p{10cm}@{}}
     {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab Report No. \tlabreportno}, December 2026\newline \tlabtitle \\[1.4em]
