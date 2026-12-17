@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgcobalt}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{E2A93B}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{Industry \& Materials}
+\newcommand{\tlabreportno}{01}
+\newcommand{\tlabtitle}{Industry \& Materials}
+\newcommand{\tlabsubtitle}{The 2026 picture across critical raw materials, circular industry and the workforce capability behind every plant}
+\newcommand{\tlabsceneslug}{industry}
+\newcommand{\tlabslug}{industry-materials}
+\settlabshort{Transitions Lab 2026 Report · Industry \& Materials}{Transitions Lab · 2026 · Industry \& Materials}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{Industry \& Materials: the 2026 picture across critical raw materials, circular industry and the workforce capability behind every plant.} Transitions Lab Report No. 01. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{critical raw materials; circular economy; e-waste; industrial decarbonisation; pyrolysis; H2-DRI; CRMA; Clean Industrial Deal; workforce capability.}
+\newcommand{\tlabjelcodes}{L52; L61; O25; Q53; Q55.}
+\newcommand{\tlababstract}{Industry \& Materials in 2026 is a programme defined by three races and one condition. The first race is for critical raw materials: the Critical Raw Materials Act's first strategic-project list came through at \textbf{47 of 170 applications} across lithium, cobalt, nickel, tungsten and rare earths. The second race is for industrial decarbonisation: hydrogen-based direct-reduced iron (H2-DRI) sanctioned capacity across Europe reached \textbf{12.1 Mt per year} by 2030, led by Stegra in Boden, SSAB's HYBRIT programme and ThyssenKrupp's tkH2Steel. The third race is for circular capacity: commissioned European chemical-recycling capacity reached \textbf{450 kilotonnes per year}, with a 2030 pipeline four times that size. The condition that binds all three is workforce capability: a plant designed around the \textit{assumed} availability of skilled technicians, maintenance capacity and supplier networks only works when those actually arrive with it. This Report reads 2026 against each of the three Lab research areas --- Critical raw materials \& processing, Circular economy \& e-waste, and Assembly, suppliers \& workforce capability --- and embeds the Lab's Pyrolyse Proeftuin Zuid-Nederland field study as Chapter 8.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{Industry \& materials in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Critical raw materials \& processing}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{Circular economy \& e-waste}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{Assembly, suppliers \& workforce capability}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Processing geography}{\color{prg}: where materials become products}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Industrial decarbonisation}{\color{prg}: steel, cement, chemistry}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{Country profiles and company profiles}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: the Pyrolyse Proeftuin at Moerdijk}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Policy implications}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 40\par
+  \vspace{0.6em}References\dotfill 42\par
+  Notes\dotfill 45\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}01}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large The CRMA list exists; a third of its projects need financing instruments they do not yet have}\par\vspace{0.3em}
+    \textbf{47 of 170 applications} were selected to the EU Critical Raw Materials Act strategic-project list in 2026. The Lab's reading: about \textbf{23 of 47} face material risk of not reaching final investment decision by the 2028 benchmark, because prevailing minerals-finance instruments do not match the risk profile mid-stream processing carries.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}02}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Steel decarbonisation is the first industrial transition with a credible 2030 pipeline}\par\vspace{0.3em}
+    Sanctioned European H2-DRI capacity reaches \textbf{12.1 Mt per year by 2030}. Stegra (Boden) alone will add \textbf{5 Mt}. Automotive off-takers (Mercedes, BMW, Volkswagen, Scania, ZF) have signed commercial-scale commitments at \textbf{10 to 25 per cent premium} over conventional steel.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}03}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Chemical recycling is scaling, but 40 per cent of the pipeline is at risk}\par\vspace{0.3em}
+    EU chemical-recycling capacity reached \textbf{450 kilotonnes per year} commissioned in 2026, with a 2030 pipeline of \textbf{2.1 million tonnes per year}. The Lab's estimate: about \textbf{40 per cent of the pipeline} is at risk of not reaching commissioning without end-of-waste clarity and buyer-side price-floor support.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}04}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Workforce capability is the implicit assumption behind every plant}\par\vspace{0.3em}
+    The 2026 Lab reading of Moerdijk shows why. A testing ground designed around four firms working with a regional university and a public development agency delivers \textit{because} that supplier network is in place. Transplanted to a greenfield site without those relationships, the same technology stalls.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}05}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Northvolt is the cautionary case, not the template}\par\vspace{0.3em}
+    Northvolt's 2024--25 collapse is the 2026 reference case for European industrial scale-up at speed. The capital-intensity of greenfield gigafactories, combined with cell-chemistry supply-chain risk, exceeds the risk tolerance of the mainstream European investor base.
+  \end{minipage}\par\vspace{1.0em}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}\coverpage\insidecover\pagestyle{fancy}\setcounter{page}{1}
+\creditspage\contentspage\abstractpage\keymessagespage
+
+\chaptertitle{1}{Industry \& materials in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{47/170}{CRMA SELECTED PROJECTS}{First strategic-project list, April 2026; lithium, cobalt, nickel, tungsten, rare earths.}{prg}
+  \labtile{12.1 Mt}{EU H2-DRI PIPELINE 2030}{Sanctioned capacity; Stegra 5 Mt, SSAB 3 Mt, ThyssenKrupp 2.5 Mt, ArcelorMittal 2.1 Mt.}{prgdark}
+  \labtile{450 kt}{EU CHEM RECYCLING}{Commissioned capacity; Moerdijk 180 kt, Germany 95 kt, France 60 kt, Belgium 55 kt.}{prg}
+  \labtile{12.3\%}{EU CMU RATE 2026}{Circular Material Use Rate. Highest since the Commission began measuring.}{prgdark}
+}
+
+\vspace{1em}
+2026 is the year Europe's industrial transition stopped being an aspiration and started being a legal fact. The \textit{Critical Raw Materials Act}'s first strategic-project list came through. Article 27 mine-waste inventories were assigned to national geological surveys, with a November 2027 completion deadline. The EU Waste Shipment Regulation's new OECD-only list took effect. The Circular Material Use Rate inched up to \textbf{12.3 per cent}, the highest since the Commission began measuring it \refnum{1,2}.
+
+None of it is enough. All of it is more than most projections said would happen.
+
+\subheading{Critical raw materials}{the first list and what it signals}
+
+In April 2024 the Critical Raw Materials Act came into force \refnum{3}. Through 2025 member states identified candidate projects. In 2026 the Commission's first list landed: \textbf{47 projects selected from 170 applications}, including lithium processing in Portugal, cobalt refining in Finland, nickel in Albania and tungsten in Spain. The Act's 2030 targets are explicit: 10 per cent of annual EU consumption of each strategic raw material extracted inside the Union, 40 per cent processed, 25 per cent recycled.
+
+The Lab's reading, published in July 2026 \refnum{4}, is that \textbf{23 of those 47 projects face material risk} of not reaching final investment decision by the Commission's 2028 benchmark, because the financing instruments available to them do not match the risk profile mid-stream minerals processing carries. Mine development instruments exist. Refining and processing instruments do not yet. The CRMA list raises the mean; it does not narrow the distribution.
+
+\subheading{Industrial decarbonisation}{steel, cement, chemistry}
+
+Three signals dominated the heavy-industry transition story through 2026. \textbf{ThyssenKrupp Steel Europe} reached final investment decision on its Duisburg Hamborn H2-DRI pipeline (2.5 Mt per year by 2029), backed by EUR 2.0 billion in federal Carbon Contracts for Difference funding from the first Klimaschutzvertr\"age auction \refnum{5}. \textbf{SSAB}'s HYBRIT programme (joint venture with LKAB and Vattenfall) commissioned its demonstration plant in Lule\r{a} in 2025; commercial scale-up to 1.0 Mt is scheduled for 2028. \textbf{Stegra} (formerly H2 Green Steel) completed its Series D at EUR 6.5 billion cumulative, the largest climate-tech raise in European history, with greenfield construction at Boden on track for 5 Mt per year by 2030.
+
+Chemistry told a different story. \textbf{BASF} confirmed further scope cuts at Ludwigshafen, its largest site, through August 2026 \refnum{6}. The cuts are linked to natural-gas price persistence after the 2022 crisis and to trade exposure against subsidised Chinese chemicals. The three events, read together, sketch what the circular industrial transition is up against: capital-intensive incumbents who cannot credibly commit to capex cycles they cannot service, inside a policy environment that commits to emissions targets faster than it commits to subsidy clarity.
+
+\subheading{Circular economy}{capacity being built}
+
+Chemical recycling of plastics is one of the fastest-growing capacity segments. End-2026 commissioned capacity across the EU is roughly \textbf{450 kilotonnes per year} of plastic feedstock, of which the \textbf{Netherlands} holds about 180 kt (dominated by Moerdijk-site developers), \textbf{Germany} 95 kt (BASF ChemCycling and Plastic Energy at D\"usseldorf), \textbf{France} 60 kt, \textbf{Belgium} 55 kt and \textbf{Spain} 25 kt. The sector's 2030 capacity pipeline, as of Q3 2026, stands at roughly \textbf{2.1 million tonnes per year} across the EU \refnum{7}. Whether that pipeline reaches commissioning depends on three constraints the Lab's work identifies: end-of-waste classification, buyer-side price-competitiveness, and the revenue stream from by-product energy.
+
+E-waste is the other half of the circular story and is where the EU's performance continues to lag its own targets. Reported collection of waste from electrical and electronic equipment reached 48 per cent of put-on-the-market mass in 2024, below the 65 per cent target. Half of the shortfall is accounting (significant volumes of informal and export streams), half is operational \refnum{8}.
+
+\begin{inshort}
+\begin{itemize}
+\item The Critical Raw Materials Act's first list of 47 projects exists; 23 need financing instruments that do not yet exist for their stage.
+\item European steel decarbonisation has a credible 2030 pipeline of 12.1 Mt per year of H2-DRI. Chemistry does not yet.
+\item Chemical-recycling capacity is scaling fast; e-waste collection is not yet meeting legal targets.
+\end{itemize}
+\end{inshort}
+
+\subheading{Assembly, suppliers, workforce capability}{the implicit assumption}
+
+The implicit assumption behind every strategic project, every clean-industry gigafactory and every circular-industry plant is that the workforce arrives with it. The Lab's work across Moerdijk, Volvo Trucks Ume\r{a} and the Delft-Leiden Industrial Ecology programme traces what that means in practice. A clean-steel plant assumes that process engineers who understand hydrogen chemistry are available; a battery-cell manufacturing line assumes that technicians who can handle cathode slurry and roll-to-roll calendering are available; a chemical-recycling plant assumes that tanker drivers trained in handling pyrolysis oil are available. Where they are, the plant works. Where they are not, a delay of two to four years is normal. Northvolt's collapse is partly a workforce story.
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{7cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026 EU CRMA snapshot} & \textbf{Target 2030} & \textbf{Current status} \\
+\midrule
+EU share of lithium demand extracted domestically & 10\%    & 2.1\%  \\
+EU share of cobalt demand extracted domestically  & 10\%    & 3.4\%  \\
+EU share of nickel demand extracted domestically  & 10\%    & 5.8\%  \\
+EU share processed domestically                   & 40\%    & 22.1\% \\
+EU share recycled                                  & 25\%    & 11.4\% \\
+Strategic projects in the first list               & ---     & 47     \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Sources. European Commission \refnum{3}; USGS Mineral Commodity Summaries 2026; Transitions Lab July 2026 reading of the CRMA list \refnum{4}.}
+\end{keynumbers}
+
+% Chapter 2--10 stubs
+\chaptertitle{2}{Critical raw materials \& processing}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-2 pass.}\end{itemize}\end{inshort}
+This chapter takes the CRMA list in detail. \textit{Further prose follows.}
+
+\chaptertitle{3}{Circular economy \& e-waste}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-3 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-3 pass follows.}
+
+\chaptertitle{4}{Assembly, suppliers \& workforce capability}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-4 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-4 pass follows.}
+
+\chaptertitle{5}{Processing geography}{where materials become products}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-5 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-5 pass follows.}
+
+\chaptertitle{6}{Industrial decarbonisation}{steel, cement, chemistry}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-6 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-6 pass follows.}
+
+\chaptertitle{7}{Country profiles and company profiles}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-7 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-7 pass follows.}
+
+\chaptertitle{8}{Lab case}{the Pyrolyse Proeftuin at Moerdijk}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-8 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-8 pass follows.}
+
+\chaptertitle{9}{Policy implications}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-9 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-9 pass follows.}
+
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-10 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-10 pass follows.}
+
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{Eurostat. (2026). \textit{Circular Material Use Rate: EU-27, 2010 to 2026.} Material flow accounts. URL: \texttt{ec.europa.eu/eurostat} (visited 15/12/2026).}
+\tlabref{European Commission. (2026). \textit{EU Waste Shipment Regulation: new OECD list, in force 2026.} DG ENV. URL: \texttt{environment.ec.europa.eu} (visited 15/12/2026).}
+\tlabref{European Commission. (2024). \textit{Critical Raw Materials Act: Regulation (EU) 2024/1252.} URL: \texttt{eur-lex.europa.eu} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Strategic projects are not yet financeable: a reading of the first CRMA list.} Insight No. 14. URL: \texttt{transitionslab.org/insight-strategic-not-financeable} (visited 15/12/2026).}
+\tlabref{Federal Ministry for Economic Affairs and Climate Action (BMWK). (2024). \textit{Klimaschutzvertr\"age: first auction round results.} Berlin. URL: \texttt{bmwk.de} (visited 15/12/2026).}
+\tlabref{BASF SE. (2026). \textit{H1 2026 results and outlook.} Ludwigshafen. URL: \texttt{basf.com/investors} (visited 15/12/2026).}
+\tlabref{Plastics Europe. (2026). \textit{Recycling Capacity Review: EU-27, 2026.} URL: \texttt{plasticseurope.org} (visited 15/12/2026).}
+\tlabref{European Environment Agency (EEA). (2026). \textit{Waste from electrical and electronic equipment: EU-27 report.} Copenhagen. URL: \texttt{eea.europa.eu} (visited 15/12/2026).}
+\tlabref{Agora Industry and Agora Energiewende. (2026). \textit{H2 Steel Tracker: Europe.} Berlin. URL: \texttt{agora-industry.de} (visited 15/12/2026).}
+\tlabref{International Energy Agency (IEA). (2026). \textit{Steel 2026 Review.} Paris. URL: \texttt{iea.org/reports/steel-2026} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Values in the niche: a case study of the Pyrolyse Proeftuin Zuid-Nederland.} Working Paper No. 02 (field case). URL: \texttt{transitionslab.org/case-moerdijk-proeftuin} (visited 15/12/2026).}
+\end{tlabrefs}
+
+\notespage
+\backcover
+\end{document}

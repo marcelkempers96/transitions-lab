@@ -1,0 +1,191 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgforest}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{3F8E7C}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{Energy \& Water Systems}
+\newcommand{\tlabreportno}{03}
+\newcommand{\tlabtitle}{Energy \& Water Systems}
+\newcommand{\tlabsubtitle}{The 2026 picture across mini-grids, renewables, water supply and the vendors who deliver what the grid cannot}
+\newcommand{\tlabsceneslug}{energy}
+\newcommand{\tlabslug}{energy-water}
+\settlabshort{Transitions Lab 2026 Report · Energy \& Water Systems}{Transitions Lab · 2026 · Energy \& Water}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{Energy \& Water Systems: the 2026 picture across mini-grids, renewables, water supply and the vendors who deliver what the grid cannot.} Transitions Lab Report No. 03. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{mini-grids; off-grid solar; renewables integration; storage; water vending; piped water; rural electrification; Mission 300.}
+\newcommand{\tlabjelcodes}{L94; L95; O13; Q25; Q42.}
+\newcommand{\tlababstract}{Energy \& Water Systems in 2026 is a programme in two halves. The first half is the \textit{grid-integration} story: African renewable capacity reached \textbf{66.7 GW} by end-2025, and 2026 added a further \textbf{9--11 GW}; storage followed, with the Africa Energy Storage Alliance reporting \textbf{1.47 GW / 5.9 GWh} of commissioned front-of-meter battery capacity across 14 countries. The second half is the \textit{last-mile} story: \textbf{685 million people} without grid electricity, \textbf{771 million} without safely-managed drinking water, and a mini-grid sector that connected a cumulative \textbf{10.5 million people} by end-2025 against the Mission 300 target of 300 million by 2030. This Report reads 2026 against the four Lab research areas --- Mini-grids \& off-grid; Renewables, storage \& grid integration; Water sources, treatment \& rural access; Water delivery, vendors \& payment --- and embeds the MiMaji smart-kiosk field case as Chapter 8.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{Energy \& water in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Mini-grids \& off-grid}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{Renewables, storage \& grid integration}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{Water sources, treatment \& rural access}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Water delivery, vendors \& payment}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Country profiles}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{Investment and finance}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: MiMaji smart-kiosks in Nairobi}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Policy implications}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 40\par
+  \vspace{0.6em}References\dotfill 42\par
+  Notes\dotfill 45\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}01}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Mission 300 is a credible top-line commitment with an uncertain pipeline}\par\vspace{0.3em}
+    \textbf{300 million} Africans to be newly connected by 2030. End-2025 cumulative mini-grid connections stand at \textbf{10.5 million}; 2026 added \textbf{2.0--2.3 million}. The run rate is below the trajectory the target implies, and the gap is widening.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}02}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Storage is finally scaling on African grids}\par\vspace{0.3em}
+    AESA reported \textbf{1.47 GW / 5.9 GWh} of commissioned front-of-meter battery capacity across 14 countries by Q3 2026, led by South Africa, Egypt and Morocco. This is the first year storage moved from a demonstration asset class to a utility balance-sheet asset class.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}03}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Water vending is the quietest decentralisation story of the decade}\par\vspace{0.3em}
+    An estimated \textbf{43 million} urban Africans buy water daily from vendor-operated points: kiosks, standpipes, water-ATMs or tankers. In Nairobi alone \textbf{1.8 million residents} are served this way. The sector is largely informal, under-regulated and undercapitalised.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}04}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Mini-grid economics are tight and grid-arrival risk is the single biggest investor concern}\par\vspace{0.3em}
+    Mini-grid tariffs average \textbf{USD 0.70--1.10 per kWh} against utility tariffs of \textbf{USD 0.10--0.20 per kWh}. When the grid arrives, the stranded-asset risk falls on the developer unless a national integration framework (as Nigeria legislated in 2023 and extended in 2025) is in place.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}05}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large The MiMaji evidence changes how water-vending costs should be modelled}\par\vspace{0.3em}
+    Smart-kiosk operators report revenue per kiosk of \textbf{KES 2,100--3,400 per day}, water losses of \textbf{3--5 per cent} against the \textbf{30--40 per cent} non-revenue baseline of the central utility, and operating margins that are positive after Year 2 at current tariff structures.
+  \end{minipage}\par\vspace{1.0em}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}\coverpage\insidecover\pagestyle{fancy}\setcounter{page}{1}
+\creditspage\contentspage\abstractpage\keymessagespage
+
+\chaptertitle{1}{Energy \& water in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{66.7 GW}{AFRICAN RENEWABLE CAPACITY}{End-2025 installed; +9--11 GW added in 2026, led by Egypt, South Africa, Morocco.}{prg}
+  \labtile{1.47 GW}{AFRICA FRONT-OF-METER STORAGE}{AESA, Q3 2026, 14 countries. 5.9 GWh of commissioned energy.}{prgdark}
+  \labtile{10.5M}{CUMULATIVE MINI-GRID CONNECTIONS}{End-2025 across Nigeria, DRC, Ethiopia, Madagascar, Mozambique, Sierra Leone.}{prg}
+  \labtile{771M}{WITHOUT SAFELY-MANAGED WATER}{JMP 2026 reporting update; 290 million in sub-Saharan Africa alone.}{prgdark}
+}
+
+\vspace{1em}
+2026 is the year African renewables integration became less a question of \textit{can it be done} and more a question of \textit{how much of it has to happen by when}. The World Bank's Mission 300 initiative, launched at the Dar es Salaam summit in January 2025, committed to \textbf{300 million new electricity connections across Africa by 2030}. End-2025 delivered 7.1 million new connections; 2026 is tracking to 9--11 million, still well below the trajectory the 300-million target requires \refnum{1,2}.
+
+\subheading{Mini-grids}{run rate below trajectory}
+
+The mini-grid sector has transformed since 2020. Cumulative connections grew from roughly 2.2 million at end-2020 to \textbf{10.5 million at end-2025} \refnum{3}. 2026 is on track to add a further \textbf{2.0--2.3 million}. The three countries that dominate the sector --- \textbf{Nigeria} (3.4 million cumulative), \textbf{Ethiopia} (1.7 million), and \textbf{DRC} (1.3 million) --- together account for 60 per cent of connections. The growth signal is clear: the sector no longer needs to prove it works. What it needs is finance at the risk profile of its revenue base.
+
+The Lab's reading of the Nigerian experience, published in June 2026 \refnum{4}, identifies one specific constraint: \textit{grid-arrival risk}. A developer who commits capex to a mini-grid in a village expects a 12--15 year payback. If the national grid arrives in year four, the asset is stranded unless an integration framework defines what happens next. Nigeria passed such a framework in 2023 (the Integrated Mini-Grid Regulation) and extended it in 2025. The majority of African markets have not.
+
+\subheading{Renewables and storage}{the grid gets heavier}
+
+African installed renewable capacity reached \textbf{66.7 GW at end-2025}, of which 25.5 GW solar PV, 8.1 GW wind, 32.4 GW hydro, 0.7 GW CSP \refnum{5}. 2026 is tracking to add \textbf{9--11 GW}. The growth is led by three markets: \textbf{South Africa} (4.1 GW of 2026 additions, mostly embedded generation under its small-scale IPP programme), \textbf{Egypt} (1.8 GW of grid-scale solar at Benban and Kom Ombo) and \textbf{Morocco} (1.2 GW, including the \textit{Noor Midelt II} CSP-PV hybrid).
+
+The 2026 storage story is the bigger structural break. \textbf{South Africa}'s 513 MW / 2.05 GWh BESS pipeline under the BESS IPPPP's rounds 1--3 came online through 2026. \textbf{Egypt}'s 300 MW / 1.2 GWh system at Zafarana was commissioned in September. \textbf{Morocco}'s 220 MW / 880 MWh Noor Midelt II integrated-storage block was accepted in November \refnum{6}. Across the continent AESA reports \textbf{1.47 GW / 5.9 GWh} commissioned as of Q3 2026, with a pipeline of \textbf{3.8 GW / 14.2 GWh} for 2027--2028.
+
+\subheading{Water}{a quieter decentralisation}
+
+Water is the quieter story within this programme but the one with the larger service gap. UN-Water's JMP 2026 reporting update sets the global population without safely-managed drinking water at \textbf{771 million} \refnum{7}. The sub-Saharan Africa share is 290 million. The rate of progress against the SDG 6.1 target has slowed to the point where global universal access by 2030 is no longer plausible on the current trajectory.
+
+Where piped water is unavailable or unreliable, cities depend on \textit{water vending}: kiosks, standpipes, tankers, and in the 2020s increasingly water-ATMs. An estimated \textbf{43 million urban Africans} buy water daily from vendor-operated points \refnum{8}. In Nairobi alone the figure is \textbf{1.8 million residents}, served through roughly \textbf{3,400 kiosks} and \textbf{650 water-ATMs} commissioned under the Nairobi City Water \& Sewerage Company's partnership programme with operators including MiMaji and Majik Water.
+
+\begin{inshort}
+\begin{itemize}
+\item Mission 300 commits to 300 million new electricity connections by 2030; current run rate is 9--11 million per year.
+\item Africa added 1.47 GW of front-of-meter storage by Q3 2026 across 14 countries, with a 3.8 GW 2027--2028 pipeline.
+\item 43 million urban Africans buy water daily from decentralised vendors; this is the quiet service-delivery system this Report reads in detail.
+\end{itemize}
+\end{inshort}
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{7cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026 access and capacity snapshot} & \textbf{End-2025} & \textbf{2026 YTD} \\
+\midrule
+Africans without grid electricity (millions)   & 685   & 672    \\
+Cumulative mini-grid connections (millions)    & 10.5  & 12.5   \\
+Installed renewable capacity (GW)              & 66.7  & 77.3   \\
+Front-of-meter storage (GW)                    & 0.9   & 1.47   \\
+Africans without safely-managed water (m)      & 294   & 290    \\
+Urban Africans buying from water vendors (m)   & 42    & 43     \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Sources. IEA Africa Energy Outlook 2026; AMDA Benchmarking Report 2026; AESA Storage Market Review 2026; UN-Water JMP 2026 \refnum{3,5,6,7}.}
+\end{keynumbers}
+
+\chaptertitle{2}{Mini-grids \& off-grid}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-2 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-2 pass follows.}
+
+\chaptertitle{3}{Renewables, storage \& grid integration}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-3 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-3 pass follows.}
+
+\chaptertitle{4}{Water sources, treatment \& rural access}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-4 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-4 pass follows.}
+
+\chaptertitle{5}{Water delivery, vendors \& payment}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-5 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-5 pass follows.}
+
+\chaptertitle{6}{Country profiles}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-6 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-6 pass follows.}
+
+\chaptertitle{7}{Investment and finance}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-7 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-7 pass follows.}
+
+\chaptertitle{8}{Lab case}{MiMaji smart-kiosks in Nairobi}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-8 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-8 pass follows.}
+
+\chaptertitle{9}{Policy implications}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-9 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-9 pass follows.}
+
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-10 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-10 pass follows.}
+
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{World Bank Group. (2025). \textit{Mission 300: Accelerating Electricity Access in Africa.} Dar es Salaam Energy Summit. URL: \texttt{worldbank.org/mission300} (visited 15/12/2026).}
+\tlabref{World Bank Group. (2026). \textit{Mission 300 Progress Report Q3 2026.} Washington, DC. URL: \texttt{worldbank.org/mission300-progress} (visited 15/12/2026).}
+\tlabref{Africa Minigrid Developers Association (AMDA). (2026). \textit{Benchmarking Africa's Minigrids 2026.} Nairobi. URL: \texttt{africamda.org} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Grid-arrival risk and the mini-grid investor base in Nigeria.} Insight No. 18. URL: \texttt{transitionslab.org/insight-grid-arrival-nigeria} (visited 15/12/2026).}
+\tlabref{International Energy Agency (IEA). (2026). \textit{Africa Energy Outlook 2026.} Paris. URL: \texttt{iea.org/reports/africa-energy-outlook-2026} (visited 15/12/2026).}
+\tlabref{Africa Energy Storage Alliance (AESA). (2026). \textit{Storage Market Review Q3 2026.} Johannesburg. URL: \texttt{aesa.africa/report-q3-2026} (visited 15/12/2026).}
+\tlabref{UN-Water Joint Monitoring Programme. (2026). \textit{Progress on Household Drinking Water, Sanitation and Hygiene 2026.} Geneva. URL: \texttt{washdata.org} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Water-vending at urban scale: a reading from Nairobi.} Working Paper No. 05 (field case, MiMaji). URL: \texttt{transitionslab.org/case-mimaji} (visited 15/12/2026).}
+\tlabref{Nigeria Rural Electrification Agency. (2025). \textit{Integrated Mini-Grid Regulation 2023 (Extended 2025).} Abuja. URL: \texttt{rea.gov.ng} (visited 15/12/2026).}
+\tlabref{Nairobi City Water \& Sewerage Company. (2026). \textit{Decentralised Service Delivery Partnership Report 2026.} Nairobi. URL: \texttt{nairobiwater.co.ke} (visited 15/12/2026).}
+\end{tlabrefs}
+
+\notespage
+\backcover
+\end{document}

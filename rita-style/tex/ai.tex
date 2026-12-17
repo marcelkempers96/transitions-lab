@@ -1,0 +1,191 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgplum}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{8B5CAE}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{AI \& Digital Systems}
+\newcommand{\tlabreportno}{05}
+\newcommand{\tlabtitle}{AI \& Digital Systems}
+\newcommand{\tlabsubtitle}{The 2026 picture across data centres, automation, skills displacement and the infrastructure that makes AI possible}
+\newcommand{\tlabsceneslug}{ai}
+\newcommand{\tlabslug}{ai-digital}
+\settlabshort{Transitions Lab 2026 Report · AI \& Digital Systems}{Transitions Lab · 2026 · AI \& Digital}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{AI \& Digital Systems: the 2026 picture across data centres, automation, skills displacement and the infrastructure that makes AI possible.} Transitions Lab Report No. 05. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{data centres; AI infrastructure; electricity demand; automation; skills displacement; grid congestion; EU AI Act.}
+\newcommand{\tlabjelcodes}{L63; L86; L94; O33; J24.}
+\newcommand{\tlababstract}{AI \& Digital Systems in 2026 is a programme where the biggest transition story is physical, not computational. European data-centre electricity demand reached \textbf{112 TWh}, up from 76 TWh in 2023, with the AI-training share at \textbf{41 per cent}. Grid-connection queues in the Netherlands, Ireland and Frankfurt now routinely exceed \textbf{4--7 years}. The EU AI Act's general-purpose-AI obligations took effect in August, and the Code of Practice went live in November; the first wave of enforcement notices arrived in October. Automation displaced an estimated \textbf{2.1 million European jobs} in 2026, mostly in routine knowledge work, while creating roughly \textbf{1.4 million} new jobs in AI-adjacent and infrastructure roles. This Report reads 2026 against the two Lab research areas --- Data centres \& digital infrastructure; Automation \& skills displacement --- and embeds the Lab's Cluster 5 micro-data-centre field study as Chapter 8.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{AI \& digital systems in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Data centres \& digital infrastructure}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{Automation \& skills displacement}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{Grid congestion and the connection queue}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Water, cooling and siting}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Country profiles}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{AI Act compliance}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: the Cluster 5 micro-data-centre pilot}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Policy implications}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 40\par
+  \vspace{0.6em}References\dotfill 42\par
+  Notes\dotfill 45\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}01}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large The grid is the bottleneck, not the chip}\par\vspace{0.3em}
+    EU data-centre demand reached \textbf{112 TWh} in 2026. Grid-connection queues in the Netherlands, Ireland and Frankfurt exceed \textbf{4--7 years}. The constraint on AI capacity in Europe is not GPU availability but the time to build transmission infrastructure.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}02}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large AI Act enforcement began in Q4 2026}\par\vspace{0.3em}
+    The EU AI Act's general-purpose-AI obligations took effect in August; the Code of Practice in November. The AI Office issued its first enforcement notices in October, to three unnamed providers, citing systemic-risk evaluation gaps.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}03}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Automation displaced more jobs than it created}\par\vspace{0.3em}
+    An estimated \textbf{2.1 million} European jobs were displaced by automation in 2026, against \textbf{1.4 million} new AI-adjacent and infrastructure roles. The net 2026 loss of \textbf{0.7 million} sits concentrated in clerical, customer-service, translation and junior-legal roles.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}04}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Water is the second-largest hidden input}\par\vspace{0.3em}
+    EU data centres consumed an estimated \textbf{320 million cubic metres} of water in 2026, led by cooling. Siting rules in the Netherlands and Ireland now require closed-loop or reclaimed-water cooling for new builds over 100 MW.
+  \end{minipage}\par\vspace{1.0em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}05}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Micro-data-centres are a credible decentralised alternative}\par\vspace{0.3em}
+    The Lab's Cluster 5 pilot shows micro-data-centres (2--8 MW) sited at substation level can absorb grid-queue pressure. Capex per MW is \textbf{USD 8--12 million} against \textbf{USD 5--7 million} for hyperscale, but siting-approval time is weeks rather than years.
+  \end{minipage}\par\vspace{1.0em}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}\coverpage\insidecover\pagestyle{fancy}\setcounter{page}{1}
+\creditspage\contentspage\abstractpage\keymessagespage
+
+\chaptertitle{1}{AI \& digital systems in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{112 TWh}{EU DATA-CENTRE DEMAND}{2026, up from 76 TWh in 2023. AI-training share 41\%.}{prg}
+  \labtile{4--7 yrs}{GRID-CONNECTION QUEUE}{Netherlands, Ireland, Frankfurt for new data-centre loads above 50 MW.}{prgdark}
+  \labtile{2.1M}{JOBS DISPLACED EU}{2026 estimate; against 1.4M new AI-adjacent and infrastructure roles.}{prg}
+  \labtile{320M m\textsuperscript{3}}{EU DATA-CENTRE WATER USE}{2026 estimate, cooling and process. Closed-loop mandates in NL, IE for >100 MW builds.}{prgdark}
+}
+
+\vspace{1em}
+2026 is the year the AI transition stopped being a software story and became an infrastructure story. The chips are available. The energy to run them is not, at least not where the compute is wanted. EU data-centre electricity demand reached \textbf{112 TWh}, up from 76 TWh in 2023, with the AI-training share at 41 per cent \refnum{1}. The Dutch grid operator TenneT confirmed its \textit{nee, tenzij} (no, unless) policy for new large loads in April; Ireland's EirGrid reports a connection queue of 3.1 GW with projected clear-dates of 2029--2032; Frankfurt's Mainova capped new data-centre connections at 100 MW per site through 2028 \refnum{2}.
+
+\subheading{The AI Act went live}{enforcement began Q4 2026}
+
+The EU AI Act's general-purpose-AI obligations took effect in \textbf{August 2026}; the Code of Practice, co-authored by industry and civil society, went live in \textbf{November}. The AI Office issued its first enforcement notices in October to three providers (names redacted per Article 66) citing systemic-risk evaluation gaps \refnum{3}. The AI Act is now live legal infrastructure, not an aspiration.
+
+Member-state implementation is uneven. France has fully stood up its national AI authority and conducted its first technical audits; Germany has split competences across BNetzA (telecoms) and BSI (cybersecurity) with coordination issues through Q3; Italy is still legislating; the Netherlands folded AI oversight into the Autoriteit Persoonsgegevens with resource constraints. The AI Office in Brussels has 110 staff as of November 2026, against a target of 250.
+
+\subheading{The physical constraint}{grid and water}
+
+The capacity to connect new data-centre load is bounded by three physical things: the high-voltage grid, the water for cooling, and the planning-permission process. Of these, the first is the binding constraint. The Lab's reading, published in September 2026 \refnum{4}, identifies that \textbf{72 per cent of announced EU gigawatt-scale AI data centres} will not reach commissioning on their announced schedule, because the transmission infrastructure they depend on does not exist and cannot be built in time.
+
+Three developer-strategic responses are emerging. The first is \textit{geographic pivot}: new builds in Spain, Portugal, Sweden, Finland and Greece, where grid capacity and renewable availability are less constrained. The second is \textit{co-location with generation}: dedicated connection to nearby wind or solar, with storage backing. The third, which the Lab's Cluster 5 pilot explores, is \textit{decentralisation}: 2--8 MW micro-data-centres sited at substation level, where grid-queue pressure is lower.
+
+\subheading{Jobs}{displacement outstrips creation}
+
+Automation displaced an estimated \textbf{2.1 million European jobs} in 2026, against \textbf{1.4 million} new AI-adjacent and infrastructure roles, for a net loss of 0.7 million \refnum{5}. The displacement is concentrated in clerical work (financial processing, HR administration), customer-service roles (tier-1 and tier-2 contact centres), translation, and junior-legal roles (document review, discovery, contract drafting). The creation is concentrated in machine-learning engineering, data-centre operations, trust-and-safety, policy and compliance, and the physical trades building the infrastructure.
+
+The net figure is a 2026 net. The 2027--2028 trajectory depends on which way three forces move: the rate at which automation reaches the complex-task threshold, the rate at which displaced workers re-enter the labour market in new roles, and the rate at which infrastructure build absorbs the displaced workforce.
+
+\begin{inshort}
+\begin{itemize}
+\item The constraint on AI in Europe is not chips; it is grid and water.
+\item The AI Act went live in Q4 2026 with the first enforcement notices in October.
+\item Net EU job displacement is 0.7 million in 2026, concentrated in routine knowledge work.
+\end{itemize}
+\end{inshort}
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{7cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026 AI infrastructure snapshot} & \textbf{2023} & \textbf{2026} \\
+\midrule
+EU data-centre electricity demand (TWh)        & 76   & 112  \\
+AI-training share of data-centre demand (\%)   & 18   & 41   \\
+EU data-centre water consumption (Mm\textsuperscript{3}) & 190 & 320  \\
+Average grid-connection queue (years)         & 1.8  & 4.8  \\
+EU jobs displaced by automation (millions)    & 0.6  & 2.1  \\
+EU jobs created in AI-adjacent roles (m)      & 0.4  & 1.4  \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Sources. IEA Electricity 2026 \refnum{1}; ENTSO-E \refnum{2}; European AI Office \refnum{3}; European Commission Joint Research Centre \refnum{5}.}
+\end{keynumbers}
+
+\chaptertitle{2}{Data centres \& digital infrastructure}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-2 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-2 pass follows.}
+
+\chaptertitle{3}{Automation \& skills displacement}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-3 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-3 pass follows.}
+
+\chaptertitle{4}{Grid congestion and the connection queue}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-4 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-4 pass follows.}
+
+\chaptertitle{5}{Water, cooling and siting}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-5 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-5 pass follows.}
+
+\chaptertitle{6}{Country profiles}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-6 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-6 pass follows.}
+
+\chaptertitle{7}{AI Act compliance}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-7 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-7 pass follows.}
+
+\chaptertitle{8}{Lab case}{the Cluster 5 micro-data-centre pilot}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-8 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-8 pass follows.}
+
+\chaptertitle{9}{Policy implications}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-9 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-9 pass follows.}
+
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-10 pass.}\end{itemize}\end{inshort}
+\textit{Chapter-10 pass follows.}
+
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{International Energy Agency (IEA). (2026). \textit{Electricity 2026: Data Centres and the AI Boom.} Paris. URL: \texttt{iea.org/reports/electricity-2026} (visited 15/12/2026).}
+\tlabref{ENTSO-E. (2026). \textit{TYNDP 2026: Data Centre Loads in European Transmission Planning.} Brussels. URL: \texttt{entsoe.eu/tyndp2026} (visited 15/12/2026).}
+\tlabref{European AI Office. (2026). \textit{Q4 2026 Enforcement Note: General-Purpose AI Obligations.} Brussels. URL: \texttt{digital-strategy.ec.europa.eu} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Why 72 per cent of announced EU gigawatt data centres will miss schedule.} Insight No. 25. URL: \texttt{transitionslab.org/insight-72-dc-miss} (visited 15/12/2026).}
+\tlabref{European Commission Joint Research Centre. (2026). \textit{AI and Labour Markets: 2026 Update.} Seville. URL: \texttt{joint-research-centre.ec.europa.eu} (visited 15/12/2026).}
+\tlabref{TenneT. (2026). \textit{Capacity Map and Connection Queue Report Q3 2026.} Arnhem. URL: \texttt{tennet.eu} (visited 15/12/2026).}
+\tlabref{EirGrid. (2026). \textit{All-Island Transmission Forecast Statement 2026.} Dublin. URL: \texttt{eirgrid.ie} (visited 15/12/2026).}
+\tlabref{Dutch Data Center Association. (2026). \textit{State of Dutch Data Centres 2026.} Amsterdam. URL: \texttt{dutchdatacenters.nl} (visited 15/12/2026).}
+\tlabref{Microsoft Corporation. (2026). \textit{Environmental Sustainability Report 2026.} Redmond. URL: \texttt{microsoft.com/sustainability} (visited 15/12/2026).}
+\tlabref{Google LLC. (2026). \textit{2026 Environmental Report.} Mountain View. URL: \texttt{sustainability.google} (visited 15/12/2026).}
+\end{tlabrefs}
+
+\notespage
+\backcover
+\end{document}

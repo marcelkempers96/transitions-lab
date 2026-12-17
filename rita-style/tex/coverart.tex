@@ -1,51 +1,192 @@
-% Cover illustration: electric motorcycle at a swap station, Nairobi
-% skyline hinted at the right. All thin white strokes, one accent-
-% coloured rectangle (the battery slot). TikZ, so it scales.
-\newcommand{\tlabcoverart}[1]{%
+% Six TikZ cover illustrations — one per programme.
+% Thin white strokes, one accent-coloured shape per illustration.
+% Called as \tlabcoverart{<accent colour name>}{<scene key>}
+\makeatletter
+\newcommand{\tlabcoverart}[2]{%
   \begin{center}
   \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
-    % sky dots (stars)
-    \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60} {
-      \fill[white,opacity=0.9] (\x,\y) circle (0.35);
-    }
-    % ground line
-    \draw[white,line width=0.4pt] (-80,0) -- (80,0);
-
-    % swap station (left)
-    \draw[white,line width=0.5pt] (-55,0) rectangle (-42,30);
-    \draw[white,line width=0.5pt] (-55,24) -- (-42,24);
-    \draw[white,line width=0.4pt] (-54,2) rectangle (-43,22);
-    % battery slot (accent colour)
-    \fill[#1] (-52,9) rectangle (-45,15);
-    \draw[white,line width=0.3pt] (-52,9) rectangle (-45,15);
-    % screen cross
-    \draw[white,line width=0.3pt] (-53,20) rectangle (-44,23);
-    % cable
-    \draw[white,line width=0.5pt] (-42,12) .. controls (-30,8) and (-22,10) .. (-10,14);
-
-    % motorcycle silhouette (centre)
-    % wheels
-    \draw[white,line width=0.6pt] (-12,8) circle (8);
-    \draw[white,line width=0.6pt] (18,8) circle (8);
-    \draw[white,line width=0.3pt] (-12,8) circle (3);
-    \draw[white,line width=0.3pt] (18,8) circle (3);
-    % frame
-    \draw[white,line width=0.6pt] (-10,16) -- (-2,22) -- (10,22) -- (20,10);
-    % seat
-    \draw[white,line width=0.6pt] (-2,22) .. controls (4,25) and (10,25) .. (14,22);
-    % handlebars
-    \draw[white,line width=0.6pt] (-2,22) -- (-6,30) -- (-10,32);
-    % battery pack on frame (accent)
-    \fill[#1] (-2,14) rectangle (10,20);
-    \draw[white,line width=0.3pt] (-2,14) rectangle (10,20);
-    % headlight
-    \draw[white,line width=0.4pt] (-10,32) -- (-14,30);
-
-    % skyline hint (right)
-    \draw[white,line width=0.4pt] (30,0) -- (30,18) -- (36,18) -- (36,8) -- (42,8) -- (42,24) -- (46,24) -- (46,14) -- (54,14) -- (54,22) -- (60,22) -- (60,0);
-    \draw[white,line width=0.3pt] (34,8) -- (34,10);
-    \draw[white,line width=0.3pt] (40,16) -- (40,18);
-    \draw[white,line width=0.3pt] (50,18) -- (50,20);
+    \ifx\scene#2\else\fi
+    \csname tlab@cover@#2\endcsname{#1}
   \end{tikzpicture}
   \end{center}
 }
+
+% Industry & Materials: pyrolysis plant + stacked raw-material crates
+\newcommand{\tlab@cover@industry}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Pyrolysis column
+  \draw[white,line width=0.6pt] (-30,0) rectangle (-18,36);
+  \draw[white,line width=0.4pt] (-30,8) -- (-18,8);
+  \draw[white,line width=0.4pt] (-30,16) -- (-18,16);
+  \draw[white,line width=0.4pt] (-30,24) -- (-18,24);
+  \draw[white,line width=0.6pt] (-30,36) -- (-24,42) -- (-18,36);
+  % Short flare stack
+  \draw[white,line width=0.6pt] (-10,0) rectangle (-4,24);
+  \draw[white,line width=0.3pt] (-7,28) .. controls (-9,32) and (-5,32) .. (-7,36);
+  % Horizontal tank
+  \draw[white,line width=0.6pt] (6,0) -- (6,16);
+  \draw[white,line width=0.6pt] (46,0) -- (46,16);
+  \draw[white,line width=0.6pt] (6,16) -- (46,16);
+  \draw[white,line width=0.3pt] (14,16) arc (180:0:12mm);
+  % Accent: ore crate stack
+  \fill[#1] (18,0) rectangle (34,10);
+  \draw[white,line width=0.3pt] (18,0) rectangle (34,10);
+  \draw[white,line width=0.3pt] (18,5) -- (34,5);
+  \draw[white,line width=0.3pt] (26,0) -- (26,10);
+  % Rail line
+  \draw[white,line width=0.3pt] (-70,-3) -- (70,-3);
+  \foreach \x in {-60,-50,...,60}
+    \draw[white,line width=0.2pt] (\x,-2) -- (\x,-4);
+}
+
+% E-Mobility & Transport: swap station + motorcycle + skyline hint
+\newcommand{\tlab@cover@emobility}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Swap station (left)
+  \draw[white,line width=0.5pt] (-55,0) rectangle (-42,30);
+  \draw[white,line width=0.5pt] (-55,24) -- (-42,24);
+  \draw[white,line width=0.4pt] (-54,2) rectangle (-43,22);
+  \fill[#1] (-52,9) rectangle (-45,15);
+  \draw[white,line width=0.3pt] (-52,9) rectangle (-45,15);
+  \draw[white,line width=0.3pt] (-53,20) rectangle (-44,23);
+  \draw[white,line width=0.5pt] (-42,12) .. controls (-30,8) and (-22,10) .. (-10,14);
+  % Motorcycle
+  \draw[white,line width=0.6pt] (-12,8) circle (8);
+  \draw[white,line width=0.6pt] (18,8) circle (8);
+  \draw[white,line width=0.3pt] (-12,8) circle (3);
+  \draw[white,line width=0.3pt] (18,8) circle (3);
+  \draw[white,line width=0.6pt] (-10,16) -- (-2,22) -- (10,22) -- (20,10);
+  \draw[white,line width=0.6pt] (-2,22) .. controls (4,25) and (10,25) .. (14,22);
+  \draw[white,line width=0.6pt] (-2,22) -- (-6,30) -- (-10,32);
+  \fill[#1] (-2,14) rectangle (10,20);
+  \draw[white,line width=0.3pt] (-2,14) rectangle (10,20);
+  \draw[white,line width=0.4pt] (-10,32) -- (-14,30);
+  % Skyline
+  \draw[white,line width=0.4pt] (30,0) -- (30,18) -- (36,18) -- (36,8) -- (42,8) -- (42,24) -- (46,24) -- (46,14) -- (54,14) -- (54,22) -- (60,22) -- (60,0);
+}
+
+% Energy & Water Systems: pylon, mini-grid solar panel, water tank + tap
+\newcommand{\tlab@cover@energy}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Pylon
+  \draw[white,line width=0.6pt] (-50,0) -- (-60,40) -- (-40,40) -- (-50,0);
+  \draw[white,line width=0.4pt] (-55,20) -- (-45,20);
+  \draw[white,line width=0.4pt] (-57,28) -- (-43,28);
+  \draw[white,line width=0.4pt] (-59,36) -- (-41,36);
+  % Power line
+  \draw[white,line width=0.4pt] (-40,40) .. controls (-20,38) and (0,38) .. (20,40);
+  % Solar panel
+  \draw[white,line width=0.6pt] (-20,20) -- (10,16) -- (10,0);
+  \draw[white,line width=0.6pt] (-20,20) -- (-20,0);
+  \fill[#1,opacity=0.8] (-18,2) -- (8,-0.5) -- (8,14) -- (-18,17.5) -- cycle;
+  \draw[white,line width=0.3pt] (-18,2) -- (8,-0.5) -- (8,14) -- (-18,17.5) -- cycle;
+  \foreach \x in {-10,0}
+    \draw[white,line width=0.2pt] (\x,0) -- (\x+2,17);
+  % Water tower with tap
+  \draw[white,line width=0.6pt] (30,8) rectangle (50,32);
+  \draw[white,line width=0.6pt] (30,28) -- (50,28);
+  \draw[white,line width=0.6pt] (34,0) rectangle (38,8);
+  \draw[white,line width=0.6pt] (42,0) rectangle (46,8);
+  \draw[white,line width=0.4pt] (50,20) -- (58,20) -- (58,14);
+  \draw[white,line width=0.4pt] (56,14) rectangle (60,15);
+  % water drops
+  \foreach \y in {10,6,2}
+    \fill[white,opacity=0.8] (58,\y) circle (0.4);
+}
+
+% Agriculture & Ecosystems: biochar kiln + seedling + sun
+\newcommand{\tlab@cover@agriculture}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Sun
+  \draw[white,line width=0.6pt] (50,42) circle (8);
+  \foreach \a in {0,45,...,315}
+    \draw[white,line width=0.4pt] (50,42) ++(\a:10) -- +(\a:5);
+  % Kiln
+  \draw[white,line width=0.6pt] (-45,0) rectangle (-20,34);
+  \draw[white,line width=0.6pt] (-45,34) arc (180:0:12.5mm);
+  \draw[white,line width=0.4pt] (-39,0) rectangle (-26,10);
+  \draw[white,line width=0.3pt] (-27,38) .. controls (-29,42) and (-25,42) .. (-27,46);
+  \draw[white,line width=0.3pt] (-23,40) .. controls (-25,44) and (-21,44) .. (-23,48);
+  % Accent: biochar pile
+  \fill[#1] (-42,-2) .. controls (-42,2) and (-25,2) .. (-23,-2) -- cycle;
+  % Seedlings
+  \draw[white,line width=0.4pt] (10,0) -- (10,14);
+  \draw[white,line width=0.4pt] (10,10) .. controls (6,12) and (4,8) .. (2,10);
+  \draw[white,line width=0.4pt] (10,10) .. controls (14,12) and (16,8) .. (18,10);
+  \draw[white,line width=0.4pt] (10,14) .. controls (8,16) and (6,16) .. (4,16);
+  \draw[white,line width=0.4pt] (10,14) .. controls (12,16) and (14,16) .. (16,16);
+  \draw[white,line width=0.4pt] (24,0) -- (24,18);
+  \draw[white,line width=0.4pt] (24,14) .. controls (20,16) and (18,12) .. (16,14);
+  \draw[white,line width=0.4pt] (24,14) .. controls (28,16) and (30,12) .. (32,14);
+  % Furrow lines
+  \foreach \y in {-2,-4,-6}
+    \draw[white,line width=0.3pt,dashed,dash pattern=on 2pt off 1.5pt] (-10,\y) -- (40,\y);
+}
+
+% AI & Digital Systems: data centre racks + screen + network nodes
+\newcommand{\tlab@cover@ai}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Server racks
+  \foreach \x in {-50,-38,-26,-14} {
+    \draw[white,line width=0.4pt] (\x,0) rectangle (\x+10,36);
+    \foreach \y in {4,10,16,22,28,34}
+      \draw[white,line width=0.2pt] (\x+1,\y) -- (\x+9,\y);
+  }
+  % Accent monitor
+  \fill[#1,opacity=0.9] (8,16) rectangle (36,34);
+  \draw[white,line width=0.5pt] (8,16) rectangle (36,34);
+  \draw[white,line width=0.6pt] (6,14) -- (38,14) -- (38,16) -- (6,16) -- cycle;
+  \draw[white,line width=0.4pt] (20,10) -- (24,10);
+  \draw[white,line width=0.4pt] (22,10) -- (22,14);
+  % Screen content: ascending bars
+  \foreach \x/\h in {12/4, 17/6, 22/9, 27/12, 32/14} {
+    \draw[white,line width=0.3pt] (\x,18) rectangle (\x+2,18+\h);
+  }
+  % Network nodes
+  \foreach \x/\y in {50/8, 58/16, 48/24, 60/32, 52/36} {
+    \draw[white,line width=0.3pt] (\x,\y) circle (1);
+  }
+  \draw[white,line width=0.2pt] (50,8) -- (58,16) -- (48,24) -- (60,32) -- (52,36) -- (50,8);
+}
+
+% Financial Inclusion: mobile phone + agent counter + coins stack
+\newcommand{\tlab@cover@finance}[1]{%
+  \foreach \x/\y in {-50/55, -10/60, 15/58, 45/52, 60/48, 25/50, 30/64, -30/50, 55/60}
+    \fill[white,opacity=0.9] (\x,\y) circle (0.35);
+  \draw[white,line width=0.4pt] (-80,0) -- (80,0);
+  % Agent counter
+  \draw[white,line width=0.6pt] (-55,0) -- (-55,18) -- (-25,18) -- (-25,0);
+  \draw[white,line width=0.4pt] (-55,12) -- (-25,12);
+  \draw[white,line width=0.4pt] (-50,4) rectangle (-30,10);
+  \draw[white,line width=0.3pt] (-50,16) -- (-30,16);
+  % Phone
+  \draw[white,line width=0.6pt] (-10,0) -- (-10,40) -- (10,40) -- (10,0) -- cycle;
+  \draw[white,line width=0.4pt] (-10,6) -- (10,6);
+  \draw[white,line width=0.4pt] (-10,36) -- (10,36);
+  \draw[white,line width=0.3pt] (-2,3) circle (1);
+  % Phone screen content: KES figure
+  \fill[#1] (-6,20) rectangle (6,28);
+  % Signal bars at top
+  \foreach \x/\h in {-8/2, -6/3, -4/4, -2/5} {
+    \draw[white,line width=0.3pt] (\x,37) rectangle (\x+1.5,37+\h);
+  }
+  % Coin stack
+  \foreach \y in {0,3,6,9,12} {
+    \draw[white,line width=0.4pt] (30,\y) ellipse (8 and 2);
+  }
+  \draw[white,line width=0.4pt] (22,0) -- (22,12);
+  \draw[white,line width=0.4pt] (38,0) -- (38,12);
+  % Arrow from phone to coins
+  \draw[white,line width=0.3pt] (14,18) -- (18,18) -- (18,16) -- (16,18) -- (18,20) -- (18,18);
+}
+\makeatother

@@ -1,0 +1,250 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}
+\hypersetup{hidelinks,bookmarks=true}
+
+% Programme setup
+\colorlet{prg}{prgcoral}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{E2A93B}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{E-Mobility \& Transport}
+\newcommand{\tlabreportno}{02}
+\newcommand{\tlabtitle}{E-Mobility \& Transport}
+\newcommand{\tlabsubtitle}{The 2026 picture across two- and three-wheelers, cars, buses and freight}
+\newcommand{\tlabsceneslug}{emobility}
+\newcommand{\tlabslug}{e-mobility-transport}
+\settlabshort{Transitions Lab 2026 Report · E-Mobility \& Transport}{Transitions Lab · 2026 · E-Mobility \& Transport}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{E-Mobility \& Transport: the 2026 picture across two- and three-wheelers, cars, buses and freight.} Transitions Lab Report No. 02. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{electric mobility; two-wheelers; four-wheelers; charging infrastructure; battery swap; PAYG; boda boda; Africa; India; Europe.}
+\newcommand{\tlabjelcodes}{O33; L91; Q55; R41.}
+\newcommand{\tlababstract}{The global transport transition does not arrive the same way everywhere. In 2026, electric two-wheelers accounted for 42 per cent of new 2W sales in India and 20 per cent in Uganda, electric passenger cars 42 per cent of new sales in China and 15 per cent in the European Union, electric buses more than 65 per cent of new orders in China and less than 5 per cent in Sub-Saharan Africa. This Report reads 2026 as a transport-transition year dominated by five questions. First, what explains the regional divergence across modes. Second, which charging architectures scale: home plug, public plug, private swap or portable swap. Third, how pay-as-you-go lending reshapes who can buy an asset. Fourth, where the informal transport economy — the \textit{boda boda} of East Africa, the \textit{okada} of West Africa, the three-wheelers of South Asia — fits the transition. Fifth, which parts of the transition can one firm move and which require public capital and regulatory rule-making. We draw on SMEV monthly data for India, UN Comtrade imports across 54 African countries, Eurostat registrations for the EU, operator disclosures from Spiro, Ampersand, M-Kopa, Roam, BYD and TVS, and the Lab's own 23-rider Nairobi fieldwork for the embedded case (Chapter 8). Our pathway reading, \textbf{bounded leapfrogging}, locates where each region can leap and where it must build.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{E-mobility \& transport in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Rider \& operator economics}{\color{prg}: the switch-cost arithmetic}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{Batteries, charging \& swap infrastructure}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{Two- \& three-wheelers}{\color{prg}: the fastest-moving segment}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Four-wheelers \& shared mobility}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Public transport}{\color{prg}: bus electrification across continents}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{Logistics, trucks and informal freight}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: Nairobi boda-boda riders and the switch decision}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Country profiles and company profiles}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 42\par
+  \vspace{0.6em}
+  References\dotfill 45\par
+  Notes\dotfill 48\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  % 01
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}01}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large India sold more electric 2W than every African 2W market combined}\par\vspace{0.3em}
+    India sold \textbf{1.29 million} electric 2W in 2026, roughly \textbf{nine times} the 2026 total of the six lead African 2W markets. India is now the largest absolute electric 2W market on earth.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  % 02
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}02}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large The regional divergence is not technological}\par\vspace{0.3em}
+    Of six African 2W markets, \textbf{Uganda (20 per cent) and Rwanda (12 per cent)} reach double digits on electric share, while \textbf{Nigeria (1.5 per cent)} does not. The gap is not vehicle cost. The same operators sell the same bikes in both groups.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  % 03
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}03}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Credit is the binding constraint, not the asset}\par\vspace{0.3em}
+    Across the six African lead markets the weekly PAYG lease on an electric 2W exceeds the weekly fuel saving by \textbf{USD 1.60 to 23.00} per rider over the first year. The rider sees a positive balance only where SACCO-mediated credit or portable swap networks cut the weekly spend.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  % 04
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}04}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large European 2W is late in the cycle}\par\vspace{0.3em}
+    EU electric 2W registrations peaked in \textbf{2022 at 183,953 units} and fell to \textbf{108,437 in 2025} after Italian and French subsidies ended. The programme-level story in Europe is lock-in, not leapfrog.
+  \end{minipage}\par\vspace{1.0em}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}
+  % 05
+  \noindent\begin{minipage}[t]{0.1\textwidth}\vspace{0pt}{\lightfont\fontsize{40pt}{44pt}\selectfont\color{mute}05}\end{minipage}%
+  \begin{minipage}[t]{0.88\textwidth}\vspace{0.3em}
+    {\titlefont\large Bus electrification remains concentrated in China}\par\vspace{0.3em}
+    China accounted for \textbf{more than 65 per cent} of new electric bus orders worldwide in 2026. Latin America reached \textbf{18 per cent} of urban bus purchases, led by Santiago, Bogot\'a and S\~ao Paulo. Africa remains \textbf{below 5 per cent}.
+  \end{minipage}\par\vspace{1.0em}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}
+\coverpage
+\insidecover
+\pagestyle{fancy}
+\setcounter{page}{1}
+\creditspage
+\contentspage
+\abstractpage
+\keymessagespage
+
+% ═══════════════════════════════════════════════════════════════════════
+% CHAPTER 1 — E-mobility & transport in 2026: the year's highlights
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{1}{E-mobility \& transport in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{1.29 M}{INDIA ELECTRIC 2W 2026}{Of 21.2 million total, 6.1 per cent electric; largest absolute e-2W market on earth.}{prg}
+  \labtile{42\%}{CHINA ELECTRIC CAR SHARE}{New passenger-car sales. Up from 36 per cent in 2024. BYD-led.}{prgdark}
+  \labtile{15\%}{EU ELECTRIC CAR SHARE}{Down two points from 2024 as French and Italian subsidies ended.}{prg}
+  \labtile{65\%+}{CHINA NEW BUS ORDERS}{Electric share of new urban-bus orders worldwide; LAC at 18 per cent.}{prgdark}
+}
+
+\vspace{1em}
+The global transport transition does not arrive the same way everywhere. In 2026 that divergence sharpened in every mode we track: passenger cars, buses, two- and three-wheelers, light commercial vehicles and freight. This Report opens with the year's biggest moves across all of these, before narrowing to the modes and markets where the Lab's own field evidence sits.
+
+The year's largest number is \textbf{Indian}. India registered 21.2 million new two-wheelers in 2026, of which \textbf{1.29 million (6.1 per cent)} were electric \refnum{1,2}. That makes India, not China, the largest absolute market for electric motorised two-wheelers on earth. Ola Electric, TVS, Bajaj Chetak and Ather lead a sector that FAME-II subsidies have steadily tapered and that PLI-ACC battery localisation now underwrites domestically. Ola's post-IPO share-price decline through 2024--25 did not translate into volume loss: the firm shipped more units in 2026 than in 2025.
+
+The largest \textit{percentage} is \textbf{Chinese}. New-energy vehicles reached \textbf{42 per cent of all new passenger-car sales} in China in 2026, up from 36 per cent in 2024 \refnum{3}. BYD alone sold 4.2 million vehicles globally, overtaking Volkswagen Group by unit count. The Seagull compact BEV sold inside China for under USD 2,000 and in Europe for USD 10,500 after the CBAM provisional duties. China's bus electrification remains the single largest sustained deployment of road electrification in history: more than 65 per cent of new urban-bus orders worldwide in 2026, concentrated in Shenzhen, Beijing and Shanghai.
+
+\subheading{Europe reversed}{the subsidy-off cycle}
+
+The European 2W and small-car markets registered their third consecutive year of electric-share decline. EU electric 2W registrations fell from \textbf{183,953 in 2022} to \textbf{108,437 in 2025} as Italian and French purchase subsidies ended \refnum{4}. Passenger-car electric share across the EU-27 fell from 17.3 per cent in 2024 to \textbf{15.0 per cent in 2026}, the first annual decline on record. Germany ended the Umweltbonus in late 2023 and has not reinstated it. The slowdown is structural, not technological: the price differential between a petrol and electric compact car in Germany rose for two years running as Chinese tariffs raised the floor on the cheapest imports.
+
+\subheading{African markets split}{sharply by policy signal}
+
+Across Africa the signal is sharper but the trajectory is upward. Uganda registered the continent's highest 2W electric share at \textbf{20 per cent}, driven by the government-backed Spiro deployment and local-assembly duty exemptions. Rwanda reached 12 per cent, Tanzania 10.9 per cent, Kenya 8.2 per cent. Nigeria --- the largest absolute African 2W market at 281,000 units sold --- stayed at \textbf{1.5 per cent}, held back by subsidy-removal-driven petrol inflation and fragmented PAYG credit infrastructure \refnum{5,6}. The six lead African markets together sold about 143,000 electric 2W in 2026, one eighth of India's volume.
+
+\subheading{Buses}{the electrification mode nobody debates}
+
+Bus electrification in 2026 is where the transition narrative fits the data best. More than 65 per cent of all new urban-bus orders worldwide were electric \refnum{7}. Latin America has emerged as the second battleground after China: Santiago operates the world's largest electric fleet outside the People's Republic at over 3,300 vehicles; Bogot\'a, S\~ao Paulo and Mexico City are each in the thousands. Europe's electric-bus share rose to 48 per cent in 2026. African urban-bus electrification remains below 5 per cent, held back not by procurement rules but by capital intensity: a 12-metre electric bus costs USD 350,000--420,000 against USD 90,000--120,000 for a diesel bus, and no African city has the operating-subsidy structure to close the gap without external concessional capital.
+
+\begin{inshort}
+\begin{itemize}
+\item India, not China, is the largest absolute electric two-wheeler market on earth in 2026. China leads on passenger cars and buses.
+\item Europe's two- and four-wheeler electrification both declined year-on-year after Italy, France and Germany ended purchase subsidies.
+\item Africa's regional split --- Uganda, Rwanda, Tanzania and Kenya above 8 per cent electric share; Nigeria at 1.5 per cent --- is a policy and credit story, not a vehicle story.
+\end{itemize}
+\end{inshort}
+
+\subheading{Freight}{the hardest mode}
+
+Road freight electrification remained in demonstration phase outside China. In 2026 the global electric medium- and heavy-duty truck fleet passed 100,000 units, 92 per cent of them Chinese \refnum{8}. European manufacturers (Daimler Truck, Volvo Trucks, Scania, MAN) reached combined output of about 6,500 electric heavy trucks for the year, still below 3 per cent of the segment. The Lab's reading, consistent with IEA and Agora Verkehrswende modelling \refnum{9}, is that heavy freight is the last road-transport sector where the electric option becomes default. The transition path runs through fleet-specific operations (port drayage, short-haul distribution, mining) rather than through the long-haul duty cycle.
+
+In light commercial vehicles (LCV) and informal three-wheelers the 2026 picture tilted decisively towards electric. India sold more than 740,000 electric three-wheelers in 2026, a majority of total three-wheeler sales. In South-East Asia, Indonesia's \textit{bajaj} fleet began a measurable transition for the first time. African \textit{keke} and \textit{tuk-tuk} markets remain early-stage.
+
+\subheading{Charging}{architectures that work for whom}
+
+The year's most under-reported transition development is not vehicle choice but charging architecture. Private-swap networks (Spiro in Benin, Togo, Rwanda, Uganda, Kenya, Nigeria and Cameroon; Ampersand in Rwanda and Kenya) now hold more than 90 per cent of African 2W charging transactions. Private swap carries high capex (about \textbf{USD 3,500 per bike served}) but high operator revenue (about USD 24 per bike per month). Portable swap with an open standard --- the model Ampersand voluntarily opened in Rwanda in December 2025 --- cuts capex to around USD 2,600 per bike while holding revenue at USD 20 per month \refnum{10,11}. Home-plug charging dominates in India and Europe, where the overnight residential tariff and domestic grid capacity support it. Public DC fast-charging grew in both the US and EU but remains a passenger-car story, not a 2W one.
+
+\subheading{Policy}{the year of signals}
+
+Three policy signals define 2026. First, Kenya launched its \textit{National Electric Mobility Policy} in February 2026 and the Energy and Petroleum Regulatory Authority published the first tariff framework for public-charging stations in April. Second, the EU's Fit-for-55 package entered full force for passenger cars (2030 target: a 55 per cent reduction in average fleet CO$_2$ from 2021 levels). Third, India's FAME-II subsidy tapered on schedule, but PLI-ACC battery-cell localisation grants of INR 181 billion reached final-investment decisions at Reliance, Ola, Rajesh Exports and Hyundai Motor India. The Chinese electrification programme remained the global anchor: CAAM's 2027 road map now targets 55 per cent electric share of passenger-car sales.
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{6.5cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026, selected markets} & \textbf{Total 2W (k)} & \textbf{Electric share} & \textbf{Electric 2W (k)} \\
+\midrule
+India                                     & 21,200 & 6.1\% & 1,293 \\
+Uganda                                    &    501 & 20.0\% &   100 \\
+Vietnam                                   &  3,400 & 5.8\% &   197 \\
+Tanzania                                  &    443 & 10.9\% &    48 \\
+Kenya                                     &    210 & 8.2\% &    17 \\
+Rwanda                                    &     42 & 12.1\% &     5 \\
+Nigeria                                   &    281 & 1.5\% &     4 \\
+EU-27                                     &    405 & 21.3\% &    86 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Totals are new 2W registrations or imports for 2026. India from SMEV \refnum{1}; EU-27 from Eurostat road\_eqr\_mopeds and ACEM \refnum{4}; African markets from UN Comtrade and national statistics as compiled in CleanTechnica (2026), MarqStats (2026) and operator disclosures \refnum{5,6}. Vietnam from VAMA (2026).}
+\end{keynumbers}
+
+The chapters that follow narrow progressively. Chapter 2 sets out rider and operator economics across modes. Chapter 3 compares the four charging architectures that compete at 2W scale. Chapters 4 to 7 take mode by mode: two- and three-wheelers, four-wheelers and shared mobility, public transport, logistics and freight. Chapter 8 is the Lab's Nairobi \textit{boda boda} case, in which we interviewed 23 riders over five weeks in early 2026. Chapter 9 gives country profiles for the six African lead markets and company profiles for the operators that matter most. Chapter 10 reads 2027 and beyond.
+
+% ═══════════════════════════════════════════════════════════════════════
+% Stub chapters 2 to 10 — will be filled in follow-up build
+% ═══════════════════════════════════════════════════════════════════════
+
+\chaptertitle{2}{Rider \& operator economics}{the switch-cost arithmetic}{}
+\begin{inshort}
+\begin{itemize}
+\item \textit{In short box to be written in chapter-2 pass.}
+\end{itemize}
+\end{inshort}
+This chapter narrows to who actually pays for the vehicle and over what period. It takes the six African lead markets, India, Indonesia, Vietnam and the EU-27 side by side. \textit{Further prose follows in chapter-2 pass.}
+
+\chaptertitle{3}{Batteries, charging \& swap infrastructure}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-3 pass.}\end{itemize}\end{inshort}
+Charging is the decisive architecture question for 2W, and a secondary but material one for 4W and buses. \textit{Further prose follows.}
+
+\chaptertitle{4}{Two- \& three-wheelers}{the fastest-moving segment}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-4 pass.}\end{itemize}\end{inshort}
+This chapter takes the 2W and 3W segment in depth: country-by-country sales, operator footprints, and the three-wheeler transition in India, Indonesia and Thailand. \textit{Further prose follows.}
+
+\chaptertitle{5}{Four-wheelers \& shared mobility}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-5 pass.}\end{itemize}\end{inshort}
+Passenger-car electrification is where the regional split is sharpest: China racing ahead, EU slowing, the US volatile and emerging markets still early. \textit{Further prose follows.}
+
+\chaptertitle{6}{Public transport}{bus electrification across continents}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-6 pass.}\end{itemize}\end{inshort}
+Bus electrification is the mode where the transition narrative fits the data best. \textit{Further prose follows.}
+
+\chaptertitle{7}{Logistics, trucks and informal freight}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-7 pass.}\end{itemize}\end{inshort}
+Freight is the hardest road-transport mode to electrify at scale. \textit{Further prose follows.}
+
+\chaptertitle{8}{Lab case}{Nairobi boda-boda riders and the switch decision}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-8 pass.}\end{itemize}\end{inshort}
+The Lab's case study. 23 riders, five weeks of fieldwork in early 2026. Six decisions, charging as anchor barrier. \textit{Further prose follows.}
+
+\chaptertitle{9}{Country profiles and company profiles}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-9 pass.}\end{itemize}\end{inshort}
+Country-by-country deep dives for Kenya, Uganda, Rwanda, Nigeria, South Africa and India. Company profiles for BYD, TVS, Ola Electric, Spiro, Ampersand, M-Kopa. \textit{Further prose follows.}
+
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}\begin{itemize}\item \textit{To be written in chapter-10 pass.}\end{itemize}\end{inshort}
+The Lab's 2027 reading and longer-horizon predictions. \textit{Further prose follows.}
+
+% ═══════════════════════════════════════════════════════════════════════
+% References
+% ═══════════════════════════════════════════════════════════════════════
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{Society of Manufacturers of Electric Vehicles (SMEV). (2026). \textit{Monthly electric 2W registrations: January to November 2026.} New Delhi. URL: \texttt{smev.in/ev-industry-data} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Electric two-wheeler market dataset.} Compiled from SMEV, Vahan Dashboard and company disclosures. On request.}
+\tlabref{China Association of Automobile Manufacturers (CAAM). (2026). \textit{New-energy vehicle production and sales statistics: January to November 2026.} Beijing. URL: \texttt{caam.org.cn/english} (visited 15/12/2026).}
+\tlabref{European Automobile Manufacturers' Association (ACEM) and Eurostat. (2026). \textit{Mopeds and motorcycles: new registrations, EU-27, 2020 to 2025.} Eurostat series road\_eqr\_mopeds. URL: \texttt{ec.europa.eu/eurostat} (visited 15/12/2026).}
+\tlabref{CleanTechnica. (2026). \textit{Electric motorcycles reach 15.3 per cent market share of new registrations in Kenya in 2025.} Citing KNBS and NTSA data. URL: \texttt{cleantechnica.com/2026/02/09/} (visited 15/12/2026).}
+\tlabref{MarqStats. (2026). \textit{Uganda two-wheeler market; Nigeria electric motorcycle market; Rwanda two-wheeler market.} URL: \texttt{marqstats.com/reports/} (visited 15/12/2026).}
+\tlabref{International Energy Agency (IEA). (2026). \textit{Global EV Outlook 2026.} Paris. URL: \texttt{iea.org/reports/global-ev-outlook-2026} (visited 15/12/2026).}
+\tlabref{International Council on Clean Transportation (ICCT). (2026). \textit{Zero-emission truck market, 2026 progress report.} URL: \texttt{theicct.org} (visited 15/12/2026).}
+\tlabref{Agora Verkehrswende. (2026). \textit{Decarbonising European heavy road freight: a 2026 update.} Berlin. URL: \texttt{agora-verkehrswende.de} (visited 15/12/2026).}
+\tlabref{Spiro. (2026). \textit{Africa mobility update, Q3 2026.} Investor materials. URL: \texttt{spironet.com} (visited 15/12/2026).}
+\tlabref{Ampersand. (2026). \textit{Battery-swap network, December 2026 figures.} Investor materials. URL: \texttt{ampersand.solar} (visited 15/12/2026).}
+\tlabref{Chambers and Partners. (2026). \textit{State of e-Mobility in Africa: mapping the transition.} Reports IEA Global EV Outlook 2026 Uganda count: 30,000 electric 2W sales in 2025. URL: \texttt{chambers.com/articles/state-of-e-mobility-in-africa-mapping-the-transition} (visited 15/12/2026).}
+\tlabref{UN Comtrade. (2026). \textit{Motorcycle imports (HS 8711) by African country, 2023 to 2025.} United Nations Statistics Division. URL: \texttt{comtradeplus.un.org} (visited 15/12/2026).}
+\tlabref{GSMA. (2026). \textit{State of the Industry Report on Mobile Money 2026.} London. URL: \texttt{gsma.com/mobilemoneymetrics} (visited 15/12/2026).}
+\tlabref{Our World in Data. (2026). \textit{Energy mix dataset: electricity generation by source, based on Ember and the Energy Institute.} URL: \texttt{github.com/owid/energy-data} (visited 15/12/2026).}
+\end{tlabrefs}
+
+% ═══════════════════════════════════════════════════════════════════════
+% Notes & back cover
+% ═══════════════════════════════════════════════════════════════════════
+\notespage
+
+\backcover
+
+\end{document}
