@@ -63,9 +63,9 @@
 % ── Microtype + spacing ────────────────────────────────────────────────
 \RequirePackage{microtype}
 \RequirePackage{setspace}
-\setstretch{1.18}
+\setstretch{1.28}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.55em}
+\setlength{\parskip}{0.7em}
 \frenchspacing
 
 % ── Header + footer ────────────────────────────────────────────────────
@@ -86,33 +86,42 @@
 % ── Chapter grammar ────────────────────────────────────────────────────
 % Usage: \chaptertitle{N}{Main title}{lighter deck}{illustration file or empty}
 \RequirePackage{graphicx}
-\newcommand{\labsub}[1]{\nolinebreak[4]\ \ {\lightfont\color{prg}#1}}
+% \labnum colours an inline number to the programme accent
 \newcommand{\labnum}[1]{{\color{prg}#1}}
 \newcommand{\twodigits}[1]{\ifnum\value{#1}<10 0\fi\arabic{#1}}
+% Deck printed on its own line below the title, in lighter weight and
+% programme-accent colour. The old \labsub macro put it inline, which
+% crashed into the title's last word on long titles — this reads cleaner.
+\newcommand{\tlab@deck}[1]{%
+  \ifx\\#1\\\else
+    \par\vspace{0.3em}
+    {\lightfont\fontsize{18pt}{22pt}\selectfont\color{prg}\raggedright #1\par}%
+  \fi
+}
 \newcommand{\chaptertitle}[4]{%
   \clearpage
   \refstepcounter{section}%
   \vspace*{0pt}
-  {\monofont\footnotesize\color{mute}CHAPTER \twodigits{section}}\par\vspace{0.4em}
+  {\monofont\footnotesize\color{mute}CHAPTER \twodigits{section}}\par\vspace{0.5em}
   \def\tlab@illus{#4}%
   \ifx\tlab@illus\empty
-    % no illustration — title takes full page width, ragged-right so no
-    % mid-word break even for long titles like "Batteries, charging & swap infrastructure"
     \noindent\begin{minipage}[t]{\linewidth}\vspace{0pt}
       \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
-      {\titlefont\fontsize{28pt}{32pt}\selectfont\color{ink}#2}\labsub{#3}\par
+      {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2\par}
+      \tlab@deck{#3}
     \end{minipage}
   \else
     \noindent\begin{minipage}[t]{0.63\textwidth}\vspace{0pt}
       \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
-      {\titlefont\fontsize{28pt}{32pt}\selectfont\color{ink}#2}\labsub{#3}\par
+      {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2\par}
+      \tlab@deck{#3}
     \end{minipage}\hfill
     \begin{minipage}[t]{0.33\textwidth}\vspace{0pt}
       \raggedleft\includegraphics[width=\linewidth]{#4}
     \end{minipage}
   \fi
-  \par\vspace{0.6em}
-  \noindent\textcolor{prg}{\rule{\textwidth}{1pt}}\par\vspace{0.8em}
+  \par\vspace{0.7em}
+  \noindent\textcolor{prg}{\rule{\textwidth}{1pt}}\par\vspace{0.9em}
 }
 % Subsection like "8.1 Technological: charging as the anchor barrier"
 % N.n = section.subsection, we use a counter per chapter
@@ -160,6 +169,33 @@
   \par\vspace{0.6em}
 }
 
+% ── Editorial table block ─────────────────────────────────────────────
+% Usage:
+%   \begin{labtable}{Kicker}{Headline}{Note. Source.}{cN specifier}
+%     \lthead{Col 1 & Col 2 & Col 3}
+%     a & 1 & 2 \\
+%     b & 3 & 4 \\
+%   \end{labtable}
+% Renders a mono KICKER label, a bold short headline, the tabular block
+% on a paper background with sand header row, and a note/source footer.
+\newcommand{\lthead}[1]{\rowcolor{sand} #1 \\ \midrule}
+\RequirePackage{colortbl}
+\newenvironment{labtable}[4]{%
+  \par\vspace{0.6em}
+  {\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{2pt}
+  {\titlefont\normalsize\color{ink}#2\par}\vspace{6pt}
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.25}
+  \def\tlab@tbl@src{#3}%
+  \noindent\begin{tabular}{@{}#4@{}}
+    \toprule
+}{%
+    \bottomrule
+  \end{tabular}\par\vspace{4pt}
+  {\footnotesize\color{mute}\tlab@tbl@src\par}
+  \par\vspace{0.6em}
+}
+
 % ── KEY NUMBERS box with inner table ──────────────────────────────────
 \newenvironment{keynumbers}[1][KEY NUMBERS AND THE SUMS BEHIND THEM]{%
   \par\vspace{0.4em}
@@ -178,14 +214,16 @@
 
 % ── Big-number tile row (four tiles per row) ──────────────────────────
 % \labtiles{ \labtile{num}{label}{footnote}{colour} ... }
-\newcommand{\labtiles}[1]{\par\vspace{0.6em}\noindent #1\par\vspace{0.4em}}
+% Each tile uses a fixed 42mm width so numbers never crash into the next
+% tile's text even when a figure like "47/170" or "12.1 Mt" is wide.
+\newcommand{\labtiles}[1]{\par\vspace{0.8em}\noindent #1\par\vspace{0.6em}}
 \newcommand{\labtile}[4]{%
-  \begin{minipage}[t]{0.23\linewidth}
-    \textcolor{#4}{\rule{3.2cm}{2pt}}\par\vspace{3pt}
-    {\titlefont\fontsize{28pt}{30pt}\selectfont\color{#4}#1\par}\vspace{4pt}
-    {\monofont\scriptsize\color{mute}\MakeUppercase{#2}\par}\vspace{3pt}
-    {\fontsize{9pt}{12pt}\selectfont\color{ink}#3\par}
-  \end{minipage}\hfill
+  \begin{minipage}[t]{42mm}
+    \textcolor{#4}{\rule{40mm}{1.5pt}}\par\vspace{4pt}
+    {\titlefont\fontsize{24pt}{26pt}\selectfont\color{#4}\raggedright #1\par}\vspace{6pt}
+    {\monofont\scriptsize\color{mute}\raggedright\MakeUppercase{#2}\par}\vspace{4pt}
+    {\fontsize{8.5pt}{11.5pt}\selectfont\color{ink}\raggedright #3\par}
+  \end{minipage}\hspace{3mm}%
 }
 
 % ── Figure block ──────────────────────────────────────────────────────
