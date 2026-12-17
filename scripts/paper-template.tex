@@ -74,6 +74,11 @@
 % Every top-level chapter (\section) starts on a new page and uses the
 % programme colour. Subsections stay compact and in ink.
 \setcounter{secnumdepth}{-2}
+% Limit TOC to chapter-level entries only. Pandoc writes our ##
+% chapters as \subsection (since # becomes \section and we strip it);
+% tocdepth=2 keeps only chapters in the TOC, hiding the 1.1 / 2.4 /
+% 13.5 subsections (\subsubsection level).
+\setcounter{tocdepth}{2}
 \usepackage{titlesec}
 \titleformat{\section}[block]
   {\titlefont\fontsize{30pt}{34pt}\selectfont\color{coverbg}}

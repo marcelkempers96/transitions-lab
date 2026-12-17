@@ -395,6 +395,11 @@ def translate_body(md: str, slug: str) -> str:
 
     md = strip_html_entities(md)
 
+    # Demote decimal-numbered headings (## 2.7, ## 1.1, ## 13.1 ...) to
+    # proper subsections so the TOC with --toc-depth=1 shows chapters
+    # only. Chapter headings stay as ## (## 1. ..., ## 13. ...).
+    md = re.sub(r'^## (\d+\.\d+)', r'### \1', md, flags=re.M)
+
     # Prepend a chapter illustration PDF before each top-level numbered
     # chapter. The illustration is centered, larger (5.5x3.3cm), and
     # forces a \clearpage so every main chapter starts on a fresh page.
@@ -505,7 +510,7 @@ def build_one(spec: dict) -> bool:
         '--pdf-engine=xelatex',
         '--template', str(tex_tpl),
         '--toc',
-        '--toc-depth=2',
+        '--toc-depth=1',
         '--standalone',
         '-o', str(out_pdf),
     ]
