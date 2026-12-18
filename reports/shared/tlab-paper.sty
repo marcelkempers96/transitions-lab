@@ -324,6 +324,8 @@
 \newcommand{\tlabphotostwo}[5]{\par\vspace{1mm}\noindent\rita@ph{0.49\linewidth}{#1}{#2}\hfill\rita@ph{0.49\linewidth}{#3}{#4}\par\vspace{1mm}{\sffamily\scriptsize\color{ritamute}#5\par}\vspace{4mm}}
 % \tlabphotowide{a.jpg}{Caption}{Credit}  -- full-width image (screenshots), caption below
 \newcommand{\tlabphotowide}[3]{\par\vspace{1mm}\noindent\begin{minipage}{\linewidth}\includegraphics[width=\linewidth]{#1}\rita@photocap{#2}\vspace{0.5mm}{\sffamily\scriptsize\color{ritamute}#3\par}\end{minipage}\par\vspace{4mm}}
+% \tlabphotowidelogo{a.jpg}{Caption}{Credit}{logo.pdf}  -- as \tlabphotowide, with the tool's logo above the image
+\newcommand{\tlabphotowidelogo}[4]{\par\vspace{1mm}\noindent\begin{minipage}{\linewidth}\includegraphics[height=6.5mm]{#4}\par\vspace{2mm}\includegraphics[width=\linewidth]{#1}\rita@photocap{#2}\vspace{0.5mm}{\sffamily\scriptsize\color{ritamute}#3\par}\end{minipage}\par\vspace{4mm}}
 \newcommand{\tlabphotoside}[3]{\par\vspace{1mm}\noindent\begin{minipage}[b]{0.49\linewidth}\includegraphics[width=\linewidth]{#1}\end{minipage}\hfill\begin{minipage}[b]{0.47\linewidth}{\sffamily\scriptsize\itshape\color{ritamute}\raggedright #2\par}\vspace{1mm}{\sffamily\scriptsize\color{ritamute}#3\par}\end{minipage}\par\vspace{4mm}}
 
 % ---- big-number stat tiles (like a dashboard row) ----

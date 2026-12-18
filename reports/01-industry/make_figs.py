@@ -165,6 +165,7 @@ pl = pd.DataFrame({'plant': ['BYD Szeged (Hungary)', 'Chery-Ebro Barcelona (Spai
 rc.hbar(pl, 'v', F('fig-chinese-plants'), label='plant', single=COB, highlight=tuple(p for p in pl.plant if '2028' not in p),
         fmt='{:,.0f}', unit='k', height_per=0.3)
 from fig_china import china_share; china_share(F('fig-chinese-share'))
+import fig_china_prov, fig_ev; fig_china_prov.provinces(F('fig-china-provinces')); fig_ev.flows(F('fig-ev-flows'))
 import fig_world as fw
 fw.mva_big(F('fig-mva-big')); fw.rd_big(F('fig-rd-big')); fw.fdi_asia(F('fig-fdi-asia')); fw.asia_africa_mva(F('fig-asia-africa-mva'))
 rc.columns(pd.DataFrame({'m': ['United States', 'Europe'], 'v': [29, 11]}), 'm', ['v'], F('fig-climate-funds'), colours=[COB],
