@@ -1,0 +1,53 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{../shared/tlab-paper}
+\addbibresource{refs.bib}
+\ritasetup{coverart=agriculture, kind=Report, number=04, programme=AE, date=December 2026,
+  title={Agriculture Transitions},
+  subtitle={Measured, but not yet paid: soil, carbon and the smallholder in the year farming became verifiable},
+  authors={the research team at Transitions Lab},
+  shorttitle={Agriculture Transitions},
+  slug=reports/agriculture-2026,
+  credits={\tlabdraftnote},
+  citation={Transitions Lab Research Team. (2026). Agriculture Transitions, 2026 Report: Measured, but not yet paid. Transitions Lab 2026 Report No. 04. Transitions Lab, Delft.}}
+\usepackage{needspace}
+\tikzset{
+  rbox/.style={draw=ritaink, line width=0.5pt, fill=white, rounded corners=1.5pt, align=center, font=\sffamily\footnotesize, inner sep=4pt},
+  rfill/.style={rbox, fill=ritapaper},
+  rarrow/.style={-{Stealth[length=2.2mm]}, line width=0.6pt, color=ritaink},
+  rdash/.style={-{Stealth[length=2.2mm]}, line width=0.5pt, dashed, color=ritamute},
+}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setcounter{tocdepth}{1}
+\begin{document}
+\ritacover
+
+\ritaabstract{Agriculture employs about one worker in four worldwide and one in two in sub-Saharan Africa, yet a hectare of cereal in sub-Saharan Africa yields about \textbf{1.6 tonnes}, against \textbf{4.2 tonnes} for the world. In 2026 the instruments built to pay farmers for what their land does beyond food, carbon removal, soil restoration and protected coasts, moved from promise to measurement: the EU's carbon-removal certification framework began to operate, satellite verification of rice paddies and soil carbon reached millions of plots, and the price gap between high-integrity and ordinary carbon credits widened. This report reads the year across farms and food, soils and inputs, biochar and waste-to-value, advisory technology, forests, coasts, carbon markets and farm emissions, with 13 world and Africa maps. It adds the Lab's case work on biochar at three scales in Lombok and Moerdijk and on community reef monitoring. Three findings run through it. Verification is no longer the binding constraint; who captures the payment is. The capacity to adopt a practice is a balance-sheet variable, decided by the trough between the cost and the dividend, not by knowledge. And the binding constraint differs by scale: credibility at the village, subsidy design at the pilot plant and legal classification at industrial scale.}
+{agriculture; smallholders; food security; soil; fertiliser; biochar; pyrolysis; carbon removal; carbon markets; verification; remote sensing; forests; coastal monitoring; Africa; Indonesia; Europe}
+{Q12; Q15; Q16; Q54; Q57; O13}
+
+\begin{ritakeymessages}
+\ritamsg{The yield gap has not closed}{A hectare of cereal in sub-Saharan Africa yielded \textbf{1.57 tonnes} in 2023, about a third of the East Asian yield; in 1961 the two were within a factor of two.}{%
+  \ritapoint{Sub-Saharan Africa: \textbf{19 kg} of fertiliser per hectare, against a world average of \textbf{136 kg}}
+  \ritapoint{Undernourishment in sub-Saharan Africa rose from \textbf{18.4\%} in 2015 to \textbf{22.3\%} in 2024}}{\ritapair{1.6}{Sub-Saharan Africa}{5.4}{East Asia}{ t}}
+\ritamsg{Farming became verifiable}{Satellite radar and remote-sensing methods now confirm practices on millions of plots, at a fraction of what field sampling cost.}{%
+  \ritapoint{Coastal monitoring cost: from about \textbf{\$42} to \textbf{\$11} a hectare between 2023 and 2026\unv}
+  \ritapoint{Smallholder soil-carbon verification: about \textbf{\$85} a tonne alone, \textbf{\$12} when pooled\unv}}{}
+\ritamsg{Integrity now has a price}{High-integrity removals sell for several times ordinary credits, and the market is shrinking at the cheap end.}{%
+  \ritapoint{Biochar removals: \textbf{\$58 to \$82} a tonne; unlabelled forest credits \textbf{\$6 to \$14}\unv}
+  \ritapoint{High-integrity share of retirements: \textbf{22\%} in 2024, \textbf{44\%} in 2026\unv}}{}
+\ritamsg{Biochar is three products wearing one chemistry}{The Lab's cases in Lombok and Moerdijk show three different binding constraints at three scales.}{%
+  \ritapoint{Village kiln: the buyer cannot verify the char, so the market stays one-shot}
+  \ritapoint{Pilot plant: bio-heat subsidy; industrial plant: end-of-waste status}}{}
+\ritamsg{2027 tests who gets paid}{The questions for 2027 are distributional: whether payments reach the farmer, survive the transition trough and include the people a land programme displaces.}{%
+  \ritapoint{African smallholder biochar: \textbf{95 to 120 kt} expected by end-2027\unv}
+  \ritapoint{EU Deforestation Regulation: first full year of application for large operators}}{}
+\end{ritakeymessages}
+
+\input{ch-a}
+\input{ch-b}
+\input{ch-c}
+
+\needspace{8\baselineskip}
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

@@ -6,14 +6,15 @@ numbered citations and layout checks. Method: see the RITA playbook (`RITA/paper
 
 | Folder | Report | Programme colour | Status |
 |---|---|---|---|
-| `02-e-mobility/` | E-Mobility & Transport in 2026 | coral `#B4552F` | Draft (97 pages): RITA Study 02 chapters, world maps, Lab chapters. See `VERIFY.md` |
-| 01, 03 to 06 | Industry, Energy & Water, Agriculture, AI & Digital, Financial Inclusion | cobalt, forest, sun, plum, teal | To do after the pilot is approved |
+| `02-e-mobility/` | E-Mobility Transitions, 2026 Report | coral `#B4552F` | Draft (97 pages): RITA Study 02 chapters, world maps, Lab chapters. See `VERIFY.md` |
+| `04-agriculture/` | Agriculture Transitions, 2026 Report | sun `#C99531` | Draft (71 pages): 17 chapters, 7 world-map pairs, 7 Africa maps, Lab cases (biochar at three scales, Reef Support). See `VERIFY.md` |
+| 01, 03, 05, 06 | Industry, Energy & Water, AI & Digital, Financial Inclusion | cobalt, forest, plum, teal | To do |
 
 ## Layout
 
 - `shared/tlab-paper.sty`: the RITA style with Transitions Lab branding and the six programme colours
   (`programme=IM|EM|EW|AE|AI|FI`). `\unv` prints the dagger for figures awaiting verification; `\tlabdraftnote` adds the draft notice to the credits.
-- `shared/rita-icons.tex`, `shared/icons/`: chapter illustrations (RITA scenes plus `emobility.tex`).
+- `shared/rita-icons.tex`, `shared/icons/`: chapter illustrations (RITA scenes plus `emobility.tex` and `agriculture.tex`).
 - `shared/ritachart.py`, `shared/ritamap.py`: chart and map modules. They read cached data from `data/cache` (not committed).
 - Each report: `main.tex`, `refs.bib`, `make_figs.py`, `figs/`, `VERIFY.md`.
 

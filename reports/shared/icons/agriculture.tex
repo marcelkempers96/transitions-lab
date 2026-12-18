@@ -1,0 +1,475 @@
+% Chapter scenes for the Agriculture 2026 Report (cover art key: agriculture).
+% Box 50 x 34 mm; ground at y=0. Styles sl, slfaint, slacc, slw from rita-icons.tex.
+
+\tikzset{agaccd/.style={fill=ritaprog!45, draw=ritaicline, line width=0.6pt, line join=round, line cap=round}}
+
+% ---- helpers ----
+% round tree, trunk foot at (#1,#2), scale #3, #4 = crown style (slw or agaccd); about 13.5 mm tall at scale 1
+\newcommand{\rita@ag@tree}[4]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[sl] (0,0) -- (0,6.5); \draw[slfaint] (0,3.6) -- (1.4,5.2);
+    \draw[#4] (0,9.2) circle (4.4);
+    \draw[slfaint] (-1.9,9.6) arc (190:300:2.2);
+  \end{scope}}
+% seedling with two leaves, foot at (#1,#2), scale #3
+\newcommand{\rita@ag@seedling}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[sl] (0,0) -- (0,5.6);
+    \filldraw[agaccd] (0,4.2) .. controls (-1.2,6.6) and (-4,6.6) .. (-4.6,5.6) .. controls (-3.8,3.4) and (-1.4,3.4) .. (0,4.2);
+    \filldraw[agaccd] (0,5.2) .. controls (1.2,7.8) and (3.8,8) .. (4.6,7) .. controls (4,4.6) and (1.6,4.4) .. (0,5.2);
+  \end{scope}}
+% maize plant, foot at (#1,#2), scale #3, about 17 mm tall at scale 1
+\newcommand{\rita@ag@maize}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[sl] (0,0) -- (0,15);
+    \draw[sl] (0,5) .. controls (-3,6.5) and (-5.5,5.5) .. (-6.4,2.6);
+    \draw[sl] (0,8) .. controls (3,9.5) and (5.5,8.5) .. (6.4,5.6);
+    \draw[sl] (0,11) .. controls (-2.6,12.6) and (-4.6,12) .. (-5.4,9.6);
+    \draw[sl] (0,13) .. controls (1.6,15) and (3.4,15.4) .. (4.4,14.4);
+    \filldraw[agaccd] (0.2,7.2) .. controls (1.6,7.6) and (2.2,9.2) .. (1.2,10.8) .. controls (0.6,10.2) and (0.2,8.6) .. (0.2,7.2);
+  \end{scope}}
+% standing person, feet on the ground at x = #1, base y #2, scale #3; wide hat, arms drawn per scene
+\newcommand{\rita@ag@person}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[sl] (0,15.2) circle (1.5);
+    \draw[sl] (-3,16.2) -- (3,16.2); \draw[sl] (-1.6,16.2) arc (180:0:1.6);
+    \draw[sl] (0,13.7) -- (0,6.6);
+    \draw[sl] (0,6.6) -- (-1.3,0) (0,6.6) -- (1.3,0);
+  \end{scope}}
+% small cloud mark, centre (#1,#2), scale #3 (about 6 x 4 mm at scale 1)
+\newcommand{\rita@ag@puff}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[sl, line width=0.5pt] (-2.5,-1.8) .. controls (-4.4,-1.8) and (-4.4,0.6) .. (-2.2,0.6)
+      .. controls (-2.2,2.6) and (1,2.8) .. (1.3,0.9) .. controls (3.6,1.2) and (3.8,-1.8) .. (2.4,-1.8) -- cycle;
+  \end{scope}}
+% wavy smoke plume from (#1,#2), about 12 mm tall
+\newcommand{\rita@ag@smoke}[2]{%
+  \draw[slfaint] (#1,#2) .. controls (#1-2.4,#2+2) and (#1+2.4,#2+3.6) .. (#1,#2+5.6)
+    .. controls (#1-2.4,#2+7.4) and (#1+2.4,#2+9) .. (#1+0.6,#2+11.4);}
+% map pin, tip at (#1,#2), head radius #3
+\newcommand{\rita@ag@pin}[3]{%
+  \fill[slacc] (#1,#2) .. controls (#1-0.55*#3,#2+0.9*#3) and (#1-#3,#2+1.35*#3) .. (#1-#3,#2+2*#3)
+    arc (180:0:#3) .. controls (#1+#3,#2+1.35*#3) and (#1+0.55*#3,#2+0.9*#3) .. (#1,#2);
+  \draw[sl] (#1,#2) .. controls (#1-0.55*#3,#2+0.9*#3) and (#1-#3,#2+1.35*#3) .. (#1-#3,#2+2*#3)
+    arc (180:0:#3) .. controls (#1+#3,#2+1.35*#3) and (#1+0.55*#3,#2+0.9*#3) .. cycle;
+  \draw[slw] (#1,#2+2*#3) circle (0.4*#3);}
+% leaf, stem foot at (#1,#2), rotation #3, scale #4 (about 7 mm long at scale 1)
+\newcommand{\rita@ag@leaf}[4]{%
+  \begin{scope}[shift={(#1,#2)}, rotate=#3, scale=#4]
+    \filldraw[agaccd] (0,0) .. controls (-3.4,2) and (-3.4,5.4) .. (0,7.4) .. controls (3.4,5.4) and (3.4,2) .. (0,0);
+    \draw[slfaint] (0,0.4) -- (0,6.4);
+  \end{scope}}
+% grain sack, foot centre (#1,#2), scale #3, about 11 mm tall
+\newcommand{\rita@ag@sack}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[slw] (-4.2,0) .. controls (-5.2,4) and (-4.6,7) .. (-3.8,9.6) -- (-2.6,11) -- (2.6,11) -- (3.8,9.6) .. controls (4.6,7) and (5.2,4) .. (4.2,0) -- cycle;
+    \draw[sl] (-3.8,9.6) -- (3.8,9.6);
+    \draw[slfaint] (-3.4,8.8) -- (3.4,8.8);
+    \draw[slfaint] (-1.6,6) -- (1.6,6) (-1.6,4.6) -- (1.6,4.6);
+  \end{scope}}
+% sun: filled disc (#4=1) or plain, centre (#1,#2), radius #3, with short rays
+\newcommand{\rita@ag@sun}[3]{%
+  \filldraw[agaccd] (#1,#2) circle (#3);
+  \foreach \a in {0,45,...,315}{\draw[slfaint] (#1,#2) ++(\a:#3+1.2) -- ++(\a:#3*0.45+0.8);}}
+% satellite centred at origin of the scope in #1 (body 4x3 mm, two panels, small dish)
+\newcommand{\rita@ag@sat}[1]{%
+  \begin{scope}[#1]
+    \draw[slw] (-2,-1.5) rectangle (2,1.5);
+    \filldraw[agaccd] (-9,-1.1) rectangle (-3.2,1.1); \filldraw[agaccd] (3.2,-1.1) rectangle (9,1.1);
+    \draw[sl] (-3.2,0) -- (-2,0) (2,0) -- (3.2,0);
+    \draw[slfaint] (-6.1,-1.1) -- (-6.1,1.1) (6.1,-1.1) -- (6.1,1.1);
+    \draw[sl] (0,1.5) -- (0,2.7); \draw[sl] (-1.3,3.7) arc (150:30:1.5);
+  \end{scope}}
+% hut with thatch roof, left foot #1, width #2 (x from #1 to #1+#2)
+\newcommand{\rita@ag@hut}[2]{%
+  \draw[slw] (#1+1,0) rectangle (#1+#2-1,5.2);
+  \draw[slw] (#1,4.6) -- (#1+#2/2,11.4) -- (#1+#2,4.6) -- cycle;
+  \draw[slfaint] (#1+#2*0.3,5.8) -- (#1+#2*0.5,9.4) (#1+#2*0.7,5.8) -- (#1+#2*0.5,9.4);
+  \filldraw[agaccd] (#1+#2/2-1.2,0) rectangle (#1+#2/2+1.2,3.6);}
+
+% 01 Agriculture in 2026: crop rows running to the horizon under a sun, a satellite overhead.
+\expandafter\newcommand\csname rita@sc@ag-01\endcsname{%
+  \rita@scground
+  \draw[slfaint] (0,10.6) .. controls (8,13) and (14,13) .. (20,10.6) (30,10.6) .. controls (38,12.6) and (44,12.6) .. (50,10.6);
+  \draw[sl] (0,10) -- (50,10);
+  % rows converge on a vanishing point
+  \begin{scope}\clip (0,0) rectangle (50,10);
+  \foreach \bx in {-12,-4,4,12,20,28,36,44,52,60}{\draw[sl] (\bx,0) -- ({25+(\bx-25)*0.06},10);}
+  \end{scope}
+  \foreach \yy in {2.6,5.4,7.6}{\draw[slfaint] (0,\yy) -- (50,\yy);}
+  \fill[slacc] (14,0) -- (36,0) -- (27,10) -- (23.5,10) -- cycle;
+  \draw[sl] (14,0) -- (23.5,10) (36,0) -- (27,10);
+  \rita@ag@sun{40}{25}{3.8}
+  \rita@ag@sat{shift={(13,26.5)}, rotate=-14, scale=0.9}
+  \draw[slfaint, dash pattern=on 1pt off 1.4pt] (16,23) -- (23,13.4);
+  \rita@scdots{4/19, 25/31, 30/21, 47/16, 21/29}
+}
+
+% 02 Farms and farmers: a smallholder with a hoe, small plots, a hut.
+\expandafter\newcommand\csname rita@sc@ag-02\endcsname{%
+  \rita@scground
+  \rita@ag@person{8}{0}{1}
+  \draw[sl] (8,12.4) -- (12.6,8.6);
+  \draw[sl] (13.6,15) -- (17.4,0.6); \draw[sl] (17.4,0.6) -- (20,1.8) -- (19.2,3.2) -- (17.8,2.6);
+  \draw[sl] (12.6,8.6) -- (14.4,10.8);
+  % plots in perspective with furrows
+  \draw[slw] (22,0.6) -- (35,0.6) -- (33,9) -- (24,9) -- cycle;
+  \foreach \t in {0.2,0.4,0.6,0.8}{\draw[slfaint] ({22+13*\t},0.6) -- ({24+9*\t},9);}
+  \fill[slacc] (24,5) -- (33,5) -- (33.7,2.4) -- (22.6,2.4) -- cycle;
+  \draw[slfaint] (23.6,5) -- (33.1,5);
+  \draw[sl] (36,0) -- (36,3.2);
+  \rita@ag@hut{38}{10.5}
+  \rita@ag@seedling{26.5}{9}{0.5}
+  \rita@scdots{3/28, 14/30, 30/24, 44/27, 48/20}
+}
+
+% 03 Food security: grain sacks, a bowl, a price tag.
+\expandafter\newcommand\csname rita@sc@ag-03\endcsname{%
+  \rita@scground
+  \rita@ag@sack{7}{0}{1.15}
+  \rita@ag@sack{16.5}{0}{1.15}
+  \rita@ag@sack{11.8}{12.4}{1.0}
+  % bowl heaped with grain
+  \fill[slacc] (24,5.2) .. controls (27,9.4) and (32,9.4) .. (35,5.2) -- cycle;
+  \draw[sl] (22.6,5.2) -- (36.4,5.2) (22.6,5.2) arc (180:360:6.9 and 5.2);
+  \draw[sl] (26.6,0) -- (32.4,0);
+  \draw[slfaint] (28,3) -- (29,3.8);
+  \draw[slfaint] (28,11.4) .. controls (27,13) and (29,14) .. (28,15.6) (31.4,11) .. controls (30.4,12.6) and (32.4,13.6) .. (31.4,15.2);
+  % hanging price tag
+  \draw[sl] (43.6,34) -- (43.6,26.4);
+  \draw[slw] (43.6,26.4) -- (47,23.6) -- (47,14.4) -- (40.2,14.4) -- (40.2,23.6) -- cycle;
+  \fill[slacc] (43.6,25) circle (0.9); \draw[slw] (43.6,22.6) circle (0.8);
+  \draw[sl] (42.2,19.6) -- (45,19.6); \draw[sl] (42.2,17.4) -- (45,17.4);
+  \draw[slfaint] (43.6,12.8) -- (43.6,10);
+  \rita@scdots{3/30, 10/28, 22/30, 33/24, 37/32}
+}
+
+% 04 Soils and inputs: a soil section, maize roots and a fertiliser sack.
+\expandafter\newcommand\csname rita@sc@ag-04\endcsname{%
+  \draw[sl] (0,0) -- (50,0);
+  \draw[sl] (0,14) -- (50,14);
+  \draw[slfaint] (0,9.6) .. controls (10,11) and (22,8) .. (34,10) .. controls (42,11.4) and (46,9.4) .. (50,10);
+  \draw[slfaint] (0,5) .. controls (12,3.6) and (24,6.4) .. (36,4.6) .. controls (42,3.6) and (46,4.8) .. (50,4.4);
+  \rita@scdots{4/12, 9/7, 14/2, 24/12, 30/7, 35/2, 41/12, 46/8, 21/3}
+  % maize with roots
+  \rita@ag@maize{18}{14}{1.05}
+  \draw[sl] (18,14) -- (18,6.4);
+  \draw[sl] (18,10) -- (14,8.6) -- (10.6,5.2) (14,8.6) -- (13,4.4);
+  \draw[sl] (18,8) -- (22,6.6) -- (25.6,3.4) (22,6.6) -- (23,2.6);
+  \draw[sl] (18,6.4) -- (17,3.4) -- (15.4,1.2) (17,3.4) -- (19.2,1.6);
+  \draw[slfaint] (10.6,5.2) -- (8.6,4.6) (25.6,3.4) -- (27.4,3.4);
+  % fertiliser sack standing on the surface
+  \begin{scope}[shift={(40,14)}]
+    \draw[slw, rounded corners=0.8] (-4.6,0) rectangle (4.6,11);
+    \draw[sl] (-4.6,10) -- (4.6,10);
+    \fill[slacc] (-3,3) rectangle (3,7.4);
+    \draw[sl] (-3,3) rectangle (3,7.4);
+    \draw[sl] (0,3.8) -- (0,6.6) (-1.4,5.2) -- (1.4,5.2);
+  \end{scope}
+  \draw[slfaint] (32,13.2) -- (28.4,9.6);
+  \draw[slfaint, -{Stealth[length=1.1mm]}] (31,12.6) -- (27.4,9);
+}
+
+% 05 Biochar and waste-to-value: residue pile, drum kiln with smoke, char lumps.
+\expandafter\newcommand\csname rita@sc@ag-05\endcsname{%
+  \rita@scground
+  % crop residues
+  \foreach \a/\l in {-60/10,-45/12,-30/11,-15/10.5,0/11.5,15/10,30/11,45/9}{\draw[sl] (7,0.4) ++(90+\a:0) -- ++(90+\a:\l);}
+  \draw[slfaint] (0.6,0) .. controls (1,3) and (3,5) .. (7,5.4) .. controls (11,5) and (13,3) .. (13.6,0);
+  % drum kiln
+  \draw[slw] (19,0) -- (19,13) -- (31,13) -- (31,0);
+  \draw[sl] (19,3.2) -- (31,3.2) (19,9.8) -- (31,9.8);
+  \draw[sl] (19,13) arc (180:360:6 and 1.3);
+  \draw[sl] (27.4,13.7) -- (27.4,20) -- (30,20) -- (30,13.7);
+  \fill[slacc] (22,0) -- (22,4.6) .. controls (23,5.8) and (24,5.8) .. (25,4.6) -- (25,0) -- cycle;
+  \draw[sl] (22,0) -- (22,4.6) .. controls (23,5.8) and (24,5.8) .. (25,4.6) -- (25,0);
+  \rita@ag@smoke{28.7}{21}
+  \draw[slfaint] (26.4,27) .. controls (24,29) and (27,31) .. (25,33);
+  % char lumps
+  \foreach \x/\y/\r in {39/0/1, 43.6/0/0.8, 41.2/2.2/0.9}{
+    \begin{scope}[shift={(\x,\y)}, rotate=\r*40]
+      \filldraw[agaccd] (-2.4,0) -- (-2.9,1.8) -- (-1,3.2) -- (1.6,2.8) -- (2.8,0.8) -- (2.2,0) -- cycle;
+    \end{scope}}
+  \draw[sl] (46,0) -- (47.6,1.4) -- (48.4,0);
+  \draw[slfaint, -{Stealth[length=1.1mm]}] (14.2,6) -- (17.8,6);
+  \draw[slfaint, -{Stealth[length=1.1mm]}] (32,3) -- (36,3);
+  \rita@scdots{4/22, 12/28, 40/12, 46/20, 36/26}
+}
+
+% 06 Technology adoption: a farmer holding a phone with a message bubble, crops behind.
+\expandafter\newcommand\csname rita@sc@ag-06\endcsname{%
+  \rita@scground
+  \foreach \x in {33,39,45}{\rita@ag@maize{\x}{0}{0.7}}
+  \rita@ag@person{14}{0}{1}
+  \draw[sl] (14,12.2) -- (18,9.6) -- (21,12.4);
+  \draw[slw, rounded corners=0.5] (20.2,11.6) rectangle (22.6,16);
+  \draw[slfaint] (21.4,12.4) -- (21.4,12.4);
+  % message bubble
+  \filldraw[agaccd, rounded corners=1.2] (22,19.8) rectangle (40,31.6);
+  \draw[sl] (24.4,19.8) -- (23.2,17.4) -- (27.8,19.8);
+  \fill[slacc] (24.4,19.9) -- (27.7,19.9) -- (23.3,17.5) -- cycle;
+  \foreach \x in {27.4,31,34.6}{\fill[ritaicline] (\x,25.7) circle (0.8);}
+  \draw[slfaint] (23.2,0) -- (23.2,0);
+  \rita@scdots{4/28, 8/20, 44/30, 47/24}
+}
+
+% 07 Forests and land: standing trees, one cut stump, a cleared patch.
+\expandafter\newcommand\csname rita@sc@ag-07\endcsname{%
+  \rita@scground
+  \rita@ag@tree{6}{0}{1.15}{slw}
+  \rita@ag@tree{17}{0}{1.45}{agaccd}
+  \rita@ag@tree{26.5}{0}{0.95}{slw}
+  % stump with rings
+  \draw[slw] (33.4,0) -- (34,6) arc (180:0:3.2 and 1.1) -- (40.4,0);
+  \draw[sl] (34,6) arc (180:360:3.2 and 1.1);
+  \draw[slfaint] (35.6,6) arc (180:360:1.6 and 0.55);
+  % cleared patch
+  \draw[slfaint, dash pattern=on 1.2pt off 1.2pt] (32,-0.01) -- (50,-0.01);
+  \foreach \x in {43.6,46.4}{\draw[sl] (\x,0) -- (\x+0.4,2); \draw[sl] (\x+0.4,2) -- (\x-0.6,2.8) (\x+0.4,2) -- (\x+1.4,2.8);}
+  \draw[sl] (41.5,0) -- (44,-0.0);
+  \draw[slfaint] (31.6,6) -- (48,6);
+  \rita@ag@seedling{48.2}{0}{0.5}
+  % fallen log
+  \rita@scdots{3/28, 10/30, 36/26, 44/30, 48/22}
+}
+
+% 08 Coasts and reefs: mangroves at the waterline, coral and a fish below, a small boat.
+\expandafter\newcommand\csname rita@sc@ag-08\endcsname{%
+  \draw[sl] (0,0) -- (50,0);
+  \draw[sl] (0,14.4) .. controls (3,15.4) and (5,13.4) .. (8,14.4) .. controls (11,15.4) and (13,13.4) .. (16,14.4) -- (50,14.4);
+  \foreach \x in {20,26,32,38,44}{\draw[slfaint] (\x,12.6) -- (\x+2.4,12.6);}
+  \foreach \x/\y in {22/10,31/8.6,40/10.4}{\draw[slfaint] (\x,\y) -- (\x+2,\y);}
+  % mangrove with prop roots
+  \draw[sl] (8,13.4) -- (8,20);
+  \draw[sl] (8,17.4) -- (4.2,13.6) -- (3.4,9.2) (8,17.4) -- (6.4,12.6) -- (6.2,8) (8,17.4) -- (10.6,13) -- (11.4,8.4) (8,17.4) -- (12.6,14) -- (14,10.4);
+  \draw[slw] (8,24.4) circle (5);
+  \draw[slfaint] (5.4,25.2) arc (190:290:3);
+  \draw[slw] (15.4,22) circle (3.2);
+  \draw[sl] (15.4,17.4) -- (15.4,18.8);
+  % coral and a fish
+  \begin{scope}[shift={(16,0)}]
+    \filldraw[agaccd] (0,0) -- (0.2,3.4) -- (-1.6,5.6) -- (-0.6,6) -- (0.8,4.6) -- (1.2,7.6) -- (2.2,7.6) -- (2.4,4.4) -- (4,6) -- (4.8,5.4) -- (3,2.8) -- (3.4,0) -- cycle;
+    \draw[sl] (1.6,1.4) -- (1.6,4);
+  \end{scope}
+  \draw[sl] (30,5.6) .. controls (32,8) and (36,8) .. (38.4,5.6) .. controls (36,3.2) and (32,3.2) .. (30,5.6);
+  \draw[sl] (30,5.6) -- (28.4,7.2) -- (28.4,4);
+  \fill[ritaicline] (36.2,6.4) circle (0.35);
+  \rita@scdots{26/2, 44/3, 46/7, 10/4, 12/2}
+  % boat on the waterline
+  \draw[slw] (34.4,14.4) -- (36.4,11.2) -- (46,11.2) -- (48.4,14.4) -- cycle;
+  \draw[sl] (41,14.4) -- (41,26);
+  \filldraw[agaccd] (41.6,14.8) -- (41.6,25) -- (47.4,15.6) -- cycle;
+  \draw[sl] (40.4,15.4) -- (40.4,22) -- (36.6,15.6) -- cycle;
+}
+
+% 09 Carbon and biodiversity markets: a credit certificate, a balance scale, a leaf.
+\expandafter\newcommand\csname rita@sc@ag-09\endcsname{%
+  \rita@scground
+  % certificate
+  \draw[slw] (2,12.4) rectangle (22.6,29.4);
+  \draw[slfaint] (3.8,14.2) rectangle (20.8,27.6);
+  \draw[sl] (7.6,24.6) -- (17,24.6); \draw[sl] (9.2,22) -- (15.4,22);
+  \draw[sl] (5.8,15.6) -- (11.6,15.6);
+  \draw[slw] (14.2,13.8) -- (13.2,10) -- (15.4,11.2) -- (17.6,10) -- (16.6,13.8);
+  \filldraw[agaccd] (15.4,15.4) circle (2.1);
+  \draw[slfaint] (15.4,15.4) circle (1.2);
+  \rita@ag@leaf{4}{5.6}{18}{0.8}
+  % scale
+  \begin{scope}[shift={(3.7,0)}, scale=0.9]
+  \draw[sl] (37,0) -- (37,26.2); \draw[sl] (32,0) -- (42,0);
+  \fill[ritaicline] (37,27.4) circle (1.2);
+  \draw[sl] (28,29.4) -- (46.4,25.6);
+  \draw[sl] (28,29.4) -- (25.6,20.6) -- (31.4,20.6) -- cycle;
+  \draw[sl] (46.4,25.6) -- (44.4,17.6) -- (50,17.6) -- cycle;
+  \draw[slw] (25,20.6) -- (32,20.6) arc (0:-180:3.5 and 3) -- cycle;
+  \draw[slw] (43.4,17.6) -- (51,17.6) arc (0:-180:3.8 and 3.2) -- cycle;
+  \rita@ag@leaf{47.2}{17.8}{8}{0.75}
+  \filldraw[agaccd] (28.5,23.4) circle (1.2);
+  \end{scope}
+  \rita@scdots{26/6, 46/8, 6/32, 44/32}
+}
+
+% 10 Emissions from farming: a cow and a rice paddy with small rising cloud marks.
+\expandafter\newcommand\csname rita@sc@ag-10\endcsname{%
+  \rita@scground
+  % cow facing right
+  \begin{scope}[shift={(2,0)}]
+    \draw[slw, rounded corners=2] (3,6) -- (3,13.4) -- (16.6,13.4) -- (16.6,7.6) -- (16,6) -- cycle;
+    \draw[slw] (16.6,13) -- (19.4,13.8) -- (21.8,11.2) -- (21.6,9) -- (18.4,9) -- (16.8,10.2);
+    \draw[sl] (17,13.2) -- (17.2,14.6) (18.4,13.6) -- (18.8,15);
+    \fill[ritaicline] (19.6,11.6) circle (0.35);
+    \foreach \x in {4.4,6.6,13,15.2}{\draw[sl] (\x,6.4) -- (\x,0) (\x+0.8,6.4) -- (\x+0.8,0);}
+    \draw[sl] (3,12.6) .. controls (1.2,12) and (0.6,9) .. (1,6.4);
+    \filldraw[agaccd] (7,13.4) .. controls (7,10.6) and (10,10) .. (11.4,12) .. controls (11.8,12.8) and (11.6,13.2) .. (11.4,13.4) -- cycle;
+    \draw[slfaint] (8.6,8.4) -- (10,7.4);
+    \rita@ag@puff{18}{22}{0.9}
+    \rita@ag@puff{12}{27}{0.62}
+    \rita@ag@puff{22.4}{30}{0.5}
+  \end{scope}
+  % paddy: flooded plot with rice tufts and ripples
+  \draw[slw] (27,0) -- (49,0) -- (47,10.4) -- (29,10.4) -- cycle;
+  \draw[slfaint] (28.8,2.4) -- (47.8,2.4) (28,5.2) -- (48.2,5.2) (28.6,8) -- (47.2,8);
+  \foreach \x/\y in {31/1.2,36/1.2,41/1.2,46/1.2,33/3.8,38.5/3.8,44/3.8,35/6.6,41/6.6}{
+    \draw[sl] (\x,\y) -- (\x,\y+2.2) (\x,\y) -- (\x-0.9,\y+1.8) (\x,\y) -- (\x+0.9,\y+1.8);}
+  \foreach \x/\y in {33/6.6, 38/8.8}{\draw[slfaint] (\x,\y) arc (200:340:1);}
+  \rita@ag@puff{38}{20}{0.9}
+  \rita@ag@puff{43.6}{27}{0.62}
+  \rita@ag@puff{34}{29.6}{0.45}
+  \rita@scdots{30/16, 46/16, 28/24, 49/32}
+}
+
+% 11 Biochar at three scales: a small kiln, a pilot reactor, an industrial plant.
+\expandafter\newcommand\csname rita@sc@ag-11\endcsname{%
+  \rita@scground
+  % small kiln
+  \draw[slw] (1.6,0) rectangle (10.6,8);
+  \draw[sl] (1.6,2.6) -- (10.6,2.6);
+  \draw[sl] (7.6,8) -- (7.6,12) -- (9.4,12) -- (9.4,8);
+  \fill[slacc] (3.4,0) rectangle (5.4,2.6); \draw[sl] (3.4,0) rectangle (5.4,2.6);
+  \rita@ag@smoke{8.5}{12.6}
+  % pilot reactor: vessel, feed hopper, pipe to a tank
+  \draw[slw] (17,0) rectangle (27.4,12.6);
+  \draw[sl] (17,12.6) -- (19.4,16.6) -- (25,16.6) -- (27.4,12.6);
+  \draw[sl] (17,4.6) -- (27.4,4.6) (17,8.6) -- (27.4,8.6);
+  \draw[slw] (21,16.6) -- (21,19.6) -- (23.4,19.6) -- (23.4,16.6);
+  \fill[slacc] (19.2,0) rectangle (22.4,3.4); \draw[sl] (19.2,0) rectangle (22.4,3.4);
+  \draw[sl] (27.4,10.6) -- (29.6,10.6) -- (29.6,5);
+  \draw[slw] (28.2,0) rectangle (31,5);
+  \draw[sl] (24.2,19.6) -- (24.2,21.6);
+  % industrial plant: halls, tall chimney, silo
+  \draw[slw] (34,0) rectangle (46,11.4);
+  \draw[sl] (34,11.4) -- (36.4,14.2) -- (39.2,11.4) -- (42,14.2) -- (44.6,11.4);
+  \foreach \x in {35.6,39.2,42.8}{\draw[slfaint] (\x,3) rectangle (\x+2.4,6.6);}
+  \filldraw[agaccd] (44,0) rectangle (48.6,16) ;
+  \draw[sl] (45.2,16) -- (45.8,26.4) -- (47.4,26.4) -- (48,16);
+  \rita@ag@smoke{46.6}{27.4}
+  \draw[slfaint] (13,0.01) -- (13,0.01);
+  \draw[slfaint, -{Stealth[length=1.1mm]}] (11.8,5) -- (15.6,5);
+  \draw[slfaint, -{Stealth[length=1.1mm]}] (32,5) -- (33.4,5);
+  \rita@scdots{14/26, 28/28, 36/30, 4/22, 30/18}
+}
+
+% 12 Verification: a satellite above a gridded field, a magnifying glass on one plot.
+\expandafter\newcommand\csname rita@sc@ag-12\endcsname{%
+  \rita@scground
+  % gridded field in perspective
+  \draw[slw] (4,0.6) -- (46,0.6) -- (41,14.6) -- (9,14.6) -- cycle;
+  \foreach \t in {0.2,0.4,0.6,0.8}{\draw[slfaint] ({4+42*\t},0.6) -- ({9+32*\t},14.6);}
+  \foreach \t in {0.28,0.56,0.8}{\draw[slfaint] ({4+5*\t},{0.6+14*\t}) -- ({46-5*\t},{0.6+14*\t});}
+  \fill[slacc] (14.8,4.6) -- (20.6,4.6) -- (20.7,8.9) -- (16,8.9) -- cycle;
+  % satellite and its scan cone
+  \rita@ag@sat{shift={(15,27.5)}, rotate=-12, scale=0.95}
+  \draw[slfaint, dash pattern=on 1pt off 1.4pt] (14,23.6) -- (11,14.6) (17,23.6) -- (24,14.6);
+  % magnifier
+  \draw[slw, fill opacity=0.9] (35.4,16.4) circle (6.4);
+  \draw[slfaint] (31.4,17.6) arc (190:260:4.4);
+  \draw[sl, line width=1.6pt] (40,11.8) -- (46.4,5.2);
+  \draw[sl] (32.2,13.4) -- (34.4,15) -- (37.2,13.4) -- (39,16.2);
+  \fill[slacc] (35.4,16.4) circle (2.0); \draw[sl] (34.2,16.4) -- (35,17.2) -- (36.8,15.4);
+  \rita@scdots{3/32, 28/32, 46/30, 24/22}
+}
+
+% 13 Adoption and the trough: a tractor beside a line chart that dips then rises.
+\expandafter\newcommand\csname rita@sc@ag-13\endcsname{%
+  \rita@scground
+  % tractor facing right
+  \draw[slw] (8,4.6) rectangle (19.6,10.6);
+  \draw[sl, rounded corners=0.6] (2.4,9.4) -- (2.8,17.6) -- (9.2,17.6) -- (9.6,10.6);
+  \draw[slfaint] (4.2,11.2) rectangle (8,16);
+  \draw[sl] (16,10.6) -- (16,14.4);
+  \fill[slacc] (15.8,5.4) rectangle (19,9.6); \draw[sl] (15.8,5.4) rectangle (19,9.6);
+  \draw[slw] (5.2,4.6) circle (4.6); \draw[slfaint] (5.2,4.6) circle (1.6);
+  \draw[slw] (18.4,2.4) circle (2.4);
+  % chart
+  \draw[sl] (27,32) -- (27,3) -- (49,3);
+  \draw[slfaint] (27,17.6) -- (49,17.6);
+  \draw[sl, line width=0.9pt] (27.6,22.2) .. controls (31,22) and (33,10) .. (37,9.8) .. controls (41,10) and (43,22) .. (48,29.4);
+  \filldraw[agaccd] (37,9.8) circle (1.5);
+  \draw[slfaint, dash pattern=on 1pt off 1.2pt] (37,3) -- (37,8.2);
+  \foreach \x/\y in {31.2/18, 44.6/25.2}{\draw[sl] (\x,\y) circle (0.5);}
+  \rita@scdots{6/22, 22/26, 12/30, 47/33}
+}
+
+% 14 Land rights and restoration: a tree, a paper certificate and boundary stakes.
+\expandafter\newcommand\csname rita@sc@ag-14\endcsname{%
+  \rita@scground
+  % boundary stakes joined by a cord
+  \foreach \x in {2,47}{\draw[slw] (\x-0.7,0) -- (\x-0.7,8) -- (\x,9.4) -- (\x+0.7,8) -- (\x+0.7,0);}
+  \draw[slfaint, dash pattern=on 1.2pt off 1.2pt] (2.7,6.6) .. controls (14,4) and (36,4) .. (46.3,6.6);
+  % restored tree
+  \rita@ag@tree{15}{0}{1.8}{agaccd}
+  \rita@ag@seedling{6.6}{0}{0.55}
+  \rita@ag@seedling{24}{0}{0.5}
+  % certificate scroll
+  \draw[slw] (31,11) -- (31,31.4) -- (45,31.4) -- (45,11) -- cycle;
+  \draw[slw] (30,11) .. controls (30,9.6) and (32,9.6) .. (32,11) -- (32,10) ;
+  \draw[sl] (30,31.4) .. controls (30,33) and (32.4,33) .. (32.4,31.4) .. controls (32.4,30.4) and (30.4,30.4) .. (30.4,31.4);
+  \draw[sl] (34,27.6) -- (42,27.6) (34,24.8) -- (42,24.8) (34,22) -- (39,22);
+  \draw[sl] (34,18.2) .. controls (35.6,19.6) and (36,16.2) .. (37.6,17.6);
+  \filldraw[agaccd] (41.6,16.2) circle (1.7);
+  \rita@scdots{3/30, 8/32, 26/28, 28/20, 48/34}
+}
+
+% 15 Countries and companies: a globe with three map pins.
+\expandafter\newcommand\csname rita@sc@ag-15\endcsname{%
+  \rita@scground
+  \draw[sl] (17,0) -- (33,0);
+  \draw[sl] (25,0) -- (25,5.4);
+  \draw[sl] (17.6,5.4) .. controls (21,4) and (29,4) .. (32.4,5.4);
+  \draw[slw] (25,18.4) circle (12.4);
+  \draw[slfaint] (25,18.4) ellipse (4.6 and 12.4);
+  \draw[slfaint] (25,6) -- (25,30.8);
+  \draw[slfaint] (13,18.4) -- (37,18.4);
+  \draw[slfaint] (14.4,24.6) .. controls (20,26.6) and (30,26.6) .. (35.6,24.6);
+  \draw[slfaint] (14.4,12.2) .. controls (20,10.2) and (30,10.2) .. (35.6,12.2);
+  % continents
+  \filldraw[agaccd] (17.4,20.6) .. controls (19,24.6) and (21.6,26) .. (22.8,24) .. controls (23.4,21.4) and (22,17.4) .. (20.8,15.2) .. controls (19.4,15.4) and (17.4,17.4) .. (17.4,20.6);
+  \filldraw[agaccd] (27.4,22) .. controls (29.2,25.4) and (33,25) .. (33.4,22) .. controls (32,20) and (30.6,19.4) .. (28.4,19.8) -- cycle;
+  \draw[sl] (28.2,15.8) .. controls (30.6,15.6) and (31,12.6) .. (29,11.4) .. controls (27.8,12.6) and (27.6,14.4) .. (28.2,15.8);
+  % pins
+  \rita@ag@pin{19.4}{22.4}{2.4}
+  \rita@ag@pin{31.2}{23.6}{2.4}
+  \rita@ag@pin{29.4}{12.6}{2.4}
+  \rita@scdots{4/28, 8/10, 44/28, 46/10, 40/18, 10/20}
+}
+
+% 16 Policy: a government building with columns and a sprouting plant.
+\expandafter\newcommand\csname rita@sc@ag-16\endcsname{%
+  \rita@scground
+  \draw[sl] (2,0) rectangle (34,1.4); \draw[sl] (4,1.4) rectangle (32,2.8);
+  \draw[sl] (4,2.8) -- (4,3.4) -- (32,3.4) -- (32,2.8);
+  \draw[slw] (3.6,3.4) rectangle (32.4,5);
+  \foreach \x in {6,11,16,21,26,30.6}{\draw[slw] (\x,5) rectangle (\x+1.8,18.4);}
+  \draw[slw] (3.6,18.4) rectangle (32.4,20.4);
+  \draw[slw] (2.4,20.4) -- (18,28.8) -- (33.6,20.4) -- cycle;
+  \fill[slacc] (18,24.6) circle (2.2); \draw[sl] (18,24.6) circle (2.2);
+  \draw[sl] (18,28.8) -- (18,31.4) -- (21.8,30.4) -- (18,29.4);
+  % sprouting plant beside it
+  \draw[sl] (43,0) -- (43,13.6);
+  \filldraw[agaccd] (43,6) .. controls (41,10) and (36.6,10.6) .. (35.8,9.4) .. controls (36.6,5.6) and (40.6,4.8) .. (43,6);
+  \filldraw[agaccd] (43,9.6) .. controls (45,14) and (48.6,14.4) .. (49.4,13) .. controls (48.6,8.6) and (45,8.2) .. (43,9.6);
+  \filldraw[agaccd] (43,13.6) .. controls (42,16.4) and (40,17) .. (39,16.4) .. controls (39.2,14.2) and (41,13) .. (43,13.6);
+  \draw[slfaint] (38,0) -- (48.4,0.0);
+  \draw[slfaint] (39.6,2.4) arc (180:360:3.4 and 1);
+  \rita@scdots{40/28, 45/24, 48/30, 6/32}
+}
+
+% 17 2027 and beyond: a path through fields to the horizon, a seedling in the foreground.
+\expandafter\newcommand\csname rita@sc@ag-17\endcsname{%
+  \rita@scground
+  \fill[slacc] (26,10) arc (180:0:5 and 6.4) -- cycle;
+  \draw[sl] (26,10) arc (180:0:5 and 6.4);
+  \foreach \a in {20,55,90,125,160}{\draw[slfaint] (31,10) ++(\a:7.6) -- ++(\a:2.6);}
+  \draw[sl] (0,10) -- (50,10);
+  \draw[slfaint] (0,10.8) .. controls (6,13.4) and (12,13) .. (17,10.8) (44,10.6) .. controls (46,11.6) and (48,11.6) .. (50,10.8);
+  % path and rows converge on (31,10)
+  \draw[slw] (19,0) -- (30.2,10) -- (31.8,10) -- (43,0) -- cycle;
+  \draw[slfaint] (23.4,0) -- (30.7,6.4) (28.4,0) -- (31,5) (31,0) -- (31,3);
+  \begin{scope}\clip (0,0) rectangle (50,10);
+  \foreach \bx in {-6,0,6,12}{\draw[sl] (\bx,0) -- ({30+(\bx-30)*0.2},10);}
+  \foreach \bx in {48,54,60,66}{\draw[sl] (\bx,0) -- ({32+(\bx-32)*0.2},10);}
+  \end{scope}
+  \foreach \yy in {3.6,6.6,8.4}{\draw[slfaint] (0,\yy) -- ({21.5+\yy*0.5},\yy) ({40.6-\yy*0.3},\yy) -- (50,\yy);}
+  \rita@ag@seedling{11}{0}{1.8}
+  \rita@scdots{5/30, 20/26, 40/30, 45/24, 14/20}
+}
