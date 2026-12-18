@@ -334,7 +334,7 @@
 \newenvironment{ritastats}[1]{\par\vspace{2mm}\noindent\setlength{\rita@statw}{\dimexpr(\linewidth-5mm*\numexpr#1-1\relax)/#1\relax}\def\rita@sep{}}{\par\vspace{3mm}}
 \newcommand{\ritastat}[4]{\rita@sep\def\rita@sep{\hspace{5mm}}\begin{minipage}[t]{\rita@statw}
   {\color{#4}\rule{\linewidth}{1.6pt}}\par\vspace{1.5mm}
-  {\fontsize{24}{26}\selectfont\bfseries\color{#4}#1\par}\vspace{1mm}
+  {\fontsize{24}{26}\selectfont\bfseries\color{#4}\sbox0{#1}\ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi\par}\vspace{1mm}
   {\ttfamily\fontsize{6.5}{8}\selectfont\color{ritamute}\MakeUppercase{#2}\par}\vspace{1mm}
   {\footnotesize\raggedright #3\par}\end{minipage}}
 % ---- country fact strip: \begin{ritafacts} \ritafact{Population}{55.3m} ... \end{ritafacts} ----
@@ -444,7 +444,8 @@
 
 % ---- draft verification marks (Transitions Lab) ----
 % \unv after a figure that still awaits a primary source; listed in the paper's VERIFY.md
-\newcommand{\unv}{\textsuperscript{\textdagger}}
+\DeclareRobustCommand{\unv}{\textsuperscript{\textdagger}\futurelet\rita@unvnext\rita@unvspace}
+\def\rita@unvspace{\ifx\rita@unvnext\citep\ \else\ifx\rita@unvnext\cite\ \fi\fi}
 \AtBeginDocument{\pdfstringdefDisableCommands{\def\unv{}}}
 \newcommand{\tlabdraftnote}{\rita@credit{Draft status}{Figures marked \textdagger\ come from the Lab's research compilation and are awaiting verification against a primary source. Charts whose source line says ``awaiting verification'' are in the same state. Do not cite this draft.}}
 \input{\ritalogopath rita-coverart.tex}

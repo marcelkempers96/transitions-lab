@@ -42,18 +42,20 @@ None of what follows is a final finding; the engagement is live. But the pattern
 Through the Lab's bypass, repurpose and weaken framework, MajiMap reads as a \textbf{weaken} strategy against a soft but powerful barrier: the information asymmetry that lets an opaque water market persist \citep{tlab2026mimaji}. It does not build a parallel water system, which would be a bypass, or redirect the utility, which would be a repurpose; it erodes the informational foundation on which the inequity rests. That classification tells the Lab where to look for success or failure: in whether the transparency reaches and is trusted by the households on the wrong side of the asymmetry.
 
 \begin{center}
-\begin{tikzpicture}[node distance=7mm and 6mm]
-\node[rfill, text width=3.0cm] (test) {Physical testing\\ \footnotesize on the household's tap};
-\node[rbox, text width=3.0cm, right=of test] (school) {Schools and community\\ \footnotesize WASH education};
-\node[rbox, text width=3.0cm, right=of school] (map) {MajiMap\\ \footnotesize open price and quality map};
-\node[rfill, text width=4.2cm, below=9mm of school] (trust) {Households believe and use the information};
-\node[rbox, text width=3.0cm, below=9mm of test] (reach) {Reach beyond smartphone owners};
-\node[rbox, text width=3.0cm, below=9mm of map] (vend) {Vendor prices converge};
+\begin{tikzpicture}[node distance=8mm and 7mm, every node/.append style={execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}}]
+\node[rfill, text width=3.6cm, minimum height=11mm] (test) {Physical testing\\ \footnotesize on the household's tap};
+\node[rbox, text width=3.6cm, minimum height=11mm, right=of test] (school) {Schools and community\\ \footnotesize WASH education};
+\node[rbox, text width=3.6cm, minimum height=11mm, right=of school] (map) {MajiMap\\ \footnotesize open price and quality map};
+\node[rfill, text width=5.2cm, minimum height=9mm, below=10mm of school] (trust) {Households believe and use the information};
+\node[rbox, text width=3.6cm, minimum height=9mm, below=10mm of trust.south -| test] (reach) {Reach beyond smartphone owners};
+\node[rbox, text width=3.6cm, minimum height=9mm, below=10mm of trust.south -| map] (vend) {Vendor prices converge};
 \draw[rarrow] (test) -- (school); \draw[rarrow] (school) -- (map);
 \draw[rarrow] (test.south) -- (trust.north west);
-\draw[rarrow] (school) -- (trust); \draw[rarrow] (map.south) -- (trust.north east);
-\draw[rarrow] (trust) -- (reach); \draw[rarrow] (trust) -- (vend);
-\draw[rdash] (vend.north) -- node[right, font=\sffamily\scriptsize] {stale prices} (map.south east);
+\draw[rarrow] (school.south) -- (trust.north);
+\draw[rarrow] (map.south) -- (trust.north east);
+\draw[rarrow] (trust.south west) -- (reach.north);
+\draw[rarrow] (trust.south east) -- (vend.north);
+\draw[rdash] (map.east) -- ++(4mm,0) |- node[pos=0.25, right, font=\sffamily\scriptsize, align=left] {stale\\prices} (vend.east);
 \end{tikzpicture}
 
 \vspace{2pt}{\sffamily\footnotesize The bundle as the Lab currently reads it: credibility is produced by testing and carried by schools work; the map makes it visible. Coverage gaps are the failure mode.}

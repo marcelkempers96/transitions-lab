@@ -211,8 +211,9 @@ rc.hbar(nrw, 'v', F('fig-nrw'), label='city', single='#4A6C8C', highlight=('Afri
 vd = pd.DataFrame({'city': ['Lagos', 'Nairobi', 'Dar es Salaam'], 'v': [2.1, 1.8, 1.4]}); vd['iso3'] = vd['city']
 rc.hbar(vd, 'v', F('fig-vendor-cities'), label='city', single='#4A6C8C', unit='m', fmt='{:.1f}', height_per=0.4)
 # MiMaji findings (Working Paper 04)
-rc.columns(pd.DataFrame({'d': ['Household 90 m\nfrom a kiosk', 'Household 400 m\nfrom a kiosk'], 'v': [3.4, 2.1]}), 'd', ['v'],
-           F('fig-mimaji-distance'), colours=['#4A6C8C'], fmt='{:.1f}', ylabel='trips to the kiosk a day')
+md = pd.DataFrame({'d': ['400 metres from the kiosk', '90 metres from the kiosk'], 'v': [2.1, 3.4]}); md['iso3'] = md['d']
+rc.hbar(md, 'v', F('fig-mimaji-distance'), label='d', single='#4A6C8C', fmt='{:.1f}', unit=' trips a day', height_per=0.42, sort=False,
+        highlight=('90 metres from the kiosk',))
 vf = pd.DataFrame({'f': ['Posting cut the premium\ncharged to strangers', '... and cut the discount\nto regular buyers',
                          'Resisted at first,\nnow accept it'], 'v': [19, 14, 9]}); vf['iso3'] = vf['f']
 rc.hbar(vf, 'v', F('fig-mimaji-vendors'), label='f', single='#4A6C8C', fmt='{:.0f}', unit=' of 23', height_per=0.42, sort=False)
