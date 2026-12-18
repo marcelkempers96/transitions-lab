@@ -236,3 +236,5 @@ for d, figs in reuse.items():
             srcf = os.path.join(RITA, 'papers', d, 'figs', f + ext)
             if os.path.exists(srcf): shutil.copy(srcf, F(pre[d] + f + ext))
 print('rita charts copied', flush=True)
+
+import fig_growth; fig_growth.growth(F('fig-elec-growth'))
