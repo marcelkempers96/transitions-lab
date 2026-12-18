@@ -164,8 +164,7 @@ pl = pd.DataFrame({'plant': ['BYD Szeged (Hungary)', 'Chery-Ebro Barcelona (Spai
                    'v': [200, 200, 150, 150, 150, 150, 150, 120, 80, 50]}); pl['iso3'] = pl['plant']
 rc.hbar(pl, 'v', F('fig-chinese-plants'), label='plant', single=COB, highlight=tuple(p for p in pl.plant if '2028' not in p),
         fmt='{:,.0f}', unit='k', height_per=0.3)
-rc.columns(pd.DataFrame({'m': ['Europe, Chinese brands\n(March 2026)', 'ASEAN-6, Chinese makers\n(first half 2026)', 'Brazil, Chinese brands\n(June 2026)'],
-                         'v': [4, 15.7, 23.3]}), 'm', ['v'], F('fig-chinese-share'), colours=[COB], unit='%', fmt='{:g}', ylabel='% of passenger-car sales')
+from fig_china import china_share; china_share(F('fig-chinese-share'))
 rc.columns(pd.DataFrame({'m': ['United States', 'Europe'], 'v': [29, 11]}), 'm', ['v'], F('fig-climate-funds'), colours=[COB],
            ylabel='climate funds above US$500m, 2020-25')
 rc.columns(pd.DataFrame({'m': ['Designated strategic\nprojects', 'Warned they may not\nreach investment decision'], 'v': [60, 23]}), 'm', ['v'],

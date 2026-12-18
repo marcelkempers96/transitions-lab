@@ -1,7 +1,8 @@
-m,v
-"Europe, Chinese brands
-(March 2026)",4.0
-"ASEAN-6, Chinese makers
-(first half 2026)",15.7
-"Brazil, Chinese brands
-(June 2026)",23.3
+market,period,share_pct,panel,plant,now_k,later_k,status,used_k
+Brazil,"June 2026, Chinese brands",23.3,A,,,,,
+ASEAN-6,"first half 2026, Chinese makers",15.7,A,,,,,
+Europe,"March 2026, Chinese brands",4.0,A,,,,,
+,,,B,"Camaçari, Brazil (BYD)",150.0,300.0,former Ford site; running since July 2025,
+,,,B,"Szeged, Hungary (BYD)",200.0,200.0,trial production since January 2026,
+,,,B,"Barcelona, Spain (Ebro-Chery)",200.0,200.0,"former Nissan plant, converted",
+,,,B,"Rayong, Thailand (BYD)",150.0,150.0,running at about 30% of capacity,45.0
