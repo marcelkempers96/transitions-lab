@@ -23,7 +23,7 @@ Before publication, each line below needs a primary source, or the figure must b
 | 11 | Lending-rate world map: many high-income countries report stale values or none (Netherlands 1.5%, US 3.25%). | Caption caveat. |
 | 12 | Medium- and high-tech share (NV.MNF.TECH.ZS.UN): several African values are carried forward (Nigeria 33.4% unchanged for years); South Africa series break in 2020 (RITA WP01). | Text and captions flag both. |
 | 13 | Mineral rents (NY.GDP.MINR.RT.ZS) only to 2021; Guinea shows 0.0%. | Caption states both. |
-| 14 | High-tech export outliers (Benin 30.5%, São Tomé 29.3%, Angola 16.7%) on very small bases. | Text flags them (chart removed for space). |
+| 14 | High-tech export outliers (São Tomé 46.5%, Benin 30.5%, Seychelles 22.3%) on very small bases. | Text flags them (chart removed for space). |
 | 15 | African MVA: WDI sum about $325 bn (54 countries, latest year) vs AfDB $351 bn (2025) quoted on the Lab's manufacturing page. | Both given; difference attributed to coverage and exchange rates. |
 | 16 | Compilation's BASF workforce (39,000 → 32,000 at Ludwigshafen) and European gas-price figures. | **Not used.** |
 | 17 | case-statia.md is a mobility case, not industry. | **Not used.** |

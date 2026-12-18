@@ -48,7 +48,7 @@ wm.world_pair(dict(values=fert, bins=[0, 25, 75, 150, 300, 5000], colours=BLUES,
               F('fig-world-fert-yield'), highlight=HL)
 
 fa, _ = latest('AG.LND.FRST.ZS')
-f00 = rc.wb('AG.LND.FRST.ZS', ALL, start=2000, end=2024)
+f00 = rc.wb('AG.LND.FRST.ZS', ALL, start=2000, end=2025)
 p = f00.pivot_table(index='iso3', columns='year', values='value')
 fchg = (p[2024] - p[2000]).dropna().to_dict() if 2024 in p and 2000 in p else {}
 wm.world_pair(dict(values=fa, bins=[0, 10, 25, 40, 60, 100], colours=GREENS, title='% OF LAND AREA, LATEST YEAR',
@@ -70,12 +70,12 @@ wm.world_pair(dict(values=net, bins=[0, 25, 50, 75, 90, 100], colours=BLUES, tit
                    fmt=lambda b: f'{b:g}', heading='Account ownership, including mobile money'), F('fig-world-digital'), highlight=HL)
 
 co2 = rc.owid_co2()
-c24 = co2[(co2.year == 2023) & co2.iso_code.notna() & ~co2.iso_code.astype(str).str.startswith('OWID')]
+c24 = co2[(co2.year == 2024) & co2.iso_code.notna() & ~co2.iso_code.astype(str).str.startswith('OWID')]
 luc = dict(zip(c24.iso_code, c24.land_use_change_co2_per_capita))
 meth = dict(zip(c24.iso_code, c24.methane_per_capita))
 wm.world_pair(dict(values=luc, bins=[-5, 0, 0.5, 1, 3, 100], colours=['#86B09A', '#E4E2DC', '#E8B9A2', '#D58A6A', '#7A3218'],
-                   title='TONNES OF CO2 PER PERSON, 2023', fmt=lambda b: f'{b:g}' if b < 100 else '', heading='CO2 from land-use change'),
-              dict(values=meth, bins=[0, 0.5, 1, 2, 4, 100], colours=SUNS, title='TONNES OF CO2-EQUIVALENT PER PERSON, 2023',
+                   title='TONNES OF CO2 PER PERSON, 2024', fmt=lambda b: f'{b:g}' if b < 100 else '', heading='CO2 from land-use change'),
+              dict(values=meth, bins=[0, 0.5, 1, 2, 4, 100], colours=SUNS, title='TONNES OF CO2-EQUIVALENT PER PERSON, 2024',
                    fmt=lambda b: f'{b:g}' if b < 100 else '', heading='Methane emissions, all sources'),
               F('fig-world-land-methane'), highlight=HL)
 print('world maps done', flush=True)
@@ -103,10 +103,10 @@ afr(fim, 'fig-map-food-imports', [0, 10, 15, 20, 30, 100], CORALS, 'FOOD, % OF M
 print('africa maps done', flush=True)
 
 # ============================ time series and rankings ============================
-y = series('AG.YLD.CREL.KG', 1961, 2023); y['t'] = y['value'] / 1000
+y = series('AG.YLD.CREL.KG', 1961, 2024); y['t'] = y['value'] / 1000
 rc.lines(y, 'year', 't', 'name', F('fig-yield-regions'), highlight=('Sub-Saharan Africa', 'South Asia', 'East Asia & Pacific', 'World', 'North America'),
          colours=AGG_COL, ylabel='tonnes per hectare', fmt='{:.1f}', unit=' t')
-fs = series('AG.CON.FERT.ZS', 2002, 2023)
+fs = series('AG.CON.FERT.ZS', 2002, 2024)
 rc.lines(fs, 'year', 'value', 'name', F('fig-fert-regions'), highlight=('Sub-Saharan Africa', 'South Asia', 'East Asia & Pacific', 'World', 'Latin America'),
          colours=AGG_COL, ylabel='kg per hectare of arable land')
 un = series('SN.ITK.DEFC.ZS', 2001, 2024)
@@ -135,9 +135,9 @@ j = j.merge(names, on='iso3')
 rc.dumbbell(j, 'va', 'emp', F('fig-jobs-vs-gdp'), a_name='share of GDP', b_name='share of jobs', a_col=GREY, b_col=SUN,
             unit='%', highlight=('KEN', 'IDN', 'ETH'), xlabel='per cent')
 
-# land-use-change CO2 by OWID region, 1990-2023
+# land-use-change CO2 by OWID region, 1990-2025
 regs = ['Africa', 'Asia', 'South America', 'North America', 'Europe', 'Oceania']
-lu = co2[co2.country.isin(regs) & (co2.year >= 1990) & (co2.year <= 2023)][['country', 'year', 'land_use_change_co2']].copy()
+lu = co2[co2.country.isin(regs) & (co2.year >= 1990) & (co2.year <= 2025)][['country', 'year', 'land_use_change_co2']].copy()
 lu['gt'] = lu['land_use_change_co2'] / 1000
 rc.lines(lu, 'year', 'gt', 'country', F('fig-luc-regions'), highlight=('Africa', 'South America', 'Asia'),
          colours={'Africa': SUN, 'South America': '#4A8C98', 'Asia': '#3E5BA9', 'Europe': '#8A877F', 'North America': '#6B3F87', 'Oceania': '#7FA33B'},

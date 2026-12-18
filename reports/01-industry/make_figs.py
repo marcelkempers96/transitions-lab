@@ -143,7 +143,7 @@ ic = icbd[icbd.iso3.isin(rc.AFRICA)].sort_values('value', ascending=False).head(
 rc.hbar(ic, 'value', F('fig-industry-co2-africa'), highlight=('ZAF', 'EGY', 'DZA', 'NGA', 'MAR'), unit=' Mt', fmt='{:.1f}', height_per=0.26)
 
 # R&D intensity (WDI)
-rd = rc.wb('GB.XPD.RSDV.GD.ZS', ['USA', 'EUU', 'CHN', 'KOR', 'ZAF', 'IND'], start=2000, end=2024)
+rd = rc.wb('GB.XPD.RSDV.GD.ZS', ['USA', 'EUU', 'CHN', 'KOR', 'ZAF', 'IND'], start=2000, end=2025)
 rd['name'] = rd.iso3.map({'USA': 'United States', 'EUU': 'European Union', 'CHN': 'China', 'KOR': 'Korea', 'ZAF': 'South Africa', 'IND': 'India'})
 rc.lines(rd, 'year', 'value', 'name', F('fig-rd-economies'), highlight=('United States', 'European Union', 'China', 'Korea', 'South Africa', 'India'),
          colours={'United States': '#3A352D', 'European Union': '#6B3F87', 'China': '#C99531', 'Korea': '#4A8C98', 'South Africa': COB, 'India': '#B4552F'},

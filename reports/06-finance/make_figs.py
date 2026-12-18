@@ -216,7 +216,7 @@ rc.dumbbell(ldp, 'dep', 'lend', F('fig-lend-deposit'), a_name='deposit rate', b_
             highlight=('KEN', 'NGA', 'UGA', 'TZA', 'ZAF', 'RWA'), xlabel='% a year, nominal, latest year')
 
 # branches over time
-bt = series('FB.CBK.BRCH.P5', 2000, 2024)
+bt = series('FB.CBK.BRCH.P5', 2000, 2025)
 rc.lines(bt, 'year', 'value', 'name', F('fig-branches-regions'), highlight=('Sub-Saharan Africa', 'World', 'South Asia', 'Europe & Central Asia', 'Latin America'),
          colours=AGG_COL, ylabel='bank branches per 100,000 adults', unit='', fmt='{:.1f}')
 # depositors and borrowers at commercial banks, African countries
@@ -236,7 +236,7 @@ rc.hbar(rca, 'value', F('fig-remit-cost'), single=CORAL, highlight=('KEN', 'NGA'
 flows = {'BX.TRF.PWKR.CD.DT': 'Remittances received', 'BX.KLT.DINV.CD.WD': 'Foreign direct investment, net inflows', 'DT.ODA.ODAT.CD': 'Net official development assistance'}
 fl = []
 for k, lab in flows.items():
-    x = rc.wb(k, ['SSF'], start=2000, end=2024); x['name'] = lab; x['bn'] = x.value / 1e9; fl.append(x)
+    x = rc.wb(k, ['SSF'], start=2000, end=2025); x['name'] = lab; x['bn'] = x.value / 1e9; fl.append(x)
 fl = pd.concat(fl)
 rc.lines(fl, 'year', 'bn', 'name', F('fig-flows-ssa'), highlight=tuple(flows.values()),
          colours={'Remittances received': PLUM, 'Foreign direct investment, net inflows': TEAL, 'Net official development assistance': SUN},

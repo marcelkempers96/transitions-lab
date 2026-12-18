@@ -207,7 +207,7 @@ def late_series():
     note('ICT exports US$ top15:', top[['country', 'year', 'bn']].round(1).values.tolist())
     afrus = icd[icd.iso3.isin(rc.AFRICA)].copy(); note('Africa ICT exports US$ bn sum', round(afrus.value.sum() / 1e9, 1), 'top', afrus.sort_values('value').tail(6)[['country', 'year', 'value']].assign(value=lambda x: (x.value / 1e9).round(2)).values.tolist())
     # high-tech exports by region
-    hx = series('TX.VAL.TECH.MF.ZS', 2007, 2024)
+    hx = series('TX.VAL.TECH.MF.ZS', 2007, 2025)
     rc.lines(hx, 'year', 'value', 'name', F('fig-hightech-regions'), highlight=('Sub-Saharan Africa', 'East Asia & Pacific', 'World', 'South Asia', 'Latin America'),
              colours=AGG_COL, ylabel='high-tech, % of manufactured exports', unit='%')
     note('hightech regions:', hx[hx.year.isin([2010, 2015, 2020, 2023, 2024])].pivot_table(index='name', columns='year', values='value').round(1).to_dict('index'))

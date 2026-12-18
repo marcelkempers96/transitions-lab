@@ -101,12 +101,12 @@ afr(stress, 'fig-map-water-stress', [0, 10, 25, 50, 100, 100000], CORALS, 'WATER
 print('africa maps done', flush=True)
 
 # ============================ time series and rankings ============================
-a = series('EG.ELC.ACCS.ZS', 2000, 2023)
+a = series('EG.ELC.ACCS.ZS', 2000, 2025)
 rc.lines(a, 'year', 'value', 'name', F('fig-access-regions'), highlight=('Sub-Saharan Africa', 'South Asia', 'World', 'East Asia & Pacific'),
          colours=AGG_COL, ylabel='% of population with electricity', unit='%')
 # people without electricity, millions: population x (1 - access)
-pop = rc.wb('SP.POP.TOTL', ['SSF', 'SAS', 'WLD'], start=2000, end=2023)
-p = pop.merge(rc.wb('EG.ELC.ACCS.ZS', ['SSF', 'SAS', 'WLD'], start=2000, end=2023), on=['iso3', 'year'], suffixes=('_p', '_a'))
+pop = rc.wb('SP.POP.TOTL', ['SSF', 'SAS', 'WLD'], start=2000, end=2025)
+p = pop.merge(rc.wb('EG.ELC.ACCS.ZS', ['SSF', 'SAS', 'WLD'], start=2000, end=2025), on=['iso3', 'year'], suffixes=('_p', '_a'))
 p['m'] = p.value_p * (100 - p.value_a) / 100 / 1e6
 w = p.pivot_table(index='year', columns='iso3', values='m')
 w['Rest of the world'] = w['WLD'] - w['SSF'] - w['SAS']
@@ -114,10 +114,10 @@ lp = w.rename(columns={'SSF': 'Sub-Saharan Africa', 'SAS': 'South Asia'})[['Sub-
 lp = lp.melt(id_vars='year', var_name='name', value_name='m')
 rc.lines(lp, 'year', 'm', 'name', F('fig-without-electricity'), highlight=('Sub-Saharan Africa', 'South Asia', 'Rest of the world'),
          colours={'Sub-Saharan Africa': FOR, 'South Asia': '#B4552F', 'Rest of the world': '#8A877F'}, ylabel='million people without electricity', unit='m')
-bw = series('SH.H2O.BASW.ZS', 2000, 2022)
+bw = series('SH.H2O.BASW.ZS', 2000, 2025)
 rc.lines(bw, 'year', 'value', 'name', F('fig-water-regions'), highlight=('Sub-Saharan Africa', 'South Asia', 'World', 'Latin America'),
          colours=AGG_COL, ylabel='% with at least basic drinking water', unit='%')
-ck = series('EG.CFT.ACCS.ZS', 2000, 2022)
+ck = series('EG.CFT.ACCS.ZS', 2000, 2025)
 rc.lines(ck, 'year', 'value', 'name', F('fig-cooking-regions'), highlight=('Sub-Saharan Africa', 'South Asia', 'World', 'East Asia & Pacific'),
          colours=AGG_COL, ylabel='% with clean cooking', unit='%')
 
