@@ -35,6 +35,27 @@ def _paths():
     return out
 
 
+_LX = None
+def _land_x():
+    """Horizontal extent of the land actually drawn (west tip of Alaska to Fiji), so the map sits centred with equal margins.
+    Small islands and land west of 170 W (the tip of Chukotka, which wraps around) do not set the edges."""
+    global _LX
+    if _LX is None:
+        lo, hi = 0.0, 0.0
+        for f in rm.ne()['features']:
+            if f['properties'].get('CONTINENT') == 'Antarctica': continue
+            g = f['geometry']; polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+            for poly in polys:
+                a = np.array(poly[0])
+                if len(a) < 60: continue  # small islands do not set the frame
+                x, _ = equal_earth(a[:, 0], a[:, 1])
+                keep = a[:, 0] > -170
+                if keep.any(): lo = min(lo, x[keep].min())
+                hi = max(hi, x.max())
+        pad = 0.01 * (hi - lo); _LX = (lo - pad, hi + pad)
+    return _LX
+
+
 def _panel(ax, values, bins, colours, title, labels_fmt, highlight=()):
     hl = set(highlight)
     def col(v):
@@ -47,7 +68,7 @@ def _panel(ax, values, bins, colours, title, labels_fmt, highlight=()):
                                lw=0.25, zorder=1))
         if iso in hl:
             ax.add_patch(PathPatch(path, facecolor='none', edgecolor=rc.INK, lw=0.55, zorder=3))
-    x0, _ = equal_earth(-180, 0); x1, _ = equal_earth(180, 0); _, y0 = equal_earth(0, -58); _, y1 = equal_earth(0, 84)
+    x0, x1 = _land_x(); _, y0 = equal_earth(0, -58); _, y1 = equal_earth(0, 84)
     ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_aspect('equal'); ax.axis('off')
     # legend: small binned bar at bottom left
     lx, ly, w, h = 0.015, -0.02, 0.055, 0.035

@@ -100,7 +100,7 @@ ne_lab = {rm.feat_iso(f['properties']): (f['properties']['LABEL_X'], f['properti
 mbn = {k: v / 1e9 for k, v in mcd.items() if v and v > 0 and k in ne_lab}
 rm.africa_circles_map(mbn, F('fig-map-mva-circles'), {i: ne_lab[i] for i in mbn}, 'MANUFACTURING VALUE ADDED, US$ BILLION, LATEST YEAR',
                       [5, 20, 50], lambda v: f'${v:.0f}bn', 1, None, circle_colour=COB,
-                      labels={'EGY': (36, 31, 'left'), 'NGA': (-4, 4, 'right'), 'ZAF': (33, -34, 'left'), 'DZA': (-6, 35, 'right'),
+                      labels={'EGY': (36, 31, 'left'), 'NGA': (-4, 4, 'right'), 'ZAF': (33, -34, 'left'), 'DZA': (8, 37, 'left'),
                               'MAR': (-17, 30, 'right'), 'ETH': (46, 11, 'left')},
                       names={'EGY': 'Egypt', 'NGA': 'Nigeria', 'ZAF': 'South Africa', 'DZA': 'Algeria', 'MAR': 'Morocco', 'ETH': 'Ethiopia'})
 print('africa maps done', flush=True)
