@@ -186,23 +186,27 @@ def draw_left_panel(ax):
     # Separator
     ax.axhline(y + 0.005, color=RULE, linewidth=0.5)
 
-    # Site list (rows)
-    _mono(ax, 0.05, y - 0.010, "SITES (10)", size=6.5)
-    y -= 0.035
-    for id_, name, country, lat, lon, area, vol, stage, flags, sel in SITES[:6]:
+    # Site list (rows) — tighter spacing, consistent row heights
+    y -= 0.008
+    ax.axhline(y, color=RULE, linewidth=0.5)
+    y -= 0.016
+    _mono(ax, 0.05, y, "SITES (10)", size=6.5)
+    y -= 0.022
+    row_h = 0.044
+    for id_, name, country, lat, lon, area, vol, stage, flags, sel in SITES[:5]:
         is_sel = sel
         if is_sel:
-            ax.add_patch(Rectangle((0.03, y - 0.018), 0.94, 0.040,
+            ax.add_patch(Rectangle((0.03, y - row_h + 0.010), 0.94, row_h,
                                    facecolor="#FFFFFF", edgecolor=ACCENT,
                                    linewidth=0.8, transform=ax.transAxes))
-        _sans(ax, 0.055, y + 0.008, name,
-              size=7.5, color=INK, weight="bold" if is_sel else "normal")
-        _mono(ax, 0.055, y - 0.009, f"{id_}  \u00b7  {country}  \u00b7  {stage.replace('_', ' ')}",
-              size=6.2, color=MUTE)
-        _mono(ax, 0.955, y + 0.008, f"{area} ha", size=7, color=INK, ha="right")
-        _mono(ax, 0.955, y - 0.009, f"{len(flags)} FLAGS",
-              size=6, color="#B4552F" if flags else MUTE, ha="right")
-        y -= 0.048
+        _sans(ax, 0.055, y, name,
+              size=7.8, color=INK, weight="bold" if is_sel else "normal")
+        _mono(ax, 0.055, y - 0.015, f"{id_}  \u00b7  {country}  \u00b7  {stage.replace('_', ' ')}",
+              size=6.0, color=MUTE)
+        _mono(ax, 0.955, y, f"{area} ha", size=7.2, color=INK, ha="right")
+        _mono(ax, 0.955, y - 0.015, f"{len(flags)} FLAGS",
+              size=5.8, color="#B4552F" if flags else MUTE, ha="right")
+        y -= row_h
 
 
 def draw_map(ax):
