@@ -1,0 +1,11 @@
+country,y23,y26,iso3
+Agriculture,3,6,Agriculture
+Construction,5,8,Construction
+Transport,8,13,Transport
+Utilities,9,15,Utilities
+Chemicals,15,24,Chemicals
+Automotive,17,26,Automotive
+Electrical equipment,18,28,Electrical equipment
+Pharmaceuticals,22,31,Pharmaceuticals
+Financial services,26,37,Financial services
+Telecoms,30,42,Telecoms

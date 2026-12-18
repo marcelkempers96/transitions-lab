@@ -1,0 +1,55 @@
+% ---- Report 06: Finance Transitions (a bank, a mobile-money kiosk and its customer, a solar house on a payment switch,
+% a wind turbine and a stack of coins, joined by the arcs that money travels along; a rising line in the sky) ----
+\newcommand{\rita@art@finance}{%
+  \rita@ground
+  % faint rings behind the kiosk
+  \foreach \r in {26,36,46}{\draw[rafaint] (66,0) ++(180:\r) arc (180:0:\r);}
+  % bank with columns and pediment
+  \draw[ra] (4,0) rectangle (40,3);
+  \draw[ra] (6,29) rectangle (38,33);
+  \draw[ra] (3,33) -- (22,43) -- (41,33) -- cycle;
+  \foreach \cx in {9,16,23,30,35}{\draw[ra] (\cx,3) -- (\cx,29);}
+  \fill[raacc] (22,37.4) circle (2.2);
+  % mobile-money kiosk with a painted sign
+  \draw[ra] (52,0) rectangle (76,20);
+  \draw[ra] (50,20) -- (78,20) -- (77,24) -- (51,24) -- cycle;
+  \draw[ra] (53,26) rectangle (75,34);
+  \fill[raacc] (54.4,27.4) rectangle (63,32.6);
+  \draw[rafaint] (65,31) -- (73,31) (65,29) -- (71,29);
+  \draw[ra] (55,8) rectangle (73,15);
+  \draw[rafaint] (55,11.5) -- (73,11.5);
+  % customer with a phone
+  \draw[ra] (86,17.4) circle (2.2);
+  \draw[ra] (86,15) -- (86,7) (83.8,0) -- (86,7) -- (88.2,0);
+  \draw[ra] (86,13) -- (82.4,14.4) -- (81.4,17);
+  \draw[ra] (79.6,16.6) rectangle (82.6,21.8);
+  \fill[raacc] (80.2,17.6) rectangle (82,21);
+  \draw[ra] (86,13) -- (89.4,10);
+  % house with a solar panel and a padlock on the switch
+  \draw[ra] (98,0) rectangle (120,15);
+  \draw[ra] (96.6,15) -- (109,24) -- (121.4,15) -- cycle;
+  \draw[ra] (102,0) rectangle (105,6);
+  \draw[ra] (110,6) rectangle (114,10);
+  \draw[ra] (101,18) -- (112,18) -- (110,23) -- (99,23) -- cycle;
+  \draw[rafaint] (104.6,18) -- (102.6,23) (108.2,18) -- (106.2,23);
+  \draw[ra] (120,8) -- (125,8) -- (125,11);
+  \draw[ra] (123.6,14) -- (123.6,15.4) arc (180:0:1.4) -- (126.4,14);
+  \fill[raacc] (122.6,11) rectangle (127.4,14.4);
+  % wind turbine
+  \draw[ra] (139,0) -- (140.2,52) -- (141.8,52) -- (143,0);
+  \draw[ra] (141,52) circle (1.4);
+  \foreach \b in {25,145,265}{\draw[ra] (141,52) ++(\b:1.4) -- ++(\b:16) -- ++(\b+165:3) -- (141,52);}
+  % stack of coins
+  \foreach \k in {0,...,5}{\draw[ra] (150,\k*2) rectangle (162,\k*2+2);}
+  \foreach \k in {0,...,2}{\draw[ra] (153,12+\k*2) rectangle (165,14+\k*2);}
+  % arcs that money travels along, with coins
+  \draw[rafaint, dash pattern=on 1.6pt off 1.4pt] (40,40) .. controls (50,56) and (60,52) .. (64,36);
+  \draw[rafaint, dash pattern=on 1.6pt off 1.4pt] (76,30) .. controls (86,42) and (96,40) .. (106,26);
+  \draw[rafaint, dash pattern=on 1.6pt off 1.4pt] (128,16) .. controls (134,30) and (146,34) .. (156,24);
+  \foreach \cx/\cy in {52/50.4, 91/37.6, 142/29.2}{\draw[ra] (\cx,\cy) circle (2.4); \draw[rafaint] (\cx,\cy) circle (1.4);}
+  % a rising line across the sky
+  \draw[ra] (10,62) -- (34,66) -- (58,64) -- (84,72) -- (108,74) -- (132,82) -- (158,86);
+  \foreach \px/\py in {34/66, 58/64, 84/72, 108/74, 132/82}{\fill[\rita@coverfg] (\px,\py) circle (0.8);}
+  \fill[raacc] (158,86) circle (2);
+  \rita@stars{6/80, 24/86, 46/78, 70/86, 96/62, 120/66, 150/70, 164/48}
+}

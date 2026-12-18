@@ -1,0 +1,258 @@
+% Chapter scenes for the Industry Transitions 2026 Report (Report 01; scene keys in-01 to in-12).
+% Box 50 x 34 mm; ground at y=0. Styles sl, slfaint, slacc, slw from rita-icons.tex.
+
+\tikzset{inaccd/.style={fill=ritaprog!45, draw=ritaicline, line width=0.6pt, line join=round, line cap=round}}
+
+% ---- helpers ----
+% standing person, feet at (#1,#2)
+\newcommand{\rita@in@person}[2]{%
+  \draw[sl] (#1,#2+11.2) circle (1.5);
+  \draw[sl] (#1,#2+9.5) -- (#1,#2+4.6) (#1-1.4,#2) -- (#1,#2+4.6) -- (#1+1.4,#2);}
+% saw-tooth factory hall: left foot #1, width #2 (three teeth), wall height #3, style #4
+\newcommand{\rita@in@hall}[4]{%
+  \draw[#4] (#1,0) -- (#1,#3) -- (#1+#2/3,#3+3) -- (#1+#2/3,#3) -- (#1+2*#2/3,#3+3) -- (#1+2*#2/3,#3) -- (#1+#2,#3+3) -- (#1+#2,0) -- cycle;
+  \draw[slfaint] (#1+#2/3,#3) -- (#1+#2/3,#3+3) (#1+2*#2/3,#3) -- (#1+2*#2/3,#3+3);}
+% chimney: foot centre #1, height #2, with a puff (#3 = 1 draws smoke)
+\newcommand{\rita@in@chimney}[3]{%
+  \draw[slw] (#1-1.1,0) -- (#1-0.8,#2) -- (#1+0.8,#2) -- (#1+1.1,0);
+  \draw[slfaint] (#1-0.95,#2*0.8) -- (#1+0.95,#2*0.8);
+  \ifnum#3=1 \draw[slfaint] (#1+0.4,#2+1.2) circle (1.1) (#1+2.4,#2+2.6) circle (1.5) (#1+5,#2+3.4) circle (1.9);\fi}
+% gear centred at (#1,#2), radius #3, style #4
+\newcommand{\rita@in@gear}[4]{%
+  \foreach \a in {0,45,...,315}{\draw[sl] (#1,#2) ++(\a:#3) -- ++(\a:#3*0.32);}
+  \filldraw[#4] (#1,#2) circle (#3);
+  \draw[sl] (#1,#2) circle (#3*0.38);}
+% ore heap: left foot #1, width #2, height #3, style #4
+\newcommand{\rita@in@heap}[4]{%
+  \draw[#4] (#1,0) .. controls (#1+#2*0.3,#3) and (#1+#2*0.7,#3) .. (#1+#2,0) -- cycle;
+  \rita@scdots{#1+#2*0.3/#3*0.35, #1+#2*0.5/#3*0.55, #1+#2*0.68/#3*0.3}}
+% small truck facing right: rear at #1, scale #2
+\newcommand{\rita@in@truck}[2]{%
+  \begin{scope}[shift={(#1,0)}, scale=#2]
+    \draw[slw] (0,1.6) rectangle (9,6);
+    \draw[slw] (9,1.6) -- (9,5) -- (11.5,5) -- (13,3.2) -- (13,1.6) -- cycle;
+    \draw[slw] (2.4,1.2) circle (1.2) (10.4,1.2) circle (1.2);
+  \end{scope}}
+
+% 01 Industry in 2026: a factory hall and chimney, a crane loading a container, an ore heap waiting at the edge.
+\expandafter\newcommand\csname rita@sc@in-01\endcsname{%
+  \rita@scground
+  \rita@in@heap{1}{9}{5}{slacc}
+  \draw[sl] (1,0) .. controls (3.7,5) and (7.3,5) .. (10,0);
+  \rita@in@hall{11}{18}{10}{slw}
+  \draw[sl] (14,0) rectangle (17.5,5) (21,4) rectangle (25,7);
+  \rita@in@chimney{27}{19}{1}
+  % quay crane with a container
+  \draw[sl] (34,0) -- (34,22) (40,0) -- (40,22) (32,22) -- (49,22) (34,14) -- (40,22) (40,14) -- (34,22);
+  \draw[slfaint] (46,22) -- (46,15);
+  \filldraw[inaccd] (43.5,10.5) rectangle (48.5,15);
+  \draw[slfaint] (45.2,10.5) -- (45.2,15) (46.9,10.5) -- (46.9,15);
+  \draw[slw] (42,0) rectangle (49,4.5);
+}
+
+% 02 Manufacturing and jobs: workers walk to the gate of a hall where boxes run along a line.
+\expandafter\newcommand\csname rita@sc@in-02\endcsname{%
+  \rita@scground
+  \rita@in@hall{17}{30}{16}{slw}
+  \draw[sl] (21,0) rectangle (27,9);
+  \draw[slfaint] (24,0) -- (24,9);
+  % conveyor seen through a window
+  \draw[slw] (30,7) rectangle (45,13.5);
+  \draw[sl] (31,9) -- (44,9);
+  \foreach \bx in {32,36.5,41}{\filldraw[inaccd] (\bx,9) rectangle (\bx+2.6,11.4);}
+  \rita@in@person{5}{0}
+  \draw[sl] (5,8.5) -- (7.2,5.6) (5,8.5) -- (3,5.8);
+  \rita@in@person{11}{0}
+  \draw[sl] (11,8.5) -- (13,6) (11,8.5) -- (9.2,6);
+  \filldraw[inaccd] (12.4,4.2) rectangle (14.6,6.2);
+}
+
+% 03 Capability: a technician at a workbench measures a part; a drawing is pinned behind her.
+\expandafter\newcommand\csname rita@sc@in-03\endcsname{%
+  \rita@scground
+  \draw[slw] (14,9) rectangle (44,11);
+  \draw[sl] (16,0) -- (16,9) (42,0) -- (42,9);
+  \draw[slfaint] (16,4) -- (42,4);
+  \rita@in@gear{24}{14.6}{3}{inaccd}
+  % calliper
+  \draw[sl] (30,11.4) -- (39,11.4) (31,11.4) -- (31,14.5) (34,11.4) -- (34,14.5);
+  % drawing on the wall
+  \draw[slw] (28,18) rectangle (42,28);
+  \draw[slfaint] (30,20) -- (40,20) (30,26) -- (36,26);
+  \draw[sl] (31,22) rectangle (35,25) (35,23.5) -- (39,23.5);
+  \rita@in@person{8}{0}
+  \draw[sl] (8,8.5) -- (13,10.2) (8,8.5) -- (12.6,7.4);
+  \draw[sl] (6.6,12.4) -- (9.4,12.4);
+}
+
+% 04 Industrial emissions: a kiln and a blast furnace send a cloud up; a CO2 tag hangs in it.
+\expandafter\newcommand\csname rita@sc@in-04\endcsname{%
+  \rita@scground
+  % rotary kiln on piers
+  \draw[slw] (2,7) -- (20,11) -- (20,15) -- (2,11) -- cycle;
+  \draw[sl] (6,0) -- (6,7.9) (15,0) -- (15,9.9);
+  \draw[slfaint] (8,8.3) -- (8,12.3) (12,9.2) -- (12,13.2);
+  % blast furnace
+  \draw[slw] (26,0) -- (27,14) -- (29,20) -- (33,20) -- (35,14) -- (36,0) -- cycle;
+  \draw[sl] (29,20) -- (29,24) (33,20) -- (33,24) (28,24) -- (34,24);
+  \draw[slfaint] (27,7) -- (35,7) (27.5,14) -- (34.5,14);
+  \rita@in@chimney{43}{22}{0}
+  % the cloud
+  \filldraw[inaccd] (24,28) circle (3) (29,30.5) circle (3.4) (35,29.5) circle (3.6) (40.5,28.6) circle (2.8) (31,27) circle (3);
+  \draw[sl, draw=white, line width=0.7pt] (28,29.2) arc (40:320:1.1) (31.2,29.2) circle (1.15);
+  \draw[sl, draw=white, line width=0.6pt] (33.4,28.6) -- (34.6,28.6) -- (33.4,27.4) -- (34.6,27.4);
+  \draw[slfaint] (43,22) -- (41,26) (20,14) -- (23,25);
+}
+
+% 05 Steel, cement and aluminium: a hydrogen tank feeds a direct-reduction tower; a steel beam leaves on a trolley.
+\expandafter\newcommand\csname rita@sc@in-05\endcsname{%
+  \rita@scground
+  % hydrogen tank
+  \draw[slw] (2,0) -- (2,12) arc (180:0:4) -- (10,0);
+  \draw[sl] (6,12) -- (6,14);
+  \node[font=\sffamily\bfseries\fontsize{5}{5}\selectfont, text=ritaicline] at (6,7) {H\textsubscript{2}};
+  \draw[sl] (10,6) -- (15,6);
+  % shaft furnace tower
+  \draw[slw] (15,0) rectangle (21,27);
+  \draw[slw] (14,27) rectangle (22,29);
+  \draw[slfaint] (15,9) -- (21,9) (15,18) -- (21,18);
+  \draw[sl] (21,22) -- (26,22) -- (26,15);
+  % electric arc furnace with electrodes
+  \draw[slw] (24,0) -- (24,8) arc (180:0:5) -- (34,0);
+  \draw[sl] (27,13) -- (27,18) (29,13.6) -- (29,19) (31,13) -- (31,18);
+  \filldraw[inaccd] (26,3) rectangle (32,6);
+  % beam on a trolley
+  \draw[slw] (36,2) rectangle (49,4.5);
+  \draw[sl] (38,1) circle (1) (47,1) circle (1);
+  \filldraw[inaccd] (37,4.5) rectangle (48,5.5) (37,8.5) rectangle (48,9.5);
+  \draw[sl] (37,4.5) rectangle (48,5.5) (37,8.5) rectangle (48,9.5) (42.2,5.5) rectangle (42.8,8.5);
+}
+
+% 06 Transition minerals: a terraced open pit, a haul truck climbing out, a ship waiting offshore.
+\expandafter\newcommand\csname rita@sc@in-06\endcsname{%
+  \draw[sl] (0,0) -- (36,0);
+  \fill[ritaprog!9] (36,0) rectangle (50,6);
+  \draw[slfaint] (36,3) -- (50,3) (38,5) -- (48,5);
+  % pit terraces drawn above the line as a cut-away hill
+  \draw[sl] (2,0) -- (5,4) -- (9,4) -- (12,8) -- (22,8) -- (25,4) -- (29,4) -- (32,0);
+  \filldraw[inaccd] (12,8) -- (14,10.5) -- (20,10.5) -- (22,8) -- cycle;
+  \rita@scdots{15/9.3, 17.5/9.6, 19.6/9.2}
+  \rita@in@truck{4}{0.55}
+  % conveyor to the ship
+  \draw[sl] (30,4) -- (40,14);
+  \draw[slfaint] (32,4) -- (32,6) (36,4) -- (36,10);
+  \filldraw[inaccd] (38.4,11.2) circle (0.8);
+  % ship
+  \draw[slw] (38,6) -- (49,6) -- (47.5,9) -- (39.5,9) -- cycle;
+  \draw[sl] (45,9) rectangle (47,12);
+}
+
+% 07 Processing, the second step: ore enters a smelter fed by solar and a battery; cathode sheets come out stacked.
+\expandafter\newcommand\csname rita@sc@in-07\endcsname{%
+  \rita@scground
+  \rita@in@heap{1}{8}{4}{slacc}
+  \draw[sl] (1,0) .. controls (3.4,4) and (6.6,4) .. (9,0);
+  \draw[sl] (9,2.5) -- (14,2.5);
+  \draw[sl] (12.6,3.5) -- (14,2.5) -- (12.6,1.5);
+  % smelter
+  \draw[slw] (14,0) rectangle (30,13);
+  \draw[slw] (14,13) -- (22,17) -- (30,13);
+  \rita@in@chimney{26}{22}{1}
+  \draw[sl] (18,0) rectangle (22,6);
+  % solar and battery behind
+  \draw[slw] (32,14) -- (42,14) -- (40,19) -- (30,19) -- cycle;
+  \draw[slfaint] (34.5,14) -- (32.5,19) (37,14) -- (35,19) (39.5,14) -- (37.5,19);
+  \draw[sl] (36,14) -- (36,10);
+  \filldraw[inaccd] (40,6) rectangle (48,10);
+  \draw[sl] (40,6) rectangle (48,10) (40,8) -- (30,8);
+  % cathode stack
+  \foreach \k in {0,1,2,3}{\draw[slw] (33,\k*1.3) rectangle (39,\k*1.3+1.3);}
+  \draw[sl] (30,2.5) -- (33,2.5);
+}
+
+% 08 Trade and frictions: a truck waits at a raised border boom; behind it a warehouse of buffer stock.
+\expandafter\newcommand\csname rita@sc@in-08\endcsname{%
+  \rita@scground
+  % warehouse with stacked boxes
+  \draw[slw] (1,0) -- (1,12) -- (8.5,16) -- (16,12) -- (16,0) -- cycle;
+  \foreach \bx/\by in {3/0,6.5/0,10/0,3/3.4,6.5/3.4,4.8/6.8}{\filldraw[inaccd] (\bx,\by) rectangle (\bx+3.2,\by+3.2);}
+  \rita@in@truck{18}{0.95}
+  % booth and boom
+  \draw[slw] (36,0) rectangle (42,10);
+  \draw[slw] (35.4,10) rectangle (42.6,11.4);
+  \draw[sl] (37.5,5) rectangle (40.5,8);
+  \draw[sl] (44,0) -- (44,6);
+  \draw[slw] (44,6) -- (48,21) -- (49.2,20.6) -- (45.2,5.6) -- cycle;
+  \draw[slfaint] (45,9.6) -- (46.2,9.3) (46,13.4) -- (47.2,13.1) (47,17.2) -- (48.2,16.9);
+  % stamp
+  \draw[sl] (38.5,13) -- (38.5,15.5) (37,15.5) -- (40,15.5) (36.6,16.5) rectangle (40.4,18.5);
+}
+
+% 09 China ships the factory: a container ship carries a whole factory hall, chimney and all.
+\expandafter\newcommand\csname rita@sc@in-09\endcsname{%
+  \fill[ritaprog!9] (0,0) rectangle (50,4);
+  \draw[slfaint] (0,2) -- (50,2) (6,3.4) -- (18,3.4) (30,0.8) -- (44,0.8);
+  \draw[slw] (3,4) -- (47,4) -- (44,9) -- (6,9) -- cycle;
+  \draw[slw] (38,9) rectangle (44,15);
+  \draw[sl] (39.5,12) -- (42.5,12);
+  \rita@in@chimney{41}{19}{0}
+  \begin{scope}[shift={(0,9)}]
+    \draw[slw] (9,0) -- (9,9) -- (14,12) -- (14,9) -- (19,12) -- (19,9) -- (24,12) -- (24,9) -- (29,12) -- (29,0) -- cycle;
+    \filldraw[inaccd] (12,2) rectangle (17,6);
+    \draw[sl] (20,0) rectangle (25,6);
+    \draw[slw] (31,0) -- (31.4,13) -- (33.2,13) -- (33.6,0);
+  \end{scope}
+  \draw[slfaint] (33.5,23) circle (1.2) (35.6,24.6) circle (1.5);
+}
+
+% 10 Circularity: bales on a sorting belt and two arrows that close a loop around a product.
+\expandafter\newcommand\csname rita@sc@in-10\endcsname{%
+  \rita@scground
+  \draw[slw] (3,4) rectangle (33,6);
+  \draw[sl] (5,2) circle (1.6) (31,2) circle (1.6);
+  \foreach \bx in {6,13,20}{\filldraw[inaccd] (\bx,6) rectangle (\bx+5,10); \draw[sl] (\bx,6) rectangle (\bx+5,10) (\bx+1.6,6) -- (\bx+1.6,10) (\bx+3.4,6) -- (\bx+3.4,10);}
+  % loop
+  \draw[sl, -{Stealth[length=1.8mm]}] (37,14) arc (200:20:6.5);
+  \draw[sl, -{Stealth[length=1.8mm]}] (49,19) arc (20:-160:6.5);
+  \filldraw[slw] (40,13) rectangle (46,21);
+  \draw[sl] (41.5,13) -- (41.5,21) (40,17) -- (46,17);
+  \draw[sl] (36,0) -- (36,6) (47,0) -- (47,6) (35,6) -- (48,6);
+  \draw[slfaint] (38,3) -- (45,3);
+}
+
+% 11 Mine waste: an old heap and a red pool beside a headframe; a satellite reads the site from above.
+\expandafter\newcommand\csname rita@sc@in-11\endcsname{%
+  \rita@scground
+  % headframe
+  \draw[sl] (5,0) -- (8,18) -- (11,0) (6.4,9) -- (9.6,9) (6,4) -- (10,13);
+  \draw[sl] (8,18) circle (1.6);
+  \draw[sl] (8,18) -- (15,0);
+  % heap and pool
+  \draw[slw] (14,0) .. controls (18,11) and (27,12) .. (33,0) -- cycle;
+  \draw[slfaint] (17,3) -- (30,3) (19,6) -- (28,6);
+  \filldraw[inaccd] (34,0) .. controls (36,2) and (44,2) .. (46,0) -- cycle;
+  % satellite with view cone
+  \draw[slw] (36,26) rectangle (40,29);
+  \draw[slw] (30,26.5) rectangle (35,28.5) (41,26.5) rectangle (46,28.5);
+  \draw[slfaint] (31.7,26.5) -- (31.7,28.5) (33.4,26.5) -- (33.4,28.5) (42.7,26.5) -- (42.7,28.5) (44.4,26.5) -- (44.4,28.5);
+  \draw[slfaint] (37,26) -- (20,9) (39,26) -- (44,2);
+}
+
+% 12 Industrial symbiosis: two plants joined by a pipe; steam from one becomes feedstock for the other.
+\expandafter\newcommand\csname rita@sc@in-12\endcsname{%
+  \rita@scground
+  % pyrolysis column and tank
+  \draw[slw] (3,0) rectangle (8,24);
+  \draw[slfaint] (3,8) -- (8,8) (3,16) -- (8,16);
+  \draw[sl] (2,24) -- (9,24) (5.5,24) -- (5.5,27);
+  \draw[slw] (9,0) -- (9,9) arc (180:0:3.5) -- (16,0);
+  % pipe bridge
+  \draw[sl] (8,18) -- (31,18) (8,16.5) -- (31,16.5);
+  \draw[sl] (15,0) -- (15,16.5) (25,0) -- (25,16.5) (13.5,6) -- (16.5,6) (23.5,6) -- (26.5,6);
+  \filldraw[inaccd] (18,16.5) rectangle (22,18);
+  % second plant
+  \rita@in@hall{31}{18}{12}{slw}
+  \draw[sl] (34,0) rectangle (38,6);
+  \draw[slfaint] (21,21) circle (1.2) (23,23) circle (1.5);
+  \rita@scdots{41/4, 43/4, 45/4}
+}

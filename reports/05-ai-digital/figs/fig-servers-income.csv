@@ -1,0 +1,12 @@
+iso3,country,year,value,name,indicator,source,url
+HIC,High income,2024,85764.043715479,"High
+income",,,
+UMC,Upper middle income,2024,3110.04970392908,"Upper middle
+income",,,
+WLD,World,2024,16379.0887204516,World,Secure Internet servers (per 1 million people),"World Bank, World Development Indicators (IT.NET.SECR.P6), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.SECR.P6
+LMC,Lower middle income,2024,717.15368194087,"Lower middle
+income",,,
+SSF,Sub-Saharan Africa,2024,903.203524580903,"Sub-Saharan
+Africa",Secure Internet servers (per 1 million people),"World Bank, World Development Indicators (IT.NET.SECR.P6), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.SECR.P6
+LIC,Low income,2024,26.4242438558467,"Low
+income",,,

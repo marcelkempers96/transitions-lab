@@ -258,3 +258,7 @@
   \draw[ra] (149,35) -- (146,35) -- (146,23);
   \rita@stars{8/80, 34/86, 96/84, 104/70, 140/80, 158/64, 120/56}
 }
+% per-report cover art kept in separate files (one per report)
+\IfFileExists{\ritalogopath icons/coverart-industry.tex}{\input{\ritalogopath icons/coverart-industry.tex}}{}
+\IfFileExists{\ritalogopath icons/coverart-aidigital.tex}{\input{\ritalogopath icons/coverart-aidigital.tex}}{}
+\IfFileExists{\ritalogopath icons/coverart-finance.tex}{\input{\ritalogopath icons/coverart-finance.tex}}{}

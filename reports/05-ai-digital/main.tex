@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{../shared/tlab-paper}
+\addbibresource{refs.bib}
+\ritasetup{coverart=aidigital, kind=Report, number=05, programme=AI, date=December 2026,
+  title={AI and Digital Transitions},
+  subtitle={Connected, deployed, not yet absorbed: compute, connectivity and capability in 2026},
+  authors={the research team at Transitions Lab},
+  shorttitle={AI and Digital},
+  slug=reports/ai-digital-2026,
+  credits={\tlabdraftnote},
+  citation={Transitions Lab Research Team. (2026). AI and Digital Transitions, 2026 Report: Connected, deployed, not yet absorbed. Transitions Lab 2026 Report No. 05. Transitions Lab, Delft.}}
+\usepackage{needspace}
+\tikzset{
+  rbox/.style={draw=ritaink, line width=0.5pt, fill=white, rounded corners=1.5pt, align=center, font=\sffamily\footnotesize, inner sep=4pt},
+  rfill/.style={rbox, fill=ritapaper},
+  rarrow/.style={-{Stealth[length=2.2mm]}, line width=0.6pt, color=ritaink},
+  rdash/.style={-{Stealth[length=2.2mm]}, line width=0.5pt, dashed, color=ritamute},
+}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\makeatletter
+% compact chart: same layout as \ritachart, for charts with few bars or a single donut
+\newcommand{\ritachartS}[8][tbp]{%
+  \begin{figure}[#1]
+  \captionsetup{font={sf,large,bf,ritanohyph},labelfont={sf,normalsize,up,color=ritamute},labelsep=quad,justification=raggedright,singlelinecheck=false,skip=1mm}
+  {\ttfamily\scriptsize\color{ritamute}\MakeUppercase{#2}\par}\vspace{1.2mm}
+  \caption{#3}\label{#8}\vspace{3mm}
+  {\sffamily\small\color{ritamute}\raggedright #4\par}\vspace{3mm}
+  {\centering\includegraphics[width=0.82\linewidth,height=0.27\textheight,keepaspectratio]{#5}\par}\vspace{1.5mm}
+  {\sffamily\scriptsize\raggedright #6\par}\vspace{0.8mm}
+  {\sffamily\scriptsize\color{ritamute}\raggedright Source: #7\par}
+  \vspace{1mm}{\color{ritaline}\rule{\linewidth}{0.4pt}}
+  \end{figure}}
+\makeatother
+\setcounter{tocdepth}{1}
+\begin{document}
+\ritacover
+
+\ritaabstract{Three in four people in the world used the internet in 2025, and fewer than two in five in sub-Saharan Africa. With about \textbf{815 million} people offline, sub-Saharan Africa now has more people outside the internet than any other region, and the gap has moved from the signal to its use: mobile subscriptions are almost universal, fixed broadband reaches \textbf{one person in a hundred}, and low-income countries host \textbf{26 secure servers per million people} against more than 85,000 in high-income countries. At the other end of the same system, artificial intelligence became a question of electricity, transformers and contracts. Data centres used about \textbf{485 TWh} in 2025 and could use twice that by 2030; their cooling load rises on the hottest days, and the largest compute deals now look like the anchor-load contracts of aluminium smelters. In European firms, AI use more than doubled, but the sectors designated as strategic adopted it more slowly than the rest of the economy. This report reads the year across connectivity, the gender gap, broadband and servers, data centres and grids, compute and research, the digital economy, AI in firms, informality and jobs, payments and standards, model failure, verification and governance, with seven pairs of world maps and six maps of Africa. It adds the Lab's own work on why firms deploy AI without absorbing it, and on an open encyclopedia for Nairobi's electric motorcycle fleet. Three findings run through it. The binding constraint on AI is physical and institutional rather than computational. Deployment is the shallow measure; absorption, the reorganisation that makes a technology the default, is the one that matters. And an accuracy figure is an average, while the people a system serves live in its distribution.}
+{internet use; digital divide; gender gap; broadband; data centres; electricity demand; compute; research and development; ICT services; artificial intelligence; absorptive capacity; informality; mobile money; standards; speech recognition; verification; EU AI Act; Africa; Kenya; Europe}
+{O33; O14; L86; L96; Q41; J24; O55}
+
+\begin{ritakeymessages}
+\ritamsg{Africa now has the largest offline population}{About \textbf{815 million} people in sub-Saharan Africa did not use the internet in 2025, more than in South Asia (533 million) and barely fewer than the peak of about 860 million in 2015; the share online rose from 6 per cent in 2010 to \textbf{38 per cent}.}{%
+  \ritapoint{World \textbf{74\%} online; low-income countries 29\%, high-income 93\%}
+  \ritapoint{Fixed broadband: \textbf{1.0} subscription per 100 people in sub-Saharan Africa, 20.1 worldwide}}{\ritapair{815}{Sub-Saharan Africa}{533}{South Asia}{m}}
+\ritamsg{AI's constraint is physical}{Data centres used about \textbf{485 TWh} in 2025 and could reach about 950 TWh by 2030; power transformers now take about \textbf{29.5 months} to deliver, against 7 to 14 before 2020.}{%
+  \ritapoint{Malaysian data centres took \textbf{9.3\%} of electricity in one hot week, against about 7\% on average}
+  \ritapoint{A single six-year compute contract carries about \textbf{460 MW} at one site}}{}
+\ritamsg{Capacity is concentrated}{High-income countries host about \textbf{85,800} secure internet servers per million people; low-income countries host 26. Ireland's ICT service exports, about \$354 billion, are 34 times Africa's.}{%
+  \ritapoint{R\&D spending: \textbf{2.6\%} of GDP worldwide; 1.0\% in Egypt, Africa's highest}
+  \ritapoint{US share of hyperscale capacity about \textbf{58\%}\unv}}{}
+\ritamsg{Deployed is not absorbed}{AI use in the EU's ten strategic sectors rose from 7 to \textbf{18 per cent}; in the rest of the economy from 8 to 20. The designation did not speed adoption; the organisational change around it did.}{%
+  \ritapoint{Energy firms: 18 to \textbf{34\%}; electronic communications 12 to 30\%}
+  \ritapoint{Lab interviews: \textbf{19 of 22} executives name management time as the binding constraint\unv}}{}
+\ritamsg{An average is not a distribution}{Commercial speech systems made almost \textbf{twice as many errors} for Black speakers as for white speakers. Women in South Asia are \textbf{12.7 points} less likely than men to be online.}{%
+  \ritapoint{Gender gap in sub-Saharan Africa: \textbf{7.2} points; in 47 countries women are ahead}
+  \ritapoint{Cheaper verification by satellite removes the budgeted reason to visit the farm}}{}
+\end{ritakeymessages}
+
+\input{ch-a}
+\input{ch-b}
+\input{ch-c}
+
+\needspace{8\baselineskip}
+\printbibliography[heading=bibintoc,title={References}]
+\end{document}

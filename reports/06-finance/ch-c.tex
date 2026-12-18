@@ -1,0 +1,176 @@
+%======================================================================
+\ritaicon{fi-09}
+\section{Lab study: the asset-switch economy\ritasub{what remote repossession does to collateral}}
+\label{sec:study}
+\ritatakeaway{\item The Lab's Study No.~02 argues that the collateral in pay-as-you-go lending is not the asset but the right to deny its use: held centrally, exercised at the lender's discretion, and running on telecoms, power and servers that neither party controls. \item That right moves short-term income volatility from the lender to the borrower, most heavily where the asset is the borrower's livelihood, and no lender currently reports the measures that would show it.}
+
+The Lab published Study No.~02, \emph{The asset-switch economy}, in December 2026 \citep{tlab2026study02}. It reads PAYG lending across asset classes and asks what the instrument that made the sector's growth possible actually transfers, and onto whom. This chapter summarises its argument and flags where its evidence is thin; several of its market figures have no primary source in the text and are marked accordingly.
+
+\subsection{What switchable collateral is}
+
+Traditional collateral is an asset the lender can seize through a legal process, which is why it fails for small-ticket credit where courts are slow and expensive \citep{djankov2007}. PAYG replaces the right to seize with the right to deny use, remotely, without legal process, through a server. The borrower keeps the asset; the lender holds the switch. The Study draws out three properties of that right \citep{tlab2026study02}. It is \textbf{centrally held}: the borrower cannot audit or contest a lockout inside the product. It is \textbf{discretionary}: lenders' rules for when to lock, and how long the grace period is, are not disclosed to borrowers and differ between lenders and products. And it is \textbf{infrastructure-dependent}: the switch runs on the mobile network, the device's power supply and the lender's servers, so an outage can produce a lockout on a contract that was in fact paid.
+
+\begin{center}
+\begin{tikzpicture}[node distance=6mm and 5mm]
+\node[rbox, text width=2.6cm] (hw) {Hardware\\ \footnotesize little recovery value};
+\node[rfill, text width=2.6cm, right=of hw] (sw) {Remote switch\\ \footnotesize same-day lockout};
+\node[rbox, text width=2.6cm, right=of sw] (st) {Predictable\\ repayment stream};
+\node[rbox, text width=2.6cm, right=of st] (bd) {Securitised paper\\ \footnotesize bond, local currency};
+\node[rbox, text width=2.6cm, below=11mm of hw] (tel) {Telecoms, power, servers\\ \footnotesize outside the contract};
+\node[rfill, text width=4.4cm, below=11mm of st, xshift=-8mm] (hh) {Household: income volatility now absorbed at home};
+\node[rbox, text width=2.6cm, below=11mm of bd] (met) {Reported: repayment rate\\ \footnotesize not lockout days};
+\draw[rarrow] (hw) -- (sw); \draw[rarrow] (sw) -- (st); \draw[rarrow] (st) -- (bd);
+\draw[rdash] (tel) -- node[left, font=\sffamily\scriptsize, align=right] {false\\lockouts} (sw);
+\draw[rarrow] (sw) -- (hh);
+\draw[rdash] (bd) -- (met);
+\draw[rdash] (met) -- node[below, font=\sffamily\scriptsize] {nobody measures} (hh);
+\end{tikzpicture}
+
+\vspace{2pt}{\sffamily\footnotesize The chain that makes PAYG paper work, as the Lab reads it: the switch, not the hardware, carries the value; the costs land on the household side, where the sector's metrics do not look.}
+\end{center}
+
+\subsection{Three kinds of asset}
+
+The Study distinguishes PAYG products by what the asset does in the borrower's life, because a lockout costs very different things \citep{tlab2026study02}. \textbf{Comfort assets}, solar home systems and refrigeration, provide domestic convenience; a lockout is a recoverable disruption, an evening without light. \textbf{Livelihood assets}, electric motorcycles and productive equipment, generate the income that repays the loan; a lockout costs the whole day's earnings, which cannot be recovered, and the enforcement cadence is matched to the income cadence by design. \textbf{Information assets}, subscriptions to price, schedule or quality information, mediate the borrower's choices; a lockout denies a comparator rather than the good itself. A regime that regulates all three the same way misses the distinction that matters.
+
+\begin{ritasums}[Three kinds of PAYG asset]{L{0.17\linewidth} L{0.25\linewidth} L{0.25\linewidth} L{0.22\linewidth}}{From the Lab's Study No.~02 \citep{tlab2026study02}; default and ticket figures in the Study are unsourced and not repeated here.}
+\ritasumhead{Category} & \ritasumhead{Examples} & \ritasumhead{Cost of a lockout} & \ritasumhead{Volatility transfer} \\ \midrule
+Comfort & Solar home systems, fridges, cookstoves & An evening without light or cooling; recoverable & Present, rarely binding \\
+Livelihood & Electric motorcycles, pumps, mills & A day's earnings; unrecoverable & Heaviest \\
+Information & Price and quality services & Loss of a comparator, not of the good & Novel; least studied \\
+\end{ritasums}
+
+\subsection{Volatility moves to the household}
+
+In a conventional secured loan, the lender absorbs much of the borrower's month-to-month income volatility through the delay of enforcement: repossession takes months. In a PAYG loan enforcement is daily or faster, so a borrower whose income varies day to day must smooth it alone, because the loan will not \citep{tlab2026study02}. The literature on mobile money shows how much households in Kenya rely on their networks to absorb shocks \citep{jack2014,suri2016}; a daily switch asks the household to absorb them before the network can respond. For some borrowers this is manageable. For others, and especially for livelihood assets, it is the feature that breaks the loan.
+
+The infrastructure risk compounds across a fleet. The Study gives an illustrative calculation: in a book of 50,000 active loans, a false-lockout rate of one in a thousand per day would produce \textbf{50 wrongful lockouts a day} \citep{tlab2026study02}. The rate is an assumption, not a measurement, and that is the point: no lender reports it. Nor, in the Study's survey of the sector, does any lender publish a disputed-lockout rate alongside its default rate.
+
+\tlabphotostwo{figs/photo-economics-of-transitions-collateral}{Where repayment can be enforced, a stream of small payments becomes an asset class; where it cannot, the same instruments do not copy across. The asset class is created by what secures the repayment stream.}{figs/photo-economics-of-transitions-bundled-credit}{Support shifts supply and lowers the price at which adoption happens; who captures the gain depends on whether the price of the bundled credit is visible to the buyer.}{Illustrations: Transitions Lab.}
+
+\subsection{A household exposure index}
+
+As PAYG spreads across asset classes, one household may hold a solar system from one lender, a cookstove from a second, a motorcycle from a third and a service subscription from a fourth, none of whom can see the others \citep{tlab2026study02}. The probability that at least one of the household's switches is active in a given week is higher than any single lender believes. The Study proposes a \textbf{cumulative switch-exposure index}: for each product, the asset category, the lender's own lockout frequency and the household's recent arrears cadence, combined into a weekly probability that some part of the household's basket is locked. Each lender reports what it knows about its own product; a regulator aggregates by neighbourhood under a privacy-preserving protocol rather than by household. It is a measurement input, not a credit-scoring tool.
+
+\subsection{What the Study cannot establish}
+
+The Study is explicit about its limits \citep{tlab2026study02}. Its evidence on solar home systems and cookstoves is thin and largely secondary; lender-reported lockout rates are not independently audited; and its comparative method cannot answer the welfare question of whether PAYG, across all its effects, has delivered more than it has cost, on which the literature is divided. This Report adds two further cautions. The Study's market figures, including cumulative originations, securitisation volumes and country origination totals, are given without primary sources and in places contradict each other; they are not used here except where marked. And its electric-motorcycle case draws on the Lab's confidential mobility fieldwork, which this Report does not use; its water case describes the MiMaji engagement differently from the Lab's case record, and is being reconciled.
+
+\begin{ritasums}[Study No.~02: four proposals]{L{0.26\linewidth} L{0.64\linewidth}}{From \citet{tlab2026study02}.}
+\ritasumhead{Proposal} & \ritasumhead{What it means} \\ \midrule
+Differentiate by asset & Regulate livelihood assets, where volatility transfer is severe, differently from comfort and information assets \\
+Disclose false lockouts & Report the false-lockout rate alongside the non-repayment rate \\
+Formalise grace periods & Put grace-period rules in the contract and standardise them across lenders \\
+Measure exposure & A household-level cumulative switch-exposure index, aggregated by the regulator \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{digital-02}
+\section{Rails and delegation\ritasub{who holds the payment, who holds the risk}}
+\label{sec:rails}
+\ritatakeaway{\item Payment rails are becoming the place where credit, energy and work are bundled: a platform that dispatches demand can make infrastructure financeable, and can also hold every one of a worker's dependencies. \item India's plan to let software agents pay from a person's account shows the next frontier: the transaction that is authorised but not intended, for which consumer protection has no category yet.}
+
+Mobile money in East Africa and the Unified Payments Interface (UPI) in India built the two largest retail payment systems in the developing world by very different routes: one through mobile network operators and cash agents, the other through an interoperable public rail \citep{tlab2026study02,tlab2026agent}. In 2026 both began to carry more than payments. This chapter reads three of the Lab's insights on what happens when the rail becomes the place where finance, energy and work meet.
+
+\subsection{When the agent pays}
+
+The National Payments Corporation of India is developing a Unified Agent Protocol that would let AI agents pay over UPI without approval for each transaction, building on UPI Circle, which lets an account holder delegate spending-capped authority to a family member, and Reserve Pay, which blocks funds once for several future payments \citep{tlab2026agent}. Agents would have to be registered, verified and authorised; first uses are small, frequent purchases; a liability framework is planned but not published. The rail it would run on processed \textbf{24.51 billion} transactions worth ₹29.82 trillion in August 2026.
+
+The Lab's reading is that the part being reused is not the part that made delegation safe \citep{tlab2026agent}. What protects an account holder who lends a card to a family member is less the cap than the relationship: a delegate who can be asked what they were thinking. Remove the person and the cap remains while everything else goes. Agentic payments also collapse the line on which payment protection rests, between a transaction you authorised and one someone else caused by impersonating you. An agent under a registered delegation is authorised by construction, so every transaction it makes, wanted or not, falls on the authorised side. The new category is the \textbf{authorised transaction the principal did not intend}, and each way of assigning its cost, to the user, the agent provider, the merchant or a pooled fund, has a price. Agency costs assume the principal can monitor \citep{jensen1976}; a forty-line log is monitorable by someone with a smartphone, time and numeracy, and not by a user on a feature phone, which is the population the rail is celebrated for reaching.
+
+\tlabphotostwo{figs/photo-insight-when-the-agent-pays-authorisation-line}{The line consumer protection rests on: an authorised transaction the user lives with, an unauthorised one the system absorbs. An agent's mistaken purchase is authorised, and falls in a category with no law yet.}{figs/photo-insight-when-the-agent-pays-cap}{Delegating to a person carries a relationship, observed judgement, the ability to ask why and embarrassment at a mistake. Delegating to software keeps only the spending cap.}{Illustrations: Transitions Lab \citep{tlab2026agent}.}
+
+\subsection{Owning the demand}
+
+Two charging and fleet businesses in Asia showed how a platform can make infrastructure bankable \citep{tlab2026anchor}. Grab invested in the Vietnamese charging company EBOOST, which reported about 2,500 charging points, and is building the network into its driver app; Yulu raised about \$93 million to grow its subscription fleet of electric two-wheelers from roughly 50,000 to 200,000, as reported by the companies. The mechanism is the anchor tenant: a counterparty that converts speculative demand into contracted demand, turning an equity risk into a debt risk. A charger at 15 per cent utilisation is a write-off and the same charger at 45 per cent an annuity; a platform that dispatches its drivers knows where demand will be. The cost is concentration. In the fullest version, one firm supplies the work, the vehicle and the energy, and the accumulation of individually sensible dependencies changes what a worker can refuse.
+
+In battery swapping, the same logic decides what a network should own. Two companies raised money in August 2026 with opposite designs, one partnering with fuel forecourts, the other with thousands of small shops \citep{tlab2026battery}. Transaction-cost economics predicts the answer for the shop model: own the batteries, which are specific, valuable and easily mistreated, and rent the shopfront, which is not. What makes the contract viable is cell-level telemetry, which turns a partner's unobservable behaviour into attributable damage. For lenders, telemetry substitutes for ownership; in PAYG it is also the switch.
+
+%======================================================================
+\ritaicon{digital-08}
+\section{Countries and companies to watch\ritasub{where 2027 will be decided}}
+\label{sec:watch}
+\ritatakeaway{\item Kenya and Ghana show what mobile money can do to account ownership; Nigeria and Ethiopia show how fast a large market can move when regulation changes; Egypt and Morocco show that bank-led systems can stall. \item The companies to watch are those turning small, local-currency repayment streams into instruments institutions can buy.}
+
+A handful of countries will decide most of what happens in African finance in 2027, and the survey data place each of them at a different point on the path from account to credit (see the table at the end of this section) \citep{findex2025,worldbank2026wdi}.
+
+\textbf{Kenya} is the reference case. Ninety per cent of adults have an account and 88 per cent mobile money; the gender gap is 7 points. Yet formal borrowing fell from 22 per cent of adults in 2021 to 13 per cent in 2024, private credit is under a third of GDP, banks lend at about 17 per cent a year with a real rate of 13 per cent, and non-performing loans are 14 per cent of the book. Kenya is also where PAYG lending is most developed and where its arrears and securitisations will be tested first. What happens to formal borrowing in the next survey will say whether the account can carry credit when the rails are fully built.
+
+\textbf{Nigeria} moved fastest after 2021: account ownership rose from 45 to 63 per cent, mostly through payment service banks and the shift to transfers during the 2023 cash shortage. But the gender gap is \textbf{22 points}, the widest of any large African economy, only 6 per cent of adults borrowed from a bank, private credit is 13 per cent of GDP and the naira has lost almost nine-tenths of its 2015 value against the dollar. Nigeria's pension assets, about ₦29.5 trillion, are the continent's largest pool of domestic long-term money, and whether any of it moves into infrastructure is the test of the hurdle argument in Chapter~\ref{sec:hurdle} \citep{tlab2026hurdle}.
+
+\textbf{Ghana} has 81 per cent account ownership, 78 per cent mobile money, a gender gap of 6 points and the cheapest remittance corridor of the large economies. Its banks carry non-performing loans of 19 per cent after the domestic debt exchange, and lending to the private sector remains thin. Ghana shows that inclusion can survive a sovereign default; whether credit can recover from one is the open question.
+
+\textbf{Ethiopia} is the large market where change is most recent. Account ownership is 49 per cent and mobile money only 10 per cent, three years after telecoms operators were allowed to offer it; the birr was floated in 2024 and lost much of its value. If Ethiopia follows Kenya's and Senegal's path, it will add tens of millions of account holders before the end of the decade.
+
+\textbf{South Africa} is the exception: deep credit (89 per cent of GDP), a narrow spread, almost no gender gap and 81 per cent account ownership, but only 15 per cent of formal firms financing investment through banks and 5 per cent holding a bank loan or credit line. Its banks are the continent's most likely buyers of other countries' PAYG and green paper.
+
+\textbf{Egypt and Morocco} are the bank-led cases that stalled: 43 and 44 per cent account ownership, mobile money below a sixth of adults, and gender gaps of 6 and 20 points. Both have deep banking systems by African standards; neither has yet opened mobile money to the non-bank operators that drove inclusion further south.
+
+\begin{ritasums}[Six countries in numbers]{L{0.15\linewidth} r r r r r r}{Account, mobile money, gender gap and formal borrowing from the Global Findex 2025, 2024 or latest \citep{findex2025}; private credit and lending rate from the World Development Indicators, latest year \citep{worldbank2026wdi}. pp: percentage points.}
+\ritasumhead{Country} & \ritasumhead{Account} & \ritasumhead{Mobile} & \ritasumhead{Gap (pp)} & \ritasumhead{Borrowed} & \ritasumhead{Credit/GDP} & \ritasumhead{Rate} \\ \midrule
+Kenya & 90\% & 88\% & 7.4 & 12.6\% & 29\% & 16.6\% \\
+Nigeria & 63\% & 33\% & 22.1 & 6.1\% & 13\% & 18.5\% \\
+Ghana & 81\% & 78\% & 6.1 & 10.1\% & 8\% & -- \\
+Ethiopia & 49\% & 10\% & 14.9 & 2.6\% & -- & 8.0\% \\
+South Africa & 81\% & 32\% & 0.3 & 12.4\% & 89\% & 10.7\% \\
+Egypt & 43\% & 16\% & 5.7 & 9.4\% & 26\% & 24.3\% \\
+\end{ritasums}
+
+\subsection{Companies and organisations}
+
+\begin{ritasums}[Companies and organisations to watch]{L{0.24\linewidth} L{0.68\linewidth}}{From the Lab's insights and study cited in the text; company figures as reported by the companies.}
+\ritasumhead{Organisation} & \ritasumhead{Why it matters in 2027} \\ \midrule
+Sun King, d.light & PAYG solar operators issuing securitised debt and green bonds; the test of whether household repayment streams hold through the 2026 arrears cycle \citep{tlab2026bond} \\
+M-KOPA & The benchmark PAYG lender for Kenyan receivables securitisation; deal size to be confirmed (\$120 or \$250 million in Study No.~02)\textsuperscript{\textdagger} \\
+Africa Finance Corporation (ICRF Nigeria) & Whether first-loss capital can move Nigerian pension money into infrastructure \citep{tlab2026hurdle} \\
+PenCom & Nigeria's pension regulator, building a parallel infrastructure vehicle; convergence on one instrument standard \citep{tlab2026hurdle} \\
+African Development Bank & \$20 million of reimbursable preparation finance for four hydrogen projects; conversion and failure reasons \citep{tlab2026twenty} \\
+ThriveAgric & Whether a ₦50 billion commercial paper programme is drawn, repaid and redrawn across seasons \citep{tlab2026warehouse} \\
+NPCI & Liability rules for agentic UPI payments, to be published before launch \citep{tlab2026agent} \\
+Grab and EBOOST, Yulu & Platform-anchored charging and subscription fleets; drivers' net earnings over time \citep{tlab2026anchor} \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{builds-09}
+\section{Policy\ritasub{measure the household side, match the instrument, close the gap}}
+\label{sec:policy}
+\ritatakeaway{\item Accounts have spread faster than any instrument that uses them: policy now has to make the account carry credit, savings and insurance without moving the risk onto the household. \item Five shifts follow from the chapters above, and each has a clear owner.}
+
+The first part of this report showed a system that has solved access and not credit. The second showed why: lenders that cannot read borrowers ration, prices set by inflation and currency rather than by project risk, and instruments that do not fit the cash flows they are meant to finance. The third showed that the one instrument which has reached households at scale, PAYG, works by moving risk onto them. Five shifts follow, summarised in the table below.
+
+\textbf{Measure the household side.} PAYG lenders report repayment rates and arrears to investors and, in some markets, to regulators. They do not report how many days their customers spend locked out, how many lockouts were false, or how long grace periods last \citep{tlab2026study02}. Three lines added to existing lender reporting would make the cost of the switch visible, and a regulator that aggregates them across lenders would see the household exposure that no single lender can.
+
+\textbf{Move debt into the currency of revenue.} The Kenyan shilling, the naira, the cedi and the birr have all lost much of their value since 2015 (Figure~\ref{fig:fx}). A household or a solar firm that earns in local currency and owes in dollars carries a risk it cannot manage. Local-currency windows at development finance institutions, and rated, listed local-currency instruments that pension funds may hold, address the hurdle rather than the risk \citep{tlab2026hurdle,tlab2026bond}.
+
+\textbf{Match the instrument to the cash flow.} A working-capital loop needs revolving commercial paper or warehouse-receipt finance, not a term loan; a project with a trough before its dividend needs bridging finance, not equity at venture prices \citep{tlab2026warehouse,tlab2026trough}. The question to ask of any instrument is whether its repayment schedule matches the borrower's income, not whether it lowers perceived risk.
+
+\textbf{Design for women and the poorest.} The 12-point gender gap in sub-Saharan Africa did not narrow between 2021 and 2024 \citep{findex2025}. Mobile money closed it further where it was cheapest and reached rural agents; PAYG contracts registered to the owner of the phone or the household head can widen it. Regulators can require providers to register the person who uses and pays for the asset, and agent networks can be held to rural coverage targets.
+
+\textbf{Cut the cost of remittances.} Africa's \$57 billion of remittances carries more than \$4 billion a year in costs (Chapter~\ref{sec:remit}). Opening international corridors to direct receipt into mobile money wallets, publishing the full cost including the exchange-rate margin, and letting remittance histories count as repayment records would lower the cost and turn the flow into a basis for credit.
+
+\begin{ritasums}[Policy shifts and who acts]{L{0.34\linewidth} L{0.22\linewidth} L{0.34\linewidth}}{The Lab's synthesis of the chapters above.}
+\ritasumhead{Shift} & \ritasumhead{Who acts} & \ritasumhead{First step} \\ \midrule
+Report lockout days, false lockouts and grace periods & Central banks, PAYG lenders & Add three lines to lender reporting \\
+Move debt into the currency of revenue & DFIs, pension regulators & Local-currency windows; rated, listed instruments \\
+Match the instrument to the cash flow & DFIs, funders & Commercial paper and warehouse receipts for loops; bridging finance for troughs \\
+Design for women and the poorest & Regulators, providers & Register the person who does the work; agent density in rural areas \\
+Cut the cost of remittances & Regulators, operators & Open corridors to mobile money; publish costs \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{builds-10}
+\section{2027\ritasub{what to watch}}
+\label{sec:outlook}
+\ritatakeaway{\item 2027 will show whether PAYG arrears were a cycle or a turn, whether domestic institutional money moves into infrastructure, and whether the women's account gap finally narrows. \item Each of these can be measured, and for most the measurement is not yet being made.}
+
+Four things will show in 2027 whether the patterns described in this report are turning.
+
+\textbf{PAYG arrears.} The Lab's research compilation projects that the share of contracts 30 days in arrears will peak at 20 to 21 per cent in the first quarter of 2027 and decline to 17 to 19 per cent by the end of the year, with active contracts at 22 to 26 million\unv\ \citep{tlab2026fi}. Whether that happens depends on currencies, on household incomes and on whether lenders lengthen grace periods or tighten lockouts. The test of the business model is not the arrears rate itself but whether customers who fell behind in 2026 can buy again in 2027.
+
+\textbf{Climate-linked lending.} The compilation projects \$3.5 to 4.2 billion of climate-linked lending in Africa in 2027, up from about \$2.4 billion in 2026\unv\ \citep{tlab2026fi}. The figure to watch is the share in local currency and the share that reaches households and small firms rather than utility-scale projects (Chapter~\ref{sec:climate}).
+
+\textbf{Domestic institutional money.} Nigeria's pension funds and the first-loss vehicles built to move them into infrastructure will show in 2027 whether an instrument that lowers perceived risk can move money held back by yield and eligibility \citep{tlab2026hurdle}. The answer will matter for every African country with a growing pension system.
+
+\textbf{The gender gap.} The compilation projects that the gender gap in account ownership will narrow to 7.5 to 8 points by 2028 without deliberate design and to 4 to 5 points with it\unv\ \citep{tlab2026fi}. Those projections start from a gap of 8.4 points that the Global Findex does not show; on the survey's figure of 12.1 points, and with no narrowing between 2021 and 2024, neither path is in sight. Until the next survey, the indicators to watch are national household surveys and providers' registration data by sex.
+
+For most of these, the measurement that would settle the question is not yet being made. Lockout days, false lockouts, the currency of climate lending and the sex of the person who uses a PAYG asset are known to someone and reported by no one; publishing them would cost little.

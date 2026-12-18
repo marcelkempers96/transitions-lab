@@ -1,0 +1,85 @@
+iso3,country,year,value,name
+HIC,High income,2025,92.7,High income
+HIC,High income,2024,92.3,High income
+HIC,High income,2023,91.6,High income
+HIC,High income,2022,91.0,High income
+HIC,High income,2021,89.6,High income
+HIC,High income,2020,88.7,High income
+HIC,High income,2019,87.5,High income
+HIC,High income,2018,86.1,High income
+HIC,High income,2017,84.2,High income
+HIC,High income,2016,82.5,High income
+HIC,High income,2015,78.2,High income
+HIC,High income,2014,76.9,High income
+HIC,High income,2013,75.1,High income
+HIC,High income,2012,73.7,High income
+HIC,High income,2011,70.4,High income
+HIC,High income,2010,69.0,High income
+HIC,High income,2009,66.4,High income
+HIC,High income,2008,64.0,High income
+HIC,High income,2007,61.3,High income
+HIC,High income,2006,55.7,High income
+HIC,High income,2005,52.9,High income
+LIC,Low income,2025,29.3,Low income
+LIC,Low income,2024,27.1,Low income
+LIC,Low income,2023,24.9,Low income
+LIC,Low income,2022,22.2,Low income
+LIC,Low income,2021,19.6,Low income
+LIC,Low income,2020,17.8,Low income
+LIC,Low income,2019,17.1,Low income
+LIC,Low income,2018,15.3,Low income
+LIC,Low income,2017,13.2,Low income
+LIC,Low income,2016,11.5,Low income
+LIC,Low income,2015,9.4,Low income
+LIC,Low income,2014,7.4,Low income
+LIC,Low income,2013,6.1,Low income
+LIC,Low income,2012,5.3,Low income
+LIC,Low income,2011,4.4,Low income
+LIC,Low income,2010,4.0,Low income
+LIC,Low income,2009,3.4,Low income
+LIC,Low income,2008,2.7,Low income
+LIC,Low income,2007,2.3,Low income
+LIC,Low income,2006,1.2,Low income
+LIC,Low income,2005,0.9,Low income
+LMC,Lower middle income,2025,63.5,Lower middle income
+LMC,Lower middle income,2024,59.8,Lower middle income
+LMC,Lower middle income,2023,55.8,Lower middle income
+LMC,Lower middle income,2022,51.2,Lower middle income
+LMC,Lower middle income,2021,45.8,Lower middle income
+LMC,Lower middle income,2020,41.1,Lower middle income
+LMC,Lower middle income,2019,31.4,Lower middle income
+LMC,Lower middle income,2018,25.1,Lower middle income
+LMC,Lower middle income,2017,22.7,Lower middle income
+LMC,Lower middle income,2016,20.4,Lower middle income
+LMC,Lower middle income,2015,18.1,Lower middle income
+LMC,Lower middle income,2014,16.0,Lower middle income
+LMC,Lower middle income,2013,14.0,Lower middle income
+LMC,Lower middle income,2012,12.4,Lower middle income
+LMC,Lower middle income,2011,11.0,Lower middle income
+LMC,Lower middle income,2010,9.1,Lower middle income
+LMC,Lower middle income,2009,7.0,Lower middle income
+LMC,Lower middle income,2008,6.0,Lower middle income
+LMC,Lower middle income,2007,5.1,Lower middle income
+LMC,Lower middle income,2006,4.0,Lower middle income
+LMC,Lower middle income,2005,3.3,Lower middle income
+UMC,Upper middle income,2025,86.7,Upper middle income
+UMC,Upper middle income,2024,85.7,Upper middle income
+UMC,Upper middle income,2023,84.3,Upper middle income
+UMC,Upper middle income,2022,82.1,Upper middle income
+UMC,Upper middle income,2021,78.6,Upper middle income
+UMC,Upper middle income,2020,73.7,Upper middle income
+UMC,Upper middle income,2019,66.4,Upper middle income
+UMC,Upper middle income,2018,61.6,Upper middle income
+UMC,Upper middle income,2017,56.9,Upper middle income
+UMC,Upper middle income,2016,52.6,Upper middle income
+UMC,Upper middle income,2015,47.2,Upper middle income
+UMC,Upper middle income,2014,43.6,Upper middle income
+UMC,Upper middle income,2013,40.8,Upper middle income
+UMC,Upper middle income,2012,37.8,Upper middle income
+UMC,Upper middle income,2011,34.2,Upper middle income
+UMC,Upper middle income,2010,30.2,Upper middle income
+UMC,Upper middle income,2009,25.1,Upper middle income
+UMC,Upper middle income,2008,20.7,Upper middle income
+UMC,Upper middle income,2007,16.3,Upper middle income
+UMC,Upper middle income,2006,12.3,Upper middle income
+UMC,Upper middle income,2005,10.1,Upper middle income

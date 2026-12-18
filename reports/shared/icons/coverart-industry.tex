@@ -1,0 +1,38 @@
+% ---- Report 01: Industry Transitions (a mine and its heap, a conveyor to a smelter and a factory hall, a quay crane, a loop back) ----
+\newcommand{\rita@art@industry}{%
+  \rita@ground
+  % faint rings behind the factory, like the turning of a wheel
+  \foreach \r in {30,40,50}{\draw[rafaint] (92,0) ++(180:\r) arc (180:0:\r);}
+  % terraced hill and open pit on the left
+  \draw[ra] (0,0) -- (6,10) -- (14,10) -- (20,20) -- (34,20) -- (40,10) -- (48,10) -- (54,0);
+  \draw[rafaint] (8,5) -- (46,5) (16,15) -- (38,15);
+  \fill[raacc] (20,20) -- (23,25) -- (31,25) -- (34,20) -- cycle;
+  \draw[ra] (20,20) -- (23,25) -- (31,25) -- (34,20);
+  % haul truck on the bench
+  \draw[ra] (40,10) rectangle (47,14) (47,10) -- (47,13.4) -- (49,13.4) -- (50,11.6) -- (50,10);
+  % conveyor rising to the smelter
+  \draw[ra] (50,4) -- (72,26) (52,4) -- (74,26);
+  \foreach \cx in {56,62,68}{\draw[rafaint] (\cx,\cx-50) -- (\cx,0);}
+  % smelter with two stacks
+  \draw[ra] (72,0) rectangle (96,26);
+  \draw[ra] (72,26) -- (84,34) -- (96,26);
+  \draw[ra] (78,0) rectangle (84,10);
+  \foreach \sx/\sh in {88/52, 93/46}{\draw[ra] (\sx-1.6,26) -- (\sx-1.1,\sh) -- (\sx+1.1,\sh) -- (\sx+1.6,26);}
+  \draw[rafaint] (88.6,55) circle (2) (92,58.4) circle (2.6) (96.6,61) circle (3.2);
+  % saw-tooth factory hall
+  \draw[ra] (98,0) -- (98,18) -- (106,24) -- (106,18) -- (114,24) -- (114,18) -- (122,24) -- (122,0);
+  \draw[ra] (101,6) rectangle (107,12) (110,0) rectangle (116,9);
+  % a gear on the hall, the one filled shape
+  \foreach \a in {0,45,...,315}{\draw[ra] (110,40) ++(\a:7) -- ++(\a:2.6);}
+  \fill[raacc] (110,40) circle (7);
+  \draw[ra] (110,40) circle (7) (110,40) circle (2.6);
+  % loop arrow from the hall back to the heap
+  \draw[ra, dash pattern=on 1.2pt off 1.6pt, -{Stealth[length=2.4mm]}] (118,52) .. controls (100,78) and (40,78) .. (24,32);
+  % quay crane with a container and a ship
+  \draw[ra] (130,0) -- (130,50) (140,0) -- (140,50) (126,50) -- (166,50) (130,34) -- (140,50) (140,34) -- (130,50);
+  \draw[rafaint] (158,50) -- (158,36);
+  \draw[ra, fill=ritaprog] (153,28) rectangle (163,36);
+  \draw[ra] (143,0) -- (165,0) -- (163,9) -- (145,9) -- cycle;
+  \draw[ra] (146,9) rectangle (153,15) (154,9) rectangle (161,15);
+  \rita@stars{10/40, 30/66, 58/84, 132/70, 152/80, 162/62, 70/60}
+}

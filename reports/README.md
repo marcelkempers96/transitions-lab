@@ -9,7 +9,9 @@ numbered citations and layout checks. Method: see the RITA playbook (`RITA/paper
 | `02-e-mobility/` | E-Mobility Transitions, 2026 Report | coral `#B4552F` | Draft (97 pages): RITA Study 02 chapters, world maps, Lab chapters. See `VERIFY.md` |
 | `04-agriculture/` | Agriculture Transitions, 2026 Report | sun `#C99531` | Draft (73 pages): 17 chapters, 7 world-map pairs, 7 Africa maps, Lab cases (biochar at three scales, Reef Support). See `VERIFY.md` |
 | `03-energy-water/` | Energy and Water Transitions, 2026 Report | forest `#1D473A` | Draft (94 pages, 6 Pexels photos plus MiMaji case photos): 19 chapters, 7 world-map pairs, 5 Africa maps plus reused RITA maps, Lab case (MiMaji water transparency, Nairobi). See `VERIFY.md` |
-| 01, 05, 06 | Industry, AI & Digital, Financial Inclusion | cobalt, plum, teal | To do |
+| 01 | Industry | cobalt | Draft (95 pages): 18 chapters on manufacturing, emissions, steel/cement/aluminium, minerals and processing, trade, strategic projects, circularity, mine waste, workforce, finance, the Moerdijk case, countries and policy; 7 world-map pairs, 6 Africa maps; see VERIFY.md |
+| 05 | AI & Digital | plum | Draft (94 pages): 19 chapters on connectivity, the usage gap, broadband, data centres and grids, compute, the digital economy, AI in firms, informality, payments, verification, governance, absorption and the two-wheeler encyclopedia case; 7 world-map pairs, 6 Africa maps; see VERIFY.md |
+| 06 | Finance | teal | Draft (91 pages): 19 chapters on accounts, mobile money, exclusion, borrowing and saving, credit depth and price, access points, remittances, firms, PAYG, cost of capital, climate finance, instruments, Study 02, rails, countries and policy; 7 world-map pairs, 6 Africa maps; see VERIFY.md |
 
 ## Layout
 

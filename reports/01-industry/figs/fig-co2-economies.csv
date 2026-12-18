@@ -1,0 +1,181 @@
+country,year,co2
+Africa,1990,660.986
+Africa,1991,690.879
+Africa,1992,669.492
+Africa,1993,710.878
+Africa,1994,794.759
+Africa,1995,849.107
+Africa,1996,877.767
+Africa,1997,898.593
+Africa,1998,917.686
+Africa,1999,904.237
+Africa,2000,935.461
+Africa,2001,925.845
+Africa,2002,906.448
+Africa,2003,997.731
+Africa,2004,1052.993
+Africa,2005,1065.517
+Africa,2006,1094.917
+Africa,2007,1124.768
+Africa,2008,1177.425
+Africa,2009,1172.343
+Africa,2010,1230.5
+Africa,2011,1278.693
+Africa,2012,1279.474
+Africa,2013,1293.023
+Africa,2014,1375.006
+Africa,2015,1345.639
+Africa,2016,1387.585
+Africa,2017,1391.105
+Africa,2018,1408.846
+Africa,2019,1476.422
+Africa,2020,1377.414
+Africa,2021,1490.92
+Africa,2022,1436.805
+Africa,2023,1465.47
+Africa,2024,1519.719
+Africa,2025,1558.322
+China,1990,2488.302
+China,1991,2624.119
+China,1992,2736.215
+China,1993,2919.553
+China,1994,3101.516
+China,1995,3360.281
+China,1996,3511.16
+China,1997,3526.731
+China,1998,3370.692
+China,1999,3563.502
+China,2000,3658.905
+China,2001,3739.207
+China,2002,4119.252
+China,2003,4858.958
+China,2004,5243.091
+China,2005,5914.04
+China,2006,6522.649
+China,2007,7015.722
+China,2008,7534.874
+China,2009,7930.966
+China,2010,8686.878
+China,2011,9601.6
+China,2012,9848.734
+China,2013,10019.536
+China,2014,10050.2
+China,2015,9941.315
+China,2016,9836.63
+China,2017,10096.861
+China,2018,10436.858
+China,2019,10674.799
+China,2020,10872.561
+China,2021,11304.717
+China,2022,11695.013
+China,2023,12303.093
+China,2024,12401.106
+China,2025,12417.493
+European Union (27),1990,3868.61
+European Union (27),1991,3802.972
+European Union (27),1992,3675.526
+European Union (27),1993,3606.426
+European Union (27),1994,3587.502
+European Union (27),1995,3633.999
+European Union (27),1996,3719.761
+European Union (27),1997,3654.153
+European Union (27),1998,3644.348
+European Union (27),1999,3589.205
+European Union (27),2000,3600.589
+European Union (27),2001,3657.016
+European Union (27),2002,3657.391
+European Union (27),2003,3741.509
+European Union (27),2004,3750.341
+European Union (27),2005,3733.852
+European Union (27),2006,3750.423
+European Union (27),2007,3695.812
+European Union (27),2008,3611.905
+European Union (27),2009,3332.42
+European Union (27),2010,3422.049
+European Union (27),2011,3318.177
+European Union (27),2012,3248.908
+European Union (27),2013,3170.172
+European Union (27),2014,3029.897
+European Union (27),2015,3082.744
+European Union (27),2016,3087.217
+European Union (27),2017,3113.046
+European Union (27),2018,3039.406
+European Union (27),2019,2896.926
+European Union (27),2020,2616.057
+European Union (27),2021,2793.792
+European Union (27),2022,2727.096
+European Union (27),2023,2470.122
+European Union (27),2024,2412.038
+European Union (27),2025,2405.117
+India,1990,584.082
+India,1991,621.429
+India,1992,661.692
+India,1993,683.138
+India,1994,719.629
+India,1995,766.627
+India,1996,829.892
+India,1997,864.863
+India,1998,883.59
+India,1999,942.445
+India,2000,959.812
+India,2001,969.666
+India,2002,992.897
+India,2003,1023.973
+India,2004,1085.419
+India,2005,1181.595
+India,2006,1293.976
+India,2007,1394.152
+India,2008,1491.02
+India,2009,1614.03
+India,2010,1679.223
+India,2011,1765.92
+India,2012,1926.721
+India,2013,1996.681
+India,2014,2147.307
+India,2015,2230.039
+India,2016,2349.954
+India,2017,2424.845
+India,2018,2592.668
+India,2019,2607.452
+India,2020,2418.975
+India,2021,2670.357
+India,2022,2821.41
+India,2023,3049.351
+India,2024,3175.552
+India,2025,3203.406
+United States,1990,5129.972
+United States,1991,5074.085
+United States,1992,5181.701
+United States,1993,5282.018
+United States,1994,5366.491
+United States,1995,5431.004
+United States,1996,5602.594
+United States,1997,5675.566
+United States,1998,5741.104
+United States,1999,5803.999
+United States,2000,6019.104
+United States,2001,5901.095
+United States,2002,5943.366
+United States,2003,6002.166
+United States,2004,6109.582
+United States,2005,6125.21
+United States,2006,6045.407
+United States,2007,6117.17
+United States,2008,5917.08
+United States,2009,5484.916
+United States,2010,5664.485
+United States,2011,5533.933
+United States,2012,5327.134
+United States,2013,5466.695
+United States,2014,5530.072
+United States,2015,5366.323
+United States,2016,5248.498
+United States,2017,5193.973
+United States,2018,5358.224
+United States,2019,5237.876
+United States,2020,4693.881
+United States,2021,5018.117
+United States,2022,5065.986
+United States,2023,4924.078
+United States,2024,4911.72
+United States,2025,5035.562

@@ -1,0 +1,181 @@
+country,year,cement_co2
+Africa,1990,20.543
+Africa,1991,21.37
+Africa,1992,22.239
+Africa,1993,22.996
+Africa,1994,23.8
+Africa,1995,25.248
+Africa,1996,26.516
+Africa,1997,26.399
+Africa,1998,27.495
+Africa,1999,27.594
+Africa,2000,28.853
+Africa,2001,30.257
+Africa,2002,32.921
+Africa,2003,34.79
+Africa,2004,36.778
+Africa,2005,39.232
+Africa,2006,42.743
+Africa,2007,47.422
+Africa,2008,45.875
+Africa,2009,53.419
+Africa,2010,56.023
+Africa,2011,54.165
+Africa,2012,56.298
+Africa,2013,64.127
+Africa,2014,68.708
+Africa,2015,75.185
+Africa,2016,75.984
+Africa,2017,76.545
+Africa,2018,78.81
+Africa,2019,80.524
+Africa,2020,78.405
+Africa,2021,87.364
+Africa,2022,89.38
+Africa,2023,88.705
+Africa,2024,91.736
+Africa,2025,95.988
+China,1990,83.068
+China,1991,99.573
+China,1992,120.352
+China,1993,140.333
+China,1994,161.567
+China,1995,181.48
+China,1996,189.556
+China,1997,199.406
+China,1998,207.755
+China,1999,224.419
+China,2000,240.21
+China,2001,266.198
+China,2002,277.856
+China,2003,347.633
+China,2004,362.099
+China,2005,411.643
+China,2006,462.05
+China,2007,506.177
+China,2008,516.934
+China,2009,573.584
+China,2010,628.658
+China,2011,696.451
+China,2012,702.562
+China,2013,735.53
+China,2014,757.115
+China,2015,706.275
+China,2016,728.112
+China,2017,740.559
+China,2018,752.743
+China,2019,805.948
+China,2020,828.71
+China,2021,802.485
+China,2022,735.446
+China,2023,698.409
+China,2024,634.917
+China,2025,587.298
+European Union (27),1990,95.237
+European Union (27),1991,88.313
+European Union (27),1992,86.542
+European Union (27),1993,81.207
+European Union (27),1994,86.493
+European Union (27),1995,89.916
+European Union (27),1996,86.821
+European Union (27),1997,88.774
+European Union (27),1998,90.639
+European Union (27),1999,92.024
+European Union (27),2000,93.298
+European Union (27),2001,91.034
+European Union (27),2002,90.129
+European Union (27),2003,91.356
+European Union (27),2004,95.552
+European Union (27),2005,96.019
+European Union (27),2006,98.795
+European Union (27),2007,103.244
+European Union (27),2008,96.063
+European Union (27),2009,78.539
+European Union (27),2010,76.952
+European Union (27),2011,75.695
+European Union (27),2012,71.335
+European Union (27),2013,67.609
+European Union (27),2014,70.798
+European Union (27),2015,70.178
+European Union (27),2016,70.152
+European Union (27),2017,72.298
+European Union (27),2018,73.608
+European Union (27),2019,73.556
+European Union (27),2020,70.408
+European Union (27),2021,72.416
+European Union (27),2022,68.733
+European Union (27),2023,62.461
+European Union (27),2024,59.924
+European Union (27),2025,60.402
+India,1990,22.348
+India,1991,24.503
+India,1992,25.156
+India,1993,26.602
+India,1994,28.54
+India,1995,31.104
+India,1996,34.079
+India,1997,37.418
+India,1998,39.026
+India,1999,44.592
+India,2000,45.957
+India,2001,46.74
+India,2002,49.111
+India,2003,50.88
+India,2004,55.545
+India,2005,59.687
+India,2006,64.905
+India,2007,68.333
+India,2008,73.245
+India,2009,81.268
+India,2010,86.029
+India,2011,91.314
+India,2012,100.237
+India,2013,107.82
+India,2014,115.825
+India,2015,117.508
+India,2016,123.281
+India,2017,121.047
+India,2018,138.965
+India,2019,143.664
+India,2020,122.908
+India,2021,149.033
+India,2022,164.304
+India,2023,176.664
+India,2024,185.538
+India,2025,204.438
+United States,1990,33.484
+United States,1991,32.736
+United States,1992,32.993
+United States,1993,34.838
+United States,1994,36.31
+United States,1995,37.075
+United States,1996,37.309
+United States,1997,38.561
+United States,1998,39.461
+United States,1999,40.239
+United States,2000,41.445
+United States,2001,41.613
+United States,2002,43.164
+United States,2003,43.349
+United States,2004,45.886
+United States,2005,46.194
+United States,2006,46.851
+United States,2007,45.509
+United States,2008,41.416
+United States,2009,29.615
+United States,2010,31.449
+United States,2011,32.208
+United States,2012,35.27
+United States,2013,36.369
+United States,2014,39.439
+United States,2015,39.907
+United States,2016,39.439
+United States,2017,40.324
+United States,2018,38.971
+United States,2019,40.896
+United States,2020,40.688
+United States,2021,41.312
+United States,2022,41.884
+United States,2023,40.636
+United States,2024,37.215
+United States,2025,36.148

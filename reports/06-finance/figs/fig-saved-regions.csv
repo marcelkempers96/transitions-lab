@@ -1,0 +1,31 @@
+iso3,country,year,value,name
+EAP,East Asia & Pacific (excluding high income),2024,58.8782658434344,East Asia & Pacific
+EAP,East Asia & Pacific (excluding high income),2021,38.8071095945175,East Asia & Pacific
+EAP,East Asia & Pacific (excluding high income),2017,30.0091201386315,East Asia & Pacific
+EAP,East Asia & Pacific (excluding high income),2014,36.4022861936192,East Asia & Pacific
+EAP,East Asia & Pacific (excluding high income),2011,28.4698920089292,East Asia & Pacific
+ECA,Europe & Central Asia (excluding high income),2024,23.2561261700213,Europe & Central Asia (dev.)
+ECA,Europe & Central Asia (excluding high income),2021,10.0004032455732,Europe & Central Asia (dev.)
+ECA,Europe & Central Asia (excluding high income),2017,14.6171116971251,Europe & Central Asia (dev.)
+ECA,Europe & Central Asia (excluding high income),2014,7.61034247907502,Europe & Central Asia (dev.)
+ECA,Europe & Central Asia (excluding high income),2011,4.01424836124229,Europe & Central Asia (dev.)
+LAC,Latin America & Caribbean (excluding high income),2024,28.7989238371197,Latin America
+LAC,Latin America & Caribbean (excluding high income),2021,17.9136974383414,Latin America
+LAC,Latin America & Caribbean (excluding high income),2017,12.1532772736898,Latin America
+LAC,Latin America & Caribbean (excluding high income),2014,13.3889015756012,Latin America
+LAC,Latin America & Caribbean (excluding high income),2011,9.63845809228345,Latin America
+MNA,Middle East & North Africa (excluding high income),2024,16.9593898355569,Middle East & N. Africa
+MNA,Middle East & North Africa (excluding high income),2021,10.9642482770218,Middle East & N. Africa
+MNA,Middle East & North Africa (excluding high income),2017,13.7118503557748,Middle East & N. Africa
+MNA,Middle East & North Africa (excluding high income),2014,10.7100808375079,Middle East & N. Africa
+MNA,Middle East & North Africa (excluding high income),2011,7.99900500357019,Middle East & N. Africa
+SAS,South Asia,2024,23.8044391072024,South Asia
+SAS,South Asia,2021,12.3611640404519,South Asia
+SAS,South Asia,2017,17.1492013407736,South Asia
+SAS,South Asia,2014,12.6476683767783,South Asia
+SAS,South Asia,2011,11.0479291847173,South Asia
+SSA,Sub-Saharan Africa (excluding high income),2024,34.6871845185977,Sub-Saharan Africa
+SSA,Sub-Saharan Africa (excluding high income),2021,22.9537978882668,Sub-Saharan Africa
+SSA,Sub-Saharan Africa (excluding high income),2017,14.8900733935648,Sub-Saharan Africa
+SSA,Sub-Saharan Africa (excluding high income),2014,15.8816025525434,Sub-Saharan Africa
+SSA,Sub-Saharan Africa (excluding high income),2011,13.8628065207005,Sub-Saharan Africa

@@ -1,0 +1,252 @@
+% Chapter scenes for the AI and Digital Transitions 2026 Report (Report 05; scene keys ai-01 to ai-12).
+% Box 50 x 34 mm; ground at y=0. Styles sl, slfaint, slacc, slw from rita-icons.tex.
+
+\tikzset{aiaccd/.style={fill=ritaprog!45, draw=ritaicline, line width=0.6pt, line join=round, line cap=round}}
+
+% ---- helpers ----
+% standing person, feet at (#1,#2), about 14 mm tall; arms drawn per scene from the shoulder (#1,#2+8.5)
+\newcommand{\rita@ai@person}[2]{%
+  \draw[sl] (#1,#2+11.2) circle (1.5);
+  \draw[sl] (#1,#2+9.5) -- (#1,#2+4.6) (#1-1.4,#2) -- (#1,#2+4.6) -- (#1+1.4,#2);}
+% phone held up, lower left (#1,#2), screen tinted
+\newcommand{\rita@ai@phone}[2]{%
+  \draw[slw] (#1,#2) rectangle (#1+2.2,#2+3.6);
+  \fill[slacc] (#1+0.45,#2+0.6) rectangle (#1+1.75,#2+3.1);}
+% lattice mast, foot centre (#1,0), height #2, signal arcs to both sides
+\newcommand{\rita@ai@mast}[2]{%
+  \draw[sl] (#1-2.4,0) -- (#1,#2) -- (#1+2.4,0);
+  \draw[slfaint] (#1-1.8,#2*0.25) -- (#1+1.8,#2*0.25) (#1-1.2,#2*0.5) -- (#1+1.2,#2*0.5) (#1-1.8,#2*0.25) -- (#1+1.2,#2*0.5) (#1+1.8,#2*0.25) -- (#1-1.2,#2*0.5);
+  \fill[slacc] (#1,#2+0.9) circle (1); \draw[sl] (#1,#2+0.9) circle (1);
+  \foreach \r in {2.8,4.8,6.8}{\draw[slfaint] (#1,#2+0.9) ++(-35:\r) arc (-35:35:\r); \draw[slfaint] (#1,#2+0.9) ++(145:\r) arc (145:215:\r);}}
+% server rack: lower left (#1,0), width #2, height #3, units with status dots
+\newcommand{\rita@ai@rack}[3]{%
+  \draw[slw] (#1,0) rectangle (#1+#2,#3);
+  \foreach \k in {1,...,5}{\draw[slfaint] (#1+0.8,#3*\k/6) -- (#1+#2-2.2,#3*\k/6);
+    \fill[ritaicline, opacity=0.6] (#1+#2-1.2,#3*\k/6) circle (0.32);}}
+% data hall: lower left (#1,0), width #2, height #3, roof fans
+\newcommand{\rita@ai@hall}[3]{%
+  \draw[slw] (#1,0) rectangle (#1+#2,#3);
+  \foreach \k in {1,...,4}{\draw[slfaint] (#1+#2*\k/5,1) -- (#1+#2*\k/5,#3-1);}
+  \foreach \k in {0.22,0.62}{\draw[slw] (#1+#2*\k,#3) rectangle (#1+#2*\k+4,#3+2.4);
+    \draw[slfaint] (#1+#2*\k+2,#3+1.2) circle (0.8);}}
+% lightning bolt centred at (#1,#2), scale #3
+\newcommand{\rita@ai@bolt}[3]{%
+  \begin{scope}[shift={(#1,#2)}, scale=#3]
+    \draw[aiaccd] (0.5,2.2) -- (-1,-0.1) -- (0.1,-0.1) -- (-0.5,-2.2) -- (1,0.4) -- (-0.1,0.4) -- cycle;
+  \end{scope}}
+% chip: centre (#1,#2), half-size #3, pins on four sides
+\newcommand{\rita@ai@chip}[3]{%
+  \foreach \k in {-0.5,0,0.5}{%
+    \draw[sl] (#1+\k*#3*1.2,#2+#3) -- (#1+\k*#3*1.2,#2+#3+1.2) (#1+\k*#3*1.2,#2-#3) -- (#1+\k*#3*1.2,#2-#3-1.2)
+              (#1+#3,#2+\k*#3*1.2) -- (#1+#3+1.2,#2+\k*#3*1.2) (#1-#3,#2+\k*#3*1.2) -- (#1-#3-1.2,#2+\k*#3*1.2);}
+  \draw[aiaccd] (#1-#3,#2-#3) rectangle (#1+#3,#2+#3);
+  \draw[slw] (#1-#3*0.45,#2-#3*0.45) rectangle (#1+#3*0.45,#2+#3*0.45);}
+
+% 01 The year: a data hall drawing power from a pylon line, while a mast in the village beyond carries the signal to a phone.
+\expandafter\newcommand\csname rita@sc@ai-01\endcsname{%
+  \rita@scground
+  \rita@ai@hall{2}{20}{12}
+  \rita@ai@chip{12}{6.2}{2.2}
+  % pylon feeding the hall
+  \draw[sl] (24.5,0) -- (26.5,22) -- (28.5,0);
+  \draw[slfaint] (25,6) -- (28,6) (25.6,13) -- (27.4,13) (25,6) -- (27.4,13) (28,6) -- (25.6,13);
+  \draw[sl] (23.5,20) -- (29.5,20);
+  \draw[slfaint] (23.5,20) .. controls (21,17) .. (20,14.4);
+  \rita@ai@bolt{17.5}{20}{1.1}
+  % village mast and a person with a phone
+  \rita@ai@mast{37}{19}
+  \rita@ai@person{45}{0}
+  \draw[sl] (45,8.5) -- (42.8,9.6) -- (42.2,11.4);
+  \rita@ai@phone{41}{11.2}
+  \draw[sl] (45,8.5) -- (46.8,5);
+  \rita@scdots{6/28, 14/31, 32/32, 48/28}
+}
+
+% 02 Who is online: a mast over a row of houses; signal reaches the near ones, the far house stays outside the arcs.
+\expandafter\newcommand\csname rita@sc@ai-02\endcsname{%
+  \rita@scground
+  \rita@ai@mast{10}{22}
+  \foreach \hx/\hw in {18/7, 27/6, 38/8}{%
+    \draw[slw] (\hx,0) rectangle (\hx+\hw,6);
+    \draw[slw] (\hx-0.7,6) -- (\hx+\hw/2,9.2) -- (\hx+\hw+0.7,6) -- cycle;
+    \draw[sl] (\hx+\hw*0.25,0) rectangle (\hx+\hw*0.25+1.4,3);}
+  \fill[slacc] (20.8,3.4) rectangle (22.6,5); \fill[slacc] (29.6,3.4) rectangle (31.4,5);
+  \draw[slw] (42.4,3.4) rectangle (44.2,5);
+  % a person outside the coverage, phone dark
+  \rita@ai@person{48}{0}
+  \draw[sl] (48,8.5) -- (46.6,5.6) (48,8.5) -- (49.4,5.6);
+  \draw[slfaint, dash pattern=on 0.8pt off 0.8pt] (10,23) ++(-10:26) arc (-10:20:26);
+  \rita@scdots{20/28, 28/31, 40/26, 46/31}
+}
+
+% 03 Broadband and servers: a fibre duct runs under the street into a rack room; one rack is lit.
+\expandafter\newcommand\csname rita@sc@ai-03\endcsname{%
+  \rita@scground
+  % cable drum on its side
+  \draw[sl] (7,6) circle (6); \draw[slfaint] (7,6) circle (3.8); \fill[slacc] (7,6) circle (2.2); \draw[sl] (7,6) circle (2.2);
+  % fibre duct below ground into the building
+  \draw[sl] (13,1.6) -- (16,1.6) .. controls (18,1.6) and (18,-0.8) .. (20,-0.8) -- (30,-0.8);
+  \draw[slw] (24,0) rectangle (48,18);
+  \draw[slw] (23,18) -- (49,18) -- (49,20) -- (23,20) -- cycle;
+  \rita@ai@rack{26}{6}{15}
+  \begin{scope}\fill[slacc] (33.4,0.6) rectangle (38.6,14.4);\end{scope}
+  \draw[sl] (33,0) rectangle (39,15);
+  \foreach \k in {1,...,5}{\draw[slfaint] (33.8,15*\k/6) -- (36.8,15*\k/6); \fill[ritaicline, opacity=0.6] (37.8,15*\k/6) circle (0.32);}
+  \rita@ai@rack{40}{6}{15}
+  \draw[sl] (30,-0.8) -- (30,0);
+  \rita@scdots{4/18, 16/26, 22/30, 36/27, 46/30}
+}
+
+% 04 Data centres and heat: a data hall under a hot sun, its roof fans working, a thermometer rising beside it.
+\expandafter\newcommand\csname rita@sc@ai-04\endcsname{%
+  \rita@scground
+  \fill[slacc] (8,26) circle (3.4); \draw[sl] (8,26) circle (3.4);
+  \foreach \a in {0,45,...,315}{\draw[slfaint] (8,26) ++(\a:4.6) -- ++(\a:1.8);}
+  \rita@ai@hall{14}{26}{13}
+  \rita@ai@chip{27}{6.5}{2.4}
+  % heat shimmer above the fans
+  \foreach \hx in {21.7,32.1}{\draw[slfaint] (\hx,17) .. controls (\hx-0.8,18.5) and (\hx+0.8,19.5) .. (\hx,21) .. controls (\hx-0.8,22.5) and (\hx+0.8,23.5) .. (\hx,25);}
+  % thermometer
+  \draw[slw] (44,4) -- (44,24) arc (180:0:1.3) -- (46.6,4);
+  \fill[slacc] (44.5,3) rectangle (46.1,19);
+  \draw[sl] (45.3,2.6) circle (2.2); \fill[slacc] (45.3,2.6) circle (1.6);
+  \foreach \ty in {8,12,16,20}{\draw[slfaint] (46.6,\ty) -- (47.8,\ty);}
+  \rita@scdots{16/30, 36/31, 41/28}
+}
+
+% 05 Queues: one factory, two buyers: a large crate leaves for the data hall while a small order waits by an hourglass.
+\expandafter\newcommand\csname rita@sc@ai-05\endcsname{%
+  \rita@scground
+  % factory with sawtooth roof
+  \draw[slw] (2,0) -- (2,12) -- (6,16) -- (6,12) -- (10,16) -- (10,12) -- (14,16) -- (14,0) -- cycle;
+  \draw[sl] (4,16) -- (4,22) -- (6,22) -- (6,16.8);
+  % transformer on a flatbed heading right
+  \draw[sl] (17,2.4) -- (33,2.4); \draw[sl] (19.5,1.2) circle (1.2) (30.5,1.2) circle (1.2);
+  \draw[aiaccd] (20,2.4) rectangle (30,10.4);
+  \foreach \fx in {21.5,23.5,25.5,27.5}{\draw[slfaint] (\fx,3.4) -- (\fx,9.4);}
+  \foreach \bx in {22,25,28}{\draw[sl] (\bx,10.4) -- (\bx,12.4); \draw[sl] (\bx,13) circle (0.6);}
+  \draw[sl, -{Stealth[length=1.6mm,width=1.4mm]}] (34,6) -- (38,6);
+  % small buyer waiting with an hourglass
+  \draw[slw] (40,0) rectangle (44,3.2);
+  \rita@ai@person{47}{0}
+  \draw[sl] (47,8.5) -- (45.6,5.6) (47,8.5) -- (48.4,5.6);
+  \draw[sl] (41,18) -- (45,18) (41,26) -- (45,26);
+  \draw[sl] (41.5,18) -- (43,22) -- (41.5,26) (44.5,18) -- (43,22) -- (44.5,26);
+  \fill[slacc] (42,18.4) -- (44,18.4) -- (43,20.4) -- cycle;
+  \rita@scdots{8/28, 16/24, 24/30, 34/26}
+}
+
+% 06 Compute concentration: three tall racks stand together on one side; on the other, a single short rack and an empty plinth.
+\expandafter\newcommand\csname rita@sc@ai-06\endcsname{%
+  \rita@scground
+  \rita@ai@rack{2}{7}{27}
+  \fill[slacc] (9.6,0.6) rectangle (15.4,25.4); \draw[sl] (9,0) rectangle (16,26);
+  \foreach \k in {1,...,5}{\draw[slfaint] (9.8,26*\k/6) -- (13.8,26*\k/6); \fill[ritaicline, opacity=0.6] (14.8,26*\k/6) circle (0.32);}
+  \rita@ai@rack{16}{7}{24}
+  \draw[slfaint, dash pattern=on 1pt off 1pt] (26,0) -- (26,30);
+  \rita@ai@rack{32}{7}{9}
+  \draw[slfaint, dash pattern=on 1pt off 1pt] (41,0) rectangle (48,9);
+  \rita@ai@chip{40}{19}{2.2}
+  \rita@scdots{4/31, 20/30, 30/26, 46/22}
+}
+
+% 07 The digital economy: a laptop on a small desk sends work along an arc to a globe.
+\expandafter\newcommand\csname rita@sc@ai-07\endcsname{%
+  \rita@scground
+  \draw[sl] (2,8) -- (20,8) (4,8) -- (4,0) (18,8) -- (18,0);
+  \draw[slw] (6,8) -- (16,8) -- (17,9) -- (5,9) -- cycle;
+  \draw[slw] (6.5,9) -- (7.5,16.5) -- (15.5,16.5) -- (14.5,9) -- cycle;
+  \fill[slacc] (8,10.2) -- (8.8,15.4) -- (14.6,15.4) -- (13.8,10.2) -- cycle;
+  \draw[sl, dash pattern=on 1.2pt off 1.2pt, -{Stealth[length=1.6mm,width=1.4mm]}] (12,18) .. controls (20,30) and (30,30) .. (35.5,22);
+  \draw[slw] (40,13) circle (8);
+  \draw[slfaint] (40,13) ellipse (3.4 and 8) (32,13) -- (48,13) (32.9,17) -- (47.1,17) (32.9,9) -- (47.1,9);
+  \fill[slacc] (37.4,15.4) .. controls (36,18) and (39,20) .. (41,19.4) .. controls (42.4,17) and (40,15.4) .. (37.4,15.4);
+  \draw[sl] (40,5) -- (40,0) (36,0) -- (44,0);
+  \rita@scdots{4/24, 22/32, 46/28, 28/12}
+}
+
+% 08 Deployed, not absorbed: an iceberg whose small tip carries a chip above the waterline and whose bulk sits below.
+\expandafter\newcommand\csname rita@sc@ai-08\endcsname{%
+  \draw[sl] (0,14) -- (50,14);
+  \foreach \wx in {3,10,40,46}{\draw[slfaint] (\wx,12.6) .. controls (\wx+1,13.4) and (\wx+2,11.8) .. (\wx+3,12.6);}
+  \draw[slw] (19,14) -- (23,24) -- (27,21) -- (31,14);
+  \rita@ai@chip{24.4}{18.6}{1.6}
+  \fill[slacc] (19,14) -- (14,8) -- (16,2) -- (25,-0.6) -- (34,2) -- (37,8) -- (31,14) -- cycle;
+  \draw[sl, dash pattern=on 1pt off 1pt] (19,14) -- (14,8) -- (16,2) -- (25,-0.6) -- (34,2) -- (37,8) -- (31,14);
+  \draw[slfaint] (18,8) -- (32,8) (19,4) -- (31,4);
+  \rita@scdots{6/26, 12/30, 38/28, 46/22}
+}
+
+% 09 Who does it fail for: a microphone and a waveform; one speech bubble returns a tick, the other a question mark.
+\expandafter\newcommand\csname rita@sc@ai-09\endcsname{%
+  \rita@scground
+  \draw[slw] (4,12) rectangle (8,22) ; \draw[slw] (4,22) arc (180:0:2);
+  \draw[sl] (2.6,14) arc (180:360:3.4) (6,10.6) -- (6,0) (3,0) -- (9,0);
+  \draw[sl] (11,16) -- (12,16) -- (13,20) -- (14,12) -- (15.4,22) -- (16.8,11) -- (18,19) -- (19,14) -- (20,17) -- (21,16) -- (23,16);
+  % two bubbles
+  \draw[slw] (27,20) rectangle (40,29); \draw[slw] (30,20) -- (29,17.6) -- (32.4,20);
+  \draw[sl] (31.2,24.4) -- (33,22.6) -- (36.4,26.4);
+  \draw[aiaccd] (30,5) rectangle (43,14); \draw[aiaccd] (33,5) -- (32,2.6) -- (35.4,5);
+  \draw[sl] (34.6,11.4) .. controls (34.6,13) and (38.4,13) .. (38.4,11.2) .. controls (38.4,9.8) and (36.5,9.8) .. (36.5,8.2);
+  \fill[ritaicline] (36.5,6.6) circle (0.4);
+  \draw[slfaint] (23,16) -- (27,22) (23,16) -- (30,11);
+  \rita@scdots{14/28, 22/30, 46/24, 47/9}
+}
+
+% 10 Standards and platforms: three different plugs reach one shared rail; the pen that writes its rules lies on the specification.
+\expandafter\newcommand\csname rita@sc@ai-10\endcsname{%
+  \rita@scground
+  \draw[slw] (3,10) rectangle (47,14);
+  \foreach \sx in {8,20,32,44}{\draw[sl] (\sx,10) -- (\sx,0);}
+  \foreach \px/\st in {10/slw, 22/aiaccd, 34/slw}{%
+    \draw[\st] (\px,17) rectangle (\px+5,21);
+    \draw[sl] (\px+1.4,14) -- (\px+1.4,17) (\px+3.6,14) -- (\px+3.6,17) (\px+2.5,21) -- (\px+2.5,25);}
+  % specification sheet and pen
+  \draw[slw] (38,22) rectangle (47,33);
+  \draw[slfaint] (39.5,30) -- (45.5,30) (39.5,28) -- (45.5,28) (39.5,26) -- (43.5,26);
+  \draw[sl] (37,24) -- (44.5,31.5); \draw[aiaccd] (36.4,23.4) -- (37.6,24.6) -- (44.8,31.8) -- (44.6,32.6) -- (43.8,32.4) -- cycle;
+  \rita@scdots{4/26, 14/30, 28/31}
+}
+
+% 11 Verification: a satellite records the flooded plots from above; a field visitor with a clipboard stands at the edge, drawn faint.
+\expandafter\newcommand\csname rita@sc@ai-11\endcsname{%
+  \rita@scground
+  \begin{scope}[shift={(12,27)}, rotate=-20]
+    \draw[slw] (-1.6,-1.6) rectangle (1.6,1.6);
+    \draw[aiaccd] (-7,-1) rectangle (-2.2,1) (2.2,-1) rectangle (7,1);
+    \draw[slfaint] (-4.6,-1) -- (-4.6,1) (4.6,-1) -- (4.6,1);
+  \end{scope}
+  \draw[slfaint, dash pattern=on 1pt off 1pt] (12,24) -- (4,4) (12,24) -- (30,4);
+  % plots in perspective
+  \draw[sl] (2,0) -- (6,6) -- (34,6) -- (38,0);
+  \draw[slfaint] (11.5,0) -- (13,6) (20,0) -- (20,6) (29,0) -- (27,6) (4,3) -- (36,3);
+  \fill[slacc] (4.3,3.4) -- (6,6) -- (13,6) -- (12.3,3.4) -- cycle;
+  \fill[slacc] (20,0.4) -- (20,2.7) -- (28.3,2.7) -- (28.9,0.4) -- cycle;
+  % field visitor, faint
+  \begin{scope}[opacity=0.55]
+    \rita@ai@person{45}{0}
+    \draw[sl] (45,8.5) -- (42.8,7.6) -- (42,9.6); \draw[slw] (40.6,8.4) rectangle (43,11.8);
+    \draw[sl] (45,8.5) -- (46.8,5);
+  \end{scope}
+  \rita@scdots{26/30, 34/26, 44/31, 4/18}
+}
+
+% 12 Governance: a balance with a chip in one pan and a rule book in the other, on a plinth.
+\expandafter\newcommand\csname rita@sc@ai-12\endcsname{%
+  \rita@scground
+  \draw[slw] (19,0) rectangle (31,3);
+  \draw[sl] (25,3) -- (25,26);
+  \draw[sl] (12,23) -- (38,27);
+  \fill[slacc] (25,27.6) circle (1.4); \draw[sl] (25,27.6) circle (1.4);
+  % left pan with chip
+  \draw[sl] (12,23) -- (8,13) (12,23) -- (16,13);
+  \draw[sl] (6.5,13) arc (180:360:5.5 and 1.8);
+  \draw[sl] (6.5,13) -- (17.5,13);
+  \rita@ai@chip{12}{16.2}{1.8}
+  % right pan with a book
+  \draw[sl] (38,27) -- (34,17) (38,27) -- (42,17);
+  \draw[sl] (32.5,17) arc (180:360:5.5 and 1.8); \draw[sl] (32.5,17) -- (43.5,17);
+  \draw[slw] (34.5,17) rectangle (41.5,21.4);
+  \draw[slfaint] (35.5,18.4) -- (40.5,18.4) (35.5,19.8) -- (40.5,19.8);
+  \rita@scdots{4/28, 46/30, 30/32, 6/6, 46/8}
+}

@@ -1,0 +1,173 @@
+%======================================================================
+\ritaicon{learning-04}
+\section{Absorbing, not deploying\ritasub{a Lab working paper on Europe's strategic sectors}}
+\label{sec:wp05}
+\ritatakeaway{\item Lab Working Paper 05 reads twenty-two interviews in climate, energy and mobility firms and finds that firms deploy AI use cases about three times as often as they absorb them\textsuperscript{\textdagger}. \item The binding constraint named most often is not skills, systems or regulation but executive time: 19 of 22 interviews\textsuperscript{\textdagger}.}
+
+Lab Working Paper 05, \emph{Absorbing, not deploying}, starts from the Joint Research Centre's finding that the EU's strategic sectors adopt AI more slowly than the rest of the economy, and asks what sits between a firm saying yes to a survey and the technology changing how the firm works \citep{tlab2026wp05}. Its evidence is twenty-two semi-structured interviews, conducted between August and November 2026, with technology directors and chief transformation officers in six firms in the climate, energy and mobility cluster, across three member states\unv. The firms were sampled purposively: energy utilities, a grid operator, automotive component suppliers and mobility operators. The paper is a working paper and has not been peer reviewed; its interview counts and ratios are marked accordingly.
+
+\subsection{Deployment and absorption}
+
+The paper defines \emph{deployment} as the number of AI use cases a firm has brought into production, and \emph{absorption} as the number in which the surrounding routines, roles and systems have been restructured so that the technology is the default \citep{tlab2026wp05}. That is \citeauthor{zahra2002}'s distinction between potential and realised absorptive capacity, applied to a single technology \citep{zahra2002}. Across five firm archetypes, deployment runs well ahead of absorption: integrated utilities report about 42 per cent of candidate use cases deployed and 8 per cent absorbed; automotive engineering firms 68 and 22; grid operators 35 and 12; clean-tech scale-ups 72 and 24; specialist mobility operators 54 and 26\unv (Figure~\ref{fig:deployabsorb}). The paper summarises this as a ratio of roughly three to one that holds across archetypes; its own figures range from about 5:1 for utilities to about 2:1 for specialist mobility operators, which is listed in the verification log.
+
+\ritachartS[t]{Deployed and absorbed}{In the Lab's interviews, firms had deployed far more AI use cases than they had absorbed: utilities about \ritanum{42 per cent} against \ritanum{8}\textsuperscript{\textdagger}}{\ritahowto{For each firm archetype, the share of candidate AI use cases deployed (light) and absorbed into restructured routines (dark), as reported by interviewees.}}{figs/fig-deploy-absorb}{Note: 22 interviews in six firms; values are interviewees' own assessments, triangulated against documents, not independent measurement. The paper's summary ratio of 3:1 is not uniform across archetypes.}{Transitions Lab, Working Paper 05, unpublished interview data, awaiting verification\unv \citep{tlab2026wp05}.}{fig:deployabsorb}
+
+\subsection{Four components of the gap}
+
+The paper decomposes the gap between deployment and absorption into four components, each estimable from the interviews (Figure~\ref{fig:fourcomp}) \citep{tlab2026wp05}.
+
+\begin{center}
+\begin{tikzpicture}[node distance=4mm and 4mm]
+\node[rfill, text width=2.8cm, minimum height=13mm] (c1) {\textbf{C1 Capability}\\ \footnotesize can the firm read the output?};
+\node[rfill, text width=2.8cm, minimum height=13mm, right=of c1] (c2) {\textbf{C2 Integration}\\ \footnotesize will its systems receive it?};
+\node[rfill, text width=2.8cm, minimum height=13mm, right=of c2] (c3) {\textbf{C3 Regulation}\\ \footnotesize can it deploy under the AI Act?};
+\node[rbox, text width=2.8cm, minimum height=13mm, right=of c3, draw=ritaprog, line width=1pt] (c4) {\textbf{C4 Management time}\\ \footnotesize do executives have the weeks?};
+\node[rbox, text width=9cm, above=12mm of $(c2.north)!0.5!(c3.north)$] (dep) {Deployed use case: the model is in production};
+\node[rbox, text width=9cm, below=12mm of $(c2.south)!0.5!(c3.south)$] (abs) {Absorbed use case: routines, roles and systems restructured};
+\foreach \n in {c1,c2,c3,c4}{\draw[rarrow] (dep.south) -- (\n.north);}
+\foreach \n in {c1,c2,c3,c4}{\draw[rarrow] (\n.south) -- (abs.north);}
+\end{tikzpicture}
+
+\vspace{2pt}{\sffamily\footnotesize The four components as Working Paper 05 defines them \citep{tlab2026wp05}. A use case moves from deployed to absorbed only if all four are cleared; the paper finds C4 binding most often. Transitions Lab diagram.}
+\end{center}
+
+\textbf{C1, capability}, asks whether the firm's specialists treat machine-learning output as a legitimate signal. In 8 of the 22 interviews a respondent described a use case where the output was technically correct and operationally unused\unv. One grid operator described a load-forecast model more accurate than the human forecaster that the operations desk still treated as a secondary input. \textbf{C2, integration cost}, asks whether the systems around the model, maintenance management, procurement, HR, can receive its output; 14 of 22 named it as binding on at least one use case\unv. \textbf{C3, regulation}, asks whether the firm can carry the AI Act's conformity assessment, risk management and documentation costs; 11 of 22\unv. \textbf{C4, management time}, asks whether executives have the uninterrupted weeks needed to choose which routines to break; \textbf{19 of 22} named it as binding, above the other three\unv \citep{tlab2026wp05}.
+
+\ritachartS[t]{The four components}{Executive time was named as binding in \ritanum{19} of the Lab's \ritanum{22} interviews, more than skills, systems or regulation\textsuperscript{\textdagger}}{\ritahowto{Number of the 22 interviews in which each component was named as binding on at least one use case. Interviews could name more than one.}}{figs/fig-four-components}{Note: self-reported constraints from executives; the paper notes that it does not observe the counterfactual and cannot show that reducing reporting load would accelerate absorption.}{Transitions Lab, Working Paper 05, unpublished interview data, awaiting verification\unv \citep{tlab2026wp05}.}{fig:fourcomp}
+
+The management-time finding links the AI question to the attention-based view of the firm \citep{ocasio1997}. Executives allocate a finite stock of attention, and what they do not attend to does not get decided. Absorption decisions displace the standing agenda, which in regulated energy and mobility firms is dominated by regulatory reporting, quarterly results and live crises. The paper's most provocative implication follows: that simplifying competing claims on executive attention, including sustainability reporting cadence and overlapping supervision, is AI policy, even though it does not sound like it \citep{tlab2026wp05}.
+
+\subsection{What the paper proposes, and what it cannot establish}
+
+The paper proposes one instrument per component \citep{tlab2026wp05}. For capability, secondments of AI-literate decision-makers into incumbent firms for 12 to 18 months, rather than more graduate training. For integration, middleware funding aligned with firms' replacement cycles for enterprise systems, so that integration coincides with a window in which it is not displaced. For regulation, a shared compliance back-office for the sector, modelled on existing EU enforcement forums, that carries the fixed costs of conformity assessment. For management time, simplification of competing reporting and supervisory demands.
+
+Its limits are stated plainly. Twenty-two interviews in six firms in three member states is not a representative sample of ten strategic sectors; the findings are strongest for climate, energy and mobility and weaker beyond. The constraints are what executives say binds, not what an outside observer measured, and the paper does not observe the counterfactual. The Lab is designing a follow-up instrument to test the management-time prediction directly. This report uses the paper's framing and marks its figures; it does not use its unpublished quotations, company profiles or model-release dates, several of which are inconsistent with public sources (see the verification log).
+
+\tlabphotoside{figs/photo-insight-adoption-is-the-research-hero}{Adoption is where the research starts, not where it ends. Up in Smoke followed households with improved cookstoves for four years: a first-year effect, then none.}{Illustration: Transitions Lab \citep{tlab2026adoption}.}
+
+The Lab's insight on agricultural research makes the same argument from another field \citep{tlab2026adoption}. \citet{hanna2016} followed households given improved cookstoves in rural Orissa for up to four years and found a reduction in smoke inhalation in the first year and no effect after that: no improvement in health and no change in fuel use, because households did not keep using the stoves as intended. Clean-cooking research then built an implementation science around that gap. AI adoption programmes measured by deployment counts are where cookstove programmes were before that study.
+
+%======================================================================
+\ritaicon{twowheel-09}
+\section{An encyclopedia for the two-wheeler\ritasub{the machine, published open}}
+\label{sec:motopedia}
+\ritatakeaway{\item The Lab's engagement with Motopedia, an open motorcycle encyclopedia, pairs a free visual reference for how a motorcycle works with field evidence from Nairobi's motorcycle-taxi fleet; results are due in February 2027. \item The point is absorption at the smallest scale: a mechanic who can see the charging circuit can diagnose an electric bike.}
+
+Electric motorcycles are arriving in a fleet whose daily operation is held together by mechanical judgements learned on the street: when a tyre is worth repairing, when a battery is behaving, when a stalled engine means ignition or fuel \citep{tlab2026motopedia}. The electric transition does not remove that chain of judgement; it rewrites it. The Lab's field case with \textbf{Motopedia}, an open motorcycle encyclopedia, is built around that observation. It runs to February 2027 and pairs the Lab's field evidence on Nairobi's motorcycle-taxi (boda boda) fleet with Motopedia's visual, open teaching platform \citep{tlab2026motopedia,tlab2026encyclopedia}.
+
+Motopedia covers \textbf{500 bikes}, \textbf{369} downloadable 3D models, \textbf{208} parts explained and \textbf{313} diagnosed problems, with a six-module course from the anatomy of the machine to the electric drivetrain, a Wiring Lab in which the ignition, starting and charging circuits run live, a cockpit and dynamometer that export data, and a diagnosis tool that walks a mechanic to a likely cause in three taps \citep{tlab2026motopedia}. One of the 3D bikes is a boda boda commuter 150. Everything is free to use without a login, and the 3D models download as standard files that workshops and teachers can reuse. What has not existed before, the Lab's insight argues, is a place where the machine is published as a working object a mechanic can orbit, poke, run and fail, in a browser, from an inexpensive phone \citep{tlab2026encyclopedia}.
+
+\tlabphotostwo{figs/photo-case-motopedia-shot-1}{Motopedia's home page: four ways into the machine, plus a free course, a wiring lab and over 300 diagnosed problems.}{figs/photo-case-motopedia-shot-24}{The Wiring Lab's charging circuit: change the engine speed and watch the regulator hold 14.5 volts at the battery. Every branch lists its job, how to test it and how it fails.}{Motopedia, via the Lab's case page \citep{tlab2026motopedia}.}
+
+\subsection{What the field adds}
+
+The Lab's side of the project is a rolling cohort of riders on both sides of the switch, petrol and electric, interviewed on how the day earns and where it breaks, alongside roadside mechanics, parts traders, a lender and manufacturers \citep{tlab2026motopedia}. The reading covers the categories the Lab has used across its mobility work: the economics of a day, the reliability of the vehicle, the after-sales network, the pattern of charging or refuelling, and the mechanical knowledge the fleet runs on. A recurring field finding is that, on petrol or electric, the part a rider can least verify is the electrical system, and that unnecessary electrical parts replacement is among the most expensive mistakes in the fleet. The Wiring Lab answers exactly that: one diagram shows whether a fault is in the alternator, the regulator, the battery, the harness or the loads.
+
+\tlabphotoside{figs/photo-case-motopedia-shot-12}{Eleven bikes in 3D, with every part on the strip clickable; the models download as standard files for teachers, students and workshops.}{Motopedia, via the Lab's case page \citep{tlab2026motopedia}.}
+
+The deliverables are open: a plain-language report, a dataset card, Motopedia-linked part and circuit pages for the specific electric platform studied, and a short training set that a riders' savings and credit cooperative can use, tested with rider cohorts before publication in February 2027 \citep{tlab2026motopedia}. Three guardrails govern the field work: every quantitative claim traces to a counted record, every quotation is tied to an entry in a shared protocol, and the Lab does not evaluate or benchmark Motopedia itself. The project does not promise a national training deployment.
+
+\subsection{Why it belongs in a report on AI}
+
+The project contains no AI model. It belongs here because it is a clean instance of the report's argument. The electric motorcycle is the deployed technology; the mechanic's ability to diagnose it is the absorption. Across the Lab's electric-mobility work, the vehicle is almost never the hard part; the financing, the after-sales network, the charging routine and the mechanical knowledge are \citep{tlab2026motopedia}. Open, visual, phone-readable reference material lowers the cost of that knowledge in the same way that the shared battery standard in Chapter~\ref{sec:payments} lowers the cost of infrastructure, and it raises the same question: who maintains it, and who can change it.
+
+%======================================================================
+\ritaicon{digital-01}
+\section{Countries and companies to watch\ritasub{where 2027 will be decided}}
+\label{sec:watch}
+\ritatakeaway{\item The countries to watch combine a binding constraint with a decision due: Kenya on standards and carbon, Nigeria on use, Malaysia and Ireland on load, India on agentic payments, Egypt and Morocco on services. \item The firms to watch are those writing the rails others will depend on; they are listed for what they do, not endorsed.}
+
+The tables below list the places and organisations whose decisions in 2027 will say most about the questions in this report. Countries are chosen for a measurable constraint and a decision pending; organisations for their position in the system, from data on the Lab's published pages. Inclusion is not endorsement, and company figures are as reported by the companies.
+
+\begin{ritasums}[Countries to watch in 2027]{p{2.3cm} p{5.6cm} p{5.6cm}}{World Bank, World Development Indicators, latest year \citep{worldbank2026wdi}; Our World in Data \citep{owid2026energy}; Lab insights as cited in the text.}
+\ritasumhead{Country} & \ritasumhead{Where it stands} & \ritasumhead{What to watch} \\ \midrule
+Kenya & 35\% online; 136 mobile subscriptions per 100; 90\% of adults with an account; grid at 95 g CO\textsubscript{2}e per kWh & Governance of the shared battery-swap standard; first allocations under the carbon transfer cap; whether data-centre investment comes with local compute access \\
+Nigeria & 41\% online; 0.2 fixed broadband per 100; ICT services 2\% of service exports & Whether data prices and fixed infrastructure catch up with a large, young user base \\
+Ethiopia & 22\% online; 60 subscriptions per 100; very clean hydro grid & The effect of telecoms liberalisation on use, and whether cheap clean power attracts compute \\
+Egypt and Morocco & 75\% and 91\% online; Africa's largest ICT service exporters after South Africa & Whether high connectivity turns into services exports and digital payments \\
+India & 70\% online; ICT services 49\% of service exports; UPI 24.5 billion transactions a month & Reserve Bank decision on agentic payments, and its liability rules \\
+Malaysia & Data centres about 7\% of electricity, 9.3\% in a hot week & Tariff and connection conditions for peak-correlated load \\
+Ireland and the Netherlands & Hosting hubs: 121,000 and 199,000 secure servers per million & Connection rules for large loads; how the EU's data-centre reporting is published \\
+\end{ritasums}
+
+\begin{ritasums}[Organisations to watch in 2027]{p{2.6cm} p{5.4cm} p{5.5cm}}{As reported by the organisations, via the Lab's published insights and case pages; not verified independently by the Lab.}
+\ritasumhead{Organisation} & \ritasumhead{What it does} & \ritasumhead{Why it matters} \\ \midrule
+NPCI (India) & Operates UPI; developing a protocol for AI-agent payments & First national rail for agentic payments; sets precedents on liability \\
+SUN Mobility and Vivo Energy & Open-architecture battery-swap network in Kenya, about 35 stations & Whether a shared standard acquires shared governance \\
+Intron (Nigeria) & Speech recognition for African languages, built for code-switching & Whether accuracy is reported by group and setting \\
+Mitti Labs & Satellite and model-based verification of rice-field methane & What remote verification keeps and loses \\
+Nscale and Anthropic & Six-year, about \$45 billion compute contract; 460 MW at one site & Anchor-load terms for data centres; the Lab discloses that Anthropic makes the model it uses in drafting \\
+SB Energy and Fervo & Clean firm power contracted to hyperscale buyers & Which technologies one class of buyer pulls forward \\
+Motopedia & Open motorcycle encyclopedia and course & Open technical knowledge for the electric two-wheeler fleet \\
+Reef Support & Satellite, sensor and ranger monitoring of reefs & Whether community monitoring is trusted and acted on \\
+\end{ritasums}
+
+\subsection{Three countries in more detail}
+
+\textbf{Kenya} is the clearest case of the gap between reputation and statistic. It is home to M-PESA and a dense start-up scene; 90 per cent of adults have an account and there are 136 mobile subscriptions per 100 people. Yet only \textbf{35 per cent} of people used the internet in 2024, fixed broadband reaches 4.2 per 100, and the country hosts 400 secure servers per million people \citep{worldbank2026wdi}. Its electricity is among the cleanest in the world but there is little of it, 244 kWh per person a year \citep{owid2026energy}. In 2027 Kenya will make decisions on the governance of a shared battery standard, on the first carbon-transfer allocations, and on the terms of data-centre investment that it is actively seeking. Each is a decision about who writes the rules of a shared rail.
+
+\textbf{Nigeria} has Africa's largest population online, about 41 per cent of more than 230 million people, and the continent's most active technology start-up scene, but fixed broadband of 0.2 per 100 people, 98 secure servers per million, ICT services worth 2 per cent of service exports, and R\&D spending last reported at 0.3 per cent of GDP \citep{worldbank2026wdi}. Its electricity system of roughly four thousand megawatts serves more than two hundred million people, as the Lab's work on electric vehicles in Lagos records \citep{tlab2026gap}. Compute and cloud services in Nigeria run on generators as often as on the grid.
+
+\textbf{India} shows what a public digital rail can do at scale. It went from 7 to 70 per cent online in fifteen years, 89 per cent of adults have an account, and its ICT services exports of \$200 billion are the second largest in the world \citep{worldbank2026wdi}. Its decision on agentic payments will be the first national test of how delegated authority to software is governed on a public payments system \citep{tlab2026agent}. India also has a gender gap in internet use of 13.6 points, among the widest of any large country.
+
+%======================================================================
+\ritaicon{digital-08}
+\section{Policy: what would shift the numbers\ritasub{absorption, governance, load}}
+\label{sec:policy}
+\ritatakeaway{\item Measure use and absorption, not only access and deployment. \item Treat data-centre load as peak-correlated and priced as such; write system conditions into connection agreements. \item Install governance on shared rails while they are small, and require deployment evaluations to report who a system fails.}
+
+The chapters of this report point to policy shifts for five groups of actors. None requires new technology; most require measuring something that is not measured now.
+
+\textbf{For statistical offices and development partners}, measure the intensive margin. Internet use and subscriptions are counted well; what connections are used for is not. Add questions to household and enterprise surveys on whether a connection is used to sell, pay, learn or hire, and split the ``uses AI'' answer into support functions and production processes, and into deployed and absorbed \citep{rita2026s03,tlab2026tenwinners}. Fund the sex-disaggregated internet survey data that 2026 still lacks for most of Africa, including Nigeria and South Africa.
+
+\textbf{For industrial and innovation policy}, fund the scarce complement. Access to models is now abundant; data, organisational slack, integration with existing systems and executive time are not \citep{tlab2026tenwinners,tlab2026wp05}. Align support with firms' capital and system replacement cycles; finance the changeover trough rather than the licence; and treat simplification of competing reporting and supervisory demands as part of AI policy. Where AI raises incumbents' productivity first, as in fossil extraction, technology-neutral adoption programmes need a counterweight in the sectors that absorb more slowly \citep{tlab2026asym}.
+
+\textbf{For energy regulators and grid operators}, plan and price data-centre demand as what it is. Publish data-centre efficiency on the hottest days as well as annually, and their share of load at the system peak \citep{tlab2026hot}. Write system conditions, flexibility, local generation and contributions to shared transmission, into connection agreements for large private loads rather than into subsidies \citep{tlab2026whopays}. Hosts negotiating anchor-load contracts should ask for price indexation to system cost, terms that scale with local demand, local access to compute and a decommissioning provision \citep{tlab2026smelter}. Development finance institutions should permit early procurement of long-lead grid equipment and aggregate orders across projects \citep{tlab2026queue}.
+
+\textbf{For the owners of shared rails}, payment systems, battery standards and data platforms, install governance while the network is small: a published change procedure with notice periods, a seat for those who build to the specification, trusted monitoring and low-cost dispute resolution \citep{tlab2026pen,ostrom1990}. For agentic payments, settle liability for actions within a cap but against intent, and the principal's right to read the agent's log, before launch \citep{tlab2026agent}.
+
+\textbf{For funders and public buyers of AI}, require a deployment evaluation, not only a benchmark: error by group on data from the deployment setting, the consequence of common errors, the error rate of the process replaced, and a route for reporting failures \citep{tlab2026fail}. Fund independent primary evidence alongside self-reporting, and keep a standing field panel where verification moves to satellites \citep{tlab2026loop,tlab2026verify}. When a policy is copied, record the configuration it worked in \citep{tlab2026travels}.
+
+\begin{ritasums}[Policy shifts at a glance]{p{3.4cm} p{5.2cm} p{4.9cm}}{Transitions Lab, drawing on the chapters of this report.}
+\ritasumhead{Actor} & \ritasumhead{Shift} & \ritasumhead{Indicator to watch} \\ \midrule
+Statistical offices & Measure use and absorption, not only access & Share of firms with a redesigned process using AI \\
+Industrial policy & Fund the scarce complement and the changeover & Absorbed use cases, not licences \\
+Energy regulators & Price peak-correlated load; conditions in connection agreements & Data-centre share of peak load \\
+Owners of shared rails & Governance before scale & Published change procedure and dispute route \\
+Funders and buyers & Evaluate by group and in setting & Error rates disaggregated by user group \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{digital-09}
+\section{2027: what to watch\ritasub{five dates and five numbers}}
+\label{sec:outlook}
+\ritatakeaway{\item 2027 will test whether the high-risk rules of the AI Act arrive on time, whether strategic-sector AI adoption catches up, and whether data-centre load becomes a priced and planned part of the grid. \item In Africa, the numbers to watch are the offline population, fixed broadband and the gender gap, and the first governance choices on shared digital and energy rails.}
+
+\begin{ritastats}{4}
+\ritastat{Aug 2027}{AI Act: high-risk rules for regulated products}{Unless the Digital Omnibus delay is adopted \citep{eu2024aiact,ec2025omnibus}.}{ritaprog}%
+\ritastat{Feb 2027}{Motopedia project results published}{Open report, dataset card and training set \citep{tlab2026motopedia}.}{malachite}%
+\ritastat{815m}{offline in sub-Saharan Africa}{The number to see fall below 800 million \citep{worldbank2026wdi}.}{sun}%
+\ritastat{950 TWh}{data-centre demand expected by 2030}{Next IEA update will show the path \citep{tlab2026queue}.}{laterite}%
+\end{ritastats}
+
+\textbf{The AI Act's next phase.} High-risk obligations for Annex III systems applied from August 2026 under the Regulation as adopted, with those in regulated products due in August 2027 \citep{eu2024aiact}. The decisive question for 2027 is whether the Digital Omnibus delay is adopted and in what form, and whether harmonised standards and notified bodies are ready. Working Paper 05 expects the first formal corrective actions and sector guidance for energy, mobility and manufacturing during 2027\unv \citep{tlab2026wp05}. Watch the AI Office's published guidance and the first decisions of national market-surveillance authorities.
+
+\textbf{Strategic-sector adoption.} The next Joint Research Centre figures will show whether the EU's strategic sectors close the gap with the rest of the economy. Working Paper 05 predicts the gap will widen, to 3 or 4 percentage points, absent action on management time\unv \citep{tlab2026wp05}. A narrowing would count against the paper's framework; the Lab will report it either way. Watch also whether the survey begins to separate production use from support functions.
+
+\textbf{Load, queues and contracts.} Transformer lead times, grid-connection queues and the terms of the next anchor-load contracts will show whether compute keeps buying its way to the front \citep{tlab2026queue,tlab2026smelter}. Working Paper 05 expects data centres and AI to account for about 3.5 per cent of global electricity consumption by the end of 2027\unv; the IEA's next update will give a sourced figure. In hot markets, watch for the first tariffs that price data-centre load at the system peak \citep{tlab2026hot}.
+
+\textbf{Rails and their governance.} India's Reserve Bank decision on agentic payments, the governance of Kenya's shared battery standard as it grows past its first few dozen stations, and the first allocations under Kenya's carbon transfer cap will all be decided in 2027 \citep{tlab2026agent,tlab2026pen,tlab2026counted}. Each will show whether a shared rail acquires shared rules before it acquires a dominant user.
+
+\textbf{Who is online.} The 2026 values of the World Bank's connectivity indicators, released during 2027, will show whether sub-Saharan Africa's offline population has begun to fall in absolute terms, whether fixed broadband rises above one subscription per 100 people, and whether new household surveys fill the gaps in sex-disaggregated data \citep{worldbank2026wdi}. The Lab will also follow its own cases: Motopedia's results in February 2027, the Indonesian community groups from the first FOLU phases, and the Reef Support monitoring as it travels to new sites \citep{tlab2026motopedia,tlab2026counted,tlab2026reef}.
+
+\begin{ritasums}[2027 watch list]{p{4.4cm} p{4.5cm} p{4.6cm}}{Transitions Lab; \textsuperscript{\textdagger} Working Paper 05 expectations \citep{tlab2026wp05}.}
+\ritasumhead{Question} & \ritasumhead{Number or decision} & \ritasumhead{What would count as progress} \\ \midrule
+AI Act high-risk rules & August 2027, or Omnibus delay & Standards and notified bodies in place \\
+EU strategic-sector AI use & 18\% against 20\% (2025) & Gap closes, with production use reported \\
+Data-centre electricity & about 485 TWh (2025) & Peak share published; system conditions in contracts \\
+Sub-Saharan Africa offline & 815 million (2025) & Falls in absolute terms \\
+Fixed broadband, sub-Saharan Africa & 1.0 per 100 (2025) & Above 1.5 per 100 \\
+Agentic payments in India & Reserve Bank decision & Liability and log access defined before launch \\
+Kenya swap standard & about 35 stations & Published change procedure \\
+Strategic-sector gap, WP05 forecast & widens to 3 to 4 points\textsuperscript{\textdagger} & Lab reports the result either way \\
+\end{ritasums}
