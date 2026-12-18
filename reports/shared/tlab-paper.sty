@@ -307,10 +307,16 @@
 \newcommand{\ritaphoto}[2]{\begin{figure}[!htbp]\noindent\begin{minipage}{\linewidth}\includegraphics[width=0.75\linewidth]{#1}\rita@photocap{#2 Photo: field research, Nairobi, 2026.}\end{minipage}\end{figure}}
 
 % chapter-opening photo rows (not floats): set straight after \ritatakeaway
-\newcommand{\rita@ph}[3]{\begin{minipage}[t]{#1}\includegraphics[width=\linewidth]{#2}\par\vspace{1mm}{\sffamily\scriptsize\itshape\color{ritamute}\raggedright #3\par}\end{minipage}}
+% photos in a row are cropped to one shape (centre crop, 3:2) so every photo in a row has the same height
+\newsavebox{\rita@phbox}\newlength{\rita@phw}\newlength{\rita@phh}
+\newcommand{\rita@cover}[2]{\setlength{\rita@phw}{\linewidth}\setlength{\rita@phh}{0.6667\linewidth}%
+  \sbox{\rita@phbox}{\includegraphics[height=\rita@phh]{#2}}%
+  \ifdim\wd\rita@phbox<\rita@phw\sbox{\rita@phbox}{\includegraphics[width=\rita@phw]{#2}}\fi
+  \begin{tikzpicture}\clip (0,0) rectangle (\rita@phw,\rita@phh);\node[inner sep=0pt,anchor=center] at (0.5\rita@phw,0.5\rita@phh) {\usebox{\rita@phbox}};\end{tikzpicture}}
+\newcommand{\rita@ph}[3]{\begin{minipage}[t]{#1}\rita@cover{}{#2}\par\vspace{1mm}{\sffamily\scriptsize\itshape\color{ritamute}\raggedright #3\par}\end{minipage}}
 \newcommand{\ritaphotostwo}[4]{\par\vspace{1mm}\noindent\rita@ph{0.49\linewidth}{#1}{#2}\hfill\rita@ph{0.49\linewidth}{#3}{#4}\par\vspace{1mm}{\sffamily\scriptsize\color{ritamute}Photos: field research, Nairobi, 2026\par}\vspace{4mm}}
 \newcommand{\ritaphotosthree}[6]{\par\vspace{1mm}\noindent\rita@ph{0.32\linewidth}{#1}{#2}\hfill\rita@ph{0.32\linewidth}{#3}{#4}\hfill\rita@ph{0.32\linewidth}{#5}{#6}\par\vspace{1mm}{\sffamily\scriptsize\color{ritamute}Photos: field research, Nairobi, 2026\par}\vspace{4mm}}
-\newcommand{\ritaphotoone}[2]{\par\vspace{1mm}\noindent\rita@ph{\linewidth}{#1}{#2 Photo: field research, Nairobi, 2026.}\par\vspace{4mm}}
+\newcommand{\ritaphotoone}[2]{\par\vspace{1mm}\noindent\begin{minipage}[t]{\linewidth}\includegraphics[width=\linewidth]{#1}\rita@photocap{#2 Photo: field research, Nairobi, 2026.}\end{minipage}\par\vspace{4mm}}
 
 % stock photos with their own credit line
 % \tlabphotostwo{a.jpg}{Caption A}{b.jpg}{Caption B}{Photos: ...}
