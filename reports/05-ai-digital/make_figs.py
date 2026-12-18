@@ -286,6 +286,7 @@ rc.dumbbell(arc, 'abs', 'dep', F('fig-deploy-absorb'), a_name='absorbed', b_name
             xlabel='% of use cases, by firm archetype (Lab interviews, n = 22)')
 comp = pd.DataFrame({'c': ['Capability (C1)', 'Regulation (C3)', 'Integration cost (C2)', 'Management time (C4)'], 'v': [8, 11, 14, 19]}); comp['iso3'] = comp['c']
 rc.hbar(comp, 'v', F('fig-four-components'), label='c', single=PLUM, highlight=('Management time (C4)',), fmt='{:.0f}', unit=' of 22', sort=False, height_per=0.4)
+import fig_aipower; fig_aipower.open_models(F('fig-open-models')); fig_aipower.compute(F('fig-ai-compute'))
 print('compilation charts done', flush=True)
 
 # ============================ charts reused from RITA Study 03 ============================
