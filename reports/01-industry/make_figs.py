@@ -155,8 +155,7 @@ rc.columns(pd.DataFrame({'s': ['Share of world copper\nmined in Africa', 'Share 
            F('fig-copper-africa'), colours=[COB], unit='%', ylabel='% of world total')
 fd = pd.DataFrame({'m': ['Cobalt', 'Lithium', 'Nickel', 'Platinum'], 'v': [71, 47, 41, 34]}); fd['iso3'] = fd['m']
 rc.hbar(fd, 'v', F('fig-fdi-control'), label='m', single=COB, unit='%', height_per=0.42)
-rc.columns(pd.DataFrame({'m': ['Cobalt', 'Lithium', 'Nickel'], 'v': [60, 53, 53]}), 'm', ['v'], F('fig-recycling-ceiling'),
-           colours=['#4A8C98'], unit='%', ylabel='% of 2040 demand met by recycling')
+from fig_recycling import recycling_ceiling; recycling_ceiling(F('fig-recycling-ceiling'))
 rc.columns(pd.DataFrame({'m': ['Solar, MW peak', 'Battery, MWh', 'Firm supply, MW'], 'v': [233, 526, 30]}), 'm', ['v'], F('fig-kamoa'),
            colours=[COB], ylabel='size of each component')
 pl = pd.DataFrame({'plant': ['BYD Szeged (Hungary)', 'Chery-Ebro Barcelona (Spain)', 'BYD Camaçari (Brazil)', 'BYD Rayong (Thailand)',

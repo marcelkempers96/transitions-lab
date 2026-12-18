@@ -1,4 +1,4 @@
-m,v
-Cobalt,60
-Lithium,53
-Nickel,53
+mineral,recycled_ceiling_pct,still_mined_pct
+Cobalt,60,40
+Lithium,53,47
+Nickel,53,47
