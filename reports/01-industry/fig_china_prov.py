@@ -57,7 +57,7 @@ def _panel(ax, paths, share, colours, bins, title, top=3):
     ax.set_title(title, loc='left', fontsize=7.6, fontweight='bold', color=rc.INK, pad=1)
 
 
-def provinces(out):
+def provinces(out, ncols=3, specs_idx=None):
     d = pd.read_csv(os.path.join(HERE, 'data', 'china_provinces_2023.csv')).set_index('province')
     paths = _paths()
     specs = [('industry_va_100m_yuan', 'Industrial value added', '#B4552F'),
@@ -66,20 +66,23 @@ def provinces(out):
              ('mobile_phones_10k', 'Mobile phones', '#3F7A62'),
              ('microcomputers_10k', 'Computers', '#6B3F87'),
              ('integrated_circuits_100m', 'Integrated circuits (chips)', '#C99531')]
+    if specs_idx: specs = [specs[i] for i in specs_idx]
     bins = [0, 2, 5, 10, 20, 100]
-    fig, axes = plt.subplots(2, 3, figsize=(rc.W, 3.75))
+    nrows = -(-len(specs) // ncols)
+    fig, axes = plt.subplots(nrows, ncols, figsize=(rc.W, 3.75 if ncols == 3 else 1.95 * nrows + 0.3))
+    axes = np.atleast_1d(axes)
     shares = {}
     for ax, (k, t, c) in zip(axes.flat, specs):
         s = d[k] / d[k].sum() * 100; shares[t] = s.round(1)
         cols = [rc.tint(c, f) for f in (0.85, 0.65, 0.42, 0.18)] + [c]
         _panel(ax, paths, s, cols, bins, t)
     # shared legend
-    lg = fig.add_axes([0.02, 0.0, 0.6, 0.05]); lg.axis('off'); lg.set_xlim(0, 1); lg.set_ylim(0, 1)
+    lg = fig.add_axes([0.02, 0.0, 0.75, 0.05]); lg.axis('off'); lg.set_xlim(0, 1); lg.set_ylim(0, 1)
     lg.text(0, 0.5, 'SHARE OF CHINA\'S OUTPUT, 2023', family=rc.MONO, fontsize=6.0, color='#45433F', va='center')
     labs = ['<2%', '2-5%', '5-10%', '10-20%', '20%+']
     for i, l in enumerate(labs):
-        lg.add_patch(Rectangle((0.42 + i * 0.115, 0.15), 0.03, 0.7, facecolor=rc.tint('#6E6658', [0.85, 0.65, 0.42, 0.18, 0][i]), edgecolor='none'))
-        lg.text(0.42 + i * 0.115 + 0.037, 0.5, l, fontsize=6.0, va='center', color=rc.INK)
-    fig.subplots_adjust(left=0.0, right=1.0, top=0.95, bottom=0.07, wspace=0.02, hspace=0.12)
+        lg.add_patch(Rectangle((0.36 + i * 0.12, 0.15), 0.03, 0.7, facecolor=rc.tint('#6E6658', [0.85, 0.65, 0.42, 0.18, 0][i]), edgecolor='none'))
+        lg.text(0.36 + i * 0.12 + 0.037, 0.5, l, fontsize=6.0, va='center', color=rc.INK)
+    fig.subplots_adjust(left=0.0, right=1.0, top=0.95 if ncols == 3 else 1 - 0.1 / fig.get_figheight(), bottom=0.07 if ncols == 3 else 0.16 / fig.get_figheight(), wspace=0.02, hspace=0.12)
     rc.save(fig, pd.DataFrame(shares).reset_index().rename(columns={'index': 'province'}), out)
     return shares
