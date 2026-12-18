@@ -221,3 +221,7 @@ for d, figs in reuse.items():
             if os.path.exists(srcf): shutil.copy(srcf, F(pre[d] + f + ext))
             elif ext == '.pdf': print('MISSING', srcf)
 print('rita charts copied', flush=True)
+
+# ============================ global-balance additions (ASEAN, Asia, Latin America, Caribbean, Europe, North America) ============================
+import fig_balance; fig_balance.build(F)
+print("balance charts done", flush=True)

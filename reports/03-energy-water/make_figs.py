@@ -238,3 +238,6 @@ for d, figs in reuse.items():
 print('rita charts copied', flush=True)
 
 import fig_growth; fig_growth.growth(F('fig-elec-growth'))
+
+# charts and maps added for global balance (Asia, Latin America and the Caribbean, Europe, North America)
+import fig_balance

@@ -1,0 +1,70 @@
+key,kind,scope,section,title
+access-asia,graph,Asia,access,Access in Asia
+access-lac,graph,Latin America & Caribbean,access,Access in Latin America and the Caribbean
+without-outside,graph,Global,access,People without electricity outside Africa
+cooking-asia,graph,Asia,cooking,Clean cooking in Asia
+cooking-trend,graph,Asia,cooking,Clean cooking since 2000
+cooking-lac,graph,Latin America & Caribbean,cooking,Clean cooking in Latin America and the Caribbean
+cooking-gdp,graph,Global,cooking,Clean cooking and income
+cooking-people,graph,Global,cooking,People without clean cooking
+ws-europe,graph,Europe,renewables,Wind and solar in Europe
+ws-asia,graph,Asia,renewables,Wind and solar in Asia
+ws-lac,graph,Latin America & Caribbean,renewables,Wind and solar in Latin America
+mix-chile,graph,Latin America & Caribbean,renewables,Chile's generation
+mix-brazil,graph,Latin America & Caribbean,renewables,Brazil's generation
+hydro-lac,graph,Latin America & Caribbean,renewables,Hydro in Latin America
+ws-twh,graph,Global,renewables,"Wind and solar output, four economies"
+mix-china,graph,Asia,renewables,China's generation
+mix-india,graph,Asia,renewables,India's generation
+coal-asia,graph,Asia,renewables,Coal in Asian electricity
+coal-twh,graph,Global,renewables,Coal power since 2000
+mix-us,graph,North America,renewables,The United States' generation
+mix-eu,graph,Europe,renewables,The European Union's generation
+carbon-europe,graph,Europe,renewables,Carbon intensity in Europe
+carbon-world,graph,Global,renewables,Carbon intensity of electricity
+solar-change,graph,Global,renewables,Solar share since 2015
+asean-ws,graph,Asia,renewables,Wind and solar in ASEAN
+caribbean-oil,graph,Latin America & Caribbean,renewables,Oil in Caribbean electricity
+caribbean-re,graph,Latin America & Caribbean,renewables,Renewables in Caribbean electricity
+caribbean-kwh,graph,Latin America & Caribbean,access,Electricity per person in the Caribbean
+access-ur-world,graph,Global,access,Town and village outside Africa
+kwh-world,graph,Global,access,Electricity per person
+losses-world,graph,Global,grids,Grid losses outside Africa
+demand-growth,graph,Global,utilities,Growth in electricity demand
+re-vs-kwh,graph,Global,utilities,Renewables and electricity use
+energy-intensity,graph,Global,utilities,Energy per unit of output
+outages-asia,graph,Asia,outages,Firms and outages in Asia
+outages-lac,graph,Latin America & Caribbean,outages,Firms and outages in Latin America
+water-asia,graph,Asia,water,Basic water in Asia
+water-lac,graph,Latin America & Caribbean,water,Basic water in Latin America
+sanitation-asia,graph,Asia,water,Sanitation in Asia
+sanitation-lac,graph,Latin America & Caribbean,water,Sanitation in Latin America
+water-ur-world,graph,Global,water,Town and village water outside Africa
+water-trend,graph,Global,water,Basic water since 2000
+water-caribbean,graph,Latin America & Caribbean,water,Basic water in the Caribbean
+stress-asia,graph,Middle East/Central Asia,stress,Water stress in Asia
+stress-west,graph,Global,stress,Water stress in Europe and the Americas
+freshwater-lac,graph,Latin America & Caribbean,stress,Freshwater per person in the Americas
+lending-world,graph,Global,finance,Lending rates outside Africa
+fuel-imports-world,graph,Global,finance,Fuel import dependence outside Africa
+re-final-world,graph,Global,finance,Renewables in final energy
+mix-indonesia,graph,Asia,renewables,Indonesia's generation
+mix-vietnam,graph,Asia,renewables,Vietnam's generation
+mix-mexico,graph,Latin America & Caribbean,renewables,Mexico's generation
+mix-germany,graph,Europe,renewables,Germany's generation
+mix-pakistan,graph,Asia,renewables,Pakistan's generation
+mix-philippines,graph,Asia,renewables,Philippine generation
+mix-japan,graph,Asia,renewables,Japan's generation
+mix-colombia,graph,Latin America & Caribbean,renewables,Colombia's generation
+mix-thailand,graph,Asia,renewables,Thailand's generation
+map-cooking,map,Asia,cooking,Maps: clean cooking in Asia and the Americas
+map-cooking,map,Latin America & Caribbean,cooking,Maps: clean cooking in Asia and the Americas
+map-cooking,map,Latin America & Caribbean,cooking,Maps: clean cooking in Asia and the Americas
+map-ws,map,Europe,renewables,"Maps: wind and solar in Europe, North America and Asia"
+map-ws,map,North America,renewables,"Maps: wind and solar in Europe, North America and Asia"
+map-ws,map,Asia,renewables,"Maps: wind and solar in Europe, North America and Asia"
+map-caribbean-oil,map,Latin America & Caribbean,renewables,Map: oil in Caribbean electricity
+map-hydro-lac,map,Latin America & Caribbean,renewables,Map: hydro in Latin America
+map-stress,map,Asia,stress,"Maps: water stress in Asia, Europe and Latin America"
+map-stress,map,Europe,stress,"Maps: water stress in Asia, Europe and Latin America"
+map-stress,map,Latin America & Caribbean,stress,"Maps: water stress in Asia, Europe and Latin America"

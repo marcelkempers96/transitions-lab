@@ -205,3 +205,48 @@ for f in ['case-pyropower-kiln-demo', 'case-pyropower-village-meeting', 'case-py
           'case-reef-support-coral-work', 'case-reef-support-mou', 'case-reef-support-amba', 'case-reef-support-data-layers']:
     if os.path.exists(os.path.join(IMG, f + '.jpg')): shutil.copy(os.path.join(IMG, f + '.jpg'), F('photo-' + f + '.jpg'))
 print('done')
+
+# ============================ balance additions: Asia, ASEAN, Latin America, Caribbean, Europe, North America ============================
+print('balance additions start', flush=True)
+FOC = ('IDN', 'VNM', 'IND', 'BRA', 'HTI', 'USA', 'NLD')
+emp_ = emp; 
+region_grid = __import__('regionmap').region_grid
+import regionmap as gm
+gm.region_grid(yld, F('fig-grid-yield-asia'), ['asia', 'asean'], [0, 3000, 4500, 6000, 8000, 40000], SUNS,
+               'CEREAL YIELD, KG PER HECTARE, LATEST YEAR', lambda v: f'{v/1000:g}k' if v < 40000 else '', 'NO DATA', titles=['South and East Asia', 'South-East Asia'], focus=('IDN', 'VNM', 'IND', 'CHN'))
+gm.region_grid(emp, F('fig-grid-employment-asia'), ['asia', 'asean'], [0, 10, 20, 30, 45, 100], SUNS,
+               'EMPLOYMENT IN AGRICULTURE, % OF ALL JOBS, LATEST YEAR', lambda v: f'{v:g}', 'NO DATA', titles=['South and East Asia', 'South-East Asia'], focus=('IDN', 'VNM', 'IND', 'CHN'))
+gm.region_grid(fim, F('fig-grid-food-imports-latam'), ['latam', 'caribbean'], [0, 8, 12, 16, 20, 100], CORALS,
+               'FOOD, % OF MERCHANDISE IMPORTS, LATEST YEAR', lambda v: f'{v:g}', 'NO DATA', titles=['Latin America', 'Central America and Caribbean'], focus=('BRA', 'HTI', 'CUB', 'JAM'))
+gm.region_grid(fchg, F('fig-grid-forest-latam'), ['latam', 'caribbean'], [-30, -5, -1, 1, 5, 30],
+               ['#7A3218', '#D58A6A', '#E4E2DC', '#86B09A', '#1D6B55'], 'CHANGE IN FOREST SHARE OF LAND, PERCENTAGE POINTS, 2000 TO 2024',
+               lambda v: f'{v:+g}' if v else '0', 'NO DATA', titles=['Latin America', 'Central America and Caribbean'], focus=('BRA', 'PRY', 'BOL', 'HTI'))
+gm.region_grid(fert, F('fig-grid-fert-europe-namerica'), ['europe', 'namerica'], [0, 50, 100, 150, 250, 5000], BLUES,
+               'KG PER HECTARE OF ARABLE LAND, LATEST YEAR', lambda v: f'{v:g}' if v < 5000 else '', 'NO DATA', titles=['Europe', 'North America'], focus=('NLD', 'USA', 'FRA'))
+
+# graphs
+CY = {'VNM': 'Vietnam', 'IDN': 'Indonesia', 'THA': 'Thailand', 'PHL': 'Philippines', 'IND': 'India', 'CHN': 'China'}
+cy = rc.wb('AG.YLD.CREL.KG', list(CY), start=1961, end=2024); cy = cy[cy.year >= 1990].copy(); cy['name'] = cy.iso3.map(CY); cy['t'] = cy['value'] / 1000
+rc.lines(cy, 'year', 't', 'name', F('fig-yield-asia'), highlight=('Vietnam', 'Indonesia', 'India', 'China'),
+         colours={'Vietnam': '#3E5BA9', 'Indonesia': '#B4552F', 'India': '#7FA33B', 'China': INK, 'Thailand': '#8A877F', 'Philippines': '#6B3F87'},
+         ylabel='tonnes per hectare', fmt='{:.1f}', unit=' t')
+
+fc = ['CHN', 'IND', 'IDN', 'VNM', 'BGD', 'BRA', 'COL', 'ARG', 'MEX', 'USA', 'NLD', 'FRA', 'DEU', 'KEN', 'NGA', 'ETH', 'EGY', 'BOL', 'CAN']
+fb = fertd[fertd.iso3.isin(fc)].copy(); fb['country'] = fb['country'].replace({'World': 'World'})
+rc.hbar(fb, 'value', F('fig-fert-countries'), highlight=('IDN', 'BRA', 'ARG', 'USA', 'KEN'), fmt='{:.0f}', unit=' kg', height_per=0.2)
+
+jg = pd.DataFrame({'iso3': ['IDN', 'VNM', 'PHL', 'IND', 'CHN', 'BGD', 'BRA', 'ARG', 'COL', 'MEX', 'GTM', 'HTI', 'USA', 'FRA', 'POL']})
+jg['emp'] = jg.iso3.map(emp); jg['va'] = jg.iso3.map(va); jg = jg.merge(names, on='iso3').dropna()
+rc.dumbbell(jg, 'va', 'emp', F('fig-jobs-vs-gdp-world'), a_name='share of GDP', b_name='share of jobs', a_col=GREY, b_col=SUN,
+            unit='%', highlight=('IDN', 'BRA', 'HTI'), xlabel='per cent')
+
+cc = ['HTI', 'CUB', 'JAM', 'DOM', 'TTO', 'BRB', 'GTM', 'HND', 'SLV', 'NIC', 'PAN', 'CRI', 'BRA', 'ARG', 'MEX', 'COL', 'PER']
+fl = fim_d = rc.wb('TM.VAL.FOOD.ZS.UN', ALL, mrnev=1); fl = fl[fl.iso3.isin(cc)].copy()
+rc.hbar(fl, 'value', F('fig-food-imports-latam'), highlight=('HTI', 'JAM', 'BRA'), fmt='{:.0f}', unit='%', height_per=0.2)
+
+lc = ['BOL', 'PRY', 'BRA', 'COL', 'PER', 'IDN', 'MYS', 'MMR', 'KHM', 'PHL', 'VNM', 'THA', 'IND', 'CHN', 'USA', 'ARG', 'MEX', 'COD', 'KEN']
+lcd = pd.DataFrame({'iso3': lc, 'v': [luc.get(i) for i in lc]}).dropna()
+lcd['country'] = lcd.iso3.map(lambda i: rc.wb('AG.YLD.CREL.KG', ALL, mrnev=1).set_index('iso3').country.get(i, i)) if False else lcd.iso3
+nm = dict(zip(names.iso3, names.country)); lcd['country'] = lcd.iso3.map(nm)
+rc.hbar(lcd, 'v', F('fig-luc-percap'), highlight=('BOL', 'BRA', 'IDN', 'KEN'), fmt='{:.1f}', unit=' t', height_per=0.2)
+print(lcd.sort_values('v').to_string()); print('balance done')

@@ -1,0 +1,13 @@
+iso3,country,year,value,indicator,source,url,region
+MMR,Myanmar (2020),2020,45.4477005,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+LAO,Lao PDR (2024),2024,65.59269714,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+PHL,Philippines (2024),2024,67.26300914,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+KHM,Cambodia (2024),2024,68.47530365,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+IND,India (2025),2025,70.0,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia
+IDN,Indonesia (2025),2025,77.63236222,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia
+VNM,Vietnam (2025),2025,87.12,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia
+CHN,China (2025),2025,91.8,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia
+THA,Thailand (2025),2025,92.2589385,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia
+BRN,Brunei Darussalam (2024),2024,96.29828801,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+SGP,Singapore (2025),2025,97.36776388,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Other
+MYS,Malaysia (2025),2025,98.28006046,Individuals using the Internet (% of population),"World Bank, World Development Indicators (IT.NET.USER.ZS), accessed December 2026",https://data.worldbank.org/indicator/IT.NET.USER.ZS,Asia

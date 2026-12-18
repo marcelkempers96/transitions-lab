@@ -1,0 +1,3732 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{mktcleantechnica2026ken}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {CleanTechnica}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{9}
+      \field{month}{2}
+      \field{note}{Citing KNBS and NTSA data}
+      \field{title}{Electric Motorcycles Reach 15.3\% Market Share of New Registrations in {Kenya} in 2025}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2026/02/09/electric-motorcycles-reach-15-3-market-share-of-new-registrations-in-kenya-in-2025/
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2026/02/09/electric-motorcycles-reach-15-3-market-share-of-new-registrations-in-kenya-in-2025/
+      \endverb
+    \endentry
+    \entry{smev2026}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=d7f59a4a829d623ff637e5a33214c20d}{%
+           family={{SMEV}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{d7f59a4a829d623ff637e5a33214c20d}
+      \strng{fullhash}{d7f59a4a829d623ff637e5a33214c20d}
+      \strng{bibnamehash}{d7f59a4a829d623ff637e5a33214c20d}
+      \strng{authorbibnamehash}{d7f59a4a829d623ff637e5a33214c20d}
+      \strng{authornamehash}{d7f59a4a829d623ff637e5a33214c20d}
+      \strng{authorfullhash}{d7f59a4a829d623ff637e5a33214c20d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Society of Manufacturers of Electric Vehicles, India. Awaiting verification}
+      \field{title}{Monthly electric two-wheeler registrations, {January} to {November} 2026}
+      \field{year}{2026}
+    \endentry
+    \entry{caam2026}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=f536420d0fc523709a06973a3595096c}{%
+           family={{CAAM}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{f536420d0fc523709a06973a3595096c}
+      \strng{fullhash}{f536420d0fc523709a06973a3595096c}
+      \strng{bibnamehash}{f536420d0fc523709a06973a3595096c}
+      \strng{authorbibnamehash}{f536420d0fc523709a06973a3595096c}
+      \strng{authornamehash}{f536420d0fc523709a06973a3595096c}
+      \strng{authorfullhash}{f536420d0fc523709a06973a3595096c}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{China Association of Automobile Manufacturers. Awaiting verification}
+      \field{title}{New-energy vehicle production and sales statistics, {January} to {November} 2026}
+      \field{year}{2026}
+    \endentry
+    \entry{acem2026}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=c73aa2cae91b9b9c2e89659218a195a7}{%
+           family={{ACEM}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \strng{fullhash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \strng{bibnamehash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \strng{authorbibnamehash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \strng{authornamehash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \strng{authorfullhash}{c73aa2cae91b9b9c2e89659218a195a7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{With Eurostat. Awaiting verification}
+      \field{title}{Mopeds and motorcycles: new registrations, {EU}-27, 2020 to 2025}
+      \field{year}{2026}
+    \endentry
+    \entry{tlab2026e2w}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=2e6b40e8e9c90cd490f7db12a3ac1d07}{%
+           family={{Transitions Lab}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{fullhash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{bibnamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authorbibnamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authornamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authorfullhash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Internal compilation of operator, industry and press figures. Awaiting verification against primary sources}
+      \field{title}{Electric two-wheeler market dataset, 2026}
+      \field{year}{2026}
+    \endentry
+    \entry{worldbank2026wdi}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {The World Bank}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Indicators EG.ELC.ACCS.ZS, EG.ELC.ACCS.UR.ZS, EG.ELC.ACCS.RU.ZS, NY.GDP.PCAP.KD, SP.URB.GROW, SP.URB.TOTL.IN.ZS and SP.POP.TOTL, retrieved through api.worldbank.org}
+      \field{title}{World Development Indicators}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
+      \endverb
+      \verb{url}
+      \verb https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
+      \endverb
+    \endentry
+    \entry{owid2026energy}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=22cedbc6ccd49ddd3c4d8067a0fae65e}{%
+           family={{Our World in Data}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Global Change Data Lab}%
+      }
+      \strng{namehash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \strng{fullhash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \strng{bibnamehash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \strng{authorbibnamehash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \strng{authornamehash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \strng{authorfullhash}{22cedbc6ccd49ddd3c4d8067a0fae65e}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Energy dataset: Electricity mix and carbon intensity of electricity, based on {Ember} and the {Energy Institute} Statistical Review of World Energy}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/owid/energy-data
+      \endverb
+      \verb{url}
+      \verb https://github.com/owid/energy-data
+      \endverb
+    \endentry
+    \entry{naturalearth2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=c00bd14e55353fa4dd3797b39a37e922}{%
+           family={{Natural Earth}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Natural Earth}%
+      }
+      \strng{namehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{fullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{bibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorbibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authornamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorfullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Cultural vectors, version 5: Admin 0 -- Countries (1:50m); Roads, Populated Places and Ports (1:10m)}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.naturalearthdata.com/downloads/
+      \endverb
+      \verb{url}
+      \verb https://www.naturalearthdata.com/downloads/
+      \endverb
+    \endentry
+    \entry{mktchambers2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=1e8fcea8325119534741d9d3316825ac}{%
+           family={{Chambers and Partners}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{1e8fcea8325119534741d9d3316825ac}
+      \strng{fullhash}{1e8fcea8325119534741d9d3316825ac}
+      \strng{bibnamehash}{1e8fcea8325119534741d9d3316825ac}
+      \strng{authorbibnamehash}{1e8fcea8325119534741d9d3316825ac}
+      \strng{authornamehash}{1e8fcea8325119534741d9d3316825ac}
+      \strng{authorfullhash}{1e8fcea8325119534741d9d3316825ac}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Reports IEA Global EV Outlook 2026: more than 30,000 electric two-wheeler sales in Uganda in 2025}
+      \field{title}{State of e-Mobility in {Africa}: Mapping the Transition}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://chambers.com/articles/state-of-e-mobility-in-africa-mapping-the-transition
+      \endverb
+      \verb{url}
+      \verb https://chambers.com/articles/state-of-e-mobility-in-africa-mapping-the-transition
+      \endverb
+    \endentry
+    \entry{kempers2026}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=6f5707165224c06cfbaada5551c39559}{%
+           family={Kempers},
+           familyi={K\bibinitperiod},
+           given={Marcel},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Delft University of Technology}%
+      }
+      \strng{namehash}{6f5707165224c06cfbaada5551c39559}
+      \strng{fullhash}{6f5707165224c06cfbaada5551c39559}
+      \strng{bibnamehash}{6f5707165224c06cfbaada5551c39559}
+      \strng{authorbibnamehash}{6f5707165224c06cfbaada5551c39559}
+      \strng{authornamehash}{6f5707165224c06cfbaada5551c39559}
+      \strng{authorfullhash}{6f5707165224c06cfbaada5551c39559}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Being a boda isn't easy: Navigating legacy infrastructure and lock-in in electric mobility transitions. {The} case of {Roam} in {Kenya}}
+      \field{type}{Master's thesis}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://repository.tudelft.nl/record/uuid:dfa4fc5c-81c4-43a2-a7a0-0c9ee494a7d1
+      \endverb
+      \verb{url}
+      \verb https://repository.tudelft.nl/record/uuid:dfa4fc5c-81c4-43a2-a7a0-0c9ee494a7d1
+      \endverb
+    \endentry
+    \entry{mktgpp2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=c557960c478b602cafbb974d9cc75bde}{%
+           family={{GlobalPetrolPrices.com}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{c557960c478b602cafbb974d9cc75bde}
+      \strng{fullhash}{c557960c478b602cafbb974d9cc75bde}
+      \strng{bibnamehash}{c557960c478b602cafbb974d9cc75bde}
+      \strng{authorbibnamehash}{c557960c478b602cafbb974d9cc75bde}
+      \strng{authornamehash}{c557960c478b602cafbb974d9cc75bde}
+      \strng{authorfullhash}{c557960c478b602cafbb974d9cc75bde}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Latest country updates 2025 to 2026, for example Kenya gasoline USD 1.736 per litre (9 November 2026) and business electricity USD 0.168 per kWh (1 March 2026). Angola business tariff AOA 9.64 per kWh (June 2025, from IRSEA) converted at AOA 923 per US dollar (IMF)}
+      \field{title}{Gasoline prices (retail, including taxes) and electricity prices for business, by country}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.globalpetrolprices.com/
+      \endverb
+      \verb{url}
+      \verb https://www.globalpetrolprices.com/
+      \endverb
+    \endentry
+    \entry{mktwbes2022}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{World Bank API source 13, last updated 25 March 2022}
+      \field{title}{Enterprise Surveys Indicators: Number of Electrical Outages in a Typical Month ({IC.FRM.INFRA.IN2})}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.enterprisesurveys.org/en/data
+      \endverb
+      \verb{url}
+      \verb https://www.enterprisesurveys.org/en/data
+      \endverb
+    \endentry
+    \entry{mktcleantechnica2024ken}{online}{}
+      \name{author}{1}{}{%
+        {{hash=7c1bba2daea465d0721133df66413ade}{%
+           family={Remeredzai},
+           familyi={R\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {CleanTechnica}%
+      }
+      \strng{namehash}{7c1bba2daea465d0721133df66413ade}
+      \strng{fullhash}{7c1bba2daea465d0721133df66413ade}
+      \strng{bibnamehash}{7c1bba2daea465d0721133df66413ade}
+      \strng{authorbibnamehash}{7c1bba2daea465d0721133df66413ade}
+      \strng{authornamehash}{7c1bba2daea465d0721133df66413ade}
+      \strng{authorfullhash}{7c1bba2daea465d0721133df66413ade}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{month}{8}
+      \field{title}{Electric Motorcycle Sales Were Close to 4\% of All Motorcycles Sold in {Kenya} in 2023}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2024/08/23/electric-motorcycle-sales-were-close-to-4-of-all-motorcycles-sold-in-kenya-in-2023
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2024/08/23/electric-motorcycle-sales-were-close-to-4-of-all-motorcycles-sold-in-kenya-in-2023
+      \endverb
+    \endentry
+    \entry{mktcleantechnica2025ken}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {CleanTechnica}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{month}{5}
+      \field{note}{Electric count from the Electric Mobility Association of Kenya (EMAK); total from KNBS Economic Survey 2025}
+      \field{title}{7\% of All New Motorcycle Registrations in {Kenya} in 2024 Were Electric}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2025/05/23/7-of-all-new-motorcycle-registrations-in-kenya-in-2024-were-electric
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2025/05/23/7-of-all-new-motorcycle-registrations-in-kenya-in-2024-were-electric
+      \endverb
+    \endentry
+    \entry{mktmarqstatsuga}{online}{}
+      \name{author}{1}{}{%
+        {{hash=2df1ddff290374afde6cf2df2b4ca50d}{%
+           family={{MarqStats}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{fullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{bibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorbibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authornamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorfullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Uganda} Two-Wheeler Market}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://marqstats.com/reports/uganda-two-wheeler-market/
+      \endverb
+      \verb{url}
+      \verb https://marqstats.com/reports/uganda-two-wheeler-market/
+      \endverb
+    \endentry
+    \entry{mktcreamer2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f78c09273a29ad010d6fa1118378546d}{%
+           family={{Creamer Media Engineering News}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{f78c09273a29ad010d6fa1118378546d}
+      \strng{fullhash}{f78c09273a29ad010d6fa1118378546d}
+      \strng{bibnamehash}{f78c09273a29ad010d6fa1118378546d}
+      \strng{authorbibnamehash}{f78c09273a29ad010d6fa1118378546d}
+      \strng{authornamehash}{f78c09273a29ad010d6fa1118378546d}
+      \strng{authorfullhash}{f78c09273a29ad010d6fa1118378546d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{8}
+      \field{month}{8}
+      \field{note}{Association of Motorcycle Importers and Distributors (AMID) data}
+      \field{title}{Electric Motorbike Sales Growing Rapidly; Total Bike Market Could Reach 12-Year High}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://newsletter.en.creamermedia.com/article/electric-motorbike-sales-growing-rapidly-total-bike-market-could-reach-12-year-high-2025-08-08
+      \endverb
+      \verb{url}
+      \verb https://newsletter.en.creamermedia.com/article/electric-motorbike-sales-growing-rapidly-total-bike-market-could-reach-12-year-high-2025-08-08
+      \endverb
+    \endentry
+    \entry{mkttimeslive2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=39caec816d8b064a50446e519b8ad870}{%
+           family={{TimesLIVE}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{39caec816d8b064a50446e519b8ad870}
+      \strng{fullhash}{39caec816d8b064a50446e519b8ad870}
+      \strng{bibnamehash}{39caec816d8b064a50446e519b8ad870}
+      \strng{authorbibnamehash}{39caec816d8b064a50446e519b8ad870}
+      \strng{authornamehash}{39caec816d8b064a50446e519b8ad870}
+      \strng{authorfullhash}{39caec816d8b064a50446e519b8ad870}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{month}{1}
+      \field{title}{South African Motorcycle Sales Grow 20.8\% in 2024}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.timeslive.co.za/motoring/news/2025-01-23-south-african-motorcycle-sales-grow-208-in-2024/
+      \endverb
+      \verb{url}
+      \verb https://www.timeslive.co.za/motoring/news/2025-01-23-south-african-motorcycle-sales-grow-208-in-2024/
+      \endverb
+    \endentry
+    \entry{mktmarqstatsegy}{online}{}
+      \name{author}{1}{}{%
+        {{hash=2df1ddff290374afde6cf2df2b4ca50d}{%
+           family={{MarqStats}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{fullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{bibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorbibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authornamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorfullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Egypt} Two-Wheeler Market}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://marqstats.com/reports/egypt-two-wheeler-market/
+      \endverb
+      \verb{url}
+      \verb https://marqstats.com/reports/egypt-two-wheeler-market/
+      \endverb
+    \endentry
+    \entry{mktmarqstatsnga}{online}{}
+      \name{author}{1}{}{%
+        {{hash=2df1ddff290374afde6cf2df2b4ca50d}{%
+           family={{MarqStats}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{fullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{bibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorbibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authornamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorfullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \field{extraname}{3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Nigeria} Electric Motorcycle Market}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://marqstats.com/reports/nigeria-electric-motorcycle-market/
+      \endverb
+      \verb{url}
+      \verb https://marqstats.com/reports/nigeria-electric-motorcycle-market/
+      \endverb
+    \endentry
+    \entry{mktmarqstatsrwa}{online}{}
+      \name{author}{1}{}{%
+        {{hash=2df1ddff290374afde6cf2df2b4ca50d}{%
+           family={{MarqStats}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{fullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{bibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorbibnamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authornamehash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \strng{authorfullhash}{2df1ddff290374afde6cf2df2b4ca50d}
+      \field{extraname}{4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Rwanda} Two-Wheeler Market}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://marqstats.com/reports/rwanda-two-wheeler-market/
+      \endverb
+      \verb{url}
+      \verb https://marqstats.com/reports/rwanda-two-wheeler-market/
+      \endverb
+    \endentry
+    \entry{mktfundsforngos2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=11015b87da7a709c672e8bb298145beb}{%
+           family={{fundsforNGOs News}},
+           familyi={f\bibinitperiod}}}%
+      }
+      \strng{namehash}{11015b87da7a709c672e8bb298145beb}
+      \strng{fullhash}{11015b87da7a709c672e8bb298145beb}
+      \strng{bibnamehash}{11015b87da7a709c672e8bb298145beb}
+      \strng{authorbibnamehash}{11015b87da7a709c672e8bb298145beb}
+      \strng{authornamehash}{11015b87da7a709c672e8bb298145beb}
+      \strng{authorfullhash}{11015b87da7a709c672e8bb298145beb}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{6}
+      \field{title}{{Uganda} Captures 43\% of {Africa}'s Electric Motorcycle Market through Strategic Policy Support}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://news.fundsforngos.org/2026/06/10/uganda-captures-43-of-africas-electric-motorcycle-market-through-strategic-policy-support/
+      \endverb
+      \verb{url}
+      \verb https://news.fundsforngos.org/2026/06/10/uganda-captures-43-of-africas-electric-motorcycle-market-through-strategic-policy-support/
+      \endverb
+    \endentry
+    \entry{mktkenyans2026epra}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f215328b9dd944245d16a6dedfcdbdd3}{%
+           family={{Kenyans.co.ke}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \strng{fullhash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \strng{bibnamehash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \strng{authorbibnamehash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \strng{authornamehash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \strng{authorfullhash}{f215328b9dd944245d16a6dedfcdbdd3}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Proposed EPRA and UNEP e-mobility roadmap: 65 per cent of new motorcycle registrations electric by 2030, 100 per cent by 2035; not adopted}
+      \field{title}{{EPRA} Sets 2029 Timeline to Fully Shift from Petrol to Electric Motorbikes}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://kenyans.co.ke/news/130192-epra-sets-2029-timeline-fully-shift-petrol-electric-motorbikes
+      \endverb
+      \verb{url}
+      \verb https://kenyans.co.ke/news/130192-epra-sets-2029-timeline-fully-shift-petrol-electric-motorbikes
+      \endverb
+    \endentry
+    \entry{ehebrecht2018}{article}{}
+      \name{author}{3}{}{%
+        {{hash=dde7d2dab978607de3d175ec6595bb4d}{%
+           family={Ehebrecht},
+           familyi={E\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=3bb0855234c33228352e86dac26b8cc0}{%
+           family={Heinrichs},
+           familyi={H\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=fcdd5182d11599b88a54ab1f30aff533}{%
+           family={Lenz},
+           familyi={L\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6bb5dfc4e2f2ae143bcb07f51e66a2b}
+      \strng{fullhash}{0b61422bad96d13fc794aff6a119ff0c}
+      \strng{bibnamehash}{0b61422bad96d13fc794aff6a119ff0c}
+      \strng{authorbibnamehash}{0b61422bad96d13fc794aff6a119ff0c}
+      \strng{authornamehash}{b6bb5dfc4e2f2ae143bcb07f51e66a2b}
+      \strng{authorfullhash}{0b61422bad96d13fc794aff6a119ff0c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Transport Geography}
+      \field{title}{Motorcycle-taxis in sub-{Saharan} {Africa}: Current knowledge, implications for the debate on ``informal'' transport and research needs}
+      \field{volume}{69}
+      \field{year}{2018}
+      \field{pages}{242\bibrangedash 256}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.jtrangeo.2018.05.006
+      \endverb
+    \endentry
+    \entry{owino2024}{article}{}
+      \name{author}{11}{}{%
+        {{hash=0112439c9d4df2f2e13079035bb87cc8}{%
+           family={Owino},
+           familyi={O\bibinitperiod},
+           given={Fredrick},
+           giveni={F\bibinitperiod}}}%
+        {{hash=e929adb69a74a1702dd71bf5b87eafaa}{%
+           family={Peters},
+           familyi={P\bibinitperiod},
+           given={Krijn},
+           giveni={K\bibinitperiod}}}%
+        {{hash=8d27836164322f8c032efaeced2a8b0d}{%
+           family={Jenkins},
+           familyi={J\bibinitperiod},
+           given={Jack},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4b207507066a4e152ae340455f9c2793}{%
+           family={Opiyo},
+           familyi={O\bibinitperiod},
+           given={Paul\bibnamedelima Otieno},
+           giveni={P\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+        {{hash=9c5443b2a79c4f1d8b4fa656b360c817}{%
+           family={Chetto},
+           familyi={C\bibinitperiod},
+           given={Reginald},
+           giveni={R\bibinitperiod}}}%
+        {{hash=d1e52170f943ed90d42b5e00674fe562}{%
+           family={Ntramah},
+           familyi={N\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3d576fd971d4ff84cbc50af1810cba5b}{%
+           family={Mugisha},
+           familyi={M\bibinitperiod},
+           given={Marion},
+           giveni={M\bibinitperiod}}}%
+        {{hash=01c7f12606161b8e91d3158d5da7e8cb}{%
+           family={Vincent},
+           familyi={V\bibinitperiod},
+           given={James\bibnamedelimb B.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=70475a796db2db77df3e2e3622ef305a}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Ted},
+           giveni={T\bibinitperiod}}}%
+        {{hash=7428c87b5ddf161fbb2bb0542f35f66b}{%
+           family={Santos},
+           familyi={S\bibinitperiod},
+           given={Rosemarie\bibnamedelima T.},
+           giveni={R\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=3cfe1d0cc7c27d74f8875e281537718f}{%
+           family={Hayombe},
+           familyi={H\bibinitperiod},
+           given={Patrick\bibnamedelima Odhiambo},
+           giveni={P\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \strng{namehash}{f68ea06fd441c04eb743d69f1c2ed504}
+      \strng{fullhash}{7cdaee7d970a70ce9bb922b25cacabdb}
+      \strng{bibnamehash}{184ec38a675ed279eda20aba973754cc}
+      \strng{authorbibnamehash}{184ec38a675ed279eda20aba973754cc}
+      \strng{authornamehash}{f68ea06fd441c04eb743d69f1c2ed504}
+      \strng{authorfullhash}{7cdaee7d970a70ce9bb922b25cacabdb}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Urban, Planning and Transport Research}
+      \field{number}{1}
+      \field{title}{The urban motorcycle taxi sector in {Sub-Saharan Africa}: Needs, practices and equity issues}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{2354400}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1080/21650020.2024.2354400
+      \endverb
+    \endentry
+    \entry{unruh2000}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c59b8727f21cc3e3dc860e1aca93e9f2}{%
+           family={Unruh},
+           familyi={U\bibinitperiod},
+           given={Gregory\bibnamedelima C.},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \strng{namehash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \strng{fullhash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \strng{bibnamehash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \strng{authorbibnamehash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \strng{authornamehash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \strng{authorfullhash}{c59b8727f21cc3e3dc860e1aca93e9f2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energy Policy}
+      \field{number}{12}
+      \field{title}{Understanding carbon lock-in}
+      \field{volume}{28}
+      \field{year}{2000}
+      \field{pages}{817\bibrangedash 830}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1016/S0301-4215(00)00070-7
+      \endverb
+    \endentry
+    \entry{martin2023}{article}{}
+      \name{author}{4}{}{%
+        {{hash=915429beab3e7a2d79e3c691c088a2b2}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={Emilie},
+           giveni={E\bibinitperiod}}}%
+        {{hash=b94f827a198e1f53e39ba4a0f637b1bc}{%
+           family={Courtright},
+           familyi={C\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=0774b403f8092a193411a37a081112e1}{%
+           family={Nkurunziza},
+           familyi={N\bibinitperiod},
+           given={Alphonse},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8632c75ffaa140236a7d906beb539422}{%
+           family={Lah},
+           familyi={L\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{3fe1171baf049f440301cdfca5c144fa}
+      \strng{fullhash}{616317a4e251ce6b416dd8139fbe7b1c}
+      \strng{bibnamehash}{616317a4e251ce6b416dd8139fbe7b1c}
+      \strng{authorbibnamehash}{616317a4e251ce6b416dd8139fbe7b1c}
+      \strng{authornamehash}{3fe1171baf049f440301cdfca5c144fa}
+      \strng{authorfullhash}{616317a4e251ce6b416dd8139fbe7b1c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Case Studies on Transport Policy}
+      \field{title}{Motorcycle taxis in transition? {Review} of digitalization and electrification trends in selected {East African} capital cities}
+      \field{volume}{13}
+      \field{year}{2023}
+      \field{pages}{101057}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.cstp.2023.101057
+      \endverb
+    \endentry
+    \entry{lukuyu2024}{article}{}
+      \name{author}{3}{}{%
+        {{hash=e62eb52e86caead7698f097593dea7f3}{%
+           family={Lukuyu},
+           familyi={L\bibinitperiod},
+           given={June\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=d7f5bc05a4f39adc3fd7f21603cd2644}{%
+           family={Shirley},
+           familyi={S\bibinitperiod},
+           given={Rebekah\bibnamedelima G.},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=9a137088d9df3febce62082b44263ea3}{%
+           family={Taneja},
+           familyi={T\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{99bc8b4ea4c1b272d27a5ae6e650f5f7}
+      \strng{fullhash}{599d44a55c4043b4b7bd0181f0bb95b9}
+      \strng{bibnamehash}{599d44a55c4043b4b7bd0181f0bb95b9}
+      \strng{authorbibnamehash}{599d44a55c4043b4b7bd0181f0bb95b9}
+      \strng{authornamehash}{99bc8b4ea4c1b272d27a5ae6e650f5f7}
+      \strng{authorfullhash}{599d44a55c4043b4b7bd0181f0bb95b9}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Reports}
+      \field{number}{1}
+      \field{title}{Managing grid impacts from increased electric vehicle adoption in {African} cities}
+      \field{volume}{14}
+      \field{year}{2024}
+      \field{pages}{24320}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41598-024-75039-3
+      \endverb
+    \endentry
+    \entry{tlab2026ins11}{report}{}
+      \name{author}{1}{}{%
+        {{hash=2e6b40e8e9c90cd490f7db12a3ac1d07}{%
+           family={{Transitions Lab}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Transitions Lab}%
+      }
+      \strng{namehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{fullhash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{bibnamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authorbibnamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authornamehash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \strng{authorfullhash}{2e6b40e8e9c90cd490f7db12a3ac1d07}
+      \field{extraname}{2}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Awaiting verification}
+      \field{number}{11}
+      \field{title}{The {Year}-1 gap: why the switch is a cash-flow decision}
+      \field{type}{Insight}
+      \field{year}{2026}
+    \endentry
+    \entry{rita2026s02}{report}{}
+      \name{author}{1}{}{%
+        {{hash=c01344dd9ed34a7de7f2aeac92e64903}{%
+           family={{RITA Research Team}},
+           familyi={R\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \strng{fullhash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \strng{bibnamehash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \strng{authorbibnamehash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \strng{authornamehash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \strng{authorfullhash}{c01344dd9ed34a7de7f2aeac92e64903}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{02}
+      \field{title}{Powering {Africa's} two-wheeler economy: Electric motorcycles, informal work and the green mobility transition: evidence from {Kenya}}
+      \field{type}{RITA Study}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/research/white-papers/review/bounded-leapfrogging-electrifying-africas-two-wheelers/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/research/white-papers/review/bounded-leapfrogging-electrifying-africas-two-wheelers/
+      \endverb
+    \endentry
+    \entry{spiro2026q3}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=25c791b50faffcbaf83d9e6b23e83e01}{%
+           family={{Spiro}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{fullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{bibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorbibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authornamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorfullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Company figures. Awaiting verification}
+      \field{title}{Africa mobility update, {Q3} 2026}
+      \field{year}{2026}
+    \endentry
+    \entry{ampersand2026}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=42d346f22274dcff52c108f28d8ac897}{%
+           family={{Ampersand}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{42d346f22274dcff52c108f28d8ac897}
+      \strng{fullhash}{42d346f22274dcff52c108f28d8ac897}
+      \strng{bibnamehash}{42d346f22274dcff52c108f28d8ac897}
+      \strng{authorbibnamehash}{42d346f22274dcff52c108f28d8ac897}
+      \strng{authornamehash}{42d346f22274dcff52c108f28d8ac897}
+      \strng{authorfullhash}{42d346f22274dcff52c108f28d8ac897}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Company figures. Awaiting verification}
+      \field{title}{Battery-swap network, {December} 2026 figures}
+      \field{year}{2026}
+    \endentry
+    \entry{spiroinfrahub}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0b9c9f6787cb73e45695d51e696278c4}{%
+           family={{Infrahub Africa}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{0b9c9f6787cb73e45695d51e696278c4}
+      \strng{fullhash}{0b9c9f6787cb73e45695d51e696278c4}
+      \strng{bibnamehash}{0b9c9f6787cb73e45695d51e696278c4}
+      \strng{authorbibnamehash}{0b9c9f6787cb73e45695d51e696278c4}
+      \strng{authornamehash}{0b9c9f6787cb73e45695d51e696278c4}
+      \strng{authorfullhash}{0b9c9f6787cb73e45695d51e696278c4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Spiro e-mobility: {Benin}, {Togo}, {Rwanda}, {Nigeria}, {Kenya}, {Uganda}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.infrahub.africa/case-studies/spiro-e-mobility
+      \endverb
+      \verb{url}
+      \verb https://www.infrahub.africa/case-studies/spiro-e-mobility
+      \endverb
+    \endentry
+    \entry{spirosemafor2026a}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c8fb4901724ed8de116f87263feb8f4b}{%
+           family={{Semafor}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{fullhash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{bibnamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authorbibnamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authornamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authorfullhash}{c8fb4901724ed8de116f87263feb8f4b}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{month}{2}
+      \field{title}{Spiro fuels electric vehicle expansion in {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.semafor.com/article/02/25/2026/spiro-fuels-electric-vehicle-expansion-in-africa
+      \endverb
+      \verb{url}
+      \verb https://www.semafor.com/article/02/25/2026/spiro-fuels-electric-vehicle-expansion-in-africa
+      \endverb
+    \endentry
+    \entry{spirofrance2022}{online}{}
+      \name{author}{1}{}{%
+        {{hash=4871dc81352a90e36ac59ff887079f03}{%
+           family={{France 24}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{4871dc81352a90e36ac59ff887079f03}
+      \strng{fullhash}{4871dc81352a90e36ac59ff887079f03}
+      \strng{bibnamehash}{4871dc81352a90e36ac59ff887079f03}
+      \strng{authorbibnamehash}{4871dc81352a90e36ac59ff887079f03}
+      \strng{authornamehash}{4871dc81352a90e36ac59ff887079f03}
+      \strng{authorfullhash}{4871dc81352a90e36ac59ff887079f03}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{30}
+      \field{month}{11}
+      \field{title}{A greener ride: {West} {Africans} switch on to electric motorbikes}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.france24.com/en/live-news/20221130-a-greener-ride-west-africans-switch-on-to-electric-motorbikes
+      \endverb
+      \verb{url}
+      \verb https://www.france24.com/en/live-news/20221130-a-greener-ride-west-africans-switch-on-to-electric-motorbikes
+      \endverb
+    \endentry
+    \entry{spirocleantech2023a}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{3}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{5}
+      \field{month}{5}
+      \field{title}{Spiro now has 6,000 electric motorcycles across 3 countries in {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2023/05/05/spiro-now-has-6000-electric-motorcycles-across-3-countries-in-africa/
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2023/05/05/spiro-now-has-6000-electric-motorcycles-across-3-countries-in-africa/
+      \endverb
+    \endentry
+    \entry{spirocleantech2023b}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{4}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{11}
+      \field{month}{9}
+      \field{title}{Spiro targets 1 million electric motorcycles \& 3,000 battery charging \& swapping stations in {Kenya}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2023/09/11/spiro-targets-1-million-electric-motorcycles-3000-battery-charging-swapping-stations-in-kenya
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2023/09/11/spiro-targets-1-million-electric-motorcycles-3000-battery-charging-swapping-stations-in-kenya
+      \endverb
+    \endentry
+    \entry{spirobloomberg2023}{online}{}
+      \name{author}{1}{}{%
+        {{hash=208421fcbc090a62f099f85472ded9ba}{%
+           family={{Bloomberg}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{fullhash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{bibnamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authorbibnamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authornamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authorfullhash}{208421fcbc090a62f099f85472ded9ba}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{month}{4}
+      \field{title}{Electric moto taxi deal aims to clear the air in {Uganda} capital}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bloomberg.com/news/articles/2023-04-01/electric-moto-taxi-deal-aims-to-clear-the-air-in-uganda-capital
+      \endverb
+      \verb{url}
+      \verb https://www.bloomberg.com/news/articles/2023-04-01/electric-moto-taxi-deal-aims-to-clear-the-air-in-uganda-capital
+      \endverb
+    \endentry
+    \entry{spirotechcabal2023}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0945300465f87d1e1598cd642e842a73}{%
+           family={{TechCabal}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{fullhash}{0945300465f87d1e1598cd642e842a73}
+      \strng{bibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorbibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authornamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorfullhash}{0945300465f87d1e1598cd642e842a73}
+      \field{extraname}{1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{4}
+      \field{month}{4}
+      \field{title}{Green mobility startup {Spiro} to deploy 140,000 electric motorcycles in {Uganda}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcabal.com/2023/04/04/green-mobility-startup-spiro-to-deploy-140000-electric-motorcycles-in-uganda/
+      \endverb
+      \verb{url}
+      \verb https://techcabal.com/2023/04/04/green-mobility-startup-spiro-to-deploy-140000-electric-motorcycles-in-uganda/
+      \endverb
+    \endentry
+    \entry{spirougandadebut}{online}{}
+      \name{author}{1}{}{%
+        {{hash=25c791b50faffcbaf83d9e6b23e83e01}{%
+           family={{Spiro}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{fullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{bibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorbibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authornamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorfullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \field{extraname}{2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{7}
+      \field{title}{Spiro {Uganda} debut}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.spironet.com/news/spiro-uganda-debut
+      \endverb
+      \verb{url}
+      \verb https://www.spironet.com/news/spiro-uganda-debut
+      \endverb
+    \endentry
+    \entry{spirobloomberg2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=208421fcbc090a62f099f85472ded9ba}{%
+           family={{Bloomberg}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{fullhash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{bibnamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authorbibnamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authornamehash}{208421fcbc090a62f099f85472ded9ba}
+      \strng{authorfullhash}{208421fcbc090a62f099f85472ded9ba}
+      \field{extraname}{2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{19}
+      \field{month}{2}
+      \field{title}{African e-scooter startup defies policy risk to enter {Nigeria}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bloomberg.com/news/articles/2024-02-19/nigeria-s-ogun-state-lures-electric-scooter-startup
+      \endverb
+      \verb{url}
+      \verb https://www.bloomberg.com/news/articles/2024-02-19/nigeria-s-ogun-state-lures-electric-scooter-startup
+      \endverb
+    \endentry
+    \entry{spirocameroon2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=25c791b50faffcbaf83d9e6b23e83e01}{%
+           family={{Spiro}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{fullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{bibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorbibnamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authornamehash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \strng{authorfullhash}{25c791b50faffcbaf83d9e6b23e83e01}
+      \field{extraname}{3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{10}
+      \field{month}{5}
+      \field{title}{Spiro launches in {Cameroon}, marking a new era for green mobility in {Central} {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.spironet.com/news/spiro-launches-in-cameroon-marking-a-new-era-for-green-mobility-in-central-africa
+      \endverb
+      \verb{url}
+      \verb https://www.spironet.com/news/spiro-launches-in-cameroon-marking-a-new-era-for-green-mobility-in-central-africa
+      \endverb
+    \endentry
+    \entry{spirocleantech2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{5}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{12}
+      \field{month}{5}
+      \field{title}{Spiro launches in {Cameroon} \& {Tanzania}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2025/05/12/spiro-launches-in-cameroon-tanzania/
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2025/05/12/spiro-launches-in-cameroon-tanzania/
+      \endverb
+    \endentry
+    \entry{spirodisrupt2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=074dfe22f3e73f3cbf1efd6b05b5e6f7}{%
+           family={{Disrupt Africa}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \strng{fullhash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \strng{bibnamehash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \strng{authorbibnamehash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \strng{authornamehash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \strng{authorfullhash}{074dfe22f3e73f3cbf1efd6b05b5e6f7}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{month}{10}
+      \field{title}{Kenya's {Spiro} rolls out first 100 e-bikes in {Ghana} as pan-{African} expansion continues}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://disruptafrica.com/2026/10/23/kenyas-spiro-rolls-out-first-100-e-bikes-in-ghana-as-pan-african-expansion-continues/
+      \endverb
+      \verb{url}
+      \verb https://disruptafrica.com/2026/10/23/kenyas-spiro-rolls-out-first-100-e-bikes-in-ghana-as-pan-african-expansion-continues/
+      \endverb
+    \endentry
+    \entry{spiroap2026a}{online}{}
+      \name{author}{1}{}{%
+        {{hash=332e67e876d799d4cab3cd0174eeb031}{%
+           family={{Associated Press}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{fullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{bibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorbibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authornamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorfullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{24}
+      \field{month}{2}
+      \field{title}{Spiro secures \$50 million from {Afreximbank}, others to expand {Africa} battery-swapping network}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://finance.yahoo.com/news/spiro-secures-50-million-afreximbank-111830468.html
+      \endverb
+      \verb{url}
+      \verb https://finance.yahoo.com/news/spiro-secures-50-million-afreximbank-111830468.html
+      \endverb
+    \endentry
+    \entry{spiroap2026c}{online}{}
+      \name{author}{1}{}{%
+        {{hash=332e67e876d799d4cab3cd0174eeb031}{%
+           family={{Associated Press}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{fullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{bibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorbibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authornamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorfullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{month}{6}
+      \field{title}{African {EV} firm {Spiro} raises \$215 million for electric mobility expansion}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://wtop.com/news/2026/06/african-ev-firm-spiro-raises-215-million-for-electric-mobility-expansion/
+      \endverb
+      \verb{url}
+      \verb https://wtop.com/news/2026/06/african-ev-firm-spiro-raises-215-million-for-electric-mobility-expansion/
+      \endverb
+    \endentry
+    \entry{spirosemafor2026b}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c8fb4901724ed8de116f87263feb8f4b}{%
+           family={{Semafor}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{fullhash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{bibnamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authorbibnamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authornamehash}{c8fb4901724ed8de116f87263feb8f4b}
+      \strng{authorfullhash}{c8fb4901724ed8de116f87263feb8f4b}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{15}
+      \field{month}{6}
+      \field{title}{E-bike maker {Spiro} plans manufacturing in {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.semafor.com/article/06/15/2026/e-bike-maker-spiro-plans-manufacturing-in-africa
+      \endverb
+      \verb{url}
+      \verb https://www.semafor.com/article/06/15/2026/e-bike-maker-spiro-plans-manufacturing-in-africa
+      \endverb
+    \endentry
+    \entry{spirozawyatz}{online}{}
+      \name{author}{1}{}{%
+        {{hash=be64e56f944aea2290d9592435272b4c}{%
+           family={{Zawya}},
+           familyi={Z\bibinitperiod}}}%
+      }
+      \strng{namehash}{be64e56f944aea2290d9592435272b4c}
+      \strng{fullhash}{be64e56f944aea2290d9592435272b4c}
+      \strng{bibnamehash}{be64e56f944aea2290d9592435272b4c}
+      \strng{authorbibnamehash}{be64e56f944aea2290d9592435272b4c}
+      \strng{authornamehash}{be64e56f944aea2290d9592435272b4c}
+      \strng{authorfullhash}{be64e56f944aea2290d9592435272b4c}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Why {Tanzania} is slowest in {East} {Africa's} electric mobility sprint}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.zawya.com/en/economy/africa/why-tanzania-is-slowest-in-east-africas-electric-mobility-sprint-gvkfbcet
+      \endverb
+      \verb{url}
+      \verb https://www.zawya.com/en/economy/africa/why-tanzania-is-slowest-in-east-africas-electric-mobility-sprint-gvkfbcet
+      \endverb
+    \endentry
+    \entry{spirotecheconomy2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=6f6dff1009e685535400ce711e339d3f}{%
+           family={{Tech Economy}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{6f6dff1009e685535400ce711e339d3f}
+      \strng{fullhash}{6f6dff1009e685535400ce711e339d3f}
+      \strng{bibnamehash}{6f6dff1009e685535400ce711e339d3f}
+      \strng{authorbibnamehash}{6f6dff1009e685535400ce711e339d3f}
+      \strng{authornamehash}{6f6dff1009e685535400ce711e339d3f}
+      \strng{authorfullhash}{6f6dff1009e685535400ce711e339d3f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{18}
+      \field{month}{11}
+      \field{title}{Spiro deploys 160,000 e-bikes across {Africa}, completes 60m battery swaps}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techeconomy.ng/spiro-deploys-160000-e-bike-across-africa-completes-60m-battery-swaps
+      \endverb
+      \verb{url}
+      \verb https://techeconomy.ng/spiro-deploys-160000-e-bike-across-africa-completes-60m-battery-swaps
+      \endverb
+    \endentry
+    \entry{spirocorpknights}{online}{}
+      \name{author}{1}{}{%
+        {{hash=1a7b8d09a0ee8355f4c70d3e6c6aeda4}{%
+           family={{Corporate Knights}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \strng{fullhash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \strng{bibnamehash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \strng{authorbibnamehash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \strng{authornamehash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \strng{authorfullhash}{1a7b8d09a0ee8355f4c70d3e6c6aeda4}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{A battery swap scheme is turning {Africa's} roads electric}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://corporateknights.com/?p=50743
+      \endverb
+      \verb{url}
+      \verb https://corporateknights.com/?p=50743
+      \endverb
+    \endentry
+    \entry{spirozag2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=18c389a5330333de395dabd954c44ef6}{%
+           family={{ZagDaily}},
+           familyi={Z\bibinitperiod}}}%
+      }
+      \strng{namehash}{18c389a5330333de395dabd954c44ef6}
+      \strng{fullhash}{18c389a5330333de395dabd954c44ef6}
+      \strng{bibnamehash}{18c389a5330333de395dabd954c44ef6}
+      \strng{authorbibnamehash}{18c389a5330333de395dabd954c44ef6}
+      \strng{authornamehash}{18c389a5330333de395dabd954c44ef6}
+      \strng{authorfullhash}{18c389a5330333de395dabd954c44ef6}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{title}{Spiro lands \$18m to scale e-motorcycle fleets in {Uganda} and {Rwanda}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://zagdaily.com/micromobility/spiro-lands-18m-to-scale-e-motorcycle-fleets-in-uganda-and-rwanda/
+      \endverb
+      \verb{url}
+      \verb https://zagdaily.com/micromobility/spiro-lands-18m-to-scale-e-motorcycle-fleets-in-uganda-and-rwanda/
+      \endverb
+    \endentry
+    \entry{spiroallafrica2026ug}{online}{}
+      \name{author}{1}{}{%
+        {{hash=153b031ea307e11299c76700fb75632a}{%
+           family={{allAfrica}},
+           familyi={a\bibinitperiod}}}%
+      }
+      \strng{namehash}{153b031ea307e11299c76700fb75632a}
+      \strng{fullhash}{153b031ea307e11299c76700fb75632a}
+      \strng{bibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorbibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authornamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorfullhash}{153b031ea307e11299c76700fb75632a}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{23}
+      \field{month}{10}
+      \field{title}{Uganda: {Spiro} {Uganda} moves to triple mega battery swapping hubs as electric motorcycle demand rises}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://allafrica.com/stories/202610230246.html
+      \endverb
+      \verb{url}
+      \verb https://allafrica.com/stories/202610230246.html
+      \endverb
+    \endentry
+    \entry{spiroap2026b}{online}{}
+      \name{author}{1}{}{%
+        {{hash=332e67e876d799d4cab3cd0174eeb031}{%
+           family={{Associated Press}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{fullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{bibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorbibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authornamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorfullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{title}{Electric motorcycle riders in {Kenya} demand more flexible battery networks}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://finance.yahoo.com/news/electric-motorcycle-riders-kenya-demand-040111413.html
+      \endverb
+      \verb{url}
+      \verb https://finance.yahoo.com/news/electric-motorcycle-riders-kenya-demand-040111413.html
+      \endverb
+    \endentry
+    \entry{spirosustain2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=1eef22ecca3027caca4560c62f30fc71}{%
+           family={{BusinessDay}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{1eef22ecca3027caca4560c62f30fc71}
+      \strng{fullhash}{1eef22ecca3027caca4560c62f30fc71}
+      \strng{bibnamehash}{1eef22ecca3027caca4560c62f30fc71}
+      \strng{authorbibnamehash}{1eef22ecca3027caca4560c62f30fc71}
+      \strng{authornamehash}{1eef22ecca3027caca4560c62f30fc71}
+      \strng{authorfullhash}{1eef22ecca3027caca4560c62f30fc71}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Spiro publishes its first sustainability report}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://businessday.ng/?p=1164645
+      \endverb
+      \verb{url}
+      \verb https://businessday.ng/?p=1164645
+      \endverb
+    \endentry
+    \entry{spirokt2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=23283a57e034900b594917bd75fbf495}{%
+           family={{KT Press}},
+           familyi={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{23283a57e034900b594917bd75fbf495}
+      \strng{fullhash}{23283a57e034900b594917bd75fbf495}
+      \strng{bibnamehash}{23283a57e034900b594917bd75fbf495}
+      \strng{authorbibnamehash}{23283a57e034900b594917bd75fbf495}
+      \strng{authornamehash}{23283a57e034900b594917bd75fbf495}
+      \strng{authorfullhash}{23283a57e034900b594917bd75fbf495}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{7}
+      \field{title}{Spiro builds {Rwanda's} largest electric mobility ecosystem in just three years}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.ktpress.rw/2026/07/spiro-builds-rwandas-largest-electric-mobility-ecosystem-in-just-three-years/
+      \endverb
+      \verb{url}
+      \verb https://www.ktpress.rw/2026/07/spiro-builds-rwandas-largest-electric-mobility-ecosystem-in-just-three-years/
+      \endverb
+    \endentry
+    \entry{spironewtimes2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=5d48ab941674f53f489a6930dc928d7a}{%
+           family={{The New Times}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{5d48ab941674f53f489a6930dc928d7a}
+      \strng{fullhash}{5d48ab941674f53f489a6930dc928d7a}
+      \strng{bibnamehash}{5d48ab941674f53f489a6930dc928d7a}
+      \strng{authorbibnamehash}{5d48ab941674f53f489a6930dc928d7a}
+      \strng{authornamehash}{5d48ab941674f53f489a6930dc928d7a}
+      \strng{authorfullhash}{5d48ab941674f53f489a6930dc928d7a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{4}
+      \field{title}{Spiro expands as soaring fuel prices supercharge {Rwanda's} shift to e-mobility}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.newtimes.co.rw/article/35119/news/featured/spiro-expands-as-soaring-fuel-prices-supercharge-rwandas-shift-to-e-mobility
+      \endverb
+      \verb{url}
+      \verb https://www.newtimes.co.rw/article/35119/news/featured/spiro-expands-as-soaring-fuel-prices-supercharge-rwandas-shift-to-e-mobility
+      \endverb
+    \endentry
+    \entry{spirocleantech2025kenya}{online}{}
+      \name{author}{1}{}{%
+        {{hash=afaddf3de20433f5fc2701732452d980}{%
+           family={{CleanTechnica}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{fullhash}{afaddf3de20433f5fc2701732452d980}
+      \strng{bibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorbibnamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authornamehash}{afaddf3de20433f5fc2701732452d980}
+      \strng{authorfullhash}{afaddf3de20433f5fc2701732452d980}
+      \field{extraname}{6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{6}
+      \field{month}{11}
+      \field{title}{Electric motorcycles take 10\% market share of new motorcycle sales in {Kenya} in the first 8 months of 2025}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cleantechnica.com/2025/11/06/electric-motorcycles-take-10-market-share-of-new-motorcycle-sales-in-kenya-in-the-first-8-months-of-2025/
+      \endverb
+      \verb{url}
+      \verb https://cleantechnica.com/2025/11/06/electric-motorcycles-take-10-market-share-of-new-motorcycle-sales-in-kenya-in-the-first-8-months-of-2025/
+      \endverb
+    \endentry
+    \entry{spirotechcabal2025a}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0945300465f87d1e1598cd642e842a73}{%
+           family={{TechCabal}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{fullhash}{0945300465f87d1e1598cd642e842a73}
+      \strng{bibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorbibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authornamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorfullhash}{0945300465f87d1e1598cd642e842a73}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{10}
+      \field{title}{Spiro raises \$100 million as it takes over half of {Kenya's} electric bike market}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcabal.com/2025/10/21/spiro-secures-100-million-in-new-funding/
+      \endverb
+      \verb{url}
+      \verb https://techcabal.com/2025/10/21/spiro-secures-100-million-in-new-funding/
+      \endverb
+    \endentry
+    \entry{spirotechcabal2025b}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0945300465f87d1e1598cd642e842a73}{%
+           family={{TechCabal}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{fullhash}{0945300465f87d1e1598cd642e842a73}
+      \strng{bibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorbibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authornamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorfullhash}{0945300465f87d1e1598cd642e842a73}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{10}
+      \field{title}{What it takes to build an {EV} company in {Kenya} from scratch}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcabal.com/2025/10/21/inside-spiro-electric-bike-manufacturing-in-kenya/
+      \endverb
+      \verb{url}
+      \verb https://techcabal.com/2025/10/21/inside-spiro-electric-bike-manufacturing-in-kenya/
+      \endverb
+    \endentry
+    \entry{spiroallafrica2026coex}{online}{}
+      \name{author}{1}{}{%
+        {{hash=153b031ea307e11299c76700fb75632a}{%
+           family={{allAfrica}},
+           familyi={a\bibinitperiod}}}%
+      }
+      \strng{namehash}{153b031ea307e11299c76700fb75632a}
+      \strng{fullhash}{153b031ea307e11299c76700fb75632a}
+      \strng{bibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorbibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authornamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorfullhash}{153b031ea307e11299c76700fb75632a}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{29}
+      \field{month}{5}
+      \field{title}{Spiro acquires {Coexlion} to build {Africa} {EV} motorbike {R\&D} hub}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://allafrica.com/stories/202605290172.html
+      \endverb
+      \verb{url}
+      \verb https://allafrica.com/stories/202605290172.html
+      \endverb
+    \endentry
+    \entry{spiroindependent2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=06e9d41851ff707bc6b865c4870c180b}{%
+           family={{The Independent (Uganda)}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{06e9d41851ff707bc6b865c4870c180b}
+      \strng{fullhash}{06e9d41851ff707bc6b865c4870c180b}
+      \strng{bibnamehash}{06e9d41851ff707bc6b865c4870c180b}
+      \strng{authorbibnamehash}{06e9d41851ff707bc6b865c4870c180b}
+      \strng{authornamehash}{06e9d41851ff707bc6b865c4870c180b}
+      \strng{authorfullhash}{06e9d41851ff707bc6b865c4870c180b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{3}
+      \field{title}{Government to boost uptake of {Spiro} e-motorcycles}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.independent.co.ug/government-to-boost-uptake-of-spiro-e-motorcycles
+      \endverb
+      \verb{url}
+      \verb https://www.independent.co.ug/government-to-boost-uptake-of-spiro-e-motorcycles
+      \endverb
+    \endentry
+    \entry{spiroafbusiness2023}{online}{}
+      \name{author}{1}{}{%
+        {{hash=24d7d68355d945870bea4085faf0f790}{%
+           family={{African Business}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{24d7d68355d945870bea4085faf0f790}
+      \strng{fullhash}{24d7d68355d945870bea4085faf0f790}
+      \strng{bibnamehash}{24d7d68355d945870bea4085faf0f790}
+      \strng{authorbibnamehash}{24d7d68355d945870bea4085faf0f790}
+      \strng{authornamehash}{24d7d68355d945870bea4085faf0f790}
+      \strng{authorfullhash}{24d7d68355d945870bea4085faf0f790}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{8}
+      \field{title}{New plants in {Benin} and {Togo} underpin {Africa's} {EV} potential}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://african.business/2023/08/trade-investment/new-plants-in-benin-and-togo-underpin-africas-ev-potential
+      \endverb
+      \verb{url}
+      \verb https://african.business/2023/08/trade-investment/new-plants-in-benin-and-togo-underpin-africas-ev-potential
+      \endverb
+    \endentry
+    \entry{spiroelectrive2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=dc1ef5dec85cafd0932c59d00800b6c1}{%
+           family={{electrive}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{fullhash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{bibnamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authorbibnamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authornamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authorfullhash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{22}
+      \field{month}{9}
+      \field{title}{Yadea and {Spiro} partner on electric two-wheelers in {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.electrive.com/2026/09/22/yadea-and-spiro-partner-on-electric-two-wheelers-in-africa/
+      \endverb
+      \verb{url}
+      \verb https://www.electrive.com/2026/09/22/yadea-and-spiro-partner-on-electric-two-wheelers-in-africa/
+      \endverb
+    \endentry
+    \entry{spirotechafrica2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=3473ea1a33eb749a8156a2e98b872ac6}{%
+           family={{TechAfrica News}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \strng{fullhash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \strng{bibnamehash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \strng{authorbibnamehash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \strng{authornamehash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \strng{authorfullhash}{3473ea1a33eb749a8156a2e98b872ac6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{20}
+      \field{month}{5}
+      \field{title}{Spiro secures \$50m debt facility from {Afreximbank} to boost {Africa's} green mobility}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techafricanews.com/2024/05/20/spiro-secures-50m-debt-facility-from-afreximbank-to-boost-africas-green-mobility/
+      \endverb
+      \verb{url}
+      \verb https://techafricanews.com/2024/05/20/spiro-secures-50m-debt-facility-from-afreximbank-to-boost-africas-green-mobility/
+      \endverb
+    \endentry
+    \entry{spirotechcrunch2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=45e219f82e92a2a76f7665cd19d34e1e}{%
+           family={{TechCrunch}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \strng{fullhash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \strng{bibnamehash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \strng{authorbibnamehash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \strng{authornamehash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \strng{authorfullhash}{45e219f82e92a2a76f7665cd19d34e1e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{10}
+      \field{title}{Spiro raises \$100{M}, the largest-ever investment in {Africa's} e-mobility}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcrunch.com/2025/10/21/spiro-raises-100m-the-largest-ever-investment-in-africas-e-mobility
+      \endverb
+      \verb{url}
+      \verb https://techcrunch.com/2025/10/21/spiro-raises-100m-the-largest-ever-investment-in-africas-e-mobility
+      \endverb
+    \endentry
+    \entry{spirohapa2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=7b55713ef4f93403760ef97f849c47c9}{%
+           family={{HapaKenya}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b55713ef4f93403760ef97f849c47c9}
+      \strng{fullhash}{7b55713ef4f93403760ef97f849c47c9}
+      \strng{bibnamehash}{7b55713ef4f93403760ef97f849c47c9}
+      \strng{authorbibnamehash}{7b55713ef4f93403760ef97f849c47c9}
+      \strng{authornamehash}{7b55713ef4f93403760ef97f849c47c9}
+      \strng{authorfullhash}{7b55713ef4f93403760ef97f849c47c9}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{12}
+      \field{title}{The growing controversy over {Spiro's} {EV} model in {East} {Africa}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://hapakenya.com/2025/12/21/the-growing-controversy-over-spiros-ev-model-in-east-africa/
+      \endverb
+      \verb{url}
+      \verb https://hapakenya.com/2025/12/21/the-growing-controversy-over-spiros-ev-model-in-east-africa/
+      \endverb
+    \endentry
+    \entry{spirotechish2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c0598688364fffa08a433595a6badc2c}{%
+           family={{Tech-ish}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{fullhash}{c0598688364fffa08a433595a6badc2c}
+      \strng{bibnamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authorbibnamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authornamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authorfullhash}{c0598688364fffa08a433595a6badc2c}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{2}
+      \field{month}{12}
+      \field{title}{Spiro raises its battery swap price to {KES} 330, citing electricity charges}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://tech-ish.com/2026/12/02/spiro-battery-swap-price-kes-330/
+      \endverb
+      \verb{url}
+      \verb https://tech-ish.com/2026/12/02/spiro-battery-swap-price-kes-330/
+      \endverb
+    \endentry
+    \entry{spiromonitor2026c}{online}{}
+      \name{author}{1}{}{%
+        {{hash=903b450ad237f6800f1033549b1ebd77}{%
+           family={{Daily Monitor}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{fullhash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{bibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorbibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authornamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorfullhash}{903b450ad237f6800f1033549b1ebd77}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Can {Uganda} turn electric bodas into climate solution?}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.monitor.co.ug/uganda/special-reports/can-uganda-turn-electric-bodas-into-climate-solution--5674866
+      \endverb
+      \verb{url}
+      \verb https://www.monitor.co.ug/uganda/special-reports/can-uganda-turn-electric-bodas-into-climate-solution--5674866
+      \endverb
+    \endentry
+    \entry{spirostandard2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f551cd000065366ca80489baabf85585}{%
+           family={{The Standard}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f551cd000065366ca80489baabf85585}
+      \strng{fullhash}{f551cd000065366ca80489baabf85585}
+      \strng{bibnamehash}{f551cd000065366ca80489baabf85585}
+      \strng{authorbibnamehash}{f551cd000065366ca80489baabf85585}
+      \strng{authornamehash}{f551cd000065366ca80489baabf85585}
+      \strng{authorfullhash}{f551cd000065366ca80489baabf85585}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{2}
+      \field{title}{E-mobility firm launches automated battery swap station in {Nairobi}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.standardmedia.co.ke/business/article/2001490650/e-mobility-firm-launches-automated-battery-swap-station-in-nairobi
+      \endverb
+      \verb{url}
+      \verb https://www.standardmedia.co.ke/business/article/2001490650/e-mobility-firm-launches-automated-battery-swap-station-in-nairobi
+      \endverb
+    \endentry
+    \entry{spiroelectrive2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=dc1ef5dec85cafd0932c59d00800b6c1}{%
+           family={{electrive}},
+           familyi={e\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{fullhash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{bibnamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authorbibnamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authornamehash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \strng{authorfullhash}{dc1ef5dec85cafd0932c59d00800b6c1}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{6}
+      \field{month}{11}
+      \field{title}{Kigali phases out petrol-powered motorcycles}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.electrive.com/2024/11/06/kigali-phases-out-petrol-powered-motorcycles/
+      \endverb
+      \verb{url}
+      \verb https://www.electrive.com/2024/11/06/kigali-phases-out-petrol-powered-motorcycles/
+      \endverb
+    \endentry
+    \entry{spirostar2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=7d6b181aecfd979cb50e44ada88cb86e}{%
+           family={{The Star (Kenya)}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \strng{fullhash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \strng{bibnamehash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \strng{authorbibnamehash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \strng{authornamehash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \strng{authorfullhash}{7d6b181aecfd979cb50e44ada88cb86e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{20}
+      \field{month}{5}
+      \field{title}{State avoids taxes on e-mobility to drive green transport}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.the-star.co.ke/business/2025-05-20-state-avoids-taxes-on-e-mobility-to-drive-green-transport
+      \endverb
+      \verb{url}
+      \verb https://www.the-star.co.ke/business/2025-05-20-state-avoids-taxes-on-e-mobility-to-drive-green-transport
+      \endverb
+    \endentry
+    \entry{spiroap2026policy}{online}{}
+      \name{author}{1}{}{%
+        {{hash=332e67e876d799d4cab3cd0174eeb031}{%
+           family={{Associated Press}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{fullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{bibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorbibnamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authornamehash}{332e67e876d799d4cab3cd0174eeb031}
+      \strng{authorfullhash}{332e67e876d799d4cab3cd0174eeb031}
+      \field{extraname}{4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{4}
+      \field{month}{2}
+      \field{title}{Kenya unveils tax breaks for {EV} parts and charging stations to speed up shift to electrics}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.clickondetroit.com/tech/2026/02/04/kenya-unveils-tax-breaks-for-ev-parts-and-charging-stations-to-speed-up-shift-to-electrics/
+      \endverb
+      \verb{url}
+      \verb https://www.clickondetroit.com/tech/2026/02/04/kenya-unveils-tax-breaks-for-ev-parts-and-charging-stations-to-speed-up-shift-to-electrics/
+      \endverb
+    \endentry
+    \entry{spiromonitor2026a}{online}{}
+      \name{author}{1}{}{%
+        {{hash=903b450ad237f6800f1033549b1ebd77}{%
+           family={{Daily Monitor}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{fullhash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{bibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorbibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authornamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorfullhash}{903b450ad237f6800f1033549b1ebd77}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{Spiro riders lock sales agent inside {Tororo} office over battery crisis}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.monitor.co.ug/uganda/news/national/spiro-riders-lock-sales-agent-inside-tororo-office-over-battery-crisis-5659826
+      \endverb
+      \verb{url}
+      \verb https://www.monitor.co.ug/uganda/news/national/spiro-riders-lock-sales-agent-inside-tororo-office-over-battery-crisis-5659826
+      \endverb
+    \endentry
+    \entry{spiromonitor2026b}{online}{}
+      \name{author}{1}{}{%
+        {{hash=903b450ad237f6800f1033549b1ebd77}{%
+           family={{Daily Monitor}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{fullhash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{bibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorbibnamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authornamehash}{903b450ad237f6800f1033549b1ebd77}
+      \strng{authorfullhash}{903b450ad237f6800f1033549b1ebd77}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{11}
+      \field{title}{Spiro pledges mega hubs after stranded {Tororo} e-bikers protest battery shortage}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.monitor.co.ug/uganda/news/national/spiro-pledges-mega-hubs-after-stranded-tororo-e-bikers-protest-battery-shortage-5660774
+      \endverb
+      \verb{url}
+      \verb https://www.monitor.co.ug/uganda/news/national/spiro-pledges-mega-hubs-after-stranded-tororo-e-bikers-protest-battery-shortage-5660774
+      \endverb
+    \endentry
+    \entry{spiroallafrica2026wn}{online}{}
+      \name{author}{1}{}{%
+        {{hash=153b031ea307e11299c76700fb75632a}{%
+           family={{allAfrica}},
+           familyi={a\bibinitperiod}}}%
+      }
+      \strng{namehash}{153b031ea307e11299c76700fb75632a}
+      \strng{fullhash}{153b031ea307e11299c76700fb75632a}
+      \strng{bibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorbibnamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authornamehash}{153b031ea307e11299c76700fb75632a}
+      \strng{authorfullhash}{153b031ea307e11299c76700fb75632a}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{8}
+      \field{month}{9}
+      \field{title}{Uganda: Inadequate battery swapping points frustrating demand for electric motorbikes in {West} {Nile}}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://allafrica.com/stories/202609080187.html
+      \endverb
+      \verb{url}
+      \verb https://allafrica.com/stories/202609080187.html
+      \endverb
+    \endentry
+    \entry{spiroigc2025}{report}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=104c4b011d2b29d46484f88ebf6e530d}{%
+           family={Kalisa},
+           familyi={K\bibinitperiod},
+           given={Egide},
+           giveni={E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Growth Centre}%
+      }
+      \strng{namehash}{657ece4cbffb002bf1e3b77800bed289}
+      \strng{fullhash}{657ece4cbffb002bf1e3b77800bed289}
+      \strng{bibnamehash}{657ece4cbffb002bf1e3b77800bed289}
+      \strng{authorbibnamehash}{657ece4cbffb002bf1e3b77800bed289}
+      \strng{authornamehash}{657ece4cbffb002bf1e3b77800bed289}
+      \strng{authorfullhash}{657ece4cbffb002bf1e3b77800bed289}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{6}
+      \field{note}{Title as given in the brief to be checked; only the author list head and number were visible}
+      \field{number}{RWA-24134}
+      \field{title}{Electric motorcycle taxis in {Kigali}}
+      \field{type}{Policy brief}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.theigc.org/sites/default/files/2025-07/Kalisa-et-al-Policy-brief-June-2025.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.theigc.org/sites/default/files/2025-07/Kalisa-et-al-Policy-brief-June-2025.pdf
+      \endverb
+    \endentry
+    \entry{spirotechish2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c0598688364fffa08a433595a6badc2c}{%
+           family={{Tech-ish}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{fullhash}{c0598688364fffa08a433595a6badc2c}
+      \strng{bibnamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authorbibnamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authornamehash}{c0598688364fffa08a433595a6badc2c}
+      \strng{authorfullhash}{c0598688364fffa08a433595a6badc2c}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{month}{12}
+      \field{title}{Spiro {Kenya} backlash explained: battery repossessions, remote lockouts and the {EV} model under fire}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://tech-ish.com/2025/12/16/spiro-kenya-backlash-explained-battery-repossessions-remote-lockouts-and-the-ev-model-under-fire
+      \endverb
+      \verb{url}
+      \verb https://tech-ish.com/2025/12/16/spiro-kenya-backlash-explained-battery-repossessions-remote-lockouts-and-the-ev-model-under-fire
+      \endverb
+    \endentry
+    \entry{spirotechcabal2025c}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0945300465f87d1e1598cd642e842a73}{%
+           family={{TechCabal}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{fullhash}{0945300465f87d1e1598cd642e842a73}
+      \strng{bibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorbibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authornamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorfullhash}{0945300465f87d1e1598cd642e842a73}
+      \field{extraname}{4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{26}
+      \field{month}{12}
+      \field{title}{Spiro and the question of who owns {Kenya's} electric boda bodas}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcabal.com/2025/12/26/spiro-and-who-owns-kenya-electric-boda-bodas/
+      \endverb
+      \verb{url}
+      \verb https://techcabal.com/2025/12/26/spiro-and-who-owns-kenya-electric-boda-bodas/
+      \endverb
+    \endentry
+    \entry{spirotechcabal2026vat}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0945300465f87d1e1598cd642e842a73}{%
+           family={{TechCabal}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{fullhash}{0945300465f87d1e1598cd642e842a73}
+      \strng{bibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorbibnamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authornamehash}{0945300465f87d1e1598cd642e842a73}
+      \strng{authorfullhash}{0945300465f87d1e1598cd642e842a73}
+      \field{extraname}{5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Kenya plans 16\% {VAT} on electric vehicles, batteries, e-bikes imports}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://techcabal.com/?p=188032
+      \endverb
+      \verb{url}
+      \verb https://techcabal.com/?p=188032
+      \endverb
+    \endentry
+    \entry{spiroworldbank2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{21}
+      \field{month}{9}
+      \field{title}{The battery under the seat: How {Uganda} is gearing up for electric mobility at scale}
+      \field{urlday}{16}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.worldbank.org/en/news/feature/2026/09/21/the-battery-under-the-seat-how-uganda-is-gearing-up-for-electric-mobility-at-scale
+      \endverb
+      \verb{url}
+      \verb https://www.worldbank.org/en/news/feature/2026/09/21/the-battery-under-the-seat-how-uganda-is-gearing-up-for-electric-mobility-at-scale
+      \endverb
+    \endentry
+    \entry{iea2026gevo}{report}{}
+      \name{author}{1}{}{%
+        {{hash=18fdbec513c87989c7580f31bb7f03ab}{%
+           family={{IEA}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Energy Agency}%
+      }
+      \strng{namehash}{18fdbec513c87989c7580f31bb7f03ab}
+      \strng{fullhash}{18fdbec513c87989c7580f31bb7f03ab}
+      \strng{bibnamehash}{18fdbec513c87989c7580f31bb7f03ab}
+      \strng{authorbibnamehash}{18fdbec513c87989c7580f31bb7f03ab}
+      \strng{authornamehash}{18fdbec513c87989c7580f31bb7f03ab}
+      \strng{authorfullhash}{18fdbec513c87989c7580f31bb7f03ab}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Awaiting verification of the figures cited}
+      \field{title}{Global {EV} Outlook 2026}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.iea.org/reports/global-ev-outlook-2026
+      \endverb
+      \verb{url}
+      \verb https://www.iea.org/reports/global-ev-outlook-2026
+      \endverb
+    \endentry
+    \entry{icct2026trucks}{report}{}
+      \name{author}{1}{}{%
+        {{hash=5e9e056cc96fbb36ebc30564e9bd64b3}{%
+           family={{ICCT}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Council on Clean Transportation}%
+      }
+      \strng{namehash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \strng{fullhash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \strng{bibnamehash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \strng{authorbibnamehash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \strng{authornamehash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \strng{authorfullhash}{5e9e056cc96fbb36ebc30564e9bd64b3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Awaiting verification}
+      \field{title}{Zero-emission truck market, 2026 progress report}
+      \field{year}{2026}
+    \endentry
+    \entry{worldbank_wdi}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington, DC}%
+      }
+      \list{publisher}{1}{%
+        {World Bank}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{extraname}{4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Indicators as listed in each figure source, retrieved through api.worldbank.org}
+      \field{title}{{World Development Indicators}}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://databank.worldbank.org/source/world-development-indicators
+      \endverb
+      \verb{url}
+      \verb https://databank.worldbank.org/source/world-development-indicators
+      \endverb
+    \endentry
+    \entry{naturalearth10m2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{hash=c00bd14e55353fa4dd3797b39a37e922}{%
+           family={{Natural Earth}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Natural Earth}%
+      }
+      \strng{namehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{fullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{bibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorbibnamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authornamehash}{c00bd14e55353fa4dd3797b39a37e922}
+      \strng{authorfullhash}{c00bd14e55353fa4dd3797b39a37e922}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Railroads, Ports and Airports, 1:10m cultural vectors, version 5}
+      \field{urlday}{15}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+      \endverb
+      \verb{url}
+      \verb https://www.naturalearthdata.com/downloads/10m-cultural-vectors/
+      \endverb
+    \endentry
+    \entry{arthur1989}{article}{}
+      \name{author}{1}{}{%
+        {{hash=5892ac766ff8f473109e96dcad7f8676}{%
+           family={Arthur},
+           familyi={A\bibinitperiod},
+           given={W.\bibnamedelimi Brian},
+           giveni={W\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \strng{namehash}{5892ac766ff8f473109e96dcad7f8676}
+      \strng{fullhash}{5892ac766ff8f473109e96dcad7f8676}
+      \strng{bibnamehash}{5892ac766ff8f473109e96dcad7f8676}
+      \strng{authorbibnamehash}{5892ac766ff8f473109e96dcad7f8676}
+      \strng{authornamehash}{5892ac766ff8f473109e96dcad7f8676}
+      \strng{authorfullhash}{5892ac766ff8f473109e96dcad7f8676}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Economic Journal}
+      \field{number}{394}
+      \field{title}{Competing technologies, increasing returns, and lock-in by historical events}
+      \field{volume}{99}
+      \field{year}{1989}
+      \field{pages}{116\bibrangedash 131}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.2307/2234208
+      \endverb
+    \endentry
+    \entry{helmrich2023}{article}{}
+      \name{author}{4}{}{%
+        {{hash=f0a2af5654b0f294315970b5136fe489}{%
+           family={Helmrich},
+           familyi={H\bibinitperiod},
+           given={Alysha\bibnamedelima M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=c3bba1b7e146d712d08df4eacf64750f}{%
+           family={Chester},
+           familyi={C\bibinitperiod},
+           given={Mikhail\bibnamedelima V.},
+           giveni={M\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=af2f73027e30f4b34f325e2027b06afc}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Thaddeus\bibnamedelima R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=c64f9e413d03065c7fb52efd4cd55710}{%
+           family={Allenby},
+           familyi={A\bibinitperiod},
+           given={Braden},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{83580ecec9cdd2a134251eaada6651fc}
+      \strng{fullhash}{348e1f2d2564620414af616c33d18331}
+      \strng{bibnamehash}{348e1f2d2564620414af616c33d18331}
+      \strng{authorbibnamehash}{348e1f2d2564620414af616c33d18331}
+      \strng{authornamehash}{83580ecec9cdd2a134251eaada6651fc}
+      \strng{authorfullhash}{348e1f2d2564620414af616c33d18331}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Research: Infrastructure and Sustainability}
+      \field{number}{3}
+      \field{title}{Lock-in: Origination and significance within infrastructure systems}
+      \field{volume}{3}
+      \field{year}{2023}
+      \field{pages}{032001}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/2634-4505/acf7e6
+      \endverb
+    \endentry
+    \entry{geels2002}{article}{}
+      \name{author}{1}{}{%
+        {{hash=3b902e036942b0487448e0c6619bb9d9}{%
+           family={Geels},
+           familyi={G\bibinitperiod},
+           given={Frank\bibnamedelima W.},
+           giveni={F\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{fullhash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{bibnamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authorbibnamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authornamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authorfullhash}{3b902e036942b0487448e0c6619bb9d9}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Research Policy}
+      \field{number}{8--9}
+      \field{title}{Technological transitions as evolutionary reconfiguration processes: A multi-level perspective and a case-study}
+      \field{volume}{31}
+      \field{year}{2002}
+      \field{pages}{1257\bibrangedash 1274}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/S0048-7333(02)00062-8
+      \endverb
+    \endentry
+    \entry{streeck2005}{book}{}
+      \name{editor}{2}{}{%
+        {{hash=dd6207b2d53edc29b31a211b48abf24b}{%
+           family={Streeck},
+           familyi={S\bibinitperiod},
+           given={Wolfgang},
+           giveni={W\bibinitperiod}}}%
+        {{hash=c537f56a6ac61e5e1df016efa334ce43}{%
+           family={Thelen},
+           familyi={T\bibinitperiod},
+           given={Kathleen},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{432e38f33092408eb6e8f9a0633248af}
+      \strng{fullhash}{432e38f33092408eb6e8f9a0633248af}
+      \strng{bibnamehash}{432e38f33092408eb6e8f9a0633248af}
+      \strng{editorbibnamehash}{432e38f33092408eb6e8f9a0633248af}
+      \strng{editornamehash}{432e38f33092408eb6e8f9a0633248af}
+      \strng{editorfullhash}{432e38f33092408eb6e8f9a0633248af}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{title}{Beyond continuity: Institutional change in advanced political economies}
+      \field{year}{2005}
+      \verb{doi}
+      \verb 10.1093/oso/9780199280452.001.0001
+      \endverb
+    \endentry
+    \entry{turnheim2012}{article}{}
+      \name{author}{2}{}{%
+        {{hash=fc209bb163d24ed787259af191be5d4f}{%
+           family={Turnheim},
+           familyi={T\bibinitperiod},
+           given={Bruno},
+           giveni={B\bibinitperiod}}}%
+        {{hash=3b902e036942b0487448e0c6619bb9d9}{%
+           family={Geels},
+           familyi={G\bibinitperiod},
+           given={Frank\bibnamedelima W.},
+           giveni={F\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \strng{fullhash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \strng{bibnamehash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \strng{authorbibnamehash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \strng{authornamehash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \strng{authorfullhash}{ebb9179a127c1d36d4125d7a9a0fb412}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energy Policy}
+      \field{title}{Regime destabilisation as the flipside of energy transitions: Lessons from the history of the {British} coal industry (1913--1997)}
+      \field{volume}{50}
+      \field{year}{2012}
+      \field{pages}{35\bibrangedash 49}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.enpol.2012.04.060
+      \endverb
+    \endentry
+    \entry{newell2016}{article}{}
+      \name{author}{2}{}{%
+        {{hash=3b35525e32b4bd7fe629c4352981cba6}{%
+           family={Newell},
+           familyi={N\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+        {{hash=0652775680fccfc4e66ec6b5e92f96f6}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Jon},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{27778bbfa7b5932e4d360c69f795cb72}
+      \strng{fullhash}{27778bbfa7b5932e4d360c69f795cb72}
+      \strng{bibnamehash}{27778bbfa7b5932e4d360c69f795cb72}
+      \strng{authorbibnamehash}{27778bbfa7b5932e4d360c69f795cb72}
+      \strng{authornamehash}{27778bbfa7b5932e4d360c69f795cb72}
+      \strng{authorfullhash}{27778bbfa7b5932e4d360c69f795cb72}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Geoforum}
+      \field{title}{Neoliberal energy transitions in the {South}: {Kenyan} experiences}
+      \field{volume}{74}
+      \field{year}{2016}
+      \field{pages}{39\bibrangedash 48}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1016/j.geoforum.2016.05.009
+      \endverb
+    \endentry
+    \entry{ndubuisi2026ins32}{report}{}
+      \name{author}{1}{}{%
+        {{hash=dc7aa6b17500bf9aeadc5a615d53164f}{%
+           family={Ndubuisi},
+           familyi={N\bibinitperiod},
+           given={Gideon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{fullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{bibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorbibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authornamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorfullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{32}
+      \field{title}{Fixing instead of throwing away: {Africa's} overlooked green industrial advantage}
+      \field{type}{Policy Insights}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/insights/no-32-fixing-instead-of-throwing-away-africas-overlooked-green/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/insights/no-32-fixing-instead-of-throwing-away-africas-overlooked-green/
+      \endverb
+    \endentry
+    \entry{ndubuisi2026ins37}{report}{}
+      \name{author}{1}{}{%
+        {{hash=dc7aa6b17500bf9aeadc5a615d53164f}{%
+           family={Ndubuisi},
+           familyi={N\bibinitperiod},
+           given={Gideon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{fullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{bibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorbibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authornamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorfullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{37}
+      \field{title}{Ground-up green industrialization: {Africa's} informal economy as a neglected learning ecosystem}
+      \field{type}{Policy Insights}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/insights/no-37-ground-up-green-industrialization-africas-informal-economy/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/insights/no-37-ground-up-green-industrialization-africas-informal-economy/
+      \endverb
+    \endentry
+    \entry{seto2016}{article}{}
+      \name{author}{6}{}{%
+        {{hash=ec97c7bc484ad555397e8638cd3c181e}{%
+           family={Seto},
+           familyi={S\bibinitperiod},
+           given={Karen\bibnamedelima C.},
+           giveni={K\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=436e25609a5e8f78d485f754f4af4176}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Steven\bibnamedelima J.},
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=96cf6c8545826b82d745b5828cfa37ee}{%
+           family={Mitchell},
+           familyi={M\bibinitperiod},
+           given={Ronald\bibnamedelima B.},
+           giveni={R\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=46daab14970d0ebe7ae6b3945fbe7de3}{%
+           family={Stokes},
+           familyi={S\bibinitperiod},
+           given={Eleanor\bibnamedelima C.},
+           giveni={E\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=575c191fd4e81e527468b9fed88fbb8e}{%
+           family={Unruh},
+           familyi={U\bibinitperiod},
+           given={Gregory},
+           giveni={G\bibinitperiod}}}%
+        {{hash=3bfd8e30b76808c1801e69b35d088e3e}{%
+           family={Ürge-Vorsatz},
+           familyi={Ü\bibinithyphendelim V\bibinitperiod},
+           given={Diána},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{dc0332d7525d2de26e9400354c9b3b7a}
+      \strng{fullhash}{3222a810cc3ac0d6106e843033069f2c}
+      \strng{bibnamehash}{3222a810cc3ac0d6106e843033069f2c}
+      \strng{authorbibnamehash}{3222a810cc3ac0d6106e843033069f2c}
+      \strng{authornamehash}{dc0332d7525d2de26e9400354c9b3b7a}
+      \strng{authorfullhash}{3222a810cc3ac0d6106e843033069f2c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Environment and Resources}
+      \field{title}{Carbon lock-in: Types, causes, and policy implications}
+      \field{volume}{41}
+      \field{year}{2016}
+      \field{pages}{425\bibrangedash 452}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1146/annurev-environ-110615-085934
+      \endverb
+    \endentry
+    \entry{ndubuisi2026ins14}{report}{}
+      \name{author}{1}{}{%
+        {{hash=dc7aa6b17500bf9aeadc5a615d53164f}{%
+           family={Ndubuisi},
+           familyi={N\bibinitperiod},
+           given={Gideon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{fullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{bibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorbibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authornamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorfullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{14}
+      \field{title}{Africa's green industrialization blind spot: Coordination}
+      \field{type}{Policy Insights}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/insights/no-14-africas-green-industrialization-blind-spot-coordination/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/insights/no-14-africas-green-industrialization-blind-spot-coordination/
+      \endverb
+    \endentry
+    \entry{kemp1998}{article}{}
+      \name{author}{3}{}{%
+        {{hash=29395c88f4092a8b2d042e8850c96ac2}{%
+           family={Kemp},
+           familyi={K\bibinitperiod},
+           given={René},
+           giveni={R\bibinitperiod}}}%
+        {{hash=04ad8cc5ac74bcf5e9099c9adcbd176d}{%
+           family={Schot},
+           familyi={S\bibinitperiod},
+           given={Johan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b94dadf32d4f947ba3f0ed31763a4dd9}{%
+           family={Hoogma},
+           familyi={H\bibinitperiod},
+           given={Remco},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7db685452be5fc0e2d442352a1a93bd}
+      \strng{fullhash}{90787fd30abcf8c203ebf2af99799979}
+      \strng{bibnamehash}{90787fd30abcf8c203ebf2af99799979}
+      \strng{authorbibnamehash}{90787fd30abcf8c203ebf2af99799979}
+      \strng{authornamehash}{c7db685452be5fc0e2d442352a1a93bd}
+      \strng{authorfullhash}{90787fd30abcf8c203ebf2af99799979}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Technology Analysis \& Strategic Management}
+      \field{number}{2}
+      \field{title}{Regime shifts to sustainability through processes of niche formation: The approach of strategic niche management}
+      \field{volume}{10}
+      \field{year}{1998}
+      \field{pages}{175\bibrangedash 198}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1080/09537329808524310
+      \endverb
+    \endentry
+    \entry{smithraven2012}{article}{}
+      \name{author}{2}{}{%
+        {{hash=f664a9dc612e9073b924607f0ad46b89}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod}}}%
+        {{hash=164275eba02ca7b1482bbc04e6185372}{%
+           family={Raven},
+           familyi={R\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{d6ddc11e071de714b440742c776bcd0b}
+      \strng{fullhash}{d6ddc11e071de714b440742c776bcd0b}
+      \strng{bibnamehash}{d6ddc11e071de714b440742c776bcd0b}
+      \strng{authorbibnamehash}{d6ddc11e071de714b440742c776bcd0b}
+      \strng{authornamehash}{d6ddc11e071de714b440742c776bcd0b}
+      \strng{authorfullhash}{d6ddc11e071de714b440742c776bcd0b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Research Policy}
+      \field{number}{6}
+      \field{title}{What is protective space? {Reconsidering} niches in transitions to sustainability}
+      \field{volume}{41}
+      \field{year}{2012}
+      \field{pages}{1025\bibrangedash 1036}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.respol.2011.12.012
+      \endverb
+    \endentry
+    \entry{ndubuisi2026ins41}{report}{}
+      \name{author}{1}{}{%
+        {{hash=dc7aa6b17500bf9aeadc5a615d53164f}{%
+           family={Ndubuisi},
+           familyi={N\bibinitperiod},
+           given={Gideon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{fullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{bibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorbibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authornamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorfullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{41}
+      \field{title}{Forget {Teslas}: {Africa's} {EV} boom is happening elsewhere, but we have a problem}
+      \field{type}{Policy Insights}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/insights/no-41-forget-teslas-africas-ev-boom-is-happening-elsewhere-but-we/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/insights/no-41-forget-teslas-africas-ev-boom-is-happening-elsewhere-but-we/
+      \endverb
+    \endentry
+    \entry{goldemberg1998}{article}{}
+      \name{author}{1}{}{%
+        {{hash=457166176c6000856c848b6b4443f2fa}{%
+           family={Goldemberg},
+           familyi={G\bibinitperiod},
+           given={José},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{457166176c6000856c848b6b4443f2fa}
+      \strng{fullhash}{457166176c6000856c848b6b4443f2fa}
+      \strng{bibnamehash}{457166176c6000856c848b6b4443f2fa}
+      \strng{authorbibnamehash}{457166176c6000856c848b6b4443f2fa}
+      \strng{authornamehash}{457166176c6000856c848b6b4443f2fa}
+      \strng{authorfullhash}{457166176c6000856c848b6b4443f2fa}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energy Policy}
+      \field{number}{10}
+      \field{title}{Leapfrog energy technologies}
+      \field{volume}{26}
+      \field{year}{1998}
+      \field{pages}{729\bibrangedash 741}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/S0301-4215(98)00025-1
+      \endverb
+    \endentry
+    \entry{aker2010}{article}{}
+      \name{author}{2}{}{%
+        {{hash=39c556d08db1fcf9bafb60965e197b3a}{%
+           family={Aker},
+           familyi={A\bibinitperiod},
+           given={Jenny\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=f30f9eb556167d15d102fd26bb3f97f6}{%
+           family={Mbiti},
+           familyi={M\bibinitperiod},
+           given={Isaac\bibnamedelima M.},
+           giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3e1b59b365352741d460466365baeb05}
+      \strng{fullhash}{3e1b59b365352741d460466365baeb05}
+      \strng{bibnamehash}{3e1b59b365352741d460466365baeb05}
+      \strng{authorbibnamehash}{3e1b59b365352741d460466365baeb05}
+      \strng{authornamehash}{3e1b59b365352741d460466365baeb05}
+      \strng{authorfullhash}{3e1b59b365352741d460466365baeb05}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Economic Perspectives}
+      \field{number}{3}
+      \field{title}{Mobile phones and economic development in {Africa}}
+      \field{volume}{24}
+      \field{year}{2010}
+      \field{pages}{207\bibrangedash 232}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1257/jep.24.3.207
+      \endverb
+    \endentry
+    \entry{jack2014}{article}{}
+      \name{author}{2}{}{%
+        {{hash=5dce8b3874c9ef8868ac5460916de9bf}{%
+           family={Jack},
+           familyi={J\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod}}}%
+        {{hash=0a5eb573c45ff62b6737998060ed66c4}{%
+           family={Suri},
+           familyi={S\bibinitperiod},
+           given={Tavneet},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{e17e5af456334527af19521d6e7fa2f2}
+      \strng{fullhash}{e17e5af456334527af19521d6e7fa2f2}
+      \strng{bibnamehash}{e17e5af456334527af19521d6e7fa2f2}
+      \strng{authorbibnamehash}{e17e5af456334527af19521d6e7fa2f2}
+      \strng{authornamehash}{e17e5af456334527af19521d6e7fa2f2}
+      \strng{authorfullhash}{e17e5af456334527af19521d6e7fa2f2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Economic Review}
+      \field{number}{1}
+      \field{title}{Risk sharing and transactions costs: Evidence from {Kenya's} mobile money revolution}
+      \field{volume}{104}
+      \field{year}{2014}
+      \field{pages}{183\bibrangedash 223}
+      \range{pages}{41}
+      \verb{doi}
+      \verb 10.1257/aer.104.1.183
+      \endverb
+    \endentry
+    \entry{perkins2003}{article}{}
+      \name{author}{1}{}{%
+        {{hash=5595c70cd51e877cb59bf94f79e1865c}{%
+           family={Perkins},
+           familyi={P\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{5595c70cd51e877cb59bf94f79e1865c}
+      \strng{fullhash}{5595c70cd51e877cb59bf94f79e1865c}
+      \strng{bibnamehash}{5595c70cd51e877cb59bf94f79e1865c}
+      \strng{authorbibnamehash}{5595c70cd51e877cb59bf94f79e1865c}
+      \strng{authornamehash}{5595c70cd51e877cb59bf94f79e1865c}
+      \strng{authorfullhash}{5595c70cd51e877cb59bf94f79e1865c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Natural Resources Forum}
+      \field{number}{3}
+      \field{title}{Environmental leapfrogging in developing countries: A critical assessment and reconstruction}
+      \field{volume}{27}
+      \field{year}{2003}
+      \field{pages}{177\bibrangedash 188}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1111/1477-8947.00053
+      \endverb
+    \endentry
+    \entry{murphy2001}{article}{}
+      \name{author}{1}{}{%
+        {{hash=3e07c837b359a09c0f94523be120c78d}{%
+           family={Murphy},
+           familyi={M\bibinitperiod},
+           given={James\bibnamedelima T.},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{3e07c837b359a09c0f94523be120c78d}
+      \strng{fullhash}{3e07c837b359a09c0f94523be120c78d}
+      \strng{bibnamehash}{3e07c837b359a09c0f94523be120c78d}
+      \strng{authorbibnamehash}{3e07c837b359a09c0f94523be120c78d}
+      \strng{authornamehash}{3e07c837b359a09c0f94523be120c78d}
+      \strng{authorfullhash}{3e07c837b359a09c0f94523be120c78d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Technological Forecasting and Social Change}
+      \field{number}{2}
+      \field{title}{Making the energy transition in rural {East} {Africa}: Is leapfrogging an alternative?}
+      \field{volume}{68}
+      \field{year}{2001}
+      \field{pages}{173\bibrangedash 193}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1016/S0040-1625(99)00091-8
+      \endverb
+    \endentry
+    \entry{binz2012}{article}{}
+      \name{author}{5}{}{%
+        {{hash=c65d67a677b6a525dcfd6606472f3a98}{%
+           family={Binz},
+           familyi={B\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c67ecf00280d2b4af02a5b1d5d81e98b}{%
+           family={Truffer},
+           familyi={T\bibinitperiod},
+           given={Bernhard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=502de95c3193f5c283f4ef712520a97e}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Li},
+           giveni={L\bibinitperiod}}}%
+        {{hash=55f2fec553229cd7f88809aceed20b33}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Yajuan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=25b57247e854bd5f14c43804c1ec51d9}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Yonglong},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{14e28d4e6f8be8e17da8edd75b07730b}
+      \strng{fullhash}{edb3bf23478b638c43cc6cea78968fea}
+      \strng{bibnamehash}{edb3bf23478b638c43cc6cea78968fea}
+      \strng{authorbibnamehash}{edb3bf23478b638c43cc6cea78968fea}
+      \strng{authornamehash}{14e28d4e6f8be8e17da8edd75b07730b}
+      \strng{authorfullhash}{edb3bf23478b638c43cc6cea78968fea}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Technological Forecasting and Social Change}
+      \field{number}{1}
+      \field{title}{Conceptualizing leapfrogging with spatially coupled innovation systems: The case of onsite wastewater treatment in {China}}
+      \field{volume}{79}
+      \field{year}{2012}
+      \field{pages}{155\bibrangedash 171}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/j.techfore.2011.08.016
+      \endverb
+    \endentry
+    \entry{yap2022}{article}{}
+      \name{author}{4}{}{%
+        {{hash=b723d43d8cdff0b2829663b8d1e3e6b7}{%
+           family={Yap},
+           familyi={Y\bibinitperiod},
+           given={Xiao-Shan},
+           giveni={X\bibinithyphendelim S\bibinitperiod}}}%
+        {{hash=c67ecf00280d2b4af02a5b1d5d81e98b}{%
+           family={Truffer},
+           familyi={T\bibinitperiod},
+           given={Bernhard},
+           giveni={B\bibinitperiod}}}%
+        {{hash=71c7898f749867b9c9815af5b2e34926}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Deyu},
+           giveni={D\bibinitperiod}}}%
+        {{hash=896134921a1b20512738b39d51a9e18f}{%
+           family={Heimeriks},
+           familyi={H\bibinitperiod},
+           given={Gaston},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{80b5e74af957151a4b0f61d4bcc6ac6d}
+      \strng{fullhash}{7913e8bafe94f58e2f462f379db7ae82}
+      \strng{bibnamehash}{7913e8bafe94f58e2f462f379db7ae82}
+      \strng{authorbibnamehash}{7913e8bafe94f58e2f462f379db7ae82}
+      \strng{authornamehash}{80b5e74af957151a4b0f61d4bcc6ac6d}
+      \strng{authorfullhash}{7913e8bafe94f58e2f462f379db7ae82}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Innovation and Societal Transitions}
+      \field{title}{Towards transformative leapfrogging}
+      \field{volume}{44}
+      \field{year}{2022}
+      \field{pages}{226\bibrangedash 244}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.1016/j.eist.2022.07.003
+      \endverb
+    \endentry
+    \entry{ndubuisi2026ins39}{report}{}
+      \name{author}{1}{}{%
+        {{hash=dc7aa6b17500bf9aeadc5a615d53164f}{%
+           family={Ndubuisi},
+           familyi={N\bibinitperiod},
+           given={Gideon},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Research Institute for Transitions in Africa}%
+      }
+      \strng{namehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{fullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{bibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorbibnamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authornamehash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \strng{authorfullhash}{dc7aa6b17500bf9aeadc5a615d53164f}
+      \field{extraname}{5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{39}
+      \field{title}{Africa's {EV} policy wave: Strategic leap or premature transition?}
+      \field{type}{Policy Insights}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ritafrica.org/insights/no-39-africas-ev-policy-wave-strategic-leap-or-premature/
+      \endverb
+      \verb{url}
+      \verb https://ritafrica.org/insights/no-39-africas-ev-policy-wave-strategic-leap-or-premature/
+      \endverb
+    \endentry
+    \entry{goldstein2023}{article}{}
+      \name{author}{4}{}{%
+        {{hash=bb47b6ffa80c35c6dd5a78153b6f681e}{%
+           family={Goldstein},
+           familyi={G\bibinitperiod},
+           given={Jenny\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=702d7f436192c1d1b84a75a941a16059}{%
+           family={Neimark},
+           familyi={N\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=a0471c09026802798019a6011f73d3c2}{%
+           family={Garvey},
+           familyi={G\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=130fe9a0c6fbb0f5aec84a74ef071a36}{%
+           family={Phelps},
+           familyi={P\bibinitperiod},
+           given={Jacob},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{912f3808ab21950180896c6a45346abe}
+      \strng{fullhash}{c460cf6e224bffd3f325245294a94a51}
+      \strng{bibnamehash}{c460cf6e224bffd3f325245294a94a51}
+      \strng{authorbibnamehash}{c460cf6e224bffd3f325245294a94a51}
+      \strng{authornamehash}{912f3808ab21950180896c6a45346abe}
+      \strng{authorfullhash}{c460cf6e224bffd3f325245294a94a51}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{World Development}
+      \field{title}{Unlocking ``lock-in'' and path dependency: A review across disciplines and socio-environmental contexts}
+      \field{volume}{161}
+      \field{year}{2023}
+      \field{pages}{106116}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.worlddev.2022.106116
+      \endverb
+    \endentry
+    \entry{raven2016}{article}{}
+      \name{author}{4}{}{%
+        {{hash=164275eba02ca7b1482bbc04e6185372}{%
+           family={Raven},
+           familyi={R\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod}}}%
+        {{hash=97873dcec3f452588a1cbfd29f9af517}{%
+           family={Kern},
+           familyi={K\bibinitperiod},
+           given={Florian},
+           giveni={F\bibinitperiod}}}%
+        {{hash=9b25e6ce30fad318e7a055d2136e4c2f}{%
+           family={Verhees},
+           familyi={V\bibinitperiod},
+           given={Bram},
+           giveni={B\bibinitperiod}}}%
+        {{hash=f664a9dc612e9073b924607f0ad46b89}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{576b7d5b6d1dda3e5262ef55c34c64c6}
+      \strng{fullhash}{a5644d6eefa5ea32c1545274664efeb5}
+      \strng{bibnamehash}{a5644d6eefa5ea32c1545274664efeb5}
+      \strng{authorbibnamehash}{a5644d6eefa5ea32c1545274664efeb5}
+      \strng{authornamehash}{576b7d5b6d1dda3e5262ef55c34c64c6}
+      \strng{authorfullhash}{a5644d6eefa5ea32c1545274664efeb5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Innovation and Societal Transitions}
+      \field{title}{Niche construction and empowerment through socio-political work. {A} meta-analysis of six low-carbon technology cases}
+      \field{volume}{18}
+      \field{year}{2016}
+      \field{pages}{164\bibrangedash 180}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1016/j.eist.2015.02.002
+      \endverb
+    \endentry
+    \entry{geels2018}{article}{}
+      \name{author}{1}{}{%
+        {{hash=3b902e036942b0487448e0c6619bb9d9}{%
+           family={Geels},
+           familyi={G\bibinitperiod},
+           given={Frank\bibnamedelima W.},
+           giveni={F\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{fullhash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{bibnamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authorbibnamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authornamehash}{3b902e036942b0487448e0c6619bb9d9}
+      \strng{authorfullhash}{3b902e036942b0487448e0c6619bb9d9}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Energy Research \& Social Science}
+      \field{title}{Disruption and low-carbon system transformation: Progress and new challenges in socio-technical transitions research and the {Multi-Level Perspective}}
+      \field{volume}{37}
+      \field{year}{2018}
+      \field{pages}{224\bibrangedash 231}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.erss.2017.10.010
+      \endverb
+    \endentry
+    \entry{wieczorek2018}{article}{}
+      \name{author}{1}{}{%
+        {{hash=3c79575ed1ddc99620523dc5969bb3f7}{%
+           family={Wieczorek},
+           familyi={W\bibinitperiod},
+           given={Anna\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \strng{fullhash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \strng{bibnamehash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \strng{authorbibnamehash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \strng{authornamehash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \strng{authorfullhash}{3c79575ed1ddc99620523dc5969bb3f7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environmental Science \& Policy}
+      \field{title}{Sustainability transitions in developing countries: Major insights and their implications for research and policy}
+      \field{volume}{84}
+      \field{year}{2018}
+      \field{pages}{204\bibrangedash 216}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/j.envsci.2017.08.008
+      \endverb
+    \endentry
+    \entry{evans2018}{article}{}
+      \name{author}{3}{}{%
+        {{hash=f8f90d459b75233cd1dac31550135d31}{%
+           family={Evans},
+           familyi={E\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2518958b87e65fcdf0a1a5c9a7e66b52}{%
+           family={O'Brien},
+           familyi={O\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2cedc529e1c619ddf5e9f633ca8d1cd0}{%
+           family={Ch\bibnamedelima Ng},
+           familyi={C\bibinitperiod\bibinitdelim N\bibinitperiod},
+           given={Beatrice},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{c032f7e0a1c76562b11a5f09a5840483}
+      \strng{fullhash}{4ee18323c8d99be255f8d9304e19dd70}
+      \strng{bibnamehash}{4ee18323c8d99be255f8d9304e19dd70}
+      \strng{authorbibnamehash}{4ee18323c8d99be255f8d9304e19dd70}
+      \strng{authornamehash}{c032f7e0a1c76562b11a5f09a5840483}
+      \strng{authorfullhash}{4ee18323c8d99be255f8d9304e19dd70}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transactions of the Institute of British Geographers}
+      \field{number}{4}
+      \field{title}{Towards a geography of informal transport: Mobility, infrastructure and urban sustainability from the back of a motorbike}
+      \field{volume}{43}
+      \field{year}{2018}
+      \field{pages}{674\bibrangedash 688}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1111/tran.12239
+      \endverb
+    \endentry
+    \entry{galuszka2021}{article}{}
+      \name{author}{7}{}{%
+        {{hash=0730c0c464c77a653d0925929c31b110}{%
+           family={Ga{ł}uszka},
+           familyi={G\bibinitperiod},
+           given={Jakub},
+           giveni={J\bibinitperiod}}}%
+        {{hash=915429beab3e7a2d79e3c691c088a2b2}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={Emilie},
+           giveni={E\bibinitperiod}}}%
+        {{hash=0774b403f8092a193411a37a081112e1}{%
+           family={Nkurunziza},
+           familyi={N\bibinitperiod},
+           given={Alphonse},
+           giveni={A\bibinitperiod}}}%
+        {{hash=164e3300e7e35577a25136446ac37730}{%
+           family={Achieng'\bibnamedelima Oginga},
+           familyi={A\bibinitperiod\bibinitdelim O\bibinitperiod},
+           given={Judith},
+           giveni={J\bibinitperiod}}}%
+        {{hash=29a5b4ab77beffee435f61fe5e32eafa}{%
+           family={Senyagwa},
+           familyi={S\bibinitperiod},
+           given={Jacqueline},
+           giveni={J\bibinitperiod}}}%
+        {{hash=abc71c879da580a4d6db7fafa10e9428}{%
+           family={Teko},
+           familyi={T\bibinitperiod},
+           given={Edmund},
+           giveni={E\bibinitperiod}}}%
+        {{hash=8632c75ffaa140236a7d906beb539422}{%
+           family={Lah},
+           familyi={L\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{036334f29402d85ec833cd3846b91443}
+      \strng{fullhash}{b8b65ce4d173513b2343e12e9f8b12aa}
+      \strng{bibnamehash}{b8b65ce4d173513b2343e12e9f8b12aa}
+      \strng{authorbibnamehash}{b8b65ce4d173513b2343e12e9f8b12aa}
+      \strng{authornamehash}{036334f29402d85ec833cd3846b91443}
+      \strng{authorfullhash}{b8b65ce4d173513b2343e12e9f8b12aa}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Sustainability}
+      \field{number}{4}
+      \field{title}{East {Africa's} policy and stakeholder integration of informal operators in electric mobility transitions: {Kigali}, {Nairobi}, {Kisumu} and {Dar es Salaam}}
+      \field{volume}{13}
+      \field{year}{2021}
+      \field{pages}{1703}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/su13041703
+      \endverb
+    \endentry
+    \entry{cirolia2023}{article}{}
+      \name{author}{5}{}{%
+        {{hash=85276d06eefd54761c3f11d812a49735}{%
+           family={Cirolia},
+           familyi={C\bibinitperiod},
+           given={Liza\bibnamedelima Rose},
+           giveni={L\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=6043b525570c89dc308e0f7373a22d6a}{%
+           family={Sitas},
+           familyi={S\bibinitperiod},
+           given={Rike},
+           giveni={R\bibinitperiod}}}%
+        {{hash=047f5b132522a39e9a121d7b947af676}{%
+           family={Pollio},
+           familyi={P\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=09b12fe39615671facb286294014133d}{%
+           family={Sebarenzi},
+           familyi={S\bibinitperiod},
+           given={Alexis\bibnamedelima Gatoni},
+           giveni={A\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=b66ad56956de95ea00fbae1211334a35}{%
+           family={Guma},
+           familyi={G\bibinitperiod},
+           given={Prince\bibnamedelima K.},
+           giveni={P\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{f9efc80ea43de85ce9e6f19cdda90a82}
+      \strng{fullhash}{0fb026a864c2802c7f93eb3c148746c5}
+      \strng{bibnamehash}{0fb026a864c2802c7f93eb3c148746c5}
+      \strng{authorbibnamehash}{0fb026a864c2802c7f93eb3c148746c5}
+      \strng{authornamehash}{f9efc80ea43de85ce9e6f19cdda90a82}
+      \strng{authorfullhash}{0fb026a864c2802c7f93eb3c148746c5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Environment and Planning A: Economy and Space}
+      \field{number}{8}
+      \field{title}{Silicon {Savannahs} and motorcycle taxis: A {Southern} perspective on the frontiers of platform urbanism}
+      \field{volume}{55}
+      \field{year}{2023}
+      \field{pages}{1989\bibrangedash 2008}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1177/0308518X231170193
+      \endverb
+    \endentry
+    \entry{eu2023battery}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=158562a5e9dc942912330c711ca123ca}{%
+           family={{European Union}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{158562a5e9dc942912330c711ca123ca}
+      \strng{fullhash}{158562a5e9dc942912330c711ca123ca}
+      \strng{bibnamehash}{158562a5e9dc942912330c711ca123ca}
+      \strng{authorbibnamehash}{158562a5e9dc942912330c711ca123ca}
+      \strng{authornamehash}{158562a5e9dc942912330c711ca123ca}
+      \strng{authorfullhash}{158562a5e9dc942912330c711ca123ca}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Regulation ({EU}) 2023/1542 concerning batteries and waste batteries}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://eur-lex.europa.eu/eli/reg/2023/1542/oj
+      \endverb
+      \verb{url}
+      \verb https://eur-lex.europa.eu/eli/reg/2023/1542/oj
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -101,6 +101,7 @@ wm.world_pair(dict(values=ict, bins=[0, 5, 10, 20, 40, 100.01], colours=PLUMS, t
                    heading='High-technology exports'), F('fig-world-ict-exports'), highlight=HL)
 
 rd, rdd = latest('GB.XPD.RSDV.GD.ZS', AGGS); rs, rsd = latest('SP.POP.SCIE.RD.P6', AGGS)
+rd = {k: v for k, v in rd.items() if v <= 10}   # drop impossible values (Venezuela is reported as 7.85 billion % of GDP)
 note('R&D % GDP:', show(rdd, AGGS + ['KEN', 'NGA', 'NLD', 'IND', 'IRL', 'ISR', 'KOR', 'USA', 'CHN', 'ZAF', 'EGY', 'ETH', 'SEN', 'GHA', 'MAR', 'TUN', 'RWA', 'UGA', 'TZA', 'DEU', 'EUU']))
 note('researchers per million:', show(rsd, AGGS + ['KEN', 'NGA', 'NLD', 'IND', 'KOR', 'USA', 'CHN', 'ZAF', 'EGY', 'ETH', 'SEN', 'GHA', 'MAR', 'TUN', 'DEU']))
 note('R&D Africa countries with data:', len([k for k in rd if k in rc.AFRICA]), 'researchers Africa:', len([k for k in rs if k in rc.AFRICA]))
@@ -298,4 +299,94 @@ for f in ['f01-internet-users', 'f02-internet-change', 'f03-ssa-trend', 'f04-int
         srcf = os.path.join(RITA, 'papers', d, 'figs', f + ext)
         if os.path.exists(srcf): shutil.copy(srcf, F('rita-s03-' + f + ext))
 print('rita charts copied', flush=True)
+
+# ============================ balance additions: ASEAN, Asia, Latin America, Caribbean, Europe, US ============================
+import regionmap as gm
+print('balance block start', flush=True)
+def bw(ind, codes):
+    d = rc.wb(ind, ALL, mrnev=1); d = d[d.iso3.isin(codes)].copy(); return d
+ASEAN = ['VNM', 'PHL', 'MYS', 'IDN', 'SGP', 'THA', 'KHM', 'LAO', 'MMR', 'BRN']
+def ctab(d, codes, label):
+    s = d[d.iso3.isin(codes)][['iso3', 'year', 'value']]
+    note(label + ':', '; '.join(f'{r.iso3} {r.value:.1f} ({r.year})' for r in s.sort_values('value').itertuples()))
+NOTE_M = 'NO DATA'
+# ---- maps: internet use in ASEAN, Latin America (with the Caribbean) and Europe
+net_ok = {k: v for k, v in net.items() if v > 0}   # drops a zero placeholder for Turks and Caicos
+gm.region_grid(net_ok, F('fig-map-internet-regions'), ['asean', 'latam', 'europe'], [0, 25, 50, 75, 90, 100.01], PLUMS,
+               'POPULATION USING THE INTERNET, %, LATEST YEAR', lambda v: f'{v:.0f}%', NOTE_M,
+               titles=['SOUTHEAST ASIA', 'LATIN AMERICA AND THE CARIBBEAN', 'EUROPE'])
+# ---- maps: secure servers per million in Asia, Central America and the Caribbean, Europe
+gm.region_grid(sec, F('fig-map-servers-regions'), ['asia', 'caribbean', 'europe'], [0, 100, 1000, 10000, 50000, 10**7], PLUMS,
+               'SECURE INTERNET SERVERS PER MILLION PEOPLE, 2024', lambda v: (f'{v/1000:g}k' if v >= 10000 else f'{v:,.0f}'), NOTE_M,
+               titles=['ASIA', 'CENTRAL AMERICA, CARIBBEAN', 'EUROPE'])
+# ---- map: high-technology exports in Southeast Asia
+gm.region_map(ht, F('fig-map-hightech-asean'), 'asean', [0, 2, 5, 15, 30, 100.01], BLUES, 'HIGH-TECHNOLOGY EXPORTS, % OF MANUFACTURED EXPORTS, LATEST YEAR',
+              lambda v: f'{v:.0f}%', NOTE_M, focus=('VNM', 'MYS', 'PHL'),
+              labels={'VNM': (112, 20), 'MYS': (124, -4, 'left'), 'PHL': (132, 17)})
+# ---- maps: R&D spending in Asia and Latin America
+rd_ok = {k: v for k, v in rd.items() if v <= 10}   # drops one implausible unit-error value (Venezuela)
+gm.region_grid(rd_ok, F('fig-map-rd-regions'), ['asia', 'latam'], [0, 0.25, 0.5, 1, 2, 10], PLUMS, 'R&D EXPENDITURE, % OF GDP, LATEST YEAR',
+               lambda v: f'{v:.1f}%', NOTE_M, titles=['ASIA', 'LATIN AMERICA AND THE CARIBBEAN'])
+for _r, _v, _lab in [('asean', net_ok, 'internet'), ('latam', net_ok, 'internet'), ('europe', net_ok, 'internet'), ('asia', sec, 'servers'), ('caribbean', sec, 'servers'), ('europe', sec, 'servers'), ('asia', rd_ok, 'rd'), ('latam', rd_ok, 'rd')]:
+    _m = {rm.feat_iso(f['properties']) for f in rm.ne()['features'] if gm.REGIONS[_r][3](f['properties'])}; _x = {k: _v[k] for k in _m if k in _v}
+    note('balance map', _r, _lab, 'n with data', len(_x), 'min', sorted(_x.items(), key=lambda t: t[1])[:3], 'max', sorted(_x.items(), key=lambda t: t[1])[-3:],
+         'n>=90', sum(v >= 90 for v in _x.values()), 'n<1000', sum(v < 1000 for v in _x.values()), 'n<0.5', sum(v < 0.5 for v in _x.values()), 'n>=1', sum(v >= 1 for v in _x.values()), 'n>=2', sum(v >= 2 for v in _x.values()))
+ctab(netd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'PER', 'CUB', 'DOM', 'JAM', 'HTI', 'TTO', 'BHS', 'BRB', 'GTM', 'HND', 'CRI', 'PAN', 'SLV', 'NIC', 'USA', 'DEU', 'FRA', 'GBR'], 'internet')
+ctab(secd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'PER', 'CUB', 'DOM', 'JAM', 'HTI', 'TTO', 'BHS', 'BRB', 'CRI', 'PAN', 'USA', 'DEU', 'FRA', 'GBR', 'NLD', 'IRL', 'KOR', 'JPN'], 'servers')
+ctab(htd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'USA', 'DEU', 'FRA', 'KOR', 'JPN', 'IRL', 'NLD'], 'hightech')
+ctab(rdd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'PER', 'CRI', 'CUB', 'USA', 'DEU', 'FRA', 'KOR', 'JPN', 'IRL', 'NLD', 'SWE'], 'rd')
+ctab(ictd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'CRI', 'USA', 'DEU', 'FRA', 'KOR', 'JPN', 'IRL', 'NLD', 'ISR'], 'ict')
+ctab(celd, ASEAN + ['IND', 'CHN', 'BRA', 'MEX', 'CHL', 'COL', 'ARG', 'CUB', 'DOM', 'JAM', 'HTI', 'TTO', 'USA', 'DEU', 'FRA', 'GBR'], 'mobile')
+
+def lab(d, f=lambda r: f"{r.country} ({r.year})"):
+    d = d.copy(); d['country'] = d.apply(f, axis=1); return d
+# ---- graph: internet use in ASEAN, India and China
+a1 = lab(bw('IT.NET.USER.ZS', ASEAN + ['IND', 'CHN']))
+rc.hbar(a1, 'value', F('fig-internet-asean'), single=PLUM, highlight=('VNM', 'PHL', 'IDN', 'IND', 'CHN', 'MYS'), fmt='{:.0f}', unit='%', height_per=0.3)
+# ---- graph: internet use in Latin America and the Caribbean
+LAC = ['BRA', 'MEX', 'CHL', 'COL', 'ARG', 'PER', 'CUB', 'DOM', 'JAM', 'HTI', 'TTO', 'BHS', 'BRB', 'GTM', 'HND', 'CRI', 'PAN', 'SLV', 'NIC']
+a2 = lab(bw('IT.NET.USER.ZS', LAC))
+rc.hbar(a2, 'value', F('fig-internet-latam'), single=TEAL, highlight=('BRA', 'MEX', 'CHL', 'COL', 'HTI', 'JAM', 'CUB'), fmt='{:.0f}', unit='%', height_per=0.2)
+# ---- graph: Caribbean islands, internet users against mobile subscriptions
+CAR = ['CUB', 'DOM', 'JAM', 'HTI', 'TTO', 'BHS', 'BRB']
+ci_ = bw('IT.NET.USER.ZS', CAR)[['iso3', 'country', 'year', 'value']].rename(columns={'value': 'net'})
+cm_ = bw('IT.CEL.SETS.P2', CAR)[['iso3', 'year', 'value']].rename(columns={'value': 'mob', 'year': 'myear'})
+cc = ci_.merge(cm_, on='iso3'); cc['country'] = cc.apply(lambda r: f"{r.country} ({r.year})", axis=1)
+rc.dumbbell(cc, 'net', 'mob', F('fig-caribbean-mobile'), a_name='internet users per 100 people', b_name='mobile subscriptions per 100 people', a_col=PLUM_T, b_col=TEAL, unit='', fmt='{:.0f}',
+            highlight=('HTI', 'CUB'), xlabel='per 100 people, latest year')
+note('caribbean net/mob:', cc[['iso3', 'year', 'myear', 'net', 'mob']].round(1).values.tolist())
+# ---- graph: mobile subscriptions in 19 countries on four continents
+MOB = ['IND', 'CHN', 'IDN', 'PHL', 'VNM', 'MYS', 'SGP', 'BRA', 'MEX', 'CHL', 'COL', 'USA', 'DEU', 'FRA', 'GBR']
+g3 = lab(bw('IT.CEL.SETS.P2', MOB))
+rc.hbar(g3, 'value', F('fig-mobile-selected'), single=PLUM, highlight=('IND', 'IDN', 'BRA', 'MEX', 'USA', 'VNM'), fmt='{:.0f}', unit='', height_per=0.22)
+# ---- graph: secure servers per million people
+SRV = ['IND', 'CHN', 'IDN', 'PHL', 'VNM', 'MYS', 'SGP', 'BRA', 'MEX', 'CHL', 'COL', 'USA', 'DEU', 'FRA', 'GBR', 'NLD', 'JPN', 'KOR']
+g4 = lab(bw('IT.NET.SECR.P6', SRV), lambda r: f"{r.country}")
+rc.hbar(g4, 'value', F('fig-servers-selected'), single=PLUM, highlight=('IND', 'CHN', 'IDN', 'BRA', 'MEX', 'USA', 'SGP'), fmt='{:,.0f}', unit='', height_per=0.2)
+# ---- graph: ICT service exports as a share of service exports, Asia and Latin America
+ie2 = rc.wb('BX.GSR.CCIS.ZS', ['IND', 'PHL', 'MYS', 'IDN', 'BRA', 'COL', 'MEX', 'CRI'], start=2005, end=2025)
+nm2 = {'IND': 'India', 'PHL': 'Philippines', 'MYS': 'Malaysia', 'IDN': 'Indonesia', 'BRA': 'Brazil', 'COL': 'Colombia', 'MEX': 'Mexico', 'CRI': 'Costa Rica'}
+ie2['name'] = ie2.iso3.map(nm2)
+rc.lines(ie2, 'year', 'value', 'name', F('fig-ict-asia-latam'), highlight=('India', 'Philippines', 'Brazil', 'Mexico'),
+         colours={'India': CORAL, 'Philippines': BLUE, 'Brazil': TEAL, 'Mexico': PLUM},
+         ylabel='ICT services, % of service exports', unit='%')
+note('ICT asia latam:', ie2[ie2.year.isin([2005, 2010, 2015, 2020, 2024, 2025])].pivot_table(index='name', columns='year', values='value').round(1).to_dict('index'))
+# ---- graph: high-technology exports 2010 and latest
+hx2 = rc.wb('TX.VAL.TECH.MF.ZS', ALL, start=2007, end=2025)
+HX = ['VNM', 'MYS', 'PHL', 'IDN', 'THA', 'IND', 'CHN', 'KOR', 'MEX', 'BRA', 'CHL', 'COL', 'USA', 'DEU']
+hrows = []
+for c in HX:
+    s_ = hx2[hx2.iso3 == c].sort_values('year')
+    if s_.empty or 2010 not in set(s_.year): continue
+    l_ = s_.iloc[-1]; hrows.append({'iso3': c, 'country': f"{s_.iloc[0].country} ({int(l_.year)})", 'y2010': float(s_[s_.year == 2010].value.iloc[0]), 'latest': float(l_.value)})
+hh = pd.DataFrame(hrows)
+rc.dumbbell(hh, 'y2010', 'latest', F('fig-hightech-countries'), a_name='2010', b_name='latest year', a_col=GREY, b_col=PLUM, unit='%', fmt='{:.0f}',
+            highlight=('VNM', 'PHL', 'MYS', 'MEX', 'CHN', 'IND'), xlabel='high-technology exports, % of manufactured exports')
+note('hightech countries:', hh.round(1).values.tolist())
+# ---- graph: R&D spending as a share of GDP outside Africa
+RDL = ['KOR', 'USA', 'SWE', 'DEU', 'JPN', 'CHN', 'NLD', 'FRA', 'SGP', 'IRL', 'BRA', 'MYS', 'THA', 'IND', 'ARG', 'VNM', 'CHL', 'COL', 'MEX', 'IDN', 'PHL', 'PER']
+g7 = lab(bw('GB.XPD.RSDV.GD.ZS', RDL))
+rc.hbar(g7, 'value', F('fig-rd-selected'), single=PLUM, highlight=('KOR', 'USA', 'CHN', 'BRA', 'IND', 'VNM', 'MEX', 'IDN', 'PHL'), fmt='{:.1f}', unit='%', height_per=0.2)
+note('rd selected:', g7[['iso3', 'year', 'value']].round(2).values.tolist())
+print('balance block done', flush=True)
 NUM.close()
