@@ -71,6 +71,7 @@ def world_pair(top, bottom, out, highlight=()):
         ax.set_title(spec['heading'], loc='left', fontsize=8.6, fontweight='bold', color=rc.INK, pad=4)
     fig.subplots_adjust(left=0.0, right=1.0, top=0.965, bottom=0.04, hspace=0.2)
     isos = sorted(set(top['values']) | set(bottom['values']))
-    data = pd.DataFrame({'iso3': isos, top['title']: [top['values'].get(i) for i in isos],
-                         bottom['title']: [bottom['values'].get(i) for i in isos]})
+    kt = top.get('heading', top['title']); kb = bottom.get('heading', bottom['title'])
+    data = pd.DataFrame({'iso3': isos, kt: [top['values'].get(i) for i in isos],
+                         kb: [bottom['values'].get(i) for i in isos]})
     rc.save(fig, data, out)

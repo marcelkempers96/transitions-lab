@@ -209,3 +209,52 @@
   \draw[ra, fill=ritaprog] (163,17.4) ellipse (3.6 and 2.6);
   \rita@stars{10/72, 30/80, 90/84, 110/62, 132/70, 160/76, 100/40}
 }
+
+% ---- Energy and Water 2026: wind and sun, a pylon line, a water tower feeding a kiosk tap ----
+\newcommand{\rita@art@energywater}{%
+  \rita@ground
+  % sun with faint rings
+  \foreach \r in {13,19}{\draw[rafaint] (66,70) circle (\r);}
+  \fill[raacc] (66,70) circle (8);
+  % two turbines
+  \foreach \tx/\th/\rot in {16/54/20, 36/38/75}{%
+    \draw[ra] (\tx-1.1,0) -- (\tx-0.4,\th) -- (\tx+0.4,\th) -- (\tx+1.1,0);
+    \draw[ra] (\tx,\th) circle (1.4);
+    \foreach \b in {0,120,240}{\draw[ra] (\tx,\th) ++(\rot+\b:1.4) -- ++(\rot+\b:0.30*\th) -- ++(\rot+\b+165:3) -- (\tx,\th);}
+  }
+  % solar panels
+  \foreach \px in {52,74}{%
+    \draw[ra] (\px,9) -- (\px+18,9) -- (\px+14,19) -- (\px-4,19) -- cycle;
+    \draw[ra] (\px+2,9) -- (\px-2,19) (\px+6,9) -- (\px+2,19) (\px+10,9) -- (\px+6,19) (\px+14,9) -- (\px+10,19);
+    \draw[ra] (\px+1,14) -- (\px+16,14);
+    \draw[ra] (\px+9,9) -- (\px+9,0);
+  }
+  % pylon line: a near tower and a far one
+  \begin{scope}[shift={(71.4,0)}, scale=0.9]
+    \draw[ra] (26,0) -- (34,62) -- (42,0) (29,22) -- (39,22) (31,40) -- (37,40) (26,0) -- (39,22) -- (31,40) -- (36,54);
+    \draw[ra] (42,0) -- (29,22) -- (37,40) -- (32,54);
+    \draw[ra] (22,54) -- (46,54) (25,62) -- (43,62);
+  \end{scope}
+  \begin{scope}[shift={(106.6,0)}, scale=0.52]
+    \draw[ra] (26,0) -- (34,62) -- (42,0) (29,22) -- (39,22) (31,40) -- (37,40) (26,0) -- (39,22) -- (31,40) -- (36,54);
+    \draw[ra] (42,0) -- (29,22) -- (37,40) -- (32,54);
+    \draw[ra] (22,54) -- (46,54) (25,62) -- (43,62);
+  \end{scope}
+  \draw[ra] (112.8,48.6) .. controls (118,37) .. (130.5,28.1) (110.1,55.8) .. controls (116,44) .. (129,32.2);
+  % kiosk with a sign, a tap and a falling drop
+  \draw[ra] (134,0) -- (134,20) -- (148,20) -- (148,0);
+  \draw[ra] (132,20) -- (150,20) -- (149,23) -- (133,23) -- cycle;
+  \draw[ra] (137,8) rectangle (145,15);
+  \draw[ra] (141,14.2) .. controls (141.3,13.4) and (142.4,12.7) .. (142.4,11.4) arc (0:-180:1.4) .. controls (139.6,12.7) and (140.7,13.4) .. cycle;
+  \draw[ra] (134,12) -- (128.6,12) -- (128.6,10);
+  \draw[ra] (131.4,12) -- (131.4,14.4) (130,14.4) -- (132.8,14.4);
+  \fill[raacc] (128.6,8.6) .. controls (129,7.2) and (130.4,6.4) .. (130.4,5.2) arc (0:-180:1.8) .. controls (126.8,6.4) and (128.2,7.2) .. cycle;
+  % water tower feeding the kiosk
+  \draw[ra] (151,0) -- (152.6,32) (163,0) -- (161.4,32);
+  \draw[ra] (151.5,10) -- (162.5,10) (152,20) -- (162,20) (151.5,10) -- (162,20) (162.5,10) -- (152,20);
+  \draw[ra, fill=ritaprog] (149,32) rectangle (165,46);
+  \draw[ra] (148.4,46) -- (157,51) -- (165.6,46) -- cycle;
+  \fill[raacc] (149.6,32.6) rectangle (164.4,39);
+  \draw[ra] (149,35) -- (146,35) -- (146,23);
+  \rita@stars{8/80, 34/86, 96/84, 104/70, 140/80, 158/64, 120/56}
+}

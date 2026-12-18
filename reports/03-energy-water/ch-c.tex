@@ -1,0 +1,240 @@
+%======================================================================
+\ritaicon{wa-01}
+\section{Lab case: water transparency in Nairobi\ritasub{the price of not knowing}}
+\label{sec:mimaji}
+\ritatakeaway{\item The MiMaji Foundation publishes water price and quality data for Nairobi on an open map, MajiMap, and tests water with communities; the Lab is measuring whether that information reaches, is trusted by and changes the behaviour of the households who pay the most. \item The early reading is that credibility follows physical testing rather than the map, that reach follows smartphone ownership, and that vendors move slowly and unevenly.}
+
+Nairobi's water story is not primarily a story about pipes; it is a story about information \citep{tlab2026mimaji}. In the city's low-income settlements households can pay several times more per litre than households in wealthier neighbourhoods, often for water of unknown and variable quality, bought from vendors in a market with almost no visible pricing. The technical means to test water and to map a network exist. What has been missing is a way for the household at the kiosk to know what water costs nearby and whether it is safe.
+
+The \textbf{MiMaji Foundation}, with which the Lab works, addresses that gap in three ways: community water-quality testing, WASH education in schools and community groups, and \textbf{MajiMap}, a public open-data map of water quality, price and access across the city \citep{tlab2026mimaji}. The intervention is not a pipe. It changes the information environment in which prices are set and safety is judged, and its success or failure has to be measured on the same terms. The Lab's engagement asks three questions: whether the information reaches the households on the wrong side of the price gap, whether they believe it, and whether anything they or the vendors do changes as a result.
+
+\tlabphotoside{figs/photo-case-mimaji-verify}{MiMaji's bottle-verification screen after a household scans the QR code on a 20-litre refillable bottle. A quality claim the buyer can check at the point of sale is the opposite of the market for lemons.}{Photo: Transitions Lab, MiMaji case \citep{tlab2026mimaji}.}
+
+\subsection{Three streams of evidence}
+
+The Lab's reading runs in three overlapping streams, which together give evidence on reach, depth and experience \citep{tlab2026mimaji}.
+
+\begin{ritasums}[The Lab's three readings]{L{0.22\linewidth} L{0.40\linewidth} L{0.30\linewidth}}{From the Lab's case record \citep{tlab2026mimaji}.}
+\ritasumhead{Stream} & \ritasumhead{What is observed} & \ritasumhead{Why it matters} \\ \midrule
+Household reach and use & A rolling interview cohort across the settlements where MiMaji is active, including households on both sides of the price gap, the women who most often carry water, and vendors & Reach without behaviour change is diagnostic; change without reach needs its own explanation \\
+Trust and the source & Whom residents credit as the source of a price or quality claim: MiMaji, a neighbour, a vendor, a chief, a health worker or a rumour & Open data changes behaviour only when it is believed \\
+Market response & Repeat price and quality observations at a set of vendor points, with vendor conversations & A posted price that moves is the clearest sign the intervention bites \\
+\end{ritasums}
+
+\subsection{The early reading}
+
+None of what follows is a final finding; the engagement is live. But the pattern the fieldwork is surfacing is consistent enough to name, and the counter-evidence is worth stating too \citep{tlab2026mimaji}.
+
+\textbf{Reach follows the phone that already had a browser open.} The households consulting MajiMap first are those that already had smartphones with data, spoke the language the map is in and had a habit of looking things up. That is the population that needs the transparency least. Extending reach to the households that pay the most is a distribution problem, not a product problem, and it needs channels other than the map itself.
+
+\textbf{Credibility follows physical testing.} In settlements where MiMaji has tested water visibly, on someone's tap, with a result written down and left with the household, the map is treated as evidence. Where testing happened elsewhere and only the aggregated result appears on the app, the same map is treated as opinion. The physical act of testing is doing more work than the data layer on top of it, which means the map's credibility is a product of MiMaji's presence on the ground.
+
+\textbf{Vendors move slowly and unevenly.} At some sites there is early evidence of vendors adjusting posted prices when a comparable price is known and consulted. At others there is no observable movement, and vendors report that the households they sell to are not the households consulting the map. Both patterns are informative.
+
+\textbf{The bundle does the work.} WASH-education partnerships in schools and community groups appear to be how knowledge of the map reaches households that the map alone would not reach. That argues against reading MajiMap as a stand-alone data product and for reading it as a bundle: physical testing, then schools work, then the public map, in that order.
+
+\textbf{The counter-evidence.} Some households consulted the map once, found their nearest vendor missing or listed with a stale price, and stopped. Coverage gaps are the fastest way to lose the credibility MiMaji has otherwise earned, and the fieldwork surfaces them as a first-order design pressure, arguably more than the accuracy of any single reading.
+
+\subsection{Weakening an information barrier}
+
+Through the Lab's bypass, repurpose and weaken framework, MajiMap reads as a \textbf{weaken} strategy against a soft but powerful barrier: the information asymmetry that lets an opaque water market persist \citep{tlab2026mimaji}. It does not build a parallel water system, which would be a bypass, or redirect the utility, which would be a repurpose; it erodes the informational foundation on which the inequity rests. That classification tells the Lab where to look for success or failure: in whether the transparency reaches and is trusted by the households on the wrong side of the asymmetry.
+
+\begin{center}
+\begin{tikzpicture}[node distance=7mm and 6mm]
+\node[rfill, text width=3.0cm] (test) {Physical testing\\ \footnotesize on the household's tap};
+\node[rbox, text width=3.0cm, right=of test] (school) {Schools and community\\ \footnotesize WASH education};
+\node[rbox, text width=3.0cm, right=of school] (map) {MajiMap\\ \footnotesize open price and quality map};
+\node[rfill, text width=4.2cm, below=9mm of school] (trust) {Households believe and use the information};
+\node[rbox, text width=3.0cm, below=9mm of test] (reach) {Reach beyond smartphone owners};
+\node[rbox, text width=3.0cm, below=9mm of map] (vend) {Vendor prices converge};
+\draw[rarrow] (test) -- (school); \draw[rarrow] (school) -- (map);
+\draw[rarrow] (test.south) -- (trust.north west);
+\draw[rarrow] (school) -- (trust); \draw[rarrow] (map.south) -- (trust.north east);
+\draw[rarrow] (trust) -- (reach); \draw[rarrow] (trust) -- (vend);
+\draw[rdash] (vend.north) -- node[right, font=\sffamily\scriptsize] {stale prices} (map.south east);
+\end{tikzpicture}
+
+\vspace{2pt}{\sffamily\footnotesize The bundle as the Lab currently reads it: credibility is produced by testing and carried by schools work; the map makes it visible. Coverage gaps are the failure mode.}
+\end{center}
+
+\subsection{What comes next}
+
+Two things sit at the top of the near-term list \citep{tlab2026mimaji}. The first is reach for the households that most need it: the next round of fieldwork asks which non-map channels, health workers, school communications, community meetings and low-bandwidth messaging, actually deliver awareness of the map. The second is a defensible before-and-after reading of vendor pricing: longer observation at a stable set of vendor points, with matched comparisons where possible, which turns the early pattern into either a finding or a refutation. The finding will be whatever the data support.
+
+%======================================================================
+\ritaicon{wa-06}
+\section{What a price feed can show\ritasub{the kiosk as a measurement point}}
+\label{sec:pricefeed}
+\ritatakeaway{\item Lab Working Paper 04 reports a six-month reading of posted and verified kiosk prices in one Nairobi sub-county: prices vary more within a day than surveys recorded, distance drives household cost, and the largest effect is on vendors\textsuperscript{\textdagger}. \item The same feed is a measurement the utility does not have: a real-time signal of supply failures in the parts of the city its meters do not reach.}
+
+Lab Working Paper 04, \emph{Water at the household meter}, takes the same market and asks what a stream of posted and verified kiosk prices can reveal \citep{tlab2026wp04}. It reports a deployment in one anonymised Nairobi sub-county from May to November 2026, covering \textbf{412} registered kiosks and about 2,800 households using a price comparator at least weekly, with 138,642 posted prices, of which 66,118, or 47.7 per cent, were verified by the next buyer\unv. The figures are reproduced here as reported in the working paper; how the deployment relates to MiMaji's own platform and to the engagement described in the previous chapter is being reconciled in the report's verification log, and the numbers should be read as provisional.
+
+\subsection{Three readings from the feed}
+
+\textbf{Prices vary more than surveys recorded.} Within a single day the interquartile range of the price of a 20-litre jerrycan at a given kiosk type was about \textbf{12 Kenyan shillings}, and across kiosks at any given hour about 18 shillings; the within-day coefficient of variation was 0.31, above an earlier survey estimate of about 0.25\unv \citep{tlab2026wp04}. Surveys sample few kiosks at few moments and so miss most of the variation. A range of 12 shillings is between a sixth and a third of a household's daily water spend.
+
+\textbf{Distance is the uncontrolled variable.} Across kiosks, the correlation between walking distance and price was 0.04, effectively zero: the nearest kiosk is no more likely to be the cheapest. For the household, though, distance is the largest input to cost. A household 400 metres from its nearest kiosk made about \textbf{2.1 trips} a day, returning 40 litres each time; one 90 metres away made about \textbf{3.4 trips} and bought more water at a lower average price, because it could reach mid-day price dips (Figure~\ref{fig:distance})\unv \citep{tlab2026wp04}.
+
+\ritachartS[t]{Distance and trips}{A household 90 metres from a kiosk makes about \ritanum{3.4 trips} a day; one 400 metres away makes about \ritanum{2.1}\textsuperscript{\textdagger}}{\ritahowto{Average trips to the kiosk per day for households at two distances from their nearest kiosk.}}{figs/fig-mimaji-distance}{Note: from household interviews and platform data in one Nairobi sub-county, May to November 2026. Users of the comparator self-select, so the households observed are not a random sample.}{Transitions Lab Working Paper 04\unv \citep{tlab2026wp04}.}{fig:distance}
+
+\textbf{The largest effect was on vendors.} The comparator was designed for buyers, but in 23 vendor interviews, 19 vendors said that posting a price reduced the premium they could charge a less-informed visitor, and 14 said it also reduced the discount they gave regular customers (Figure~\ref{fig:vendorsfx})\unv \citep{tlab2026wp04}. Both effects flatten prices towards a middle number that verification keeps honest. That is good for households who used to pay the most and slightly worse for those who used to receive a relationship discount, a distributional consequence that a buyer-only theory of change would miss.
+
+\ritachartS[t]{The vendor effect}{Of 23 vendors interviewed, \ritanum{19} said posting a price reduced the premium they could charge strangers\textsuperscript{\textdagger}}{\ritahowto{Number of vendors, out of 23 interviewed, reporting each change after prices became visible.}}{figs/fig-mimaji-vendors}{Note: semi-structured interviews; categories overlap. The durability of the effect beyond six months cannot yet be established.}{Transitions Lab Working Paper 04\unv \citep{tlab2026wp04}.}{fig:vendorsfx}
+
+\subsection{A measurement the utility does not have}
+
+The working paper's most policy-relevant reading is one the feed was not designed to produce. Nairobi's utility records its bulk sales and the metered use on its own network; it records almost nothing about what an unmetered buyer pays. A continuous feed of verified kiosk prices closes part of that gap at almost no cost to the utility. When price dispersion in a ward widens suddenly, it is a strong signal that a main has failed or that tankers are behind schedule. The working paper reports four supply failures flagged by the price signal before the utility's own reporting picked them up\unv \citep{tlab2026wp04}. The useful signal is the change in dispersion, not the level, because self-selected users make level estimates unreliable.
+
+The case and the working paper point the same way from different angles. The case finds that information works when it is believed and that belief is built by presence; the working paper finds that information, once visible, moves vendors more than buyers and gives the utility a view it lacked. Both argue for treating transparency as infrastructure, maintained and kept current, rather than as an app.
+
+
+%======================================================================
+\ritaicon{wa-08}
+\section{Heat and the new load\ritasub{demand that rises when it is hot}}
+\label{sec:heat}
+\ritatakeaway{\item Data centres and cooling are adding demand that peaks with temperature, the opposite of the baseload that grid planners assume; Malaysian data centres reached 9.3 per cent of national electricity in one hot week. \item The new loads arrive as anchor contracts of hundreds of megawatts, a bargain with sixty years of history in aluminium smelting.}
+
+A new kind of demand reached electricity systems in 2026. Malaysian data centres used a record \textbf{9.3 per cent} of national electricity during one hot week in August, against about 7 per cent on average, because higher temperatures drove cooling demand \citep{tlab2026hot}. Authorities estimate data centres could take as much as 31 per cent of Peninsular Malaysia's electricity by 2035, and the planned response is up to 9 GW of gas-fired capacity by 2032. The Lab's reading is that a load which rises with temperature is not baseload: it is peak-correlated demand, and it raises the cost of the system at the hours when supply is tightest \citep{tlab2026hot}. The number that should be reported is the data-centre share at the system peak, not the annual average.
+
+\subsection{The smelter contract}
+
+The new loads arrive as anchor contracts. In August 2026 Anthropic agreed to spend about \$45 billion over six years renting computing capacity from Nscale, including about \textbf{460 MW} of load at a single site in West Virginia \citep{tlab2026smelter}. SB Energy, which combines power generation with data-centre development, reported 8.8 GW contracted or under construction in its listing filing, and Fervo Energy agreed to supply close to 400 MW of enhanced geothermal power for a Google data centre in Utah \citep{tlab2026whopays}. The Lab reads these as the procurement pattern of an aluminium smelter. Ghana's Akosombo Dam, completed in 1965 with about 912 MW, was financed around a long-term power contract with the Volta Aluminium Company; the terms became a permanent political problem, were renegotiated in 1985, and the smelter closed in 2003 over the power price \citep{tlab2026smelter}. Anchor loads build infrastructure, and the terms of the bargain outlast the reasons for it.
+
+Who pays for a new load also decides what is built. Daron Acemoglu's account of directed technical change argues that innovation follows the size of the market that will pay for it \citep{acemoglu2002}. Buyers with deep pockets and firm schedules, such as hyperscale computing, now pay for firm clean power, enhanced geothermal and storage; the question for the rest of the system is whether those technologies become cheaper for everyone or are captured by contracts that crowd smaller users out of the same equipment queues \citep{tlab2026whopays,tlab2026queue}.
+
+\subsection{Heat in the city}
+
+Heat also reaches households directly, and the most effective adaptation may not be labelled as such. A study published in \emph{npj Urban Sustainability} in August 2026 finds that upgrading informal settlements, with drainage, housing, streets, shade and basic services, produces heat-resilience benefits even where adaptation was never the aim \citep{tlab2026benefits}. Robert Merton's analysis of the unanticipated consequences of purposive action applies in both directions: interventions can produce benefits no one looked for as well as costs \citep{merton1936}. The policy point is that water, sanitation and electricity investments in settlements are also heat investments, and should be counted as such.
+
+Warnings are the cheapest heat measure and often the least effective. A German survey of 1,417 residents of three cities found that risk perception and coping appraisal explained only about a fifth of the variance in protective behaviour; the Lab's reading is that a warning works when it names an action, closing curtains by nine or checking on an older neighbour, rather than a temperature \citep{tlab2026warning}. For cooling in industry, the same gap between information and action appears as the energy-efficiency gap: projects with three-year paybacks routinely go undone, which a new \$100 million efficiency platform in India treats as a financing problem but which the literature traces as much to risk and attention \citep{tlab2026chiller,jaffe1994,gerarden2017}.
+
+%======================================================================
+\ritaicon{energy-04}
+\section{Finance\ritasub{the cost of capital decides the mix}}
+\label{sec:finance}
+\ritatakeaway{\item Half of African countries lend at more than 13.6 per cent, triple China's rate; for capital-intensive solar, storage and water networks, the interest rate is the largest single cost. \item African energy investment was about \$48 billion in 2026\textsuperscript{\textdagger}; mini-grid finance of about \$1.6 billion a year is a fifth of what Mission 300 implies.}
+
+Solar, wind, batteries and water networks have almost no fuel cost and high capital cost, so the price of the electricity or water they deliver is set largely by the cost of the money used to build them. In half of African countries, banks lend at more than \textbf{13.6 per cent} a year, about three times China's rate (Figure~\ref{fig:lending}) \citep{rita2026wp03}. Project finance is usually cheaper than bank lending to firms, but the ranking holds: the same solar farm costs much more per kWh in Lagos or Nairobi than in Spain or China, because its capital costs more.
+
+\ritachart[tbp]{Lending rates}{Half of African countries lend at over \ritanum{13.6 per cent}, triple China's rate}{\ritahowto{Each bar is the average interest rate charged by banks on loans to the private sector, latest year from 2020 onwards. RITA's focus countries and comparators are in full colour.}}{figs/rita-wp03-fig-08-lending-rates}{Lending interest rate, per cent a year. Definitions differ by country; values show bank credit costs, not project finance. Madagascar, Zimbabwe and Brazil stand far above the rest. Chart reproduced from RITA Working Paper 03 \citep{rita2026wp03}.}{World Bank, World Development Indicators, FR.INR.LEND \citep{worldbank2026wdi}.}{fig:lending}
+
+The import bill is the other side of the ledger. Fuel takes a fifth or more of the import bill in 21 African countries, including oil-producing Nigeria, which imports most of its refined products (Figure~\ref{fig:fuelimp}). Every unit of electricity generated from domestic sun or wind rather than imported diesel or gas saves foreign exchange, which is why the Lab reads distributed solar in countries such as Nigeria, Kenya and the Democratic Republic of the Congo as a balance-of-payments story as much as a climate one \citep{tlab2026stacking}.
+
+\ritachart[tbp]{Import dependence}{Fuel absorbs a fifth or more of the import bill in \ritanum{21} African countries, including oil-producing Nigeria}{\ritahowto{Each bar is the share of fuels in merchandise imports, latest year from 2020 onwards. RITA's focus countries are in full colour.}}{figs/rita-wp03-fig-11-fuel-imports}{Fuels (SITC section 3) as a share of merchandise imports. 44 African countries with data from 2022 to 2025. Nigeria produces crude oil but imports refined petroleum products. Chart reproduced from RITA Working Paper 03 \citep{rita2026wp03}.}{World Bank, World Development Indicators, TM.VAL.FUEL.ZS.UN \citep{worldbank2026wdi}.}{fig:fuelimp}
+
+\subsection{How much, and in what currency}
+
+The Lab's compilation puts African energy-sector investment at about \textbf{\$48 billion} in 2026, about 55 per cent in grid-scale generation and transmission and 45 per cent in decentralised and off-grid systems\unv \citep{tlab2026ew}. Mini-grid finance runs at about \textbf{\$1.6 billion} a year, against \$8 to 10 billion a year implied by Mission 300, a gap of about five times (Figure~\ref{fig:mgfin}). Productive-use finance, loans for the mills, pumps and cold rooms that raise demand on mini-grids, reached about \$4.1 billion in 2026\unv.
+
+\ritachartS[t]{The mini-grid finance gap}{Mini-grid finance of about \ritanum{\$1.6 billion} a year is a fifth of the \ritanum{\$8 to 10 billion} Mission 300 implies\textsuperscript{\textdagger}}{\ritahowto{Annual finance for African mini-grids in 2026 against the level implied by Mission 300, US\$ billion; low and high end of each estimate.}}{figs/fig-minigrid-finance}{Note: the implied need is a Lab compilation estimate derived from Mission 300 connection targets and typical capital costs.}{Transitions Lab compilation\unv \citep{tlab2026ew}.}{fig:mgfin}
+
+Currency matters as much as quantity. A solar home system or mini-grid earns its revenue in local currency; if it is financed in dollars and the currency falls, the debt rises while the revenue does not. Local-currency lending reached about \textbf{24 per cent} of energy-access finance in 2026, up from 12 per cent in 2022, by the compilation's estimate\unv \citep{tlab2026ew}, and close to half of off-grid company funding in 2025 by another \citep{tlab2026bond}. The two figures measure different pools and are listed for reconciliation; both show local currency rising. For water enterprises, which earn small sums from many households and cannot disconnect them as a solar company can, the design of the finance matters still more (Chapter~\ref{sec:minigrids}).
+
+\begin{ritasums}[Finance for energy and water in Africa, 2026]{l r l}{\textsuperscript{\textdagger} From the Lab's compilation \citep{tlab2026ew}; lending rates from RITA \citep{rita2026wp03}.}
+\ritasumhead{Measure} & \ritasumhead{Value} & \ritasumhead{Note} \\ \midrule
+African energy investment & about \$48 billion\textsuperscript{\textdagger} & 55\% grid, 45\% decentralised \\
+Mini-grid finance & \$1.6 billion a year\textsuperscript{\textdagger} & need \$8--10 billion \\
+Productive-use finance & \$4.1 billion\textsuperscript{\textdagger} & to double by 2028 \\
+Local-currency share & 24\%\textsuperscript{\textdagger} & 12\% in 2022 \\
+Median lending rate, Africa & 13.6\% & about 3 times China \\
+Universal electricity access & \$15 billion a year & under \$2.5 billion committed, 2023 \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{scars-08}
+\section{Countries and companies to watch\ritasub{where 2027 will be decided}}
+\label{sec:countries}
+\ritatakeaway{\item Kenya, Nigeria, South Africa, Rwanda, Egypt and Morocco set the pace and the problems of African energy and water in 2026. \item The companies to watch are not only generators: utilities, pay-as-you-go lenders, battery integrators and the organisations that make water markets visible.}
+
+\begin{ritasums}[Six countries]{L{0.14\linewidth} L{0.40\linewidth} L{0.38\linewidth}}{World Bank data latest year \citep{worldbank2026wdi}; \textsuperscript{\textdagger} Lab compilation \citep{tlab2026ew}; Kenya and South Africa from Lab insights \citep{tlab2026curtail,tlab2026leave}.}
+\ritasumhead{Country} & \ritasumhead{2026 position} & \ritasumhead{What to watch} \\ \midrule
+Kenya & Access 77\%; about nine-tenths renewable; open access regulations gazetted in May & Whether open access cuts tariffs or strands Kenya Power's costs; water transparency in Nairobi \\
+Nigeria & Access 62\%; about 3.4 million mini-grid connections\textsuperscript{\textdagger}; 82\% firms report outages & Whether the integrated mini-grid rules attract capital at scale; the 85 million without power \\
+South Africa & Eskom sales down 9\% in early 2026; 513 MW of batteries\textsuperscript{\textdagger} & Who pays for the grid as mines and firms leave; the fixed-charge reform \\
+Rwanda & Access 72\%, among the fastest gains of the decade; Kigali's utility at 29\% non-revenue water\textsuperscript{\textdagger} & Whether its kiosk regulation is copied in Uganda and Tanzania \\
+Egypt & Solar panel imports up from 725 MW to about 2,000 MW; water stress 141\% & 2 GW of imported panels in 2026; desalination and the Nile \\
+Morocco & Renewables about a fifth of generation; 220 MW batteries\textsuperscript{\textdagger} & Green ammonia near Laayoune and whether the value stays \\
+\end{ritasums}
+
+\subsection{Kenya}
+
+Kenya combines the strongest record on renewables and rural access in East Africa with some of the region's most expensive power. Its electricity access reached \textbf{77 per cent} in 2023 and rural access 67 per cent; geothermal, hydro, wind and solar produce about nine-tenths of its power \citep{worldbank2026wdi,owid2026energy}. The Lab's compilation records about 3.2 GW of renewable capacity, including 894 MW of geothermal, 436 MW of wind and 320 MW of solar\unv \citep{tlab2026ew}. The year's decisions, the Open Access Regulations, the 5.5 GW expansion plan including nuclear, and tariff applications of up to 31.8 per cent, all turn on who carries the fixed costs of contracts signed in a different decade \citep{tlab2026curtail}. On water, Nairobi is where the Lab's MiMaji engagement runs, and the city's 52 per cent piped coverage\unv leaves the rest of the population in the vendor market.
+
+\subsection{Nigeria}
+
+Nigeria is Africa's largest access gap and its largest mini-grid market. About 62 per cent of Nigerians have electricity, 24 per cent in rural areas, and 82 per cent of firms report outages \citep{worldbank2026wdi}. The national grid delivers only about 4,000 MW to a population of more than 220 million; the Lab's insight on electric vehicles in Lagos found dealers and swap stations charging vehicles from petrol and diesel generators \citep{tlab2026absorb}. Nigeria's mini-grid rules are the most developed in Africa, and its mini-grid connections, about 3.4 million\unv, are the continent's largest. Lagos is also the largest vendor water market, with about 2.1 million people buying from vendors\unv \citep{tlab2026ew}.
+
+\subsection{South Africa}
+
+South Africa is the clearest case of a utility losing the customers who pay best (Chapter~\ref{sec:utilities}). The Lab's compilation records Eskom's unplanned outage factor at about 28 per cent in the first half of 2026, down from 32 per cent in 2024\unv, and the country leads Africa in grid batteries \citep{tlab2026ew}. Load shedding has eased; the scars it left on manufacturing have not \citep{ndubuisi2026jobs}. Water stress of 68 per cent makes it one of the few countries south of the Sahara where physical water scarcity, not only delivery, is binding.
+
+\subsection{Companies}
+
+\begin{ritasums}[Companies and organisations to watch]{L{0.24\linewidth} L{0.68\linewidth}}{From Lab insights and case records cited in the text.}
+\ritasumhead{Name} & \ritasumhead{Why it matters} \\ \midrule
+Eskom & The test case for a utility losing load to self-supply; fixed-charge reform \citep{tlab2026leave} \\
+Kenya Power & Single buyer until May 2026; revenue tied to volume in a curtailed renewable system \citep{tlab2026curtail} \\
+Sun King; d.light & Off-grid solar on credit, financed by securitisation and green bonds \citep{tlab2026bond} \\
+CrossBoundary Energy & Solar and storage for mines, including Kamoa-Kakula's firm 30 MW \citep{tlab2026second} \\
+Anglo American (Envusa) & About 3 GW of renewables for its own operations by 2030 \citep{tlab2026leave} \\
+Spiro & More than 400 battery-swap stations in Kenya; a new load on distribution grids \citep{tlab2026hidden} \\
+Orb Energy & About 15 MW of commercial rooftop solar in East Africa, sized to net-metering rules \citep{tlab2026sized} \\
+MiMaji Foundation & Water testing, schools work and MajiMap in Nairobi; the Lab's water case \citep{tlab2026mimaji} \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{energy-09}
+\section{Policy\ritasub{connect, keep the customers, make prices visible}}
+\label{sec:policy}
+\ritatakeaway{\item The year's evidence points to six practical shifts, from counting megawatts and connections to counting what reaches the household and who pays for the network. \item Most of them cost little: they change what is measured, how tariffs are structured and which information is public.}
+
+The chapters of this report point to six implications. Each is drawn from evidence presented above, and each is stated as a change a government, regulator, utility or funder can make.
+
+\textbf{1. Measure connection, not only capacity.} Grid queues and transformer lead times are now the constraint on the energy transition in Europe and North America, and the same equipment is needed for African grid extension \citep{tlab2026plugin,tlab2026queue}. Regulators should report queue volumes, time to connect and curtailment as headline indicators, and price a place in the queue rather than let it be held for free \citep{barzel1974}.
+
+\textbf{2. Count what access delivers.} Mission 300 counts connections. A connection that does not support cooking, pumping, cooling or a business does little for welfare \citep{lee2020}. Programmes should report hours of supply, appliance use and productive use alongside connections, and fund clean cooking explicitly rather than assume that electricity brings it.
+
+\textbf{3. Settle what happens when the grid arrives.} Nigeria's mini-grid rules give operators three defined options when the national grid reaches their village. Countries that want private capital in mini-grids should adopt equivalent rules, so that grid arrival becomes a transfer at a defined value rather than a loss.
+
+\textbf{4. Decouple utility revenue from volume.} When the best customers can leave, a utility that defends its revenue through tariff increases speeds their departure \citep{tlab2026leave}. Fixed network costs should be recovered through charges designed for that purpose, protected for small users, and utility revenue should be tied to losses reduced and service delivered rather than units sold \citep{tlab2026curtail}.
+
+\textbf{5. Treat water prices and quality as public information.} Households in vendor markets pay the most per litre and know the least about price and quality. Making prices and test results visible, and investing in the physical testing that makes them credible, is cheap compared with pipes and can move vendors \citep{tlab2026mimaji,tlab2026wp04}. Utilities should use such feeds as an early warning of supply failures, and municipalities should site kiosks to reduce the maximum walking distance, not merely to meet a 500-metre threshold\unv.
+
+\textbf{6. Finance in the currency of the revenue.} Distributed solar and water enterprises earn local currency. Development finance institutions should expand local-currency lending and guarantees, and funders of water enterprises should design instruments that do not rely on disconnection as security \citep{tlab2026bond}.
+
+\begin{ritasums}[Policy shifts and who acts]{L{0.34\linewidth} L{0.22\linewidth} L{0.34\linewidth}}{The Lab's synthesis of the chapters above.}
+\ritasumhead{Shift} & \ritasumhead{Who acts} & \ritasumhead{First indicator} \\ \midrule
+Measure connection, not only capacity & Regulators, system operators & Queue volume and time to connect \\
+Count what access delivers & Mission 300, governments & Hours of supply; productive use \\
+Settle grid arrival & Energy regulators & Defined transfer rules \\
+Decouple revenue from volume & Regulators, utilities & Losses reduced; fixed-charge design \\
+Make water prices visible & Utilities, municipalities, NGOs & Share of kiosks with current prices \\
+Finance in local currency & DFIs, funders & Local-currency share of lending \\
+\end{ritasums}
+
+%======================================================================
+\ritaicon{wa-09}
+\section{2027\ritasub{what to watch}}
+\label{sec:2027}
+\ritatakeaway{\item Global renewable additions are expected to fall for the first time in a decade as grids lag; Africa's pipeline and battery commissioning keep rising. \item The questions for 2027 are about connection and distribution: who connects, who pays for the network, and whether information reaches the households that pay most.}
+
+Five things will decide how 2027 reads.
+
+\textbf{Additions and the wire.} The International Renewable Energy Agency expects global renewable additions to fall from 2025's record as grid constraints bind \citep{tlab2026plugin}; Lab Working Paper 04 expects about 620 GW\unv on its own basis \citep{tlab2026wp04}. Watch connection reforms in the United States and Europe and transformer lead times, which will tell whether the slowdown is temporary.
+
+\textbf{African pipeline and storage.} The Lab's compilation puts the African renewable pipeline at 77 to 85 GW and new battery commissioning in 2027 at 1.8 to 2.3 GW\unv \citep{tlab2026ew}. Watch whether the distributed solar boom shows up in utility load data, as falling daytime demand, before it shows up in the statistics.
+
+\textbf{Mission 300's midpoint.} By the end of 2027 the programme will be close to its midpoint; on the compilation's estimate, 80 to 100 million additional connections will still be needed\unv. Watch whether it reports what connections deliver, not only how many.
+
+\textbf{Utilities and the customers who can leave.} Eskom's 2027 tariff of 9.19 per cent and Kenya's first year of open access will show whether utilities can retain the customers who pay best \citep{tlab2026leave,tlab2026curtail}.
+
+\textbf{Water markets.} The compilation expects 48 to 52 million urban Africans to rely on vendors by 2028\unv \citep{tlab2026ew}. The Lab's next round of MiMaji fieldwork will test which channels carry price and quality information to the households that need it most, and whether vendor prices move \citep{tlab2026mimaji}.
+
+\begin{ritastats}{4}
+\ritastat{77--85 GW}{African renewable pipeline for 2027}{Lab compilation\unv \citep{tlab2026ew}.}{ritaprog}%
+\ritastat{1.8--2.3 GW}{new African battery storage expected in 2027}{Lab compilation\unv \citep{tlab2026ew}.}{sun}%
+\ritastat{9.19\%}{Eskom's approved tariff increase for 2027}{After 8.76\% in 2026 \citep{tlab2026leave}.}{laterite}%
+\ritastat{48--52m}{urban Africans relying on vendors by 2028}{Lab compilation\unv \citep{tlab2026ew}.}{malachite}%
+\end{ritastats}
+
+The thread that runs through this report is that the energy and water transitions are no longer short of technology. Panels, batteries, pumps and test kits are cheap and getting cheaper. What is scarce is the connection: the wire to the queue, the contract to the customer, and the information to the household. Those are institutional problems, and they will decide who gains from the cheap hardware in 2027.

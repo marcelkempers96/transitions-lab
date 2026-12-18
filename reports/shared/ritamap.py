@@ -113,7 +113,7 @@ def africa_map(values, out, bins, colours, legend_title, value_fmt, note_missing
     lax = ax.inset_axes([0.03, 0.06, 0.34, 0.05])
     for i, c in enumerate(colours): lax.add_patch(Rectangle((i, 0), 1, 1, facecolor=c, edgecolor='white', lw=0.6))
     lax.set_xlim(0, len(colours)); lax.set_ylim(0, 1); lax.set_yticks([])
-    lax.set_xticks(range(len(bins))); lax.set_xticklabels([f'{b:g}' for b in bins], fontsize=6.6); lax.tick_params(length=2, pad=1.5)
+    lax.set_xticks(range(len(bins))); lax.set_xticklabels([('' if b >= 10000 else f'{(round(b) if abs(b - round(b)) < 0.05 else b):g}') for b in bins], fontsize=6.6); lax.tick_params(length=2, pad=1.5)
     for s_ in lax.spines.values(): s_.set_visible(False)
     lax.set_title(legend_title, loc='left', family=rc.MONO, fontsize=6.2, color=rc.MUTE, pad=3)
     nax = ax.inset_axes([0.03, 0.005, 0.34, 0.03]); nax.add_patch(Rectangle((0, 0), 0.07, 1, facecolor=NODATA, hatch='////', edgecolor='white'))
