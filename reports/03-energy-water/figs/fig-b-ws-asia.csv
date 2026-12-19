@@ -1,13 +1,13 @@
 iso3,year,value,country,gen,region
-KAZ,2024,5.721,Kazakhstan,118.51,Asia
-KOR,2024,5.769,South Korea,625.38,Asia
-UZB,2024,5.888999999999999,Uzbekistan,81.5,Asia
-ARE,2024,8.693999999999999,United Arab Emirates,177.26,Asia
-TWN,2024,8.744,Taiwan,288.56,Asia
-JPN,2024,10.649,Japan,1016.39,Asia
-IND,2024,11.029,India,2036.52,Asia
-VNM,2024,12.718,Vietnam,303.58,Asia
-ISR,2024,13.657,Israel,80.4,Asia
-PAK,2024,14.283,Pakistan,174.96,Asia
-CHN,2024,18.203,China,10086.88,Asia
-TUR,2024,18.228,Turkey,341.23,Asia
+KAZ,2024,5.721,Kazakhstan,118.51,Europe & Central Asia
+KOR,2024,5.769,South Korea,625.38,Asia & Pacific
+UZB,2024,5.888999999999999,Uzbekistan,81.5,Europe & Central Asia
+ARE,2024,8.693999999999999,United Arab Emirates,177.26,Middle East & North Africa
+TWN,2024,8.744,Taiwan,288.56,Asia & Pacific
+JPN,2024,10.649,Japan,1016.39,Asia & Pacific
+IND,2024,11.029,India,2036.52,Asia & Pacific
+VNM,2024,12.718,Vietnam,303.58,Asia & Pacific
+ISR,2024,13.657,Israel,80.4,Middle East & North Africa
+PAK,2024,14.283,Pakistan,174.96,Asia & Pacific
+CHN,2024,18.203,China,10086.88,Asia & Pacific
+TUR,2024,18.228,Turkey,341.23,Europe & Central Asia

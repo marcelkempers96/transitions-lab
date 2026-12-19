@@ -1,14 +1,14 @@
 iso3,year,value,country,region
-PAK,2024,13.923,Pakistan,Asia
-THA,2024,16.67,Thailand,Asia
-BGD,2024,19.943,Bangladesh,Asia
-KOR,2024,30.506,South Korea,Asia
-JPN,2024,32.185,Japan,Asia
-TWN,2024,40.068,Taiwan,Asia
-MYS,2024,43.055,Malaysia,Asia
-VNM,2024,50.323,Vietnam,Asia
-KAZ,2024,54.029,Kazakhstan,Asia
-CHN,2024,57.774,China,Asia
-IDN,2024,61.482,Indonesia,Asia
-PHL,2024,63.912,Philippines,Asia
-IND,2024,74.534,India,Asia
+PAK,2024,13.923,Pakistan,Asia & Pacific
+THA,2024,16.67,Thailand,Asia & Pacific
+BGD,2024,19.943,Bangladesh,Asia & Pacific
+KOR,2024,30.506,South Korea,Asia & Pacific
+JPN,2024,32.185,Japan,Asia & Pacific
+TWN,2024,40.068,Taiwan,Asia & Pacific
+MYS,2024,43.055,Malaysia,Asia & Pacific
+VNM,2024,50.323,Vietnam,Asia & Pacific
+KAZ,2024,54.029,Kazakhstan,Europe & Central Asia
+CHN,2024,57.774,China,Asia & Pacific
+IDN,2024,61.482,Indonesia,Asia & Pacific
+PHL,2024,63.912,Philippines,Asia & Pacific
+IND,2024,74.534,India,Asia & Pacific

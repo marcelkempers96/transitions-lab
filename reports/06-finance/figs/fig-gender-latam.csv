@@ -1,21 +1,21 @@
 iso3,country,value,region
-ARG,Argentina,-5.0,Other
-VEN,Venezuela,-1.0,Other
-URY,Uruguay,1.0,Other
-PRY,Paraguay,2.0,Other
-ECU,Ecuador,2.0,Other
-TTO,Trinidad & Tobago,3.0,Other
-CHL,Chile,4.0,Latin America
-NIC,Nicaragua,5.0,Other
-CRI,Costa Rica,6.0,Other
-BLZ,Belize,6.0,Other
-PER,Peru,6.0,Other
-BOL,Bolivia,7.0,Other
-DOM,Dominican Rep.,7.0,Other
-BRA,Brazil,9.0,Latin America
-PAN,Panama,12.0,Other
-MEX,Mexico,12.0,Latin America
-GTM,Guatemala,12.0,Other
-COL,Colombia,13.0,Other
-HND,Honduras,19.0,Other
-SLV,El Salvador,20.0,Other
+ARG,Argentina,-5.0,Latin America & Caribbean
+VEN,Venezuela,-1.0,Latin America & Caribbean
+URY,Uruguay,1.0,Latin America & Caribbean
+PRY,Paraguay,2.0,Latin America & Caribbean
+ECU,Ecuador,2.0,Latin America & Caribbean
+TTO,Trinidad & Tobago,3.0,Latin America & Caribbean
+CHL,Chile,4.0,Latin America & Caribbean
+NIC,Nicaragua,5.0,Latin America & Caribbean
+CRI,Costa Rica,6.0,Latin America & Caribbean
+BLZ,Belize,6.0,Latin America & Caribbean
+PER,Peru,6.0,Latin America & Caribbean
+BOL,Bolivia,7.0,Latin America & Caribbean
+DOM,Dominican Rep.,7.0,Latin America & Caribbean
+BRA,Brazil,9.0,Latin America & Caribbean
+PAN,Panama,12.0,Latin America & Caribbean
+MEX,Mexico,12.0,Latin America & Caribbean
+GTM,Guatemala,12.0,Latin America & Caribbean
+COL,Colombia,13.0,Latin America & Caribbean
+HND,Honduras,19.0,Latin America & Caribbean
+SLV,El Salvador,20.0,Latin America & Caribbean

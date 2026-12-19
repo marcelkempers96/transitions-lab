@@ -1,20 +1,20 @@
 iso3,v,country,region
-CHN,-0.076,China,Asia
-IND,-0.059,India,Asia
-USA,-0.0,United States,Other
-KEN,0.119,Kenya,East Africa
-THA,0.261,Thailand,Asia
-PHL,0.279,Philippines,Other
-MEX,0.398,Mexico,Latin America
-ARG,0.639,Argentina,Other
-VNM,0.839,Vietnam,Asia
-MMR,1.447,Myanmar,Other
-IDN,1.808,Indonesia,Asia
-PER,1.87,Peru,Other
-MYS,1.982,Malaysia,Asia
-KHM,2.03,Cambodia,Other
-PRY,2.333,Paraguay,Other
-COD,4.693,DR Congo,Central Africa
-COL,5.733,Colombia,Other
-BRA,6.292,Brazil,Latin America
-BOL,6.926,Bolivia,Other
+CHN,-0.076,China,Asia & Pacific
+IND,-0.059,India,Asia & Pacific
+USA,-0.0,United States,North America
+KEN,0.119,Kenya,Sub-Saharan Africa
+THA,0.261,Thailand,Asia & Pacific
+PHL,0.279,Philippines,Asia & Pacific
+MEX,0.398,Mexico,Latin America & Caribbean
+ARG,0.639,Argentina,Latin America & Caribbean
+VNM,0.839,Vietnam,Asia & Pacific
+MMR,1.447,Myanmar,Asia & Pacific
+IDN,1.808,Indonesia,Asia & Pacific
+PER,1.87,Peru,Latin America & Caribbean
+MYS,1.982,Malaysia,Asia & Pacific
+KHM,2.03,Cambodia,Asia & Pacific
+PRY,2.333,Paraguay,Latin America & Caribbean
+COD,4.693,DR Congo,Sub-Saharan Africa
+COL,5.733,Colombia,Latin America & Caribbean
+BRA,6.292,Brazil,Latin America & Caribbean
+BOL,6.926,Bolivia,Latin America & Caribbean

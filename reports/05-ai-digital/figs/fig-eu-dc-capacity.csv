@@ -1,21 +1,21 @@
 country,iso3,mw,region
-Greece,GRC,48,Other
-Hungary,HUN,54,Other
-Romania,ROU,72,Other
-Czechia,CZE,85,Other
-Portugal,PRT,95,Other
-Austria,AUT,160,Other
-Norway,NOR,180,Other
-Denmark,DNK,190,Other
-Poland,POL,220,Other
-Belgium,BEL,240,Other
-Switzerland,CHE,290,Other
-Finland,FIN,310,Other
-Sweden,SWE,420,Other
-Italy,ITA,440,Other
-Spain,ESP,670,Other
-France,FRA,680,Other
-Ireland,IRL,1140,Other
-United Kingdom,GBR,1210,Other
-Germany,DEU,1680,Other
-Netherlands,NLD,1950,Other
+Greece,GRC,48,Europe & Central Asia
+Hungary,HUN,54,Europe & Central Asia
+Romania,ROU,72,Europe & Central Asia
+Czechia,CZE,85,Europe & Central Asia
+Portugal,PRT,95,Europe & Central Asia
+Austria,AUT,160,Europe & Central Asia
+Norway,NOR,180,Europe & Central Asia
+Denmark,DNK,190,Europe & Central Asia
+Poland,POL,220,Europe & Central Asia
+Belgium,BEL,240,Europe & Central Asia
+Switzerland,CHE,290,Europe & Central Asia
+Finland,FIN,310,Europe & Central Asia
+Sweden,SWE,420,Europe & Central Asia
+Italy,ITA,440,Europe & Central Asia
+Spain,ESP,670,Europe & Central Asia
+France,FRA,680,Europe & Central Asia
+Ireland,IRL,1140,Europe & Central Asia
+United Kingdom,GBR,1210,Europe & Central Asia
+Germany,DEU,1680,Europe & Central Asia
+Netherlands,NLD,1950,Europe & Central Asia

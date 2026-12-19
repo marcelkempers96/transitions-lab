@@ -1,18 +1,18 @@
 iso3,value,country,region
-ARG,0.636556466791481,Argentina,Latin America
-PAN,1.22243422258758,Panama,Latin America
-JAM,1.24715249295122,Jamaica,Latin America
-IDN,1.57010859075503,Indonesia,Asia
-PHL,1.66751059580999,Philippines,Asia
-THA,2.40858872776287,Thailand,Asia
-MEX,2.42947455993097,Mexico,Latin America
-COL,2.52493867819595,Colombia,Latin America
-PER,3.09176833503603,Peru,Latin America
-BRA,3.73015293913172,Brazil,Latin America
-DOM,3.86068433895096,Dominican Rep.,Latin America
-CHL,4.06114644888118,Chile,Latin America
-VNM,4.27241480073952,Vietnam,Asia
-MYS,4.57317757730493,Malaysia,Asia
-CRI,5.43938974549166,Costa Rica,Latin America
-KHM,9.94778474136007,Cambodia,Asia
-SGP,26.3447254389071,Singapore,Asia
+ARG,0.636556466791481,Argentina,Latin America & Caribbean
+PAN,1.22243422258758,Panama,Latin America & Caribbean
+JAM,1.24715249295122,Jamaica,Latin America & Caribbean
+IDN,1.57010859075503,Indonesia,Asia & Pacific
+PHL,1.66751059580999,Philippines,Asia & Pacific
+THA,2.40858872776287,Thailand,Asia & Pacific
+MEX,2.42947455993097,Mexico,Latin America & Caribbean
+COL,2.52493867819595,Colombia,Latin America & Caribbean
+PER,3.09176833503603,Peru,Latin America & Caribbean
+BRA,3.73015293913172,Brazil,Latin America & Caribbean
+DOM,3.86068433895096,Dominican Rep.,Latin America & Caribbean
+CHL,4.06114644888118,Chile,Latin America & Caribbean
+VNM,4.27241480073952,Vietnam,Asia & Pacific
+MYS,4.57317757730493,Malaysia,Asia & Pacific
+CRI,5.43938974549166,Costa Rica,Latin America & Caribbean
+KHM,9.94778474136007,Cambodia,Asia & Pacific
+SGP,26.3447254389071,Singapore,Asia & Pacific

@@ -1,15 +1,15 @@
 iso3,value,country,region
-DEU,39.7049,Germany,Europe
-BRA,48.1699,Brazil,Latin America
-VNM,50.2806,Vietnam,Asia
-KOR,53.1123,Korea,Asia
-JPN,54.2808,Japan,Asia
-TUR,54.4376,Turkey,Europe
-MEX,55.8178,Mexico,Latin America
-IDN,59.6695,Indonesia,Asia
-IRN,63.9349,Iran,Other
-SAU,85.9211,Saudi Arabia,Other
-RUS,111.7643,Russia,Other
+DEU,39.7049,Germany,Europe & Central Asia
+BRA,48.1699,Brazil,Latin America & Caribbean
+VNM,50.2806,Vietnam,Asia & Pacific
+KOR,53.1123,Korea,Asia & Pacific
+JPN,54.2808,Japan,Asia & Pacific
+TUR,54.4376,Turkey,Europe & Central Asia
+MEX,55.8178,Mexico,Latin America & Caribbean
+IDN,59.6695,Indonesia,Asia & Pacific
+IRN,63.9349,Iran,Middle East & North Africa
+SAU,85.9211,Saudi Arabia,Middle East & North Africa
+RUS,111.7643,Russia,Europe & Central Asia
 USA,155.7201,United States,North America
-IND,258.478,India,Asia
-CHN,1396.1707,China,Asia
+IND,258.478,India,Asia & Pacific
+CHN,1396.1707,China,Asia & Pacific

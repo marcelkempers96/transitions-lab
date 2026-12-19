@@ -1,5 +1,3 @@
-d,v
-"Household 90 m
-from a kiosk",3.4
-"Household 400 m
-from a kiosk",2.1
+d,v,iso3,region
+400 metres from the kiosk,2.1,400 metres from the kiosk,Other
+90 metres from the kiosk,3.4,90 metres from the kiosk,Other

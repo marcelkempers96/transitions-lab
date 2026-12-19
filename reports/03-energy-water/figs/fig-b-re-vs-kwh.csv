@@ -1,207 +1,207 @@
 iso3,re,kwh,country,region
-ESH,0.0,227.872,W. Sahara,Other
-UKR,16.411,2716.525,Ukraine,Europe
-FLK,0.0,2858.776,Falkland Is.,Latin America
-FRO,46.939,8951.734,Faeroe Is.,Europe
-SHN,0.0,1881.114,Saint Helena,Other
-VIR,2.941,7933.545,U.S. Virgin Is.,Latin America
-COM,0.0,164.63,Comoros,East Africa
+ESH,0.0,227.872,W. Sahara,Middle East & North Africa
+UKR,16.411,2716.525,Ukraine,Europe & Central Asia
+FLK,0.0,2858.776,Falkland Is.,Latin America & Caribbean
+FRO,46.939,8951.734,Faeroe Is.,Europe & Central Asia
+SHN,0.0,1881.114,Saint Helena,Sub-Saharan Africa
+VIR,2.941,7933.545,U.S. Virgin Is.,Latin America & Caribbean
+COM,0.0,164.63,Comoros,Sub-Saharan Africa
 SPM,0.0,8761.171,St. Pierre and Miquelon,North America
-DMA,13.333,2254.588,Dominica,Latin America
-VUT,25.0,249.671,Vanuatu,Other
-STP,11.111,389.81,São Tomé and Principe,Central Africa
-CAF,100.0,27.172,Central African Rep.,Central Africa
-VGB,0.0,4357.969,British Virgin Is.,Latin America
-ZMB,87.475,925.172,Zambia,Southern Africa
-PRT,85.191,4534.166,Portugal,Europe
-PAN,67.982,2974.15,Panama,Latin America
-PNG,23.679,447.217,Papua New Guinea,Other
-ABW,17.0,9252.748,Aruba,Latin America
-AUS,35.077,10543.101,Australia,Other
-PRI,6.0,6168.628,Puerto Rico,Latin America
-ARG,34.385,3337.48,Argentina,Latin America
-ARM,31.894,3036.475,Armenia,Asia
-CHE,67.449,8783.926,Switzerland,Europe
-FIN,55.857,14695.645,Finland,Europe
-FRA,27.176,8441.659,France,Europe
-PYF,34.722,2554.859,Fr. Polynesia,Other
-PHL,20.472,1071.876,Philippines,Asia
-ALB,100.0,2987.367,Albania,Europe
-AFG,86.869,23.214,Afghanistan,Asia
-POL,31.147,4466.101,Poland,Europe
-PER,60.111,1732.721,Peru,Latin America
-PRY,100.0,6120.518,Paraguay,Latin America
-AGO,73.701,411.499,Angola,Southern Africa
-ATG,8.108,3945.32,Antigua & Barbuda,Latin America
-MRT,22.705,400.433,Mauritania,West Africa
-LCA,2.5,2225.301,St Lucia,Latin America
-MEX,21.116,2714.177,Mexico,Latin America
-MLI,19.463,243.478,Mali,West Africa
-MLT,15.525,4058.472,Malta,Europe
-MUS,17.889,2682.566,Mauritius,East Africa
-BRN,0.18,12015.542,Brunei,Asia
-BFA,17.16,71.766,Burkina Faso,West Africa
-BGR,29.922,5667.621,Bulgaria,Europe
-VCT,13.333,1490.609,St Vincent,Latin America
-ARE,8.812,16074.892,United Arab Emirates,Asia
-MYS,20.366,5571.793,Malaysia,Asia
-MDV,7.059,1610.455,Maldives,Other
-KHM,35.659,877.61,Cambodia,Asia
+DMA,13.333,2254.588,Dominica,Latin America & Caribbean
+VUT,25.0,249.671,Vanuatu,Asia & Pacific
+STP,11.111,389.81,São Tomé and Principe,Sub-Saharan Africa
+CAF,100.0,27.172,Central African Rep.,Sub-Saharan Africa
+VGB,0.0,4357.969,British Virgin Is.,Latin America & Caribbean
+ZMB,87.475,925.172,Zambia,Sub-Saharan Africa
+PRT,85.191,4534.166,Portugal,Europe & Central Asia
+PAN,67.982,2974.15,Panama,Latin America & Caribbean
+PNG,23.679,447.217,Papua New Guinea,Asia & Pacific
+ABW,17.0,9252.748,Aruba,Latin America & Caribbean
+AUS,35.077,10543.101,Australia,Asia & Pacific
+PRI,6.0,6168.628,Puerto Rico,Latin America & Caribbean
+ARG,34.385,3337.48,Argentina,Latin America & Caribbean
+ARM,31.894,3036.475,Armenia,Europe & Central Asia
+CHE,67.449,8783.926,Switzerland,Europe & Central Asia
+FIN,55.857,14695.645,Finland,Europe & Central Asia
+FRA,27.176,8441.659,France,Europe & Central Asia
+PYF,34.722,2554.859,Fr. Polynesia,Asia & Pacific
+PHL,20.472,1071.876,Philippines,Asia & Pacific
+ALB,100.0,2987.367,Albania,Europe & Central Asia
+AFG,86.869,23.214,Afghanistan,Asia & Pacific
+POL,31.147,4466.101,Poland,Europe & Central Asia
+PER,60.111,1732.721,Peru,Latin America & Caribbean
+PRY,100.0,6120.518,Paraguay,Latin America & Caribbean
+AGO,73.701,411.499,Angola,Sub-Saharan Africa
+ATG,8.108,3945.32,Antigua & Barbuda,Latin America & Caribbean
+MRT,22.705,400.433,Mauritania,Sub-Saharan Africa
+LCA,2.5,2225.301,St Lucia,Latin America & Caribbean
+MEX,21.116,2714.177,Mexico,Latin America & Caribbean
+MLI,19.463,243.478,Mali,Sub-Saharan Africa
+MLT,15.525,4058.472,Malta,Middle East & North Africa
+MUS,17.889,2682.566,Mauritius,Sub-Saharan Africa
+BRN,0.18,12015.542,Brunei,Asia & Pacific
+BFA,17.16,71.766,Burkina Faso,Sub-Saharan Africa
+BGR,29.922,5667.621,Bulgaria,Europe & Central Asia
+VCT,13.333,1490.609,St Vincent,Latin America & Caribbean
+ARE,8.812,16074.892,United Arab Emirates,Middle East & North Africa
+MYS,20.366,5571.793,Malaysia,Asia & Pacific
+MDV,7.059,1610.455,Maldives,Asia & Pacific
+KHM,35.659,877.61,Cambodia,Asia & Pacific
 CAN,64.272,16022.926,Canada,North America
-MWI,95.628,84.506,Malawi,Southern Africa
-BDI,75.51,34.881,Burundi,East Africa
-CMR,73.14,249.281,Cameroon,Central Africa
-MAC,30.769,1082.927,Macao,Asia
-WSM,43.75,733.841,Samoa,Other
-MDG,42.387,76.021,Madagascar,East Africa
-SAU,2.16,13386.431,Saudi Arabia,Asia
-LUX,90.728,2243.545,Luxembourg,Europe
-UGA,97.074,116.165,Uganda,East Africa
-CYM,4.225,9533.272,Cayman Is.,Latin America
-LTU,84.303,2584.719,Lithuania,Europe
-TCA,3.704,5798.596,Turks and Caicos Is.,Latin America
-CPV,30.769,990.706,Cabo Verde,West Africa
-SEN,19.79,412.388,Senegal,West Africa
-LBY,0.029,4686.338,Libya,North Africa
-MNE,59.49,5528.747,Montenegro,Europe
-KNA,8.696,4907.504,St Kitts & Nevis,Latin America
-MSR,0.0,2265.519,Montserrat,Latin America
-BIH,40.349,4895.306,Bosnia & Herz.,Europe
-BRA,87.333,3517.571,Brazil,Latin America
-MNG,8.844,2537.734,Mongolia,Asia
+MWI,95.628,84.506,Malawi,Sub-Saharan Africa
+BDI,75.51,34.881,Burundi,Sub-Saharan Africa
+CMR,73.14,249.281,Cameroon,Sub-Saharan Africa
+MAC,30.769,1082.927,Macao,Asia & Pacific
+WSM,43.75,733.841,Samoa,Asia & Pacific
+MDG,42.387,76.021,Madagascar,Sub-Saharan Africa
+SAU,2.16,13386.431,Saudi Arabia,Middle East & North Africa
+LUX,90.728,2243.545,Luxembourg,Europe & Central Asia
+UGA,97.074,116.165,Uganda,Sub-Saharan Africa
+CYM,4.225,9533.272,Cayman Is.,Latin America & Caribbean
+LTU,84.303,2584.719,Lithuania,Europe & Central Asia
+TCA,3.704,5798.596,Turks and Caicos Is.,Latin America & Caribbean
+CPV,30.769,990.706,Cabo Verde,Sub-Saharan Africa
+SEN,19.79,412.388,Senegal,Sub-Saharan Africa
+LBY,0.029,4686.338,Libya,Middle East & North Africa
+MNE,59.49,5528.747,Montenegro,Europe & Central Asia
+KNA,8.696,4907.504,St Kitts & Nevis,Latin America & Caribbean
+MSR,0.0,2265.519,Montserrat,Latin America & Caribbean
+BIH,40.349,4895.306,Bosnia & Herz.,Europe & Central Asia
+BRA,87.333,3517.571,Brazil,Latin America & Caribbean
+MNG,8.844,2537.734,Mongolia,Asia & Pacific
 USA,24.063,12711.877,United States,North America
-BWA,0.292,1360.493,Botswana,Southern Africa
-MDA,10.708,2000.022,Moldova,Europe
-LBN,43.82,919.744,Lebanon,Asia
-LBR,54.386,101.553,Liberia,West Africa
-LAO,76.716,6732.457,Laos,Asia
-SRB,32.062,5486.759,Serbia,Europe
-LVA,73.46,3381.638,Latvia,Europe
-CHL,70.041,4483.735,Chile,Latin America
-CHN,33.696,7106.833,China,Asia
-KGZ,88.776,2194.541,Kyrgyzstan,Asia
-TKM,0.03,4404.566,Turkmenistan,Asia
-SYC,15.873,4829.955,Seychelles,East Africa
-KIR,25.0,297.351,Kiribati,Other
-KWT,2.238,18743.51,Kuwait,Asia
-COL,61.342,1685.501,Colombia,Latin America
-COG,20.879,862.155,Congo,Central Africa
-TUN,4.399,1740.639,Tunisia,North Africa
-KEN,91.478,234.969,Kenya,East Africa
-TUR,45.614,3900.94,Turkey,Asia
-SGP,4.932,10220.516,Singapore,Asia
-KAZ,15.214,5754.987,Kazakhstan,Asia
-MOZ,83.426,571.441,Mozambique,Southern Africa
-NAM,97.561,541.231,Namibia,Southern Africa
-RUS,18.098,8350.411,Russia,Europe
-BOL,33.999,1089.958,Bolivia,Latin America
-MMR,47.858,398.348,Myanmar,Asia
+BWA,0.292,1360.493,Botswana,Sub-Saharan Africa
+MDA,10.708,2000.022,Moldova,Europe & Central Asia
+LBN,43.82,919.744,Lebanon,Middle East & North Africa
+LBR,54.386,101.553,Liberia,Sub-Saharan Africa
+LAO,76.716,6732.457,Laos,Asia & Pacific
+SRB,32.062,5486.759,Serbia,Europe & Central Asia
+LVA,73.46,3381.638,Latvia,Europe & Central Asia
+CHL,70.041,4483.735,Chile,Latin America & Caribbean
+CHN,33.696,7106.833,China,Asia & Pacific
+KGZ,88.776,2194.541,Kyrgyzstan,Europe & Central Asia
+TKM,0.03,4404.566,Turkmenistan,Europe & Central Asia
+SYC,15.873,4829.955,Seychelles,Sub-Saharan Africa
+KIR,25.0,297.351,Kiribati,Asia & Pacific
+KWT,2.238,18743.51,Kuwait,Middle East & North Africa
+COL,61.342,1685.501,Colombia,Latin America & Caribbean
+COG,20.879,862.155,Congo,Sub-Saharan Africa
+TUN,4.399,1740.639,Tunisia,Middle East & North Africa
+KEN,91.478,234.969,Kenya,Sub-Saharan Africa
+TUR,45.614,3900.94,Turkey,Europe & Central Asia
+SGP,4.932,10220.516,Singapore,Asia & Pacific
+KAZ,15.214,5754.987,Kazakhstan,Europe & Central Asia
+MOZ,83.426,571.441,Mozambique,Sub-Saharan Africa
+NAM,97.561,541.231,Namibia,Sub-Saharan Africa
+RUS,18.098,8350.411,Russia,Europe & Central Asia
+BOL,33.999,1089.958,Bolivia,Latin America & Caribbean
+MMR,47.858,398.348,Myanmar,Asia & Pacific
 BMU,1.639,9433.963,Bermuda,North America
-BTN,100.0,13897.136,Bhutan,Asia
-GBR,50.648,4110.03,United Kingdom,Europe
-MAR,24.41,1113.411,Morocco,North Africa
-BEN,3.96,69.835,Benin,West Africa
-JPN,22.935,8213.051,Japan,Asia
-SLE,95.238,24.3,Sierra Leone,West Africa
-JOR,24.081,2048.839,Jordan,Asia
-ISR,13.806,8565.023,Israel,Asia
-ITA,50.172,4508.713,Italy,Europe
-JAM,12.602,1732.894,Jamaica,Latin America
-TON,14.286,671.837,Tonga,Other
-SVK,24.051,5360.685,Slovakia,Europe
-COK,50.0,2909.091,Cook Is.,Other
-CRI,99.909,2144.288,Costa Rica,Latin America
-CIV,28.916,337.882,Côte d'Ivoire,West Africa
-IRQ,1.623,3252.03,Iraq,Asia
-IRL,46.525,5914.349,Ireland,Europe
-CZE,16.893,6781.945,Czechia,Europe
-SVN,41.113,7886.941,Slovenia,Europe
-IRN,5.318,4322.374,Iran,Asia
-CUB,4.014,1769.616,Cuba,Latin America
-HRV,73.447,3945.476,Croatia,Europe
-CYP,24.007,4262.722,Cyprus,Asia
-IND,19.808,1403.591,India,Asia
-IDN,18.09,1310.603,Indonesia,Asia
-TTO,0.105,6333.824,Trinidad & Tobago,Latin America
-NCL,26.923,10661.017,New Caledonia,Other
-ROU,46.51,2772.534,Romania,Europe
-NZL,85.98,8440.83,New Zealand,Other
-RWA,49.558,79.262,Rwanda,East Africa
-NRU,20.0,4177.808,Nauru,Other
-NLD,50.74,6710.832,Netherlands,Europe
-NPL,100.0,375.366,Nepal,Asia
-BLZ,87.234,1126.89,Belize,Latin America
-BLR,3.077,5059.24,Belarus,Europe
-URY,98.878,3947.932,Uruguay,Latin America
-BEL,35.232,6475.13,Belgium,Europe
-SOM,20.93,22.621,Somaliland,East Africa
-ISL,100.0,48423.5,Iceland,Europe
-DJI,35.0,171.127,Djibouti,East Africa
-DNK,89.19,5865.41,Denmark,Europe
-HUN,31.474,3927.188,Hungary,Europe
-TGO,29.577,84.458,Togo,West Africa
-COD,100.0,145.686,DR Congo,Central Africa
-HND,55.449,1152.812,Honduras,Latin America
-HKG,1.042,5049.283,Hong Kong,Asia
-SLB,9.091,134.276,Solomon Is.,Other
-GUY,2.899,1660.466,Guyana,Latin America
-HTI,18.605,73.051,Haiti,Latin America
-ZAF,12.512,3867.066,South Africa,Southern Africa
-SSD,1.786,46.888,S. Sudan,East Africa
-KOR,9.709,12092.212,South Korea,Asia
-GNB,0.0,36.341,Guinea-Bissau,West Africa
-TLS,0.0,364.12,Timor-Leste,Asia
-DOM,18.851,2102.812,Dominican Rep.,Latin America
-ECU,72.443,1800.89,Ecuador,Latin America
-GIN,75.186,273.132,Guinea,West Africa
-THA,14.841,2783.948,Thailand,Asia
-PRK,63.358,1022.687,North Korea,Asia
-QAT,4.023,18593.184,Qatar,Asia
-BGD,1.887,586.187,Bangladesh,Asia
-BRB,9.009,3929.537,Barbados,Latin America
-NGA,25.0,161.424,Nigeria,West Africa
-NER,3.158,35.143,Niger,West Africa
-BHR,0.264,23614.566,Bahrain,Asia
-NIC,62.389,653.544,Nicaragua,Latin America
-GUM,8.602,11085.285,Guam,Other
-GTM,68.334,857.855,Guatemala,Latin America
-SLV,90.812,1030.261,El Salvador,Latin America
-ERI,11.111,127.276,Eritrea,East Africa
-GNQ,26.846,787.309,Eq. Guinea,Central Africa
-GRD,0.0,2047.467,Grenada,Latin America
-TZA,32.919,128.938,Tanzania,East Africa
-EGY,11.197,2037.013,Egypt,North Africa
-GRL,83.333,10740.37,Greenland,North America
-ESP,57.336,5863.846,Spain,Europe
-SWZ,96.721,490.816,eSwatini,Southern Africa
-GRC,49.229,5680.838,Greece,Europe
-LKA,55.243,738.847,Sri Lanka,Asia
-TJK,94.595,2096.133,Tajikistan,Asia
-EST,55.751,4601.087,Estonia,Europe
-GHA,36.218,704.961,Ghana,West Africa
-TWN,10.92,12430.449,Taiwan,Asia
-SDN,79.689,292.771,Sudan,East Africa
-DEU,58.642,5866.078,Germany,Europe
-PAK,37.197,696.305,Pakistan,Asia
-PSE,39.394,180.149,Palestine,Asia
-VNM,42.282,3006.109,Vietnam,Asia
-BHS,0.889,5607.029,Bahamas,Latin America
-OMN,4.888,9296.527,Oman,Asia
-NOR,98.606,28172.797,Norway,Europe
-AZE,11.746,2693.348,Azerbaijan,Asia
-UZB,15.951,2241.36,Uzbekistan,Asia
-MKD,39.461,3461.307,North Macedonia,Europe
-VEN,91.139,2820.928,Venezuela,Latin America
-AUT,86.224,8603.398,Austria,Europe
-GMB,0.0,184.783,Gambia,West Africa
-GEO,79.828,3658.407,Georgia,Asia
-SUR,52.874,2742.585,Suriname,Latin America
-GAB,35.385,1024.044,Gabon,Central Africa
-SWE,69.358,16229.858,Sweden,Europe
-FJI,63.478,1238.157,Fiji,Other
-ETH,100.0,190.823,Ethiopia,East Africa
-SYR,3.537,1008.4,Syria,Asia
-ZWE,57.115,616.795,Zimbabwe,Southern Africa
-ASM,5.556,3846.812,American Samoa,Other
-DZA,1.069,2058.345,Algeria,North Africa
-YEM,11.238,129.364,Yemen,Asia
+BTN,100.0,13897.136,Bhutan,Asia & Pacific
+GBR,50.648,4110.03,United Kingdom,Europe & Central Asia
+MAR,24.41,1113.411,Morocco,Middle East & North Africa
+BEN,3.96,69.835,Benin,Sub-Saharan Africa
+JPN,22.935,8213.051,Japan,Asia & Pacific
+SLE,95.238,24.3,Sierra Leone,Sub-Saharan Africa
+JOR,24.081,2048.839,Jordan,Middle East & North Africa
+ISR,13.806,8565.023,Israel,Middle East & North Africa
+ITA,50.172,4508.713,Italy,Europe & Central Asia
+JAM,12.602,1732.894,Jamaica,Latin America & Caribbean
+TON,14.286,671.837,Tonga,Asia & Pacific
+SVK,24.051,5360.685,Slovakia,Europe & Central Asia
+COK,50.0,2909.091,Cook Is.,Asia & Pacific
+CRI,99.909,2144.288,Costa Rica,Latin America & Caribbean
+CIV,28.916,337.882,Côte d'Ivoire,Sub-Saharan Africa
+IRQ,1.623,3252.03,Iraq,Middle East & North Africa
+IRL,46.525,5914.349,Ireland,Europe & Central Asia
+CZE,16.893,6781.945,Czechia,Europe & Central Asia
+SVN,41.113,7886.941,Slovenia,Europe & Central Asia
+IRN,5.318,4322.374,Iran,Middle East & North Africa
+CUB,4.014,1769.616,Cuba,Latin America & Caribbean
+HRV,73.447,3945.476,Croatia,Europe & Central Asia
+CYP,24.007,4262.722,Cyprus,Europe & Central Asia
+IND,19.808,1403.591,India,Asia & Pacific
+IDN,18.09,1310.603,Indonesia,Asia & Pacific
+TTO,0.105,6333.824,Trinidad & Tobago,Latin America & Caribbean
+NCL,26.923,10661.017,New Caledonia,Asia & Pacific
+ROU,46.51,2772.534,Romania,Europe & Central Asia
+NZL,85.98,8440.83,New Zealand,Asia & Pacific
+RWA,49.558,79.262,Rwanda,Sub-Saharan Africa
+NRU,20.0,4177.808,Nauru,Asia & Pacific
+NLD,50.74,6710.832,Netherlands,Europe & Central Asia
+NPL,100.0,375.366,Nepal,Asia & Pacific
+BLZ,87.234,1126.89,Belize,Latin America & Caribbean
+BLR,3.077,5059.24,Belarus,Europe & Central Asia
+URY,98.878,3947.932,Uruguay,Latin America & Caribbean
+BEL,35.232,6475.13,Belgium,Europe & Central Asia
+SOM,20.93,22.621,Somaliland,Sub-Saharan Africa
+ISL,100.0,48423.5,Iceland,Europe & Central Asia
+DJI,35.0,171.127,Djibouti,Middle East & North Africa
+DNK,89.19,5865.41,Denmark,Europe & Central Asia
+HUN,31.474,3927.188,Hungary,Europe & Central Asia
+TGO,29.577,84.458,Togo,Sub-Saharan Africa
+COD,100.0,145.686,DR Congo,Sub-Saharan Africa
+HND,55.449,1152.812,Honduras,Latin America & Caribbean
+HKG,1.042,5049.283,Hong Kong,Asia & Pacific
+SLB,9.091,134.276,Solomon Is.,Asia & Pacific
+GUY,2.899,1660.466,Guyana,Latin America & Caribbean
+HTI,18.605,73.051,Haiti,Latin America & Caribbean
+ZAF,12.512,3867.066,South Africa,Sub-Saharan Africa
+SSD,1.786,46.888,S. Sudan,Sub-Saharan Africa
+KOR,9.709,12092.212,South Korea,Asia & Pacific
+GNB,0.0,36.341,Guinea-Bissau,Sub-Saharan Africa
+TLS,0.0,364.12,Timor-Leste,Asia & Pacific
+DOM,18.851,2102.812,Dominican Rep.,Latin America & Caribbean
+ECU,72.443,1800.89,Ecuador,Latin America & Caribbean
+GIN,75.186,273.132,Guinea,Sub-Saharan Africa
+THA,14.841,2783.948,Thailand,Asia & Pacific
+PRK,63.358,1022.687,North Korea,Asia & Pacific
+QAT,4.023,18593.184,Qatar,Middle East & North Africa
+BGD,1.887,586.187,Bangladesh,Asia & Pacific
+BRB,9.009,3929.537,Barbados,Latin America & Caribbean
+NGA,25.0,161.424,Nigeria,Sub-Saharan Africa
+NER,3.158,35.143,Niger,Sub-Saharan Africa
+BHR,0.264,23614.566,Bahrain,Middle East & North Africa
+NIC,62.389,653.544,Nicaragua,Latin America & Caribbean
+GUM,8.602,11085.285,Guam,Asia & Pacific
+GTM,68.334,857.855,Guatemala,Latin America & Caribbean
+SLV,90.812,1030.261,El Salvador,Latin America & Caribbean
+ERI,11.111,127.276,Eritrea,Sub-Saharan Africa
+GNQ,26.846,787.309,Eq. Guinea,Sub-Saharan Africa
+GRD,0.0,2047.467,Grenada,Latin America & Caribbean
+TZA,32.919,128.938,Tanzania,Sub-Saharan Africa
+EGY,11.197,2037.013,Egypt,Middle East & North Africa
+GRL,83.333,10740.37,Greenland,Europe & Central Asia
+ESP,57.336,5863.846,Spain,Europe & Central Asia
+SWZ,96.721,490.816,eSwatini,Sub-Saharan Africa
+GRC,49.229,5680.838,Greece,Europe & Central Asia
+LKA,55.243,738.847,Sri Lanka,Asia & Pacific
+TJK,94.595,2096.133,Tajikistan,Europe & Central Asia
+EST,55.751,4601.087,Estonia,Europe & Central Asia
+GHA,36.218,704.961,Ghana,Sub-Saharan Africa
+TWN,10.92,12430.449,Taiwan,Asia & Pacific
+SDN,79.689,292.771,Sudan,Sub-Saharan Africa
+DEU,58.642,5866.078,Germany,Europe & Central Asia
+PAK,37.197,696.305,Pakistan,Asia & Pacific
+PSE,39.394,180.149,Palestine,Middle East & North Africa
+VNM,42.282,3006.109,Vietnam,Asia & Pacific
+BHS,0.889,5607.029,Bahamas,Latin America & Caribbean
+OMN,4.888,9296.527,Oman,Middle East & North Africa
+NOR,98.606,28172.797,Norway,Europe & Central Asia
+AZE,11.746,2693.348,Azerbaijan,Europe & Central Asia
+UZB,15.951,2241.36,Uzbekistan,Europe & Central Asia
+MKD,39.461,3461.307,North Macedonia,Europe & Central Asia
+VEN,91.139,2820.928,Venezuela,Latin America & Caribbean
+AUT,86.224,8603.398,Austria,Europe & Central Asia
+GMB,0.0,184.783,Gambia,Sub-Saharan Africa
+GEO,79.828,3658.407,Georgia,Europe & Central Asia
+SUR,52.874,2742.585,Suriname,Latin America & Caribbean
+GAB,35.385,1024.044,Gabon,Sub-Saharan Africa
+SWE,69.358,16229.858,Sweden,Europe & Central Asia
+FJI,63.478,1238.157,Fiji,Asia & Pacific
+ETH,100.0,190.823,Ethiopia,Sub-Saharan Africa
+SYR,3.537,1008.4,Syria,Middle East & North Africa
+ZWE,57.115,616.795,Zimbabwe,Sub-Saharan Africa
+ASM,5.556,3846.812,American Samoa,Asia & Pacific
+DZA,1.069,2058.345,Algeria,Middle East & North Africa
+YEM,11.238,129.364,Yemen,Middle East & North Africa

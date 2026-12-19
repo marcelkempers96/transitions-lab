@@ -1,15 +1,15 @@
 iso3,value,country,region
-NGA,161.424,Nigeria,West Africa
-KEN,234.969,Kenya,East Africa
-IDN,1310.603,Indonesia,Asia
-IND,1403.591,India,Asia
-MEX,2714.177,Mexico,Latin America
-VNM,3006.109,Vietnam,Asia
-BRA,3517.571,Brazil,Latin America
-ZAF,3867.066,South Africa,Southern Africa
-DEU,5866.078,Germany,Other
-CHN,7106.833,China,Asia
-JPN,8213.051,Japan,Other
-USA,12711.877,United States,Other
-CAN,16022.926,Canada,Other
-NOR,28172.797,Norway,Other
+NGA,161.424,Nigeria,Sub-Saharan Africa
+KEN,234.969,Kenya,Sub-Saharan Africa
+IDN,1310.603,Indonesia,Asia & Pacific
+IND,1403.591,India,Asia & Pacific
+MEX,2714.177,Mexico,Latin America & Caribbean
+VNM,3006.109,Vietnam,Asia & Pacific
+BRA,3517.571,Brazil,Latin America & Caribbean
+ZAF,3867.066,South Africa,Sub-Saharan Africa
+DEU,5866.078,Germany,Europe & Central Asia
+CHN,7106.833,China,Asia & Pacific
+JPN,8213.051,Japan,Asia & Pacific
+USA,12711.877,United States,North America
+CAN,16022.926,Canada,North America
+NOR,28172.797,Norway,Europe & Central Asia

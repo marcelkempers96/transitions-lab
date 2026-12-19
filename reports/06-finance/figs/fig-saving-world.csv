@@ -1,27 +1,27 @@
 iso3,country,year,value,region
-BGD,Bangladesh,2024,10.6202306385359,Asia
-KHM,Cambodia,2024,10.6481782355669,Other
-GTM,Guatemala,2024,10.8347502286477,Other
-PAK,Pakistan,2024,12.6618598562991,Other
-SLV,El Salvador,2024,13.6286376083047,Other
-MEX,Mexico,2024,17.3412969920309,Latin America
-HND,Honduras,2024,18.1412789862148,Other
-PHL,Philippines,2024,23.914428108239,Other
-COL,Colombia,2024,25.0482452228476,Other
-ROU,Romania,2024,25.9372473857934,Other
-IND,India,2024,26.9861256967487,Asia
-IDN,Indonesia,2024,27.2704166994785,Asia
-TUR,Türkiye,2024,27.9190276119456,Other
-CHL,Chile,2021,31.0843851667113,Latin America
-PER,Peru,2024,31.3663771673587,Other
-BRA,Brazil,2024,38.6294229686966,Latin America
-NGA,Nigeria,2024,43.3504896546611,West Africa
-VNM,Vietnam,2024,44.5063330733422,Asia
-POL,Poland,2024,45.8241815869379,Other
-THA,Thailand,2024,53.5769288869349,Asia
-FRA,France,2021,53.7001929128002,Other
-KEN,Kenya,2024,54.4225878392456,East Africa
-KOR,South Korea,2021,59.466348585391,Other
-GBR,United Kingdom,2021,60.9778895210936,Other
-USA,United States,2021,64.9388536666473,Other
-CHN,China,2024,66.5212246842139,Asia
+BGD,Bangladesh,2024,10.6202306385359,Asia & Pacific
+KHM,Cambodia,2024,10.6481782355669,Asia & Pacific
+GTM,Guatemala,2024,10.8347502286477,Latin America & Caribbean
+PAK,Pakistan,2024,12.6618598562991,Asia & Pacific
+SLV,El Salvador,2024,13.6286376083047,Latin America & Caribbean
+MEX,Mexico,2024,17.3412969920309,Latin America & Caribbean
+HND,Honduras,2024,18.1412789862148,Latin America & Caribbean
+PHL,Philippines,2024,23.914428108239,Asia & Pacific
+COL,Colombia,2024,25.0482452228476,Latin America & Caribbean
+ROU,Romania,2024,25.9372473857934,Europe & Central Asia
+IND,India,2024,26.9861256967487,Asia & Pacific
+IDN,Indonesia,2024,27.2704166994785,Asia & Pacific
+TUR,Türkiye,2024,27.9190276119456,Europe & Central Asia
+CHL,Chile,2021,31.0843851667113,Latin America & Caribbean
+PER,Peru,2024,31.3663771673587,Latin America & Caribbean
+BRA,Brazil,2024,38.6294229686966,Latin America & Caribbean
+NGA,Nigeria,2024,43.3504896546611,Sub-Saharan Africa
+VNM,Vietnam,2024,44.5063330733422,Asia & Pacific
+POL,Poland,2024,45.8241815869379,Europe & Central Asia
+THA,Thailand,2024,53.5769288869349,Asia & Pacific
+FRA,France,2021,53.7001929128002,Europe & Central Asia
+KEN,Kenya,2024,54.4225878392456,Sub-Saharan Africa
+KOR,South Korea,2021,59.466348585391,Asia & Pacific
+GBR,United Kingdom,2021,60.9778895210936,Europe & Central Asia
+USA,United States,2021,64.9388536666473,North America
+CHN,China,2024,66.5212246842139,Asia & Pacific

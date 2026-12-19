@@ -1,22 +1,22 @@
 iso3,country,year,value,region
-NIC,Nicaragua,2024,23.470592686629,Other
-GTM,Guatemala,2024,38.2819483827324,Other
-HND,Honduras,2024,42.4429707366343,Other
-SLV,El Salvador,2024,43.4036648969414,Other
-MEX,Mexico,2024,53.0320833316729,Latin America
-BOL,Bolivia,2024,56.849052664469,Other
-COL,Colombia,2024,57.0594856281374,Other
-PER,Peru,2024,59.3098978248017,Other
-PRY,Paraguay,2024,60.9167610080401,Other
-PAN,Panama,2024,64.0952131164981,Other
-ECU,Ecuador,2024,64.5052103870577,Other
-DOM,Dominican Rep.,2024,64.777963876998,Other
-BLZ,Belize,2024,67.9682001512007,Other
-CRI,Costa Rica,2024,71.3527070793642,Other
-JAM,Jamaica,2021,73.3003615105011,Other
-URY,Uruguay,2024,73.7451275567861,Other
-TTO,Trinidad & Tobago,2024,74.5920641469519,Other
-ARG,Argentina,2024,81.7442446865007,Other
-CHL,Chile,2024,85.0691778196127,Latin America
-BRA,Brazil,2024,86.3811782311541,Latin America
-VEN,Venezuela,2024,87.3184627954851,Other
+NIC,Nicaragua,2024,23.470592686629,Latin America & Caribbean
+GTM,Guatemala,2024,38.2819483827324,Latin America & Caribbean
+HND,Honduras,2024,42.4429707366343,Latin America & Caribbean
+SLV,El Salvador,2024,43.4036648969414,Latin America & Caribbean
+MEX,Mexico,2024,53.0320833316729,Latin America & Caribbean
+BOL,Bolivia,2024,56.849052664469,Latin America & Caribbean
+COL,Colombia,2024,57.0594856281374,Latin America & Caribbean
+PER,Peru,2024,59.3098978248017,Latin America & Caribbean
+PRY,Paraguay,2024,60.9167610080401,Latin America & Caribbean
+PAN,Panama,2024,64.0952131164981,Latin America & Caribbean
+ECU,Ecuador,2024,64.5052103870577,Latin America & Caribbean
+DOM,Dominican Rep.,2024,64.777963876998,Latin America & Caribbean
+BLZ,Belize,2024,67.9682001512007,Latin America & Caribbean
+CRI,Costa Rica,2024,71.3527070793642,Latin America & Caribbean
+JAM,Jamaica,2021,73.3003615105011,Latin America & Caribbean
+URY,Uruguay,2024,73.7451275567861,Latin America & Caribbean
+TTO,Trinidad & Tobago,2024,74.5920641469519,Latin America & Caribbean
+ARG,Argentina,2024,81.7442446865007,Latin America & Caribbean
+CHL,Chile,2024,85.0691778196127,Latin America & Caribbean
+BRA,Brazil,2024,86.3811782311541,Latin America & Caribbean
+VEN,Venezuela,2024,87.3184627954851,Latin America & Caribbean

@@ -1,20 +1,20 @@
 iso3,value,country,region
-PER,12.2976742798323,Peru,Latin America
-CHL,21.3643039722253,Chile,Latin America
-BRA,31.9320239648744,Brazil,Latin America
-IDN,32.1500663100341,Indonesia,Asia
-THA,33.7103477968175,Thailand,Asia
-VNM,39.7669736482972,Vietnam,Asia
-CHN,41.451268520328,China,Asia
-PHL,43.1677149415223,Philippines,Asia
-MYS,44.8240182596591,Malaysia,Asia
-MEX,45.0431493389435,Mexico,Latin America
-IND,45.4084897872933,India,Asia
+PER,12.2976742798323,Peru,Latin America & Caribbean
+CHL,21.3643039722253,Chile,Latin America & Caribbean
+BRA,31.9320239648744,Brazil,Latin America & Caribbean
+IDN,32.1500663100341,Indonesia,Asia & Pacific
+THA,33.7103477968175,Thailand,Asia & Pacific
+VNM,39.7669736482972,Vietnam,Asia & Pacific
+CHN,41.451268520328,China,Asia & Pacific
+PHL,43.1677149415223,Philippines,Asia & Pacific
+MYS,44.8240182596591,Malaysia,Asia & Pacific
+MEX,45.0431493389435,Mexico,Latin America & Caribbean
+IND,45.4084897872933,India,Asia & Pacific
 USA,52.9662929149165,United States,North America
-CZE,54.1127465818301,Czechia,Europe
-HUN,54.3334864571556,Hungary,Europe
-IRL,54.5114732064017,Ireland,Europe
-JPN,58.1971190657027,Japan,Asia
-KOR,61.2061357205578,Korea,Asia
-DEU,61.2698982826011,Germany,Europe
-SGP,77.5553326291283,Singapore,Asia
+CZE,54.1127465818301,Czechia,Europe & Central Asia
+HUN,54.3334864571556,Hungary,Europe & Central Asia
+IRL,54.5114732064017,Ireland,Europe & Central Asia
+JPN,58.1971190657027,Japan,Asia & Pacific
+KOR,61.2061357205578,Korea,Asia & Pacific
+DEU,61.2698982826011,Germany,Europe & Central Asia
+SGP,77.5553326291283,Singapore,Asia & Pacific

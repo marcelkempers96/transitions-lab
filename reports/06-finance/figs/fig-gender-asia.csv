@@ -1,18 +1,18 @@
 iso3,country,value,region
-PHL,Philippines,-14.0,Other
-LAO,Laos,-12.0,Other
-IDN,Indonesia,-3.0,Asia
-THA,Thailand,-2.0,Asia
-MNG,Mongolia,-1.0,Other
-CHN,China,0.0,Asia
-NPL,Nepal,0.0,Other
-IND,India,0.0,Asia
-KOR,South Korea,0.0,Other
-JPN,Japan,0.0,Other
-MYS,Malaysia,1.0,Asia
-VNM,Vietnam,1.0,Asia
-SGP,Singapore,1.0,Other
-LKA,Sri Lanka,3.0,Other
-KHM,Cambodia,5.0,Other
-BGD,Bangladesh,20.0,Asia
-PAK,Pakistan,30.0,Other
+PHL,Philippines,-14.0,Asia & Pacific
+LAO,Laos,-12.0,Asia & Pacific
+IDN,Indonesia,-3.0,Asia & Pacific
+THA,Thailand,-2.0,Asia & Pacific
+MNG,Mongolia,-1.0,Asia & Pacific
+CHN,China,0.0,Asia & Pacific
+NPL,Nepal,0.0,Asia & Pacific
+IND,India,0.0,Asia & Pacific
+KOR,South Korea,0.0,Asia & Pacific
+JPN,Japan,0.0,Asia & Pacific
+MYS,Malaysia,1.0,Asia & Pacific
+VNM,Vietnam,1.0,Asia & Pacific
+SGP,Singapore,1.0,Asia & Pacific
+LKA,Sri Lanka,3.0,Asia & Pacific
+KHM,Cambodia,5.0,Asia & Pacific
+BGD,Bangladesh,20.0,Asia & Pacific
+PAK,Pakistan,30.0,Asia & Pacific

@@ -1,15 +1,15 @@
 iso3,value,country,region
-NOR,29.66,Norway,Other
-CHE,34.58,Switzerland,Other
-SWE,34.91,Sweden,Other
-FRA,40.48,France,Other
-FIN,66.63,Finland,Other
-DNK,131.77,Denmark,Other
-ESP,146.22,Spain,Other
-CAN,185.35,Canada,Other
-GBR,216.5,United Kingdom,Other
-NLD,250.72,Netherlands,Other
-ITA,281.4,Italy,Other
-DEU,336.38,Germany,Other
-USA,383.78,United States,Other
-POL,608.18,Poland,Other
+NOR,29.66,Norway,Europe & Central Asia
+CHE,34.58,Switzerland,Europe & Central Asia
+SWE,34.91,Sweden,Europe & Central Asia
+FRA,40.48,France,Europe & Central Asia
+FIN,66.63,Finland,Europe & Central Asia
+DNK,131.77,Denmark,Europe & Central Asia
+ESP,146.22,Spain,Europe & Central Asia
+CAN,185.35,Canada,North America
+GBR,216.5,United Kingdom,Europe & Central Asia
+NLD,250.72,Netherlands,Europe & Central Asia
+ITA,281.4,Italy,Europe & Central Asia
+DEU,336.38,Germany,Europe & Central Asia
+USA,383.78,United States,North America
+POL,608.18,Poland,Europe & Central Asia

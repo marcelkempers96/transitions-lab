@@ -132,9 +132,11 @@ def _regionise(d):
 
 def _legend_cols(fig, regions, cols, y=1.0):
     handles = [plt.Line2D([0], [0], marker='s', ls='', ms=6, color=cols[r]) for r in regions]
-    leg = fig.legend(handles, [r.upper() for r in regions], loc='upper left', bbox_to_anchor=(0.0, y), ncol=min(len(regions), 4 if len(regions) > 6 else 6),
+    nc = len(regions) if sum(len(r) + 4 for r in regions) <= 95 else -(-len(regions) // 2)
+    leg = fig.legend(handles, [r.upper() for r in regions], loc='upper left', bbox_to_anchor=(0.0, y), ncol=nc,
                      prop={'family': MONO, 'size': 6.6}, handletextpad=0.3, columnspacing=1.4, borderaxespad=0)
     for t in leg.get_texts(): t.set_color('#45433F')
+    return -(-len(regions) // nc)
 
 def _spread(ys, gap, lo, hi):
     """Moves label positions apart so that neighbours are at least gap apart, staying within lo..hi."""
@@ -193,9 +195,10 @@ def hbar(df, value, out, label='country', highlight=(), xmax=None, unit='', fmt=
         ax.axvline(ref[0], color=MUTE, lw=0.7, ls=(0, (3, 2)))
         ax.text(ref[0], n - 0.2, ' ' + ref[1], fontsize=6.8, color=MUTE, va='bottom', family=MONO)
     if not single:
+        rows = 1
         if rcols is REGION_COLOURS: _legend(fig, regions or [r for r in REGION_COLOURS if r in set(d['region'])], y=1.0)
-        else: _legend_cols(fig, [r for r in rcols if r in set(d['region'])], rcols, y=1.0)
-    fig.tight_layout(rect=(0, 0, 1, 0.995 if single else 1 - 0.32 / fig_h))
+        else: rows = _legend_cols(fig, [r for r in rcols if r in set(d['region'])], rcols, y=1.0)
+    fig.tight_layout(rect=(0, 0, 1, 0.995 if single else 1 - (0.32 + 0.16 * (rows - 1)) / fig_h))
     save(fig, d, out)
 
 def lines(df, x, y, group, out, highlight=(), ylabel='', unit='', fmt='{:.0f}', ylim=None, colours=None, label_end=True, annotate=None):
@@ -237,7 +240,7 @@ def scatter(df, x, y, out, label='country', highlight=(), xlabel='', ylabel='', 
     ax.grid(color=LINE, lw=0.4); ax.set_axisbelow(True)
     if rcols is REGION_COLOURS: _legend(fig, [r for r in REGION_COLOURS if r in set(d['region'])], y=1.0)
     else: _legend_cols(fig, [r for r in rcols if r in set(d['region'])], rcols, y=1.0)
-    nreg = len(set(d['region'])); top = 0.95 if (rcols is REGION_COLOURS or nreg <= 6) else 0.91
+    regs = [r for r in rcols if r in set(d['region'])]; top = 0.95 if (rcols is REGION_COLOURS or sum(len(r) + 4 for r in regs) <= 95) else 0.91
     fig.tight_layout(rect=(0, 0, 1, top))
     # labels: try several positions around each point, keep the one that hits fewest dots and earlier labels
     fig.canvas.draw(); rend = fig.canvas.get_renderer()

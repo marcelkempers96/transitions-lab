@@ -1,20 +1,20 @@
 iso3,country,year,value,indicator,source,url,region
-JPN,Japan,2017,0.994,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
+JPN,Japan,2017,0.994,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
 USA,United States,2021,3.25,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,North America
-CHL,Chile,2018,4.1780192502556,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-KOR,South Korea,2025,4.1925,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-CHN,China,2024,4.35,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-MYS,Malaysia,2025,4.82472886111111,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-THA,Thailand,2025,4.9875,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-PHL,Philippines,2019,7.09583333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-IDN,Indonesia,2025,8.50158323159016,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-IND,India,2022,8.56714285714286,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-BGD,Bangladesh,2025,8.62333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-PAK,Pakistan,2021,8.66597421472524,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-MEX,Mexico,2025,8.78583333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-VNM,Vietnam,2023,9.323,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia
-JAM,Jamaica,2025,11.8802055920878,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-PER,Peru,2022,12.5972583333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-COL,Colombia,2025,14.3114389316572,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-DOM,Dominican Rep.,2024,15.2531,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
-BRA,Brazil,2025,45.3333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America
+CHL,Chile,2018,4.1780192502556,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+KOR,South Korea,2025,4.1925,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+CHN,China,2024,4.35,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+MYS,Malaysia,2025,4.82472886111111,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+THA,Thailand,2025,4.9875,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+PHL,Philippines,2019,7.09583333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+IDN,Indonesia,2025,8.50158323159016,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+IND,India,2022,8.56714285714286,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+BGD,Bangladesh,2025,8.62333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+PAK,Pakistan,2021,8.66597421472524,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+MEX,Mexico,2025,8.78583333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+VNM,Vietnam,2023,9.323,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Asia & Pacific
+JAM,Jamaica,2025,11.8802055920878,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+PER,Peru,2022,12.5972583333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+COL,Colombia,2025,14.3114389316572,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+DOM,Dominican Rep.,2024,15.2531,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean
+BRA,Brazil,2025,45.3333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Latin America & Caribbean

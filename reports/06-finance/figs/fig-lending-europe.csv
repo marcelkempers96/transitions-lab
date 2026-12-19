@@ -1,13 +1,13 @@
 iso3,country,year,value,indicator,source,url,region
-CHE,Switzerland,2025,2.82202913833333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-USA,United States,2021,3.25,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-BGR,Bulgaria,2025,4.23581666666666,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-CZE,Czechia,2025,4.66837231799845,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-NOR,Norway,2025,5.8775,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-ALB,Albania,2024,6.44333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-HUN,Hungary,2025,8.01151582250833,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-ROU,Romania,2025,8.52155041563582,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-MDA,Moldova,2025,8.9852652157229,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-ISL,Iceland,2025,11.008035068816,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-RUS,Russia,2024,17.0925,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
-UKR,Ukraine,2025,19.7001583333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Other
+CHE,Switzerland,2025,2.82202913833333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+USA,United States,2021,3.25,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,North America
+BGR,Bulgaria,2025,4.23581666666666,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+CZE,Czechia,2025,4.66837231799845,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+NOR,Norway,2025,5.8775,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+ALB,Albania,2024,6.44333333333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+HUN,Hungary,2025,8.01151582250833,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+ROU,Romania,2025,8.52155041563582,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+MDA,Moldova,2025,8.9852652157229,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+ISL,Iceland,2025,11.008035068816,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+RUS,Russia,2024,17.0925,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia
+UKR,Ukraine,2025,19.7001583333333,Lending interest rate (%),"World Bank, World Development Indicators (FR.INR.LEND), accessed December 2026",https://data.worldbank.org/indicator/FR.INR.LEND,Europe & Central Asia

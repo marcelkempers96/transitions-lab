@@ -892,7 +892,7 @@ for sec, blocks in OUT.items():
         body.append(b)
         if b.lstrip().startswith('\\subsection'): continue
         n += 1
-        if n % 3 == 0: body.append('\\FloatBarrier\n')
+        pass
     body.append('\\FloatBarrier\n')
     open(os.path.join(HERE, 'bal', sec + '.tex'), 'w').write('\n'.join(body))
 rows = [dict(key=k, kind=v[0], scope=v[1], section=v[2], title=v[3]) for k, v in SCOPES.items()]
