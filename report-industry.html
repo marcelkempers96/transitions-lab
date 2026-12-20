@@ -290,18 +290,17 @@
         localStorage.setItem('tl_report_unlocked_v1', '1');
         localStorage.setItem('tl_report_email_v1', email);
       } catch(_){}
-      // Fire-and-forget to any configured endpoint. Set
-      // window.TL_REPORT_FORM_ENDPOINT = 'https://your-endpoint' on the page
-      // (or via your analytics bundle) to capture emails server-side.
+      // Capture the email on the Lab's subscribers list via the
+      // Cloudflare Pages function at /api/subscribe (same endpoint the
+      // newsletter signup uses). Source tags the row so you can filter
+      // downloads of this report in data/subscribers.json.
       try {
-        var url = window.TL_REPORT_FORM_ENDPOINT;
-        if (url) {
-          var fd = new FormData();
-          fd.append('email', email);
-          fd.append('report', 'industry');
-          fd.append('ts', String(Date.now()));
-          fetch(url, { method:'POST', body: fd, keepalive: true }).catch(function(){});
-        }
+        fetch('/api/subscribe', {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify({ email: email, source: 'report-industry' }),
+          keepalive: true
+        }).catch(function(){});
       } catch(_){}
       form.hidden = true; ok.hidden = false;
     });
