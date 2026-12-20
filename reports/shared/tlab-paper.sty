@@ -83,7 +83,7 @@
 \definecolor{chartgrey}{HTML}{B9B6AE}
 % Transitions Lab programme colours
 \definecolor{prgcobalt}{HTML}{1F3A60}\definecolor{prgcoral}{HTML}{B4552F}\definecolor{prgforest}{HTML}{1D473A}
-\definecolor{prgsun}{HTML}{C99531}\definecolor{prgplum}{HTML}{4A1F58}\definecolor{prgteal}{HTML}{255E6B}
+\definecolor{prgwater}{HTML}{1C4F86}\definecolor{prgsun}{HTML}{C99531}\definecolor{prgplum}{HTML}{4A1F58}\definecolor{prgteal}{HTML}{255E6B}
 
 % ---- metadata ----
 \pgfkeys{/rita/.is family, /rita,
@@ -179,6 +179,8 @@
   \thispagestyle{empty}%
   \begin{tikzpicture}[remember picture,overlay]
     \fill[ritaprog] (current page.south west) rectangle (current page.north east);
+    % Energy and Water special edition: right half in water blue (energy left, water right)
+    \ifdefstring{\rita@prog}{EW}{\fill[prgwater] (current page.south) rectangle (current page.north east);}{}%
     % logo
     \node[anchor=north west,inner sep=0] at ($(current page.north west)+(22mm,-22mm)$)
       {\includegraphics[height=24mm]{\ritalogopath\rita@logo}};
