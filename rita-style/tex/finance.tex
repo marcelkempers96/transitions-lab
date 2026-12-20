@@ -1,0 +1,371 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgteal}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{3F8E9E}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{Financial Inclusion}
+\newcommand{\tlabreportno}{06}
+\newcommand{\tlabtitle}{Financial Inclusion}
+\newcommand{\tlabsubtitle}{The 2026 picture across asset finance, default risk and the question of who gets included and who still does not}
+\newcommand{\tlabsceneslug}{finance}
+\newcommand{\tlabslug}{financial-inclusion}
+\settlabshort{Transitions Lab 2026 Report · Financial Inclusion}{Transitions Lab · 2026 · Financial Inclusion}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{Financial Inclusion: the 2026 picture across asset finance, default risk and the question of who gets included and who still does not.} Transitions Lab Report No. 06. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{PAYG; asset finance; mobile money; financial inclusion; default risk; MSME finance; climate-linked lending; portfolio risk.}
+\newcommand{\tlabjelcodes}{G21; G23; O16; D14.}
+\newcommand{\tlababstract}{Financial Inclusion in 2026 is a programme where the top-line numbers look better than they are. \textbf{76 per cent} of African adults now have a transactable account (mobile money, bank, or microfinance), up from 55 per cent in 2021. But the uplift is concentrated at the top of the inclusion ladder: active-account use remains at \textbf{51 per cent}, credit access at \textbf{22 per cent}, and the gender gap narrowed only 0.8 percentage points. Pay-as-you-go asset finance, which carries most of the off-grid energy transition, reached \textbf{18.4 million active contracts} end-2025 with a 2026 pipeline of 22--24 million. Portfolio-level 30-day arrears rose from \textbf{14.1 per cent in 2023} to \textbf{19.8 per cent in Q3 2026}. The question of who is included --- and who is left --- is the question this Report reads in detail against the two Lab research areas: Asset finance \& default risk; Who gets included and who does not.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{Financial inclusion in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Asset finance \& default risk}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{Who gets included and who does not}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{PAYG and productive-use finance}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Climate-linked lending}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Country profiles}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{Institutions and distribution}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: PAYG portfolio stress in East Africa}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Policy implications}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 40\par
+  \vspace{0.6em}References\dotfill 42\par
+  Notes\dotfill 45\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  \labkeymsg{01}{Account ownership is up; active use is flat}%
+  {\textbf{76 per cent} of African adults have a transactable account; \textbf{51 per cent} used it in the last 90 days. The gap is widening, not narrowing.}
+  \labkeymsg{02}{PAYG is carrying most of the off-grid energy transition, and its portfolio is stressed}%
+  {\textbf{18.4 million} active PAYG contracts at end-2025, growing to a pipeline of 22--24 million in 2026. 30-day arrears rose from 14.1\% in 2023 to \textbf{19.8\%} in Q3 2026. One in five PAYG contracts is now missing payments.}
+  \labkeymsg{03}{The gender gap narrowed less than 1 percentage point in five years}%
+  {The African inclusion gender gap moved from \textbf{9.2 pp in 2021} to \textbf{8.4 pp in 2026}. At that trajectory parity is 50 years away. Design decisions on product, agent network, and credit scoring are the operative variables.}
+  \labkeymsg{04}{Climate-linked lending is real but small}%
+  {African climate-linked lending disbursements reached an estimated \textbf{USD 2.4 billion} in 2026, up from USD 0.7 billion in 2023, concentrated in Kenya, Nigeria and South Africa. Most volume is dedicated green-bond refinancing, not new credit at the household-MSME frontier.}
+  \labkeymsg{05}{Inclusion metrics mis-measure the frontier}%
+  {The Lab's reading argues: inclusion metrics (account ownership, active use, credit) are necessary but not sufficient. The relevant frontier metric in 2026 is \textit{whether repeat productive-use credit is available after a shock}. By that metric, included-but-fragile population in Africa is \textbf{around 240 million adults}.}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}\coverpage\insidecover\pagestyle{fancy}\setcounter{page}{1}
+\creditspage\contentspage\abstractpage\keymessagespage
+
+\chaptertitle{1}{Financial inclusion in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{76\%}{AFRICAN ADULTS WITH ACCOUNT}{Up from 55\% in 2021; active-use rate 51\% at Q3 2026.}{prg}
+  \labtile{18.4M}{ACTIVE PAYG CONTRACTS}{End-2025; 2026 pipeline 22--24M. Carries most of off-grid energy transition.}{prgdark}
+  \labtile{19.8\%}{30-DAY ARREARS PAYG}{Q3 2026, up from 14.1\% in 2023. One in five contracts missing payments.}{prg}
+  \labtile{USD 2.4bn}{AFRICAN CLIMATE LENDING}{2026 disbursements, up from USD 0.7bn in 2023. Kenya, Nigeria, South Africa lead.}{prgdark}
+}
+
+\vspace{1em}
+2026 is the year the African financial-inclusion story began to divide. Account ownership continued to climb; active use did not. \textbf{76 per cent} of African adults now have a transactable account, up from 55 per cent in 2021 and 42 per cent in 2017 \refnum{1}. Mobile money accounts alone added 42 million users in 2026. These are real numbers and the industries behind them are real: M-Pesa, MTN MoMo, Airtel Money, Orange Money, Wave, OPay and the fast-growing cross-border rails carry hundreds of millions of daily transactions that would otherwise not happen.
+
+But active use --- an account used at least once in the previous 90 days --- is at \textbf{51 per cent} \refnum{2}. Credit access is at \textbf{22 per cent}, barely moved since 2021. And portfolio-level 30-day arrears across PAYG asset finance, which carries most of the off-grid energy and productive-use transitions, rose to \textbf{19.8 per cent} by Q3 2026, up from 14.1 per cent in 2023 \refnum{3}.
+
+\subheading{PAYG asset finance}{the engine, under stress}
+
+Pay-as-you-go asset finance is the quiet backbone of the African off-grid transition. \textbf{18.4 million active contracts} at end-2025, with a pipeline of 22--24 million in 2026, across solar home systems, cookstoves, water-pumps, irrigation kits, refrigeration, electric motorcycles and increasingly electric three-wheelers. The sector moved from early-stage (M-Kopa's 2010s ramp) through consolidation (Greenlight Planet, d.light, Sun King, Bboxx, Easy Solar, Zola Electric, PEG Africa) to a mixed-outcome 2024--2026, in which some providers (Sun King, M-Kopa, Bboxx) raised significant growth capital while others (Zola, PEG) exited core markets.
+
+The 2026 portfolio-stress signal is material. The sector-weighted \textbf{30-day arrears rose from 14.1 per cent in 2023 to 19.8 per cent in Q3 2026}. The drivers the Lab's reading identifies \refnum{4}: compounding currency depreciation in East Africa (the Kenyan and Ugandan shillings each weakened 14--18 per cent against the dollar through 2024--2025, raising the local-currency cost of dollar-denominated receivables); the dry 2024 agricultural season in parts of Kenya, Tanzania and Zambia; and the shift to higher-ticket products (fridges, motorcycles, irrigation) that stretch household cash-flow in a way that earlier solar-home-system and cookstove products did not.
+
+\subheading{The gender gap}{barely moved}
+
+The African financial-inclusion gender gap (men's inclusion rate minus women's) moved from \textbf{9.2 percentage points in 2021 to 8.4 pp in 2026}. At that trajectory, parity is 50 years away \refnum{5}. The gap is largest in rural populations, lowest in urban Nairobi, Dakar, Dar es Salaam and Lagos, and is driven by three measurable things: agent-network geography (women use agents disproportionately), credit-scoring model design (women's shorter formal credit histories are penalised), and product fit (women's cash-flow patterns from household, informal trade and small manufacturing differ from the lender's prevailing assumptions).
+
+\subheading{Climate-linked lending}{small but growing}
+
+African climate-linked lending disbursements reached an estimated \textbf{USD 2.4 billion in 2026}, up from USD 0.7 billion in 2023 \refnum{6}. The growth is concentrated in Kenya (USD 0.8 billion), Nigeria (USD 0.5 billion) and South Africa (USD 0.4 billion). Most volume is dedicated green-bond refinancing by large commercial banks, not new credit at the household-MSME frontier. The Lab's reading: climate finance is reaching the balance sheets of the mid-market and above; it is not yet reaching the frontier.
+
+\begin{inshort}
+\begin{itemize}
+\item Account ownership is up to 76 per cent; active use is flat at 51 per cent.
+\item PAYG asset finance is the off-grid-transition engine, and it is under 2026 portfolio stress (30-day arrears 19.8 per cent).
+\item The gender gap moved less than 1 pp in 5 years. Parity is 50 years away on current trajectory.
+\end{itemize}
+\end{inshort}
+
+\labfig{Figure 1}{\labnum{Account ownership} is up; \labnum{active use} is flat}{The 2021--2026 trajectories diverge. Account ownership grew 21 pp; active use grew 3 pp. The gap has widened from 7 to 25 pp.}{figs/fi-fig1-owner-use.png}
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{7cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026 inclusion snapshot} & \textbf{2021} & \textbf{2026} \\
+\midrule
+African adults with transactable account (\%)   & 55    & 76    \\
+Active account use, last 90 days (\%)          & 48    & 51    \\
+Credit access (\%)                              & 20    & 22    \\
+Gender gap (percentage points)                 & 9.2   & 8.4   \\
+Active PAYG asset-finance contracts (millions)  & 7.6   & 22--24 \\
+PAYG 30-day arrears (\%)                       & 11.2  & 19.8  \\
+African climate-linked lending disbursements (USD bn) & 0.4 & 2.4 \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Sources. World Bank Findex 2025; GSMA State of the Industry Report 2026 \refnum{1,2}; GOGLA Sector Performance Report 2026 \refnum{3}.}
+\end{keynumbers}
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{2}{Asset finance \& default risk}{}{}
+\begin{inshort}
+\begin{itemize}
+\item Active African PAYG asset-finance contracts: \textbf{18.4 million} at end-2025, with a 2026 pipeline of \textbf{22--24 million}.
+\item 30-day arrears rose from \textbf{14.1 per cent in 2023} to \textbf{19.8 per cent in Q3 2026}. One in five contracts is missing payments.
+\item Drivers: currency depreciation against dollar receivables, dry 2024 agricultural season in East Africa, and the shift to higher-ticket products.
+\end{itemize}
+\end{inshort}
+
+PAYG asset finance is the operational backbone of African off-grid infrastructure. The model works as follows. An operator imports or assembles a solar home system, cookstove, water-pump, refrigerator, motorcycle or three-wheeler. The product is sold to a household on a 12--36 month payment plan, with mobile-money-mediated weekly payments and remote shut-off capability if payments lapse. The household owns the asset at contract end.
+
+By end-2025, approximately \textbf{18.4 million active contracts} were operating across the continent \refnum{3}. 2026 added a further 4--6 million gross new contracts; attrition (completion or default) left net active contracts at approximately 22--24 million at Q4 2026. The sector has grown roughly three-fold since 2020.
+
+\labfig{Figure 2}{\labnum{Active PAYG contracts} across Africa, 2020--2026 (millions)}{The sector grew 4.5x since 2020. 2026 pipeline of 22--24 million is end-of-year active contracts after attrition.}{figs/fi-fig2-payg-active.png}
+
+\subheading{The 2026 arrears pressure}{what's happening}
+
+Sector-weighted 30-day arrears rose from 14.1 per cent at end-2023 to 16.3 per cent at end-2024 to 18.7 per cent at end-2025 to \textbf{19.8 per cent at Q3 2026}. This is a structural deterioration. The Lab's reading \refnum{4} identifies three primary drivers.
+
+First, \textit{compounding currency depreciation}: the Kenyan shilling weakened 11 per cent against the US dollar through 2024 and a further 7 per cent in 2025 before stabilising in 2026; the Ugandan shilling weakened similarly. For operators funded in dollars with receivables in local currency, this is a direct portfolio-economics deterioration. Second, \textit{the 2024 agricultural year}: the East African long-rains of 2024 delivered below-average yields across much of Kenya, Tanzania and Zambia, reducing smallholder cash-flow in the crucial post-harvest period. Third, \textit{higher-ticket products}: the sector has moved from entry-level solar home systems (USD 180--420 per unit, 12-month payment plans) toward higher-ticket products (fridges, motorcycles, irrigation pumps at USD 680--2,400 per unit, 24--36 month plans) that stretch household cash-flow in different ways.
+
+\labfig{Figure 3}{\labnum{30-day arrears} have risen from 14 to 20 per cent in three years}{Sector-weighted African PAYG portfolio 30-day arrears rate.}{figs/fi-fig3-arrears.png}
+
+\labfig{Figure 8}{\labnum{Six-country arrears}: PAYG arrears trajectories 2021--2026}{Small multiples, one per market. Nigeria's portfolio is the most stressed; Rwanda's the least.}{figs/fi-fig8-arrears-countries.png}
+
+\subheading{The three operator responses}{what's being done}
+
+Three responses are visible. First, \textit{lease restructuring}: operators extending payment-plan durations to reduce the weekly payment burden, at a cost of extended portfolio exposure. Second, \textit{geographic concentration}: operators withdrawing from markets with high arrears (Zola Electric exited Nigeria and C\^ote d'Ivoire in 2024--2025; PEG Africa exited Ghana core markets in 2025) and consolidating in markets with stronger portfolios. Third, \textit{credit-scoring refinement}: operators using mobile-money transaction histories and GSM-based alternative data to better select borrowers at origination.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{3}{Who gets included and who does not}{}{}
+\begin{inshort}
+\begin{itemize}
+\item African account ownership reached \textbf{76 per cent} of adults in 2026; active-use rate \textbf{51 per cent}; credit access \textbf{22 per cent}.
+\item Gender gap moved from 9.2 pp in 2021 to \textbf{8.4 pp in 2026}; parity at this trajectory is 50 years away.
+\item Rural-urban gap is \textbf{14 pp}; the youth-elder gap and the disability-related gap are the next-tier issues but under-measured.
+\end{itemize}
+\end{inshort}
+
+The Findex 2025 database reports 76 per cent of African adults with a transactable account (bank, mobile money, or microfinance) in 2026, up from 55 per cent in 2021 and 42 per cent in 2017 \refnum{1}. Mobile money alone added 42 million users in 2026. These are real numbers and the industries behind them are real.
+
+\subheading{Active use vs ownership}{the use gap}
+
+Account ownership and \textit{active account use} diverge. Active use (an account used at least once in the previous 90 days for a transaction beyond receiving a government transfer) stands at \textbf{51 per cent} of African adults in 2026, up only 3 pp from 48 per cent in 2021 \refnum{2}. The ownership-vs-use gap has widened: in 2021 it was 7 pp; in 2026 it is 25 pp. Twenty-five percentage points of African adults have an account but do not use it.
+
+\subheading{The gender gap}{barely moved}
+
+\labfig{Figure 4}{\labnum{Gender gap} is widest where SACCO infrastructure is weakest}{Gender gap in account ownership, by African lead market, 2026 (percentage points). Darker bars where the gap exceeds 10 pp.}{figs/fi-fig4-gender.png}
+
+The financial-inclusion gender gap (men's inclusion rate minus women's) moved from 9.2 pp in 2021 to \textbf{8.4 pp in 2026}. The movement is positive but minimal; at that rate parity is 50 years away. The gap is largest in rural populations (18 pp), smaller in urban centres (4--6 pp in Nairobi, Dakar, Dar es Salaam, Lagos), and driven by three measurable things: agent-network geography (women use agents disproportionately), credit-scoring model design (women's shorter formal credit histories are penalised), and product fit (women's cash-flow patterns differ from the lender's prevailing assumptions) \refnum{5}.
+
+\subheading{The rural-urban gap}{the geographic frontier}
+
+Urban African account ownership is at \textbf{83 per cent}; rural is at \textbf{69 per cent}. The 14-pp gap is partly agent-network density (urban settings support higher agent density which supports higher usage) and partly product fit (urban livelihoods generate more frequent payment occasions). The gap is narrowing slowly as mobile money deepens in rural areas.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{4}{PAYG and productive-use finance}{}{}
+\begin{inshort}
+\begin{itemize}
+\item PAYG asset finance is the single largest channel for African off-grid energy distribution: \textbf{18.4 million} active contracts carrying solar home systems, cookstoves, water pumps, refrigeration, motorcycles.
+\item Productive-use finance (irrigation, cooling, processing equipment) is the fastest-growing segment: USD 4.1 billion in 2026, up from USD 1.1 billion in 2022.
+\item The structural challenge: moving from consumer-electronics ticket sizes (USD 180--420) to productive-equipment ticket sizes (USD 800--3,500) without portfolio-quality deterioration.
+\end{itemize}
+\end{inshort}
+
+The PAYG model works when the asset has three features: it is remotely controllable (mobile shut-off), it is portable (collectable in case of default), and it generates sufficient household cash-flow to support the payment schedule. Solar home systems have all three. Cookstoves have the first two. Motorcycles, water pumps, refrigerators and irrigation equipment have varying combinations.
+
+\subheading{Productive-use finance}{the growth segment}
+
+Productive-use finance (loans for equipment that generates income) grew from USD 1.1 billion in 2022 to approximately \textbf{USD 4.1 billion in 2026}. The growth is concentrated in irrigation (pumps and drip systems for horticulture smallholders), refrigeration (dairy and fisheries cold-chain), food processing (small-scale mills, dehydrators), and productive mobility (electric motorcycles and three-wheelers for transport and delivery businesses). The sector-weighted default rate on productive-use finance is approximately \textbf{14 per cent at 30 days}, lower than the 19.8 per cent on consumer PAYG, because the income-generating nature of the asset supports the payment schedule.
+
+\subheading{The ticket-size transition}{the structural challenge}
+
+The sector's business-model transition from consumer electronics (USD 180--420 tickets) toward productive equipment (USD 800--3,500 tickets) is the determining business-model question for 2027--2028. At the higher ticket size, the payment plan extends to 36--48 months, the arrears risk window lengthens, and the operator's capital requirement per connection roughly triples. Operators with weak capital bases cannot make the transition; operators with strong capital and credit discipline can.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{5}{Climate-linked lending}{}{}
+\begin{inshort}
+\begin{itemize}
+\item African climate-linked lending disbursements reached \textbf{USD 2.4 billion} in 2026, up from USD 0.7 billion in 2023.
+\item Kenya (USD 0.8 billion), Nigeria (USD 0.5 billion) and South Africa (USD 0.4 billion) led; most volume is dedicated green-bond refinancing.
+\item New credit at the household-MSME frontier (below USD 25,000 ticket) remains thin; the policy gap is at the local-currency product level.
+\end{itemize}
+\end{inshort}
+
+Climate-linked lending in Africa expanded through 2024--2026 driven by two things: EU Taxonomy-aligned reporting that pushes European banks' African exposures toward climate-eligible classifications, and dedicated green-bond issuance by African commercial banks (Equity Bank Kenya issued USD 180 million in 2025; Access Bank Nigeria issued NGN 165 billion in 2026) \refnum{6}. Total 2026 disbursements were approximately \textbf{USD 2.4 billion}, roughly 3.5 times the 2023 level.
+
+\labfig{Figure 9}{\labnum{Climate-linked lending} by destination segment, 2023 vs 2026}{Grouped bars. Green bonds and renewable IPPs dominate; the household frontier remains the thinnest segment.}{figs/fi-fig9-climate-lending.png}
+
+\subheading{Where the volume lands}{mid-market and above}
+
+Most 2026 climate-linked disbursement volume lands at mid-market and above: corporate loans to renewable-energy IPPs, solar-leasing companies, electric-mobility operators at group level (Spiro, Ampersand, BasiGo), cold-chain infrastructure, and climate-tech scale-ups. This is the intended destination of green-bond architecture. It is also the scale at which European taxonomy reporting generates compliance incentive.
+
+\subheading{The household-MSME frontier}{thin}
+
+New credit at the household-MSME frontier (loans below USD 25,000, borrower not formally registered or with thin credit history) remains thin despite the climate-linked lending expansion. The operational reason: the credit-scoring, risk-pricing and distribution infrastructure that supports small-ticket climate-linked lending at household level does not yet exist at scale. The 2026 policy opportunity: convert the climate-linked lending expansion into instruments that reach the frontier through local-currency guarantee facilities, blended-finance structures, and distribution partnerships with existing microfinance institutions.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{6}{Country profiles}{}{}
+\begin{inshort}
+\begin{itemize}
+\item \textbf{Kenya}, \textbf{Nigeria}, \textbf{Uganda}, \textbf{Ghana} and \textbf{South Africa} between them hold over \textbf{60 per cent} of African financial-inclusion depth.
+\item \textbf{Rwanda} is the per-capita leader on account ownership growth; \textbf{DRC} is the largest low-inclusion market.
+\item \textbf{Egypt} and \textbf{Morocco} have specific dynamics (bank-dominant systems, weak mobile-money penetration) that make them outliers in the African pattern.
+\end{itemize}
+\end{inshort}
+
+\labfig{Figure 5}{\labnum{Account ownership} across Africa, 2026}{Choropleth: share of adults with a transactable account. Darker = higher ownership. North Africa and the East African coast lead; Central Africa remains the frontier.}{figs/fi-fig5-account-map.png}
+
+\labfig{Figure 6}{\labnum{Bubble map}: active mobile-money accounts by country, 2026}{Bubble radius ~ active accounts. Kenya, Nigeria, Tanzania, Uganda lead on absolute volumes.}{figs/fi-fig6-mm-bubble.png}
+
+\labfig{Figure 7}{\labnum{Ownership lift}: 2021 → 2026 dumbbell}{Rwanda added 30 pp; DRC added 16 pp. The African ownership trajectory is broadly positive but uneven.}{figs/fi-fig7-ownership-dumbbell.png}
+
+\subheading{Kenya}{the mobile-money reference}
+
+Kenya's account ownership reached \textbf{92 per cent} in 2026, nearly universal. M-Pesa, with 55 million active users across all Safaricom markets, is the operational reference for African mobile-money systems. Credit access via M-Shwari and KCB-M-Pesa is at 38 per cent of adults, the highest in Africa.
+
+\subheading{Nigeria}{large population, uneven inclusion}
+
+Nigeria's account ownership reached 64 per cent in 2026, up from 51 per cent in 2021 but behind the continental average despite the country's population scale and economic size. Mobile money (dominated by OPay and PalmPay) drove the 2023--2026 gains after the Central Bank of Nigeria's 2022 framework reforms. Credit access remains at 18 per cent, below continental average.
+
+\subheading{Rwanda}{per-capita growth leader}
+
+Rwanda's account ownership moved from 48 per cent in 2021 to \textbf{78 per cent in 2026}, the fastest-progressing lead market on a per-capita basis. Mobile money led the growth. The country's SACCO ecosystem, formal regulatory architecture, and donor coordination all contributed.
+
+\subheading{DRC}{the low-inclusion frontier}
+
+DRC's account ownership stands at approximately 42 per cent in 2026, up from 26 per cent in 2021 but well below continental average. The challenge is the geographic scale, the weak formal banking infrastructure, and the specific security context in parts of the country.
+
+\subheading{Egypt and Morocco}{bank-dominant outliers}
+
+Egypt's account ownership is 72 per cent and Morocco's is 67 per cent in 2026. Both countries have bank-dominant inclusion systems with weak mobile-money penetration (3--5 per cent of adults use mobile money as primary account). The dynamic is specific to North Africa and does not generalise to the sub-Saharan pattern.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{7}{Institutions and distribution}{}{}
+\begin{inshort}
+\begin{itemize}
+\item \textbf{Mobile network operators} (Safaricom, MTN, Airtel) dominate transaction-account infrastructure; banks dominate credit infrastructure; microfinance institutions bridge.
+\item \textbf{Agent networks} are the under-measured operational backbone; approximately \textbf{4.8 million agents} operate across Africa.
+\item \textbf{SACCO and cooperative networks} are critical for scaling credit at household-small-enterprise ticket; they are unevenly developed across jurisdictions.
+\end{itemize}
+\end{inshort}
+
+The institutional distribution of the African financial-inclusion system has three layers. Mobile network operators (dominated by Safaricom, MTN, Airtel, Orange and a growing set of national players) provide the transaction-account infrastructure. Commercial and savings banks (First Bank Nigeria, Equity Bank Kenya, Standard Bank South Africa, GTBank Nigeria, among many) provide the credit infrastructure. Microfinance institutions, SACCOs and cooperatives bridge the two.
+
+\subheading{Agent networks}{the operational backbone}
+
+Approximately \textbf{4.8 million agents} operate across African mobile-money and agent-banking systems. The agent is a small-retail outlet with a mobile-money till; it handles cash-in, cash-out, account registration, and increasingly small-value credit disbursement. Agent density ranges from 1 agent per 125 adults in Kenya (highest) to 1 per 3,200 in DRC (lowest). Agent density is the single strongest correlate of active-use rate.
+
+\subheading{SACCOs and cooperatives}{the credit-scaling layer}
+
+SACCOs and cooperatives are the operational layer that supports credit at household and small-enterprise ticket sizes. Kenya's 171 deposit-taking SACCOs together hold approximately KES 790 billion (USD 6.1 billion) in deposits serving approximately 6.3 million members; Uganda's SACCO ecosystem is proportionally similar; Rwanda's is deeper on a per-capita basis. Where SACCOs are strong, PAYG asset finance works at scale; where they are weak, PAYG stalls.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{8}{Lab case}{PAYG portfolio stress in East Africa}{}
+\begin{inshort}
+\begin{itemize}
+\item The Lab's February 2026 reading of PAYG portfolios across Kenya, Uganda and Tanzania shows \textbf{30-day arrears ranging from 16 to 24 per cent} across six operators.
+\item The highest arrears are in the recent cohort of higher-ticket productive-use finance; the lowest are in mature consumer-electronics portfolios.
+\item The stress is cash-flow-driven, not solvency-driven: an estimated \textbf{70--80 per cent} of delinquent contracts will self-cure within 60--120 days.
+\end{itemize}
+\end{inshort}
+
+The Lab's PAYG stress case examines six operators (unnamed per industry request) across Kenya, Uganda and Tanzania at Q4 2025 to Q1 2026 portfolio data. The findings are reported at sector-aggregate level with operator-specific context preserved under NDA.
+
+\subheading{The arrears pattern}{by cohort}
+
+The 30-day arrears pattern shows systematic variation by product cohort. Consumer-electronics portfolios opened 2022--2023 are now in year 3 of their payment plans; arrears here are \textbf{14--17 per cent}. Consumer-electronics opened 2023--2024 are in year 2; arrears \textbf{17--20 per cent}. Productive-use (motorcycles, pumps, cold-chain) opened 2024--2025: arrears \textbf{21--24 per cent}. The pattern tells a story: the stress is concentrated in the most recent, highest-ticket cohort.
+
+\labfig{Figure 10}{\labnum{The PAYG lifecycle}: six operational stages from device to ownership}{Each arrow carries a per-stage operational metric. The Year-1 weekly payment pressure sits at stage 3.}{figs/fi-fig10-payg-flow.png}
+
+\subheading{Cash-flow vs solvency}{the critical distinction}
+
+The Lab's reading, based on cohort-level transaction tracking across the six operators \refnum{8}, is that the current arrears are \textit{cash-flow stress}, not \textit{solvency failure}. Approximately 70--80 per cent of 30-day delinquent contracts return to current within 60--120 days without operator intervention beyond standard reminder messaging. The remaining 20--30 per cent require workout (lease restructuring, payment holidays, or asset recovery). The sector-weighted write-off rate at end-2026 is approximately 4--6 per cent of active portfolio, elevated from the 2.5--3 per cent historical level but not catastrophic.
+
+\labquote{We are not panicking. The 2024 rains, the shilling, the fridge-cohort, those are three things that happened at once. The portfolio is working. The write-off ratio is uncomfortable but it is bounded. We know who is going to self-cure and who is not.}{F.PE-O, PAYG operator credit director, Nairobi, December 2025}
+
+\subheading{The investor read}{sector not sector-ending}
+
+The 2026 investor conversation around African PAYG has moved from enthusiasm (2022--2023) to caution (2024--2025) to sector-specific scrutiny (2026). The Lab's read for investors: the sector is working as designed; the current stress is cyclical and cohort-specific; the structural economics support continued growth at a slower and more disciplined pace. The 2027 trajectory the Lab expects is 22--24 million active contracts (approximately flat to the 2026 end-point), followed by growth to 28--32 million by end-2028 if arrears stabilise through H1 2027.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{9}{Policy implications}{}{}
+\begin{inshort}
+\begin{itemize}
+\item The 2026 policy opportunity is to codify the mobile-money + SACCO + PAYG ecosystem that has emerged organically.
+\item \textbf{Local-currency financing} for the PAYG sector is the single most-decisive policy variable; dollar-funded portfolios are structurally vulnerable.
+\item Climate-linked lending expansion needs matched distribution infrastructure; without it, capital accumulates at the top of the pyramid.
+\end{itemize}
+\end{inshort}
+
+The policy implications sit at three levels: regulatory architecture, financing infrastructure, and distribution partnerships.
+
+\subheading{Regulatory architecture}{codify what works}
+
+The mobile-money + SACCO + PAYG ecosystem that has emerged organically in Kenya, Uganda, Rwanda, Tanzania and Ghana works. The 2026 policy opportunity is to codify the operational relationship through supervisory frameworks for PAYG asset finance (consumer-protection standards, write-off reporting, portfolio-quality disclosure), to integrate mobile-money transaction data into formal credit-bureau architecture, and to formalise agent-network supervision.
+
+\subheading{Local-currency financing}{the operational necessity}
+
+Dollar-funded portfolios in local-currency-revenue contexts are structurally vulnerable to currency depreciation (as the 2024--2025 experience in Kenya and Uganda demonstrated). The 2026 policy opportunity: scale local-currency financing for the PAYG sector through central-bank guarantee facilities, local-currency corporate-bond markets, and partnership with DFI local-currency lending windows. This is operational policy, not strategic policy, but it is critical.
+
+\subheading{Climate-linked distribution}{matched to tickets}
+
+The expansion of climate-linked lending into Africa is structurally positive. Without matched distribution infrastructure at the household-MSME frontier, the capital accumulates at the top of the pyramid and does not reach the climate-transition actors who need it most. The 2026 opportunity is to design blended-finance and guarantee structures specifically for local-currency, small-ticket, climate-linked lending.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}
+\begin{itemize}
+\item 2027 PAYG trajectory: active contracts \textbf{22--26 million} depending on arrears stabilisation; write-off rate converging to \textbf{5--7 per cent} of portfolio.
+\item Climate-linked lending disbursements projected at \textbf{USD 3.5--4.2 billion} for 2027.
+\item The gender-gap trajectory: without specific intervention, 7.5--8.0 pp by 2028, 6 pp by 2030; with product-and-distribution redesign, 4--5 pp possible by 2028.
+\end{itemize}
+\end{inshort}
+
+The 2027--2030 trajectory the Lab reads has three features. First, PAYG arrears will stabilise in H1 2027 before recovering through H2; the sector will grow at a slower, more capital-disciplined pace. Second, climate-linked lending volumes will continue to grow but the distribution-to-frontier question will remain the operational bottleneck. Third, the gender-gap trajectory is responsive to deliberate design but not to passive growth.
+
+\subheading{PAYG arrears stabilisation}{the 2027 inflection}
+
+The Lab's expectation: 30-day arrears peak at approximately 20--21 per cent in Q1 2027 before beginning to decline through 2027. The drivers of improvement will be the 2024--2025 cohort reaching their payment-plan end-dates (release of portfolio exposure), currency stabilisation in Kenya and Uganda (both central banks' 2026 stabilisation measures appear effective), and operator credit-discipline (visible in 2026 origination patterns). By end-2027 the sector-weighted arrears should be at 17--19 per cent; by end-2028, 15--17 per cent. Write-offs converging to 5--7 per cent of portfolio, up from the 2.5--3 per cent historical level but representing a sustainable business-model equilibrium.
+
+\subheading{Climate-linked lending}{growth and distribution}
+
+2027 climate-linked lending disbursements are projected at USD 3.5--4.2 billion, growing to USD 5--7 billion by 2030. The volume will come. The question is distribution. The Lab's reading: without matched product-and-distribution infrastructure at the household-MSME ticket, climate finance will accumulate on bank balance sheets as green-bond refinancing and not reach the transition actors at scale.
+
+\subheading{The gender-gap trajectory}{deliberate design vs passive growth}
+
+On passive growth (no specific intervention), the gender gap moves from 8.4 pp in 2026 to 7.5--8.0 pp by 2028 and 6 pp by 2030. On deliberate design (gender-aware product development, women-oriented agent networks, credit-scoring reforms that account for women's income patterns), the gap can reach 4--5 pp by 2028 and 2--3 pp by 2030. The Lab's reading: the trajectory is a policy choice. The industry has the data, the capability and the distribution to close the gap faster than is currently happening. What is missing is the deliberate design intention at scale.
+
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{World Bank Group. (2025). \textit{Global Findex Database 2025.} Washington, DC. URL: \texttt{globalfindex.worldbank.org} (visited 15/12/2026).}
+\tlabref{GSMA. (2026). \textit{State of the Industry Report on Mobile Money 2026.} London. URL: \texttt{gsma.com/sotir2026} (visited 15/12/2026).}
+\tlabref{GOGLA. (2026). \textit{Sector Performance Report H1 2026.} Amsterdam. URL: \texttt{gogla.org/report/h1-2026} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Why PAYG arrears rose from 14 to 20 per cent in 24 months.} Insight No. 28. URL: \texttt{transitionslab.org/insight-payg-arrears} (visited 15/12/2026).}
+\tlabref{CGAP. (2026). \textit{The African Gender Gap: 2026 Update.} Consultative Group to Assist the Poor, Washington. URL: \texttt{cgap.org} (visited 15/12/2026).}
+\tlabref{Climate Policy Initiative. (2026). \textit{Africa Climate Finance Landscape 2026.} London. URL: \texttt{climatepolicyinitiative.org} (visited 15/12/2026).}
+\tlabref{Central Bank of Kenya. (2026). \textit{FinAccess Household Survey 2026.} Nairobi. URL: \texttt{centralbank.go.ke} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{Repeat credit after shock: the frontier metric that matters.} Working Paper No. 09. URL: \texttt{transitionslab.org/paper-repeat-credit} (visited 15/12/2026).}
+\tlabref{Bank of Tanzania. (2026). \textit{Financial Sector Supervision Report 2026.} Dar es Salaam. URL: \texttt{bot.go.tz} (visited 15/12/2026).}
+\tlabref{Sun King Pte Ltd. (2026). \textit{Annual Report 2026.} Singapore/Nairobi. URL: \texttt{sunking.com/investors} (visited 15/12/2026).}
+\end{tlabrefs}
+
+\notespage
+\backcover
+\end{document}

@@ -1,0 +1,202 @@
+% Transitions Lab 2026 Report — cover illustrations.
+% RITA-grade TikZ line-art: thin white strokes (0.5–0.7pt), ONE accent-fill
+% shape per scene, half-circle architectural backdrop with building cut-ins,
+% and sparse dot "stars". Called as \tlabcoverart{<accent colour>}{<scene>}.
+% Scene keys: industry · emobility · energy · agriculture · ai · finance.
+\makeatletter
+
+\newcommand{\tlabcoverart}[2]{%
+  \begin{center}
+  \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,
+                      every path/.style={white},
+                      thinstroke/.style={white,line width=0.5pt},
+                      midstroke/.style={white,line width=0.7pt},
+                      thickstroke/.style={white,line width=1.0pt}]
+    % sparse dot stars
+    \foreach \x/\y in {5/44, 22/50, 38/42, 54/48, 72/40, 90/46, 108/44, 126/50, 142/42, 158/46,
+                       14/37, 46/52, 66/46, 98/38, 118/44, 136/48, 150/36, 160/40, 10/30, 148/32}
+      \fill[white,opacity=0.9] (\x,\y) circle (0.3);
+    \csname tlab@cover@#2\endcsname{#1}
+  \end{tikzpicture}
+  \end{center}
+}
+
+% Shared architectural backdrop: half-circle arc on the right with cut-in
+% buildings of varying heights, plus a ground line that spans the width.
+\newcommand{\tlab@backdrop}{%
+  \draw[thinstroke] (124,0) arc (180:0:18);
+  \draw[thinstroke] (128,0) -- (128,16) -- (134,16) -- (134,0);
+  \draw[thinstroke] (136,0) -- (136,22) -- (144,22) -- (144,0);
+  \draw[thinstroke] (146,0) -- (146,18) -- (152,18) -- (152,14) -- (158,14) -- (158,0);
+  \draw[thinstroke] (139,8) -- (139,20);
+  \draw[thinstroke] (141,8) -- (141,20);
+  \draw[thinstroke] (130,6) -- (130,14);
+  \draw[thinstroke] (132,6) -- (132,14);
+  \draw[thinstroke] (-6,0) -- (164,0);
+}
+
+% ── E-Mobility & Transport: motorcycle + charging pedestal + arc skyline
+\newcommand{\tlab@cover@emobility}[1]{%
+  \tlab@backdrop
+  \draw[midstroke] (6,0) -- (6,30) -- (14,30) -- (14,0);
+  \draw[thinstroke] (7,20) -- (13,20);
+  \draw[thinstroke] (10,8) -- (8.5,13) -- (10.5,13) -- (9,18);
+  \draw[thinstroke] (14,16) .. controls (22,12) and (28,10) .. (36,10);
+  \draw[thickstroke] (42,10) circle (10);
+  \draw[thinstroke] (42,10) circle (3);
+  \foreach \a in {0,45,90,135,180,225,270,315}
+    \draw[thinstroke] (42,10) -- ++(\a:9);
+  \draw[thickstroke] (86,10) circle (10);
+  \draw[thinstroke] (86,10) circle (3);
+  \foreach \a in {0,45,90,135,180,225,270,315}
+    \draw[thinstroke] (86,10) -- ++(\a:9);
+  \draw[midstroke] (42,10) -- (56,18) -- (70,18) -- (86,10);
+  \draw[midstroke] (56,18) -- (54,10);
+  \fill[#1] (56,18) rectangle (74,26);
+  \draw[midstroke] (56,18) rectangle (74,26);
+  \draw[midstroke] (74,26) -- (82,34);
+  \draw[midstroke] (80,34) -- (88,34);
+  \draw[midstroke] (86,10) -- (82,30);
+  \draw[midstroke] (82,30) -- (82,34);
+  \draw[thinstroke] (88,30) circle (1.6);
+  \draw[thinstroke] (46,20) -- (50,22);
+}
+
+% ── Industry & Materials: pyrolysis column + flare stack + horizontal
+% tank + ore-crate accent + rail line under the arc skyline
+\newcommand{\tlab@cover@industry}[1]{%
+  \tlab@backdrop
+  \draw[midstroke] (10,0) rectangle (24,36);
+  \draw[thinstroke] (10,8) -- (24,8);
+  \draw[thinstroke] (10,16) -- (24,16);
+  \draw[thinstroke] (10,24) -- (24,24);
+  \draw[midstroke] (10,36) -- (17,42) -- (24,36);
+  \draw[thinstroke] (16,42) -- (16,46);
+  \draw[thinstroke] (18,42) -- (18,46);
+  \draw[midstroke] (30,0) -- (30,32) -- (36,32) -- (36,0);
+  \draw[thinstroke] (30,28) -- (36,28);
+  \draw[thinstroke] (33,36) .. controls (31,40) and (35,42) .. (33,46);
+  \draw[midstroke] (44,0) -- (44,14);
+  \draw[midstroke] (80,0) -- (80,14);
+  \draw[midstroke] (44,14) arc (180:0:18 and 4);
+  \draw[thinstroke] (50,14) -- (50,0);
+  \draw[thinstroke] (62,14) -- (62,0);
+  \draw[thinstroke] (74,14) -- (74,0);
+  \fill[#1] (90,0) rectangle (112,10);
+  \draw[thinstroke] (90,0) rectangle (112,10);
+  \draw[thinstroke] (90,5) -- (112,5);
+  \draw[thinstroke] (101,0) -- (101,10);
+  \fill[#1] (94,10) rectangle (108,16);
+  \draw[thinstroke] (94,10) rectangle (108,16);
+  \draw[thinstroke] (101,10) -- (101,16);
+  \draw[thinstroke] (-6,-3) -- (164,-3);
+  \foreach \x in {0,8,...,160}
+    \draw[thinstroke] (\x,-2) -- (\x,-4);
+}
+
+% ── Energy & Water Systems: pylon + solar panel + water tower + tap
+\newcommand{\tlab@cover@energy}[1]{%
+  \tlab@backdrop
+  \draw[midstroke] (8,0) -- (0,40) -- (16,40) -- (8,0);
+  \draw[thinstroke] (4,20) -- (12,20);
+  \draw[thinstroke] (2,28) -- (14,28);
+  \draw[thinstroke] (0,36) -- (16,36);
+  \draw[thinstroke] (-4,36) -- (0,36);
+  \draw[thinstroke] (16,36) -- (20,36);
+  \draw[thinstroke] (16,40) .. controls (50,38) and (80,38) .. (108,40);
+  \draw[midstroke] (28,22) -- (54,18) -- (54,2);
+  \draw[midstroke] (28,22) -- (28,2);
+  \fill[#1,opacity=0.9] (30,4) -- (52,0.5) -- (52,16) -- (30,19.5) -- cycle;
+  \draw[thinstroke] (30,4) -- (52,0.5) -- (52,16) -- (30,19.5) -- cycle;
+  \draw[thinstroke] (37,4) -- (39,19);
+  \draw[thinstroke] (44,4) -- (46,19);
+  \draw[thinstroke] (28,2) -- (26,0);
+  \draw[thinstroke] (54,2) -- (56,0);
+  \draw[midstroke] (72,10) rectangle (100,38);
+  \draw[midstroke] (72,34) -- (100,34);
+  \draw[midstroke] (76,0) rectangle (80,10);
+  \draw[midstroke] (92,0) rectangle (96,10);
+  \draw[thinstroke] (80,6) -- (92,6);
+  \draw[thinstroke] (100,24) -- (112,24) -- (112,18);
+  \draw[thinstroke] (110,18) rectangle (114,19);
+  \foreach \y in {14,10,6,2}
+    \fill[white,opacity=0.85] (112,\y) circle (0.5);
+}
+
+% ── Agriculture & Ecosystems: kiln + biochar pile + seedlings + sun
+\newcommand{\tlab@cover@agriculture}[1]{%
+  \tlab@backdrop
+  \draw[midstroke] (108,38) circle (8);
+  \foreach \a in {0,30,60,90,120,150,180,210,240,270,300,330}
+    \draw[thinstroke] (108,38) ++(\a:10) -- +(\a:5);
+  \draw[midstroke] (6,0) rectangle (32,32);
+  \draw[midstroke] (6,32) arc (180:0:13);
+  \draw[midstroke] (12,0) rectangle (26,10);
+  \draw[thinstroke] (16,4) rectangle (22,8);
+  \draw[thinstroke] (14,36) .. controls (12,40) and (16,42) .. (14,46);
+  \draw[thinstroke] (24,36) .. controls (22,40) and (26,42) .. (24,46);
+  \fill[#1] (0,-2) .. controls (0,4) and (38,4) .. (38,-2) -- cycle;
+  \draw[thinstroke] (0,-2) .. controls (0,4) and (38,4) .. (38,-2) -- cycle;
+  \foreach \x in {48,60,72,84} {
+    \draw[midstroke] (\x,0) -- (\x,14);
+    \draw[thinstroke] (\x,10) .. controls (\x-4,12) and (\x-6,8) .. (\x-8,10);
+    \draw[thinstroke] (\x,10) .. controls (\x+4,12) and (\x+6,8) .. (\x+8,10);
+    \draw[thinstroke] (\x,14) .. controls (\x-2,16) and (\x-4,16) .. (\x-6,16);
+    \draw[thinstroke] (\x,14) .. controls (\x+2,16) and (\x+4,16) .. (\x+6,16);
+  }
+  \foreach \y in {-2,-4,-6}
+    \draw[thinstroke,dashed,dash pattern=on 2pt off 2pt] (42,\y) -- (120,\y);
+}
+
+% ── AI & Digital Systems: server racks + screen with ascending bars + nodes
+\newcommand{\tlab@cover@ai}[1]{%
+  \tlab@backdrop
+  \foreach \x in {0,14,28,42} {
+    \draw[midstroke] (\x,0) rectangle (\x+10,36);
+    \foreach \y in {4,10,16,22,28,34}
+      \draw[thinstroke] (\x+1,\y) -- (\x+9,\y);
+    \draw[thinstroke,fill=white,fill opacity=0.6] (\x+6,3) circle (0.5);
+  }
+  \draw[midstroke] (58,6) rectangle (104,36);
+  \draw[midstroke] (54,4) -- (108,4) -- (108,6) -- (54,6) -- cycle;
+  \draw[midstroke] (78,-2) -- (84,-2);
+  \draw[midstroke] (81,-2) -- (81,4);
+  \fill[#1] (60,8) rectangle (102,32);
+  \foreach \x/\h in {64/6, 70/10, 76/14, 82/17, 88/20, 94/23}
+    \draw[white,line width=0.4pt,fill=white,fill opacity=0.85] (\x,10) rectangle (\x+3,10+\h);
+  \foreach \x/\y in {116/8, 124/16, 112/24, 128/32, 118/36, 122/6}
+    \draw[thinstroke,fill=white,fill opacity=0.9] (\x,\y) circle (1.2);
+  \draw[thinstroke] (116,8) -- (124,16) -- (112,24) -- (128,32) -- (118,36);
+  \draw[thinstroke] (124,16) -- (118,36);
+  \draw[thinstroke] (112,24) -- (122,6);
+}
+
+% ── Financial Inclusion: agent counter + phone + coin stack + arrows
+\newcommand{\tlab@cover@finance}[1]{%
+  \tlab@backdrop
+  \draw[midstroke] (6,0) -- (6,30) -- (38,30) -- (38,0);
+  \draw[midstroke] (6,22) -- (38,22);
+  \draw[thinstroke] (10,4) rectangle (34,18);
+  \draw[thinstroke] (10,11) -- (34,11);
+  \draw[thinstroke] (22,4) -- (22,18);
+  \draw[thinstroke] (14,26) -- (30,26);
+  \draw[thinstroke] (14,26) -- (14,28);
+  \draw[thinstroke] (30,26) -- (30,28);
+  \draw[midstroke] (58,2) -- (58,44) -- (80,44) -- (80,2) -- cycle;
+  \draw[thinstroke] (58,8) -- (80,8);
+  \draw[thinstroke] (58,40) -- (80,40);
+  \draw[thinstroke] (69,5) circle (0.9);
+  \fill[#1] (60,16) rectangle (78,36);
+  \foreach \y/\w in {30/14, 26/10, 22/16, 18/8}
+    \draw[white,line width=0.4pt] (62,\y) rectangle (62+\w,\y+2);
+  \foreach \x/\h in {60/2, 62/3, 64/4, 66/5}
+    \draw[thinstroke] (\x,41) rectangle (\x+1,41+\h);
+  \foreach \y in {0,3,6,9,12,15}
+    \draw[midstroke] (108,\y) ellipse (10 and 2);
+  \draw[midstroke] (98,0) -- (98,15);
+  \draw[midstroke] (118,0) -- (118,15);
+  \draw[thinstroke,->,>=stealth] (84,22) -- (94,22);
+  \draw[thinstroke,->,>=stealth] (42,22) -- (54,22);
+}
+
+\makeatother

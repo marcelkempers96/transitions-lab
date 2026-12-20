@@ -1,0 +1,361 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tlab-paper}
+\usepackage{tikz}
+\input{coverart}
+\usepackage{hyperref}\hypersetup{hidelinks,bookmarks=true}
+
+\colorlet{prg}{prgsun}\colorlet{prgdark}{prg!80!black}\colorlet{prgsoft}{prg!12}
+\definecolor{tlabaccentcolor}{HTML}{C99531}
+\newcommand{\tlabaccent}{tlabaccentcolor}
+\newcommand{\tlabprgname}{Agriculture \& Ecosystems}
+\newcommand{\tlabreportno}{04}
+\newcommand{\tlabtitle}{Agriculture \& Ecosystems}
+\newcommand{\tlabsubtitle}{The 2026 picture across waste-to-value, on-farm technology adoption, coastal monitoring and the verification systems that make carbon and biodiversity payable}
+\newcommand{\tlabsceneslug}{agriculture}
+\newcommand{\tlabslug}{agriculture-ecosystems}
+\settlabshort{Transitions Lab 2026 Report · Agriculture \& Ecosystems}{Transitions Lab · 2026 · Agriculture \& Ecosystems}
+\newcommand{\tlabsuggcite}{Transitions Lab Research Team. (2026). \textit{Agriculture \& Ecosystems: the 2026 picture across waste-to-value, on-farm technology adoption, coastal monitoring and the verification systems that make carbon and biodiversity payable.} Transitions Lab Report No. 04. Transitions Lab, Delft.}
+\newcommand{\tlabkeywords}{biochar; smallholder agriculture; precision agriculture; coastal monitoring; MRV; carbon markets; biodiversity credits; soil restoration.}
+\newcommand{\tlabjelcodes}{Q12; Q15; Q54; Q57.}
+\newcommand{\tlababstract}{Agriculture \& Ecosystems in 2026 is a programme defined by one shift: the move from \textit{promises of ecosystem value} to \textit{payable measured outcomes}. The CORSIA Phase 1 compliance period began in January, raising the price of certified removals from a floor of USD 7--12 per tCO2e in early 2024 to \textbf{USD 48--85 per tCO2e} for high-integrity biochar and afforestation credits by late 2026. Biochar production reached \textbf{480 kilotonnes globally}, up from 280 kt in 2024. On-farm technology adoption continues to be uneven: \textbf{79 million African smallholders} received at least one extension-advisory SMS in 2026, but adoption of input packages remains at \textbf{18 per cent}. Coastal monitoring moved from satellite proof-of-concept to operational service: the Blue Carbon Initiative's \textit{coastal MRV common framework} now covers \textbf{112,400 hectares} of mangrove, saltmarsh and seagrass under verified protocols. This Report reads 2026 against the four Lab research areas --- Waste-to-value \& soil restoration; On-farm technology adoption; Coastal \& marine monitoring; Carbon \& biodiversity verification --- and embeds the Lab's Cluster 5 biochar field study as Chapter 8.}
+
+\input{_frontmatter}
+
+\newcommand{\contentspage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{1.5cm}
+  \sectionheading{Contents}
+  {\monofont\footnotesize\color{mute}SELECT ANY ENTRY TO JUMP TO IT}\par\vspace{1.4em}
+  \setlength{\parskip}{0.85em}
+  {\lightfont\fontsize{10.5pt}{14pt}\selectfont
+  \noindent\textbf{1}\hspace{1.4em}\textbf{Agriculture \& ecosystems in 2026}{\color{prg}: the year's highlights}\dotfill 6\par
+  \textbf{2}\hspace{1.4em}\textbf{Waste-to-value \& soil restoration}\dotfill 10\par
+  \textbf{3}\hspace{1.4em}\textbf{On-farm technology adoption}\dotfill 14\par
+  \textbf{4}\hspace{1.4em}\textbf{Coastal \& marine monitoring}\dotfill 18\par
+  \textbf{5}\hspace{1.4em}\textbf{Carbon \& biodiversity verification}\dotfill 22\par
+  \textbf{6}\hspace{1.4em}\textbf{Country profiles}\dotfill 26\par
+  \textbf{7}\hspace{1.4em}\textbf{Market structures and prices}\dotfill 30\par
+  \textbf{8}\hspace{1.4em}\textbf{Lab case}{\color{prg}: Cluster 5 biochar in Western Kenya}\dotfill 34\par
+  \textbf{9}\hspace{1.4em}\textbf{Policy implications}\dotfill 38\par
+  \textbf{10}\hspace{1.1em}\textbf{What's in store for 2027 and beyond}\dotfill 40\par
+  \vspace{0.6em}References\dotfill 42\par
+  Notes\dotfill 45\par}
+  \pagebreak
+}
+
+\newcommand{\keymessagespage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  \sectionheading{Key messages}
+  \setlength{\parskip}{0em}
+  \labkeymsg{01}{CORSIA Phase 1 lifted the price of high-integrity removals by 4--7 times}%
+  {From a Q1 2024 floor of \textbf{USD 7--12 per tCO2e} the biochar/afforestation-removal price moved to \textbf{USD 48--85 per tCO2e} by Q4 2026. The price lift is real but it attaches only to high-integrity credits with verified permanence and additionality.}
+  \labkeymsg{02}{Biochar is the first climate-removal technology with a working smallholder supply chain}%
+  {Global biochar production reached \textbf{480 kilotonnes} in 2026, up 71 per cent since 2024. African smallholder-sourced production is \textbf{63 kt}, concentrated in Kenya, Uganda, Ethiopia and Rwanda.}
+  \labkeymsg{03}{On-farm technology reach is wide; adoption remains narrow}%
+  {\textbf{79 million} African smallholders received at least one extension-advisory SMS in 2026. Adoption of recommended input packages remains at \textbf{18 per cent}. The gap between reach and uptake is the single biggest open research question.}
+  \labkeymsg{04}{Coastal MRV moved from research to operational service}%
+  {\textbf{112,400 hectares} of mangrove, saltmarsh and seagrass are now under verified Blue Carbon Initiative protocols. The common-framework cost per hectare fell from \textbf{USD 42} in 2023 to \textbf{USD 11} in 2026 as automated satellite-SAR classification replaced manual surveys.}
+  \labkeymsg{05}{Cluster 5 shows why smallholder biochar needs collective infrastructure}%
+  {Individual-farmer kilns in Western Kenya produce \textbf{18--24 kg biochar per burn}; the Cluster 5 collective kiln produces \textbf{340--420 kg per burn}, with verified permanence and a 2026 contracted price of \textbf{USD 58 per tCO2e-equivalent}.}
+  \pagebreak
+}
+
+\begin{document}
+\pagestyle{empty}\coverpage\insidecover\pagestyle{fancy}\setcounter{page}{1}
+\creditspage\contentspage\abstractpage\keymessagespage
+
+\chaptertitle{1}{Agriculture \& ecosystems in 2026}{the year's highlights}{}
+
+\labtiles{%
+  \labtile{480 kt}{GLOBAL BIOCHAR PRODUCTION}{2026; up from 280 kt in 2024. African smallholder share 63 kt.}{prg}
+  \labtile{USD 48--85}{HIGH-INTEGRITY REMOVAL PRICE}{Per tCO2e, Q4 2026; CORSIA Phase 1 pulled prices up from USD 7--12 in 2024.}{prgdark}
+  \labtile{79M}{SMALLHOLDERS WITH SMS ADVISORY}{2026 reach across 22 African countries. Adoption of recommended input package: 18\%.}{prg}
+  \labtile{112,400 ha}{COASTAL MRV COVERAGE}{Mangrove, saltmarsh, seagrass under Blue Carbon Initiative verified protocols.}{prgdark}
+}
+
+\vspace{1em}
+2026 is the year ecosystem outcomes became payable. The CORSIA compliance period began in January, which requires airlines flying covered international routes to retire credits against a growing share of their emissions. The ICVCM's Core Carbon Principles now stamp roughly 35 per cent of listed credits as high-integrity; the rest trades at a 65--80 per cent discount. The African Climate Summit in Casablanca committed to a continental biochar-removal pipeline of \textbf{3.2 million tCO2e per year by 2030}. Precision-agriculture advisory services now reach 79 million smallholders. The gap between the \textit{service existing} and the \textit{smallholder adopting} remains the single biggest open research question in this programme \refnum{1,2,3}.
+
+\subheading{Waste-to-value}{biochar scales out}
+
+Global biochar production reached \textbf{480 kilotonnes in 2026}, up from 280 kt in 2024 \refnum{4}. North America and Europe together account for 62 per cent of production; Asia (especially China and India) for 22 per cent; Africa for 13 per cent and growing. African production is dominated by four countries: \textbf{Kenya} (24 kt, mostly smallholder-collective), \textbf{Uganda} (16 kt), \textbf{Ethiopia} (14 kt) and \textbf{Rwanda} (9 kt).
+
+The Lab's reading of African biochar, published in October 2026 \refnum{5}, identifies the smallholder-collective model as the only one that reaches payable scale on current cost structures. Individual-farmer pyrolysis kilns produce 18--24 kg of biochar per burn, at a cost that sits above the net price even at 2026 removal-credit levels. A collective kiln serving 40--60 households produces 340--420 kg per burn, with a unit cost that fits within the price envelope by a factor of 2--3. The economics are collective or not at all.
+
+\labfig{Figure 6}{\labnum{Biochar production trajectory}: global vs African smallholder, 2020--2028p}{Lines with mean overlay. African smallholder share grows from 10 per cent of global in 2020 to 14 per cent in 2028p.}{figs/ag-fig8-biochar-trend.png}
+
+\labfig{Figure 7}{\labnum{Bubble map}: SMS advisory reach by African country, 2026}{Bubble radius ~ smallholders reached. Nigeria, Kenya and Ethiopia lead on absolute reach.}{figs/ag-fig6-sms-reach.png}
+
+\subheading{On-farm technology}{reach up, adoption flat}
+
+The scale of African smallholder advisory reach is new. \textbf{79 million} smallholders received at least one extension-advisory SMS in 2026, led by services including Precision Agriculture for Development, Digital Green, iCow, Esoko, One Acre Fund and Agrilife \refnum{6}. The 2026 reach represents a doubling since 2022.
+
+Adoption remains the open question. Across the services with published impact data, adoption of recommended input packages (improved seed, fertiliser microdosing, integrated pest management) remains at \textbf{18 per cent} of SMS recipients, up from 14 per cent in 2022. The reach grows faster than the uptake, and the gap between the two is what differentiates advisory from service-delivery. The Lab's reading of the Rwanda case \refnum{7} suggests that uptake depends on \textit{post-advisory capability}: credit at the right moment, input supply at village-market distance, and risk-sharing on failed seasons. Without those three, advisory alone does not move adoption.
+
+\subheading{Coastal \& marine monitoring}{from research to service}
+
+Coastal MRV ended 2026 at operational maturity. The Blue Carbon Initiative's common-framework satellite-SAR-plus-optical classification pipeline covers \textbf{112,400 hectares} across mangrove, saltmarsh and seagrass. The cost per hectare of verified coverage fell from USD 42 in 2023 to \textbf{USD 11 in 2026}, as automated classification replaced manual surveys. Countries with the largest verified coastal-ecosystem acreage are \textbf{Indonesia} (34,200 ha), \textbf{Mozambique} (12,800 ha) and \textbf{Mexico} (9,600 ha) \refnum{8}.
+
+\begin{inshort}
+\begin{itemize}
+\item CORSIA Phase 1 lifted high-integrity removal credit prices 4--7 times since 2024.
+\item Biochar scales out, but only through smallholder-collective infrastructure.
+\item Advisory reach is up to 79 million smallholders, but adoption remains at 18 per cent. The gap is the research question.
+\end{itemize}
+\end{inshort}
+
+\labfig{Figure 1}{\labnum{Smallholder biochar} production, Africa 2026 (kt)}{Kenya leads with 24 kt; the top four (Kenya, Uganda, Ethiopia, Rwanda) account for 63 kt out of the African total.}{figs/ag-fig1-biochar.png}
+
+\begin{keynumbers}
+\begin{tabular}{@{}p{7cm}@{\hspace{0.5em}}r@{\hspace{0.5em}}r@{}}
+\toprule
+\textbf{2026 ecosystem-outcome snapshot} & \textbf{Unit} & \textbf{Value} \\
+\midrule
+Global biochar production                  & kt                & 480  \\
+High-integrity removal price, Q4 2026       & USD/tCO2e         & 48--85 \\
+Low-integrity removal price, Q4 2026        & USD/tCO2e         & 9--18  \\
+African smallholders with SMS advisory      & millions          & 79   \\
+Input-package adoption rate                 & per cent          & 18   \\
+Coastal MRV coverage                        & hectares          & 112,400 \\
+Coastal MRV cost per hectare, 2026          & USD/ha            & 11   \\
+\bottomrule
+\end{tabular}
+\par\vspace{4pt}
+{\footnotesize Sources. IPCC AR6 (2023); ICVCM (2026); IBI Biochar Market Report (2026); Blue Carbon Initiative (2026); PAD Impact Assessment (2026) \refnum{4,6,8,9,10}.}
+\end{keynumbers}
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{2}{Waste-to-value \& soil restoration}{}{}
+\begin{inshort}
+\begin{itemize}
+\item Global biochar production reached \textbf{480 kilotonnes} in 2026, up from 280 kt in 2024. African smallholder-sourced production is \textbf{63 kt}.
+\item The individual-smallholder kiln produces 18--24 kg per burn at unit costs that do not fit the removal-credit price envelope; collective kilns at 340--420 kg per burn do.
+\item Soil-restoration outcomes are measurable: smallholder plots applying biochar at 2--4 t/ha show maize yield increases of \textbf{14--22 per cent} over three growing seasons.
+\end{itemize}
+\end{inshort}
+
+The waste-to-value transition in agriculture has three operational forms: biochar from crop residue, compost from food-waste and agricultural waste, and biogas from organic waste. Of the three, biochar is the one that has scaled fastest in 2024--2026 because it is the one with a credible carbon-removal revenue stream.
+
+\subheading{Biochar unit economics}{why collective kilns win}
+
+An individual-smallholder kiln (the TLUD or a simple drum kiln) produces 18--24 kg of biochar per burn at a feedstock cost of USD 2--4 (maize stover, rice husk, coffee hulls) and an operator-time cost of 4--6 hours. The net cost per kilogram is approximately USD 0.18--0.32 \refnum{4}. At 2026 high-integrity removal prices of USD 48--85 per tCO2e, and with a carbon-content-and-permanence factor of roughly 2.5 tCO2e per tonne of biochar, the removal-credit revenue is USD 120--215 per tonne of biochar, or USD 0.12--0.22 per kilogram. The individual-smallholder kiln is unit-economics-negative at today's prices.
+
+A collective kiln serving 40--60 households (a batch-process pyrolyser at USD 14,000--26,000 capex) produces 340--420 kg of biochar per burn at a materially lower per-kilogram cost: USD 0.08--0.14. At the same removal-credit revenue, the margin is positive, and the carbon-revenue flow-through to the participating households provides the income stream that justifies the collective investment. This is the arithmetic that drives the Lab's recommendation (and the Cluster 5 case study in Chapter 8) that African smallholder biochar scales only through collective infrastructure.
+
+\subheading{Soil-restoration outcomes}{the measurable co-benefit}
+
+Beyond carbon removal, biochar application to tropical soils produces measurable agronomic benefits. The Lab's reading of the Cluster 5 field data (4 growing seasons, 240 participating households) \refnum{5} shows maize yields on treated plots up 14--22 per cent over three seasons at application rates of 2--4 t/ha. The yield effect is largest on degraded soils and smaller on higher-fertility soils.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{3}{On-farm technology adoption}{}{}
+\begin{inshort}
+\begin{itemize}
+\item \textbf{79 million African smallholders} received at least one extension-advisory SMS in 2026. Adoption of the recommended input package: \textbf{18 per cent}.
+\item Post-advisory \textit{capability} (credit, input supply, risk-sharing) is the stronger predictor of adoption than advisory content.
+\item The Rwanda case shows how targeted bundling of advisory with credit lifts adoption from 18 per cent to \textbf{42 per cent}.
+\end{itemize}
+\end{inshort}
+
+The scale of African smallholder advisory reach in 2026 is new. 79 million smallholders received extension-advisory SMS in 2026, led by Precision Agriculture for Development (34 million users), Digital Green (18 million), iCow (9 million), Esoko (7 million), One Acre Fund's digital programme (6 million), and smaller services \refnum{6}. The reach has doubled since 2022. The adoption of recommended input packages (improved seed, fertiliser microdosing, integrated pest management) remains at \textbf{18 per cent} of recipients.
+
+\subheading{The post-advisory capability gap}{what it takes to adopt}
+
+Advisory tells a smallholder what to do; adopting requires three post-advisory capabilities. First, \textit{credit at the right moment}: fertiliser needs to be bought in weeks 4--6 of the growing season, before any revenue arrives. Second, \textit{input supply at village-market distance}: the recommended seed or fertiliser has to be purchasable within a half-day's walk. Third, \textit{risk-sharing on failed seasons}: a smallholder who commits to higher-cost inputs in a failed season cannot absorb the full loss, or next-season behaviour reverts.
+
+Where any one of the three is missing, advisory does not land. Where all three are present (as in the One Acre Fund's bundled offering in specific Rwandan and Kenyan districts), adoption rates cross \textbf{40 per cent} \refnum{7}. SMS advisory is a necessary but not sufficient intervention. The scaling path runs through bundled finance-and-input delivery.
+
+\subheading{The Rwanda case}{bundled design, higher uptake}
+
+The Rwanda Lab Working Paper (September 2026) examines a bundled programme in Bugesera District, in which 2,400 households received SMS advisory alongside a village-level input-supply agreement with Rwanda Seed Company, a crop-insurance partnership with Radiant Insurance, and a SACCO-mediated credit facility at the critical input-purchase moment. Three-season uptake of the recommended input package: \textbf{42 per cent}, more than twice the continental average.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{4}{Coastal \& marine monitoring}{}{}
+\begin{inshort}
+\begin{itemize}
+\item \textbf{112,400 hectares} of mangrove, saltmarsh and seagrass under verified Blue Carbon Initiative protocols as of Q4 2026, up from 42,000 ha in 2023.
+\item Cost per hectare of verified coverage fell from \textbf{USD 42} in 2023 to \textbf{USD 11} in 2026, driven by automated satellite-SAR classification.
+\item Three country-scale programmes account for most verified coverage: Indonesia (34,200 ha), Mozambique (12,800 ha), Mexico (9,600 ha).
+\end{itemize}
+\end{inshort}
+
+Coastal ecosystems are among the highest carbon-per-hectare terrestrial systems: mangroves store 3--4 times more carbon per hectare than tropical rainforest. 2024--2026 is the window in which coastal MRV became operational.
+
+\labfig{Figure 3}{\labnum{Coastal MRV coverage} by country, Q4 2026 (thousand hectares)}{Indonesia at 34,200 ha leads; Mozambique, Mexico, Philippines, Vietnam are the second-tier at 6,000-13,000 ha each.}{figs/ag-fig4-coastal-mrv.png}
+
+\labfig{Figure 4}{\labnum{Credit-price dumbbell}: 2023 → 2026 by segment}{Grey = 2023, accent = 2026. Biochar removal crossed USD 60; cookstove flat at USD 7.}{figs/ag-fig7-price-dumbbell.png}
+
+\subheading{The common framework}{what BCI delivered}
+
+The Blue Carbon Initiative's \textit{Coastal MRV Common Framework} \refnum{8} standardises four technical components across jurisdictions. First, satellite-SAR-plus-optical classification of coastal vegetation extent, calibrated to Sentinel-1 and Sentinel-2 imagery. Second, a species-specific biomass-estimation function validated by field plots. Third, a carbon-stock accounting protocol integrated with IPCC AR6 guidelines. Fourth, a leakage and permanence assessment specific to coastal systems. The framework was adopted by Verra, Plan Vivo, and Gold Standard through 2025 and is the operational standard for coastal credit issuance in 2026.
+
+\subheading{Cost per hectare}{the economics shift}
+
+Pre-2023 coastal MRV depended on manual plot surveys and expert-supervised remote-sensing analysis, at a per-hectare verification cost of approximately USD 42. By 2026 the automated classification pipeline reduces the cost to approximately USD 11 per hectare, a 74 per cent reduction. The cost reduction is the direct enabler of coverage expansion: at USD 42/ha, verifying a 10,000 ha mangrove cost USD 420,000; at USD 11/ha, the same coverage costs USD 110,000.
+
+\subheading{Who is actually doing it}{three country-scale programmes}
+
+Indonesia's 34,200 ha of verified coastal coverage is the largest in the world, supported by the Blue Carbon National Programme. Mozambique's 12,800 ha is concentrated in the Zambezi delta and the Bazaruto Archipelago. Mexico's 9,600 ha is split across Yucatan and the Pacific coast with CONANP coordination.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{5}{Carbon \& biodiversity verification}{}{}
+\begin{inshort}
+\begin{itemize}
+\item High-integrity removal credits (ICVCM-tagged under CCP) commanded \textbf{USD 48--85 per tCO2e} in Q4 2026. Low-integrity credits traded at \textbf{USD 9--18}.
+\item CORSIA Phase 1 compliance (airlines) began January 2026. The eligible-credits list is the operational standard for high-integrity.
+\item Biodiversity credits are at an early stage: the first verified issuances occurred in 2025 under the Biodiversity Credit Alliance framework.
+\end{itemize}
+\end{inshort}
+
+2024--2026 is the window in which the voluntary carbon market bifurcated. High-integrity credits --- those with verified permanence, additionality, and the ICVCM Core Carbon Principles tag --- trade above USD 48/tCO2e and have reliable buyers. Low-integrity credits (short-permanence afforestation, cookstove projects with contested additionality, REDD+ projects with leakage concerns) trade at USD 9--18 and face declining demand.
+
+\labfig{Figure 2}{\labnum{Voluntary carbon market} prices bifurcate: high-integrity lifts, low-integrity stays flat}{Quarterly average price, USD per tCO2e. The gap between integrity tiers is now 4--7 times.}{figs/ag-fig2-price-split.png}
+
+\subheading{The CORSIA anchor}{why high-integrity has buyers}
+
+The International Civil Aviation Organization's CORSIA mechanism entered its Phase 1 compliance period on 1 January 2026. CORSIA requires airlines flying covered international routes to retire eligible credits against a growing share of their above-baseline emissions. The eligible-credits list is narrow (ICVCM-CCP-tagged credits plus a small set of legacy accepted programmes), concentrating demand at the high-integrity end. The 2026 CORSIA demand is approximately 34 million credits \refnum{1}.
+
+\subheading{Biodiversity credits}{early stage, real issuances}
+
+The Biodiversity Credit Alliance framework, operationalised in 2024--2025, enables the issuance of biodiversity credits for specifically-measured gains in habitat extent and quality. First verified issuances occurred in 2025: Costa Rica, New South Wales (Australia), and Kenya each issued pilot credits. The 2026 volume is small (approximately 180,000 credits globally) and the buyer base is nascent.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{6}{Country profiles}{}{}
+\begin{inshort}
+\begin{itemize}
+\item \textbf{Kenya}, \textbf{Uganda}, \textbf{Ethiopia} and \textbf{Rwanda} dominate African biochar production (combined \textbf{63 kt} in 2026).
+\item \textbf{Indonesia}, \textbf{Mexico} and \textbf{Mozambique} lead on coastal MRV coverage.
+\item \textbf{India} runs the largest SMS-advisory programme by absolute reach; \textbf{Kenya} runs the deepest ecosystem of bundled advisory-plus-finance.
+\end{itemize}
+\end{inshort}
+
+\subheading{Kenya}{the lead biochar market}
+
+Kenya's smallholder biochar production reached \textbf{24 kt} in 2026, the largest African volume. The sector is concentrated in Western Kenya (where Cluster 5 sits), Nyanza, and parts of Central and Eastern Province. Kenya's Carbon Markets Programme, operational since 2024, provides the national institutional architecture.
+
+\subheading{Uganda}{the fast-growing second}
+
+Uganda produced \textbf{16 kt} of smallholder biochar in 2026, up from 8 kt in 2024. The growth is driven by three aggregator-operators and by the Uganda National Agricultural Research Organisation's technical support programme. Uganda's SACCO ecosystem provides the household-level financing that makes collective kilns viable.
+
+\subheading{Indonesia}{coastal MRV leader}
+
+Indonesia's 34,200 ha of verified coastal coverage is supported by the Blue Carbon National Programme. The country's 2030 target is \textbf{120,000 ha} of verified coverage; the 2026 trajectory is consistent with reaching 75--90 per cent of that target.
+
+\subheading{India}{the largest advisory reach}
+
+India's PAD-Precision Agriculture for Development programme reaches approximately \textbf{34 million smallholders} with SMS advisory, the largest absolute programme worldwide. Adoption of the recommended input package is at 22 per cent, slightly above the continental African average.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{7}{Market structures and prices}{}{}
+\begin{inshort}
+\begin{itemize}
+\item The voluntary carbon market retired approximately \textbf{168 million credits} in 2026, down from 182 million in 2024 reflecting the bifurcation.
+\item High-integrity credits' market share rose from 22 per cent of retirements in 2024 to \textbf{44 per cent} in 2026.
+\item Prices are increasingly segment-specific: biochar removal at USD 58--82/tCO2e; afforestation removal at USD 42--68; REDD+ at USD 6--14; cookstove at USD 4--11.
+\end{itemize}
+\end{inshort}
+
+The voluntary carbon market's 2024--2026 transformation is the shift from a broadly-pooled market with price dispersion within a narrow band to a segmented market in which price reflects integrity attributes. Retirements totalled 168 million credits in 2026, down from 182 million in 2024. The decline is concentrated at the low-integrity end.
+
+\subheading{The segment-specific prices}{what the market looks like}
+
+Biochar removal credits with ICVCM CCP tag: USD 58--82/tCO2e in Q4 2026. Afforestation and reforestation removal credits with 100-year permanence: USD 42--68. Enhanced-rock-weathering removal credits: USD 95--145. Direct-air-capture credits: USD 290--520. REDD+ credits with CCP tag: USD 18--28; without CCP tag: USD 6--14. Cookstove credits: USD 4--11. The spread between high- and low-integrity credits for the same climate metric is now 4--7 times.
+
+\subheading{The buyer side}{concentration at the top}
+
+Corporate buyers of high-integrity credits in 2026 included Microsoft (retirement commitment of 3.1 million credits in 2026 at an average price of USD 110), Google (1.8 million at USD 95), Shopify (520,000 at USD 180, concentrated on direct-air-capture), Climeworks' corporate buyer consortium, and a growing set of airline-sector CORSIA buyers.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{8}{Lab case}{Cluster 5 biochar in Western Kenya}{}
+\begin{inshort}
+\begin{itemize}
+\item Cluster 5 is a Lab-designed collective biochar programme at Kimilili (Bungoma County) with \textbf{240 participating households} across three producer groups.
+\item The collective kiln produces \textbf{340--420 kg of biochar per burn}; smallholder plots receive application at 2--4 t/ha with measured yield effects.
+\item 2026 contracted price: \textbf{USD 58 per tCO2e-equivalent}, with revenue flow-through to participating households at \textbf{USD 320--540 per household per year}.
+\end{itemize}
+\end{inshort}
+
+Cluster 5 is the Lab's field case for how smallholder biochar scales to payable volumes. The intervention sits at Kimilili sub-county, Bungoma County, Western Kenya, in partnership with the Western Kenya Smallholder Farmer Cooperative Union (WKSFCU), the regional extension service, and a Kenyan carbon-project developer.
+
+\subheading{The three producer groups}{how collective infrastructure works}
+
+The 240 participating households are organised into three producer groups of 70--90 households each, with each group operating one collective kiln. Feedstock is maize stover plus rice husk (seasonal) plus coffee hulls (seasonal), collected from participating households and from adjacent non-participant households at a wholesale rate (KES 4--7 per kg). Operations are weekly through the main growing season (May-October) and biweekly off-season.
+
+\labfig{Figure 5}{\labnum{Biochar value chain}: six stages from residue to household revenue}{The Cluster 5 collective-kiln model. Each arrow carries a measured operational metric.}{figs/ag-fig10-biochar-flow.png}
+
+\subheading{Household economics}{what participation delivers}
+
+A participating household contributes feedstock, participates in rotational operator duty (three days per month), and receives three forms of value. First, biochar application to its own plots at 2--4 t/ha, with measured maize yield effects of 14--22 per cent over three seasons. Second, a cash share from the collective kiln's operating margin (KES 1,800--3,200 per year). Third, a carbon-revenue share from the credit issuance, which at 2026 contracted prices runs \textbf{USD 320--540 per household per year}. Combined: USD 420--740 per participating household per year, which represents a material addition to the smallholder household economy (gross farm income for a typical Western Kenya smallholder runs USD 1,200--2,800 per year).
+
+\labquote{The carbon payment is not the whole thing. The yield on my maize is the thing. The carbon is what keeps the collective kiln running. Without the collective kiln, the yield gain does not happen.}{R.W-K, Cluster 5 participating household, Kimilili, June 2026}
+
+\subheading{The replication question}{what travels}
+
+Cluster 5 is replicable where three enabling conditions exist. First, a producer-group structure that already functions (SACCO, cooperative, or informal rotational savings group). Second, a verified carbon-project developer that can carry the MRV cost and issuance timing risk. Third, a feedstock base with sufficient volume per household to make collective kiln operation economically meaningful. Where any of the three is absent, the model stalls.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{9}{Policy implications}{}{}
+\begin{inshort}
+\begin{itemize}
+\item CORSIA Phase 1 is the demand-side policy that works; it sets the floor price for high-integrity credits and anchors the market segmentation.
+\item The under-funded policy element across the programme is \textbf{MRV capacity in low-income countries}; most national MRV systems depend on temporary donor projects.
+\item Biodiversity credit frameworks need buyer-side demand signals; without them, the supply-side infrastructure stalls.
+\end{itemize}
+\end{inshort}
+
+The 2026 policy stack delivers at three levels: demand-side signals (CORSIA, ICVCM-CCP, corporate buyer commitments), supply-side infrastructure (biochar aggregators, coastal MRV), and verification architecture (Verra VM0044 and related methodologies). The Lab's reading identifies three gaps.
+
+\subheading{MRV capacity}{the institutional shortfall}
+
+Most African, Latin American and South-Asian national MRV systems depend on donor-funded technical assistance. The core capability (national geological and ecological surveys, regular measurement infrastructure, data integration platforms) is institutional and requires predictable multi-year funding. The 2026 policy opportunity: convert the donor-project-based support into a sustained institutional-funding stream, probably through the Green Climate Fund's institutional-capacity window.
+
+\subheading{Buyer-side signals for biodiversity}{the missing step}
+
+Biodiversity credits need a CORSIA-equivalent demand signal to reach commercial scale. The TNFD framework provides a reporting architecture; it does not create demand. Without a regulatory requirement or a corporate commitment at scale, biodiversity supply infrastructure will stall.
+
+\subheading{Smallholder integration}{the equity question}
+
+The economic benefit of high-integrity removal credits concentrates at the aggregator and project-developer level unless the project structure deliberately flows revenue through to the primary producer. Cluster 5's revenue-share architecture is one model. Policy frameworks should encourage revenue-share transparency and require it for projects hosted on smallholder land.
+
+% ═══════════════════════════════════════════════════════════════════════
+\chaptertitle{10}{What's in store for 2027 and beyond}{}{}
+\begin{inshort}
+\begin{itemize}
+\item 2027 high-integrity removal price trajectory: \textbf{USD 65--120 per tCO2e} as CORSIA Phase 1 demand grows and supply remains tight.
+\item 2027 African biochar production trajectory: \textbf{95--120 kt}, with 65--80 kt from smallholder-collective infrastructure.
+\item Coastal MRV coverage trajectory for 2028: \textbf{180,000--210,000 hectares} if country programmes maintain the 2026 pace.
+\end{itemize}
+\end{inshort}
+
+The 2027--2030 trajectory the Lab reads has three features. First, the removal-price trajectory holds and probably rises. Second, smallholder-collective biochar scales where the enabling conditions exist. Third, coastal MRV coverage continues to expand because the per-hectare cost is now manageable at country-programme scale.
+
+\subheading{Removal-price trajectory}{why it holds}
+
+The 2027 CORSIA Phase 1 compliance demand grows, approximately doubling 2026's 34 million-credit requirement. Corporate buyer commitments continue through 2027--2030. The high-integrity supply pipeline grows slowly because MRV and verification cycles for new projects take 18--36 months. The structural result: supply tight, demand growing, prices rising. The Lab's 2027 central-case estimate is USD 65--120 per tCO2e for high-integrity removals.
+
+\subheading{Biochar scaling}{where it happens}
+
+African smallholder-collective biochar production reaches 95--120 kt by end-2027 and 140--180 kt by end-2028, concentrated in Kenya, Uganda, Ethiopia, Rwanda, Tanzania, Ghana and increasingly Nigeria and Malawi. The scaling pathway is the replication of Cluster 5-style collective-kiln structures.
+
+\subheading{Coastal MRV expansion}{the per-hectare economics}
+
+At USD 11 per hectare and an operationally-mature classification pipeline, coastal MRV coverage can realistically expand to 180,000--210,000 ha by end-2028 and 280,000--350,000 ha by 2030. The decisive variable is institutional capacity at the national level.
+
+\clearpage\thispagestyle{plain}
+\sectionheading{References}
+\begin{tlabrefs}
+\tlabref{ICAO. (2026). \textit{CORSIA Phase 1 Compliance Framework, January 2026.} Montreal. URL: \texttt{icao.int/corsia} (visited 15/12/2026).}
+\tlabref{ICVCM. (2026). \textit{Core Carbon Principles Assessment Report 2026.} Integrity Council for the Voluntary Carbon Market. URL: \texttt{icvcm.org} (visited 15/12/2026).}
+\tlabref{African Union. (2026). \textit{African Climate Summit Casablanca Declaration 2026.} URL: \texttt{au.int/en/africlimate-summit-2026} (visited 15/12/2026).}
+\tlabref{International Biochar Initiative. (2026). \textit{2026 Global Biochar Market Report.} Washington, DC. URL: \texttt{biochar-international.org} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{African biochar as a smallholder-collective infrastructure.} Insight No. 22. URL: \texttt{transitionslab.org/insight-biochar-collective} (visited 15/12/2026).}
+\tlabref{Precision Agriculture for Development. (2026). \textit{2026 Impact Assessment: SMS Advisory Reach and Uptake.} Cambridge, MA. URL: \texttt{precisionag.org/impact-2026} (visited 15/12/2026).}
+\tlabref{Transitions Lab. (2026). \textit{What makes advisory land: evidence from Rwanda.} Working Paper No. 07. URL: \texttt{transitionslab.org/paper-advisory-rwanda} (visited 15/12/2026).}
+\tlabref{Blue Carbon Initiative. (2026). \textit{Coastal MRV Common Framework: 2026 Status Report.} Gland. URL: \texttt{thebluecarboninitiative.org} (visited 15/12/2026).}
+\tlabref{Verra. (2026). \textit{VCS Standard v4.8 and Biochar Methodology VM0044 Status.} Washington, DC. URL: \texttt{verra.org} (visited 15/12/2026).}
+\tlabref{IPCC. (2023). \textit{AR6 Synthesis Report: Climate Change 2023.} Geneva. URL: \texttt{ipcc.ch/report/ar6/syr} (visited 15/12/2026).}
+\end{tlabrefs}
+
+\notespage
+\backcover
+\end{document}

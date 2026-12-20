@@ -1,0 +1,313 @@
+% Transitions Lab 2026 Report style — RITA house grammar.
+% Built on direct xelatex. IBM Plex Sans / Mono / Serif. Every element:
+% cover, inside cover, credits, contents, abstract page, key messages,
+% chapter opener with illustration + IN SHORT, big-number tile rows,
+% key-numbers sand table, interview quotations in Plex Serif Italic,
+% numbered figures with mono kicker + bold headline + HOW TO READ +
+% Note + Source, numbered references [1] [2] ..., Notes page, back cover.
+\ProvidesPackage{tlab-paper}[2026/12/17 Transitions Lab paper style]
+
+% ── Geometry ────────────────────────────────────────────────────────────
+\RequirePackage[a4paper,inner=27mm,outer=27mm,top=26mm,bottom=26mm,
+                headsep=14pt,footskip=28pt]{geometry}
+\RequirePackage{array}
+\RequirePackage{booktabs}
+\RequirePackage{longtable}
+\RequirePackage{calc}
+\RequirePackage{needspace}
+
+% ── Fonts: IBM Plex Sans, Mono, Serif ──────────────────────────────────
+\RequirePackage{fontspec}
+\setmainfont{IBMPlexSans}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic,
+]
+\setsansfont{IBMPlexSans}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold, ItalicFont=*-Italic, BoldItalicFont=*-BoldItalic,
+]
+\setmonofont{IBMPlexMono}[
+  Path=/usr/share/fonts/truetype/ibm-plex/,
+  Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold,
+]
+\newfontfamily\bodyfont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\newfontfamily\monofont{IBMPlexMono}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold]
+\newfontfamily\titlefont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Bold]
+\newfontfamily\lightfont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular]
+\IfFontExistsTF{/usr/share/fonts/truetype/ibm-plex/IBMPlexSerif-Italic.ttf}{%
+  \newfontfamily\quotefont{IBMPlexSerif}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,ItalicFont=*-Italic,BoldFont=*-Bold]
+}{%
+  \newfontfamily\quotefont{IBMPlexSans}[Path=/usr/share/fonts/truetype/ibm-plex/,Extension=.ttf,UprightFont=*-Regular,ItalicFont=*-Italic]
+}
+
+% ── Colours ─────────────────────────────────────────────────────────────
+\RequirePackage{xcolor}
+\definecolor{ink}{HTML}{111110}
+\definecolor{paper}{HTML}{FAF8F2}
+\definecolor{sand}{HTML}{F1EADA}
+\definecolor{rule}{HTML}{D8D3C3}
+\definecolor{mute}{HTML}{6E6A60}
+% Programme colours
+\definecolor{prgcobalt}{HTML}{1F3A60}   % Industry & Materials
+\definecolor{prgcoral}{HTML}{B4552F}    % E-Mobility & Transport
+\definecolor{prgforest}{HTML}{1D473A}   % Energy & Water Systems
+\definecolor{prgsun}{HTML}{C99531}      % Agriculture & Ecosystems
+\definecolor{prgplum}{HTML}{4A1F58}     % AI & Digital Systems
+\definecolor{prgteal}{HTML}{255E6B}     % Financial Inclusion
+\colorlet{prg}{prgcoral}
+\colorlet{prgdark}{prg!80!black}
+\colorlet{prgsoft}{prg!12}
+
+% ── Microtype + spacing ────────────────────────────────────────────────
+\RequirePackage{microtype}
+\RequirePackage{setspace}
+\setstretch{1.28}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.7em}
+\frenchspacing
+
+% ── Header + footer ────────────────────────────────────────────────────
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\newcommand{\tlabshorttop}{Transitions Lab 2026 Report}
+\newcommand{\tlabshortfoot}{Transitions Lab · 2026}
+\fancyhead[L]{{\monofont\footnotesize\color{mute}\MakeUppercase{\tlabshorttop}}}
+\fancyhead[R]{{\titlefont\footnotesize\color{ink}TRANSITIONS LAB}}
+\fancyfoot[L]{{\monofont\footnotesize\color{mute}\MakeUppercase{\tlabshortfoot}}}
+\fancyfoot[R]{{\monofont\footnotesize\color{mute}\thepage}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\monofont\footnotesize\color{mute}\thepage}}
+\newcommand{\settlabshort}[2]{\renewcommand{\tlabshorttop}{#1}\renewcommand{\tlabshortfoot}{#2}}
+
+% ── Chapter grammar ────────────────────────────────────────────────────
+% Usage: \chaptertitle{N}{Main title}{lighter deck}{illustration file or empty}
+\RequirePackage{graphicx}
+% \labnum colours an inline number to the programme accent
+\newcommand{\labnum}[1]{{\color{prg}#1}}
+\newcommand{\twodigits}[1]{\ifnum\value{#1}<10 0\fi\arabic{#1}}
+% Deck printed on its own line below the title, in lighter weight and
+% programme-accent colour. The old \labsub macro put it inline, which
+% crashed into the title's last word on long titles — this reads cleaner.
+\newcommand{\tlab@deck}[1]{%
+  \ifx\\#1\\\else
+    \par\vspace{0.3em}
+    {\lightfont\fontsize{18pt}{22pt}\selectfont\color{prg}\raggedright #1\par}%
+  \fi
+}
+\newcommand{\chaptertitle}[4]{%
+  % Break to a new page ONLY when fewer than ~12 cm remain on this page —
+  % otherwise flow the new chapter directly under the previous one so
+  % short chapters don't leave huge white bottoms. The CHAPTER kicker,
+  % 30pt title, deck and full-width rule are enough visual separation.
+  \par\vspace{1.0em}
+  \needspace{12cm}
+  \refstepcounter{section}%
+  {\monofont\footnotesize\color{mute}CHAPTER \twodigits{section}}\par\vspace{0.5em}
+  \def\tlab@illus{#4}%
+  \ifx\tlab@illus\empty
+    \noindent\begin{minipage}[t]{\linewidth}\vspace{0pt}
+      \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+      {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2\par}
+      \tlab@deck{#3}
+    \end{minipage}
+  \else
+    \noindent\begin{minipage}[t]{0.63\textwidth}\vspace{0pt}
+      \raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+      {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}#2\par}
+      \tlab@deck{#3}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.33\textwidth}\vspace{0pt}
+      \raggedleft\includegraphics[width=\linewidth]{#4}
+    \end{minipage}
+  \fi
+  \par\vspace{0.7em}
+  \noindent\textcolor{prg}{\rule{\textwidth}{1pt}}\par\vspace{0.9em}
+}
+% Subsection like "8.1 Technological: charging as the anchor barrier"
+% N.n = section.subsection, we use a counter per chapter
+\newcounter{labsub}[section]
+\renewcommand{\thelabsub}{\arabic{section}.\arabic{labsub}}
+\newcommand{\subheading}[2]{%
+  \refstepcounter{labsub}%
+  \par\vspace{1.0em}
+  {\titlefont\normalsize\color{ink}\thelabsub\quad #1}{\lightfont\normalsize\color{prg}: #2}\par\vspace{0.3em}
+}
+
+% ── Key messages row (shared) ─────────────────────────────────────────
+% \labkeymsg{NN}{title}{body} — 5 of these per Key messages page.
+% Left cell is a fixed 22mm box so the oversize numeral never pushes the
+% body minipage into the right margin; body cell takes whatever remains.
+\newcommand{\labkeymsg}[3]{%
+  \noindent
+  \begin{minipage}[t]{22mm}\vspace{0pt}%
+    \makebox[22mm][l]{\lightfont\fontsize{42pt}{46pt}\selectfont\color{mute}#1}%
+  \end{minipage}\hspace{4mm}%
+  \begin{minipage}[t]{\dimexpr\linewidth-26mm\relax}\vspace{0.3em}%
+    {\titlefont\fontsize{14pt}{18pt}\selectfont\color{ink}\raggedright #2\par}\vspace{0.4em}
+    {\fontsize{10.5pt}{14pt}\selectfont #3\par}
+  \end{minipage}\par\vspace{1.1em}%
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{1.0em}%
+}
+
+% ── IN SHORT box ──────────────────────────────────────────────────────
+\RequirePackage[most]{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\newenvironment{inshort}{%
+  \par\vspace{0.6em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=prgsoft,colframe=prgsoft,
+    boxrule=0pt,arc=1.5pt,
+    left=18pt,right=18pt,top=12pt,bottom=12pt,
+    borderline west={3pt}{0pt}{prg},
+  ]
+  {\monofont\footnotesize\color{prg}\textbf{IN SHORT}}\par\vspace{6pt}%
+  \setlength{\parskip}{0.3em}%
+  \fontsize{10.5pt}{14pt}\selectfont
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.6em}
+}
+
+% ── Editorial table block ─────────────────────────────────────────────
+% Usage:
+%   \begin{labtable}{Kicker}{Headline}{Note. Source.}{cN specifier}
+%     \lthead{Col 1 & Col 2 & Col 3}
+%     a & 1 & 2 \\
+%     b & 3 & 4 \\
+%   \end{labtable}
+% Renders a mono KICKER label, a bold short headline, the tabular block
+% on a paper background with sand header row, and a note/source footer.
+\newcommand{\lthead}[1]{\rowcolor{sand} #1 \\ \midrule}
+\RequirePackage{colortbl}
+\newenvironment{labtable}[4]{%
+  \par\vspace{0.6em}
+  {\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{2pt}
+  {\titlefont\normalsize\color{ink}#2\par}\vspace{6pt}
+  \setlength{\tabcolsep}{8pt}
+  \renewcommand{\arraystretch}{1.25}
+  \def\tlab@tbl@src{#3}%
+  \noindent\begin{tabular}{@{}#4@{}}
+    \toprule
+}{%
+    \bottomrule
+  \end{tabular}\par\vspace{4pt}
+  {\footnotesize\color{mute}\tlab@tbl@src\par}
+  \par\vspace{0.6em}
+}
+
+% ── KEY NUMBERS box with inner table ──────────────────────────────────
+\newenvironment{keynumbers}[1][KEY NUMBERS AND THE SUMS BEHIND THEM]{%
+  \par\vspace{0.4em}
+  \begin{tcolorbox}[
+    enhanced,breakable,
+    colback=sand,colframe=sand,
+    boxrule=0pt,arc=0pt,
+    left=14pt,right=14pt,top=10pt,bottom=12pt,
+  ]
+  {\monofont\footnotesize\color{mute}#1}\par\vspace{6pt}%
+  \setlength{\parskip}{0.2em}%
+}{%
+  \end{tcolorbox}
+  \par\vspace{0.4em}
+}
+
+% ── Big-number tile row (four tiles per row) ──────────────────────────
+% \labtiles{ \labtile{num}{label}{footnote}{colour} ... }
+% Each tile uses a fixed 42mm width so numbers never crash into the next
+% tile's text even when a figure like "47/170" or "12.1 Mt" is wide.
+\newcommand{\labtiles}[1]{\par\vspace{0.8em}\noindent #1\par\vspace{0.6em}}
+\newcommand{\labtile}[4]{%
+  \begin{minipage}[t]{42mm}
+    \textcolor{#4}{\rule{40mm}{1.5pt}}\par\vspace{4pt}
+    {\titlefont\fontsize{24pt}{26pt}\selectfont\color{#4}\raggedright #1\par}\vspace{6pt}
+    {\monofont\scriptsize\color{mute}\raggedright\MakeUppercase{#2}\par}\vspace{4pt}
+    {\fontsize{8.5pt}{11.5pt}\selectfont\color{ink}\raggedright #3\par}
+  \end{minipage}\hspace{3mm}%
+}
+
+% ── Figure block ──────────────────────────────────────────────────────
+% \labfig{kicker}{headline with \labnum{...} for coloured numbers}{how-to-read}{image path}
+\newcommand{\labkicker}[1]{\par\vspace{0.4em}{\monofont\footnotesize\color{mute}\MakeUppercase{#1}}\par\vspace{0pt}}
+\newcommand{\labfig}[4]{%
+  \refstepcounter{figure}%
+  \par\vspace{0.7em}
+  \labkicker{#1}
+  {\titlefont\normalsize\color{ink}\textbf{Figure \thefigure}\quad #2\par}\vspace{4pt}
+  {\monofont\footnotesize\color{mute}HOW TO READ THIS CHART}\par
+  {\fontsize{9.5pt}{13pt}\selectfont #3\par}\vspace{6pt}
+  \noindent\includegraphics[width=\textwidth]{#4}\par\vspace{6pt}
+  \noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par\vspace{0.4em}
+}
+
+% ── Interview quotation (Plex Serif Italic + respondent code) ─────────
+\newcommand{\labquote}[2]{{\quotefont\itshape\color{ink}``#1''} \textup{(#2)}}
+
+% ── Reference list helpers (manual numbered bibliography) ─────────────
+% \begin{tlabrefs} \tlabref{Author (year). Title. Source.} \end{tlabrefs}
+\newcounter{tlabrefcounter}
+\newenvironment{tlabrefs}{%
+  \setcounter{tlabrefcounter}{0}%
+  \par\begin{list}{}{%
+    \setlength{\leftmargin}{3.4em}%
+    \setlength{\labelwidth}{2.8em}%
+    \setlength{\labelsep}{0.6em}%
+    \setlength{\itemsep}{0.4em}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{0pt}%
+    \renewcommand{\makelabel}[1]{\hfill\makebox[\labelwidth][l]{\color{mute}[\arabic{tlabrefcounter}]}}%
+  }\small
+}{\end{list}\par}
+\newcommand{\tlabref}[1]{\stepcounter{tlabrefcounter}\item #1}
+% Mark citations inline: \refnum{3} -> [3]; \refnums{3,5,12} -> [3, 5, 12]
+\newcommand{\refnum}[1]{[#1]}
+\newcommand{\refnums}[1]{[#1]}
+
+% ── Section rule for Credits / Contents / Abstract / References / Notes
+\newcommand{\sectionheading}[1]{%
+  \par\vspace*{0.4cm}
+  {\titlefont\fontsize{30pt}{32pt}\selectfont #1}\par\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{2pt}}\par\vspace{1.0em}
+}
+
+% ── Notes page (ruled lines for reader) ───────────────────────────────
+\newcommand{\notespage}[1][14]{%
+  \clearpage\thispagestyle{plain}%
+  \sectionheading{Notes}
+  \foreach \n in {1,...,#1}{%
+    \vspace{0.9em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par
+  }
+  \clearpage\thispagestyle{plain}
+  \foreach \n in {1,...,12}{%
+    \vspace{0.9em}\noindent\textcolor{rule}{\rule{\linewidth}{0.4pt}}\par
+  }
+}
+
+% ── Back cover ─────────────────────────────────────────────────────────
+% \pagecolor applies lazily at shipout, so DO NOT reset it to paper at
+% the end — that would make the back-cover page itself ship with the
+% paper colour. This is the last page of the document; no reset needed.
+\newcommand{\backcover}{%
+  \clearpage\thispagestyle{empty}%
+  \pagecolor{prg}
+  \noindent\color{white}%
+  \vspace*{\fill}
+  \begin{center}
+  \color{white}\includegraphics[height=22mm]{../../assets/brand/logo-stacked-white-trim.png}\par\vspace{1.0em}
+  {\color{white}\monofont\footnotesize TRANSITIONSLAB.ORG}\par\vspace{2.0em}
+  {\color{white}\monofont\footnotesize 2026 REPORT SERIES}\par\vspace{0.3em}
+  {\color{white}\lightfont\footnotesize Six programmes \textperiodcentered{} Six reports}\par
+  \end{center}
+  \vspace*{\fill}
+}
+
+% Need pgffor for notes lines
+\RequirePackage{pgffor}
+\RequirePackage{tikz}
+
+\endinput

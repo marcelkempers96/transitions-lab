@@ -1,0 +1,116 @@
+% Shared front-matter commands. Expects these macros set per paper:
+%   \tlabprgcolor      — one of prgcobalt / prgcoral / prgforest / prgsun / prgplum / prgteal
+%   \tlabprgname       — e.g. "E-Mobility & Transport"
+%   \tlabreportno      — e.g. "02"
+%   \tlabtitle         — report title, e.g. "E-Mobility & Transport"
+%   \tlabsubtitle      — e.g. "a 2026 synthesis..."
+%   \tlabsceneslug     — one of industry / emobility / energy / agriculture / ai / finance
+%   \tlabshorttitle    — used in running head
+%   \tlabsuggcite      — one-sentence citation
+%   \tlabkeywords      — "foo; bar; baz"
+%   \tlabjelcodes      — "O33; L91; Q55; R41"
+%   \tlababstract      — abstract paragraph
+
+\newcommand{\coverpage}{%
+  \thispagestyle{empty}
+  \pagecolor{prg}\color{white}
+  \vspace*{-1.2cm}
+  % Top row: Transitions Lab logo top-left, "2026 REPORT" kicker + large
+  % report number top-right. Both minipages are bottom-aligned (b) so the
+  % oversize numeral sits on the same baseline as the logo rather than
+  % pushing down into the title area.
+  \noindent\begin{minipage}[b]{0.5\textwidth}
+    \raggedright
+    \includegraphics[height=14mm]{../../assets/brand/logo-stacked-white-trim.png}
+  \end{minipage}%
+  \begin{minipage}[b]{0.5\textwidth}
+    \raggedleft
+    {\monofont\footnotesize\color{white}2026 REPORT}\\[2pt]
+    {\titlefont\fontsize{44pt}{44pt}\selectfont\color{white}\textbf{\tlabreportno}}
+  \end{minipage}
+  \par\vspace{2.6cm}
+  % Title — full width, raggedright, no hyphenation; set after enough
+  % vertical clearance that it never collides with the top-right number.
+  \noindent{\titlefont\fontsize{44pt}{50pt}\selectfont\color{white}\raggedright
+    \hyphenpenalty=10000\exhyphenpenalty=10000\tlabtitle\par}
+  \vspace{0.7cm}
+  % Enlarged 2026 summary deck — bigger, lighter weight, programme-paper
+  % readability
+  \noindent{\lightfont\fontsize{22pt}{28pt}\selectfont\color{white}\raggedright\tlabsubtitle\par}
+  \vspace{1.0cm}
+  \noindent{\monofont\footnotesize\color{white}WRITTEN BY THE RESEARCH TEAM AT TRANSITIONS LAB}
+  \vfill
+  % Hero illustration
+  \tlabcoverart{\tlabaccent}{\tlabsceneslug}
+  \vspace{0.3cm}
+  \begin{center}{\color{white!70}\rule{0.9\textwidth}{0.4pt}}\end{center}
+  \vspace{0.2cm}
+  % Bottom bar: programme name + date (left) + url (right)
+  \noindent\begin{minipage}[t]{0.6\textwidth}
+    \raggedright
+    {\monofont\footnotesize\color{white}\MakeUppercase{\tlabprgname}}\\[3pt]
+    {\monofont\footnotesize\color{white}DECEMBER 2026}
+  \end{minipage}%
+  \begin{minipage}[t]{0.4\textwidth}
+    \raggedleft
+    {\monofont\footnotesize\color{white}TRANSITIONSLAB.ORG}
+  \end{minipage}
+  \clearpage
+  \pagecolor{paper}\color{ink}
+}
+
+\newcommand{\insidecover}{%
+  \clearpage\thispagestyle{empty}
+  \vspace*{9cm}
+  {\titlefont\large Transitions Lab · Report No. \tlabreportno}\par\vspace{0.4em}
+  \tlabtitle\par\vspace{1.4em}
+  {\titlefont\large Suggested citation}\par
+  \tlabsuggcite\par
+  \vspace{1.4em}
+  {\titlefont\large About Transitions Lab}\par
+  Transitions Lab is an independent research team based in Delft, the Netherlands, studying how technologies and policies land in the places they actually arrive. The Lab publishes working papers and studies on socio-technical transitions across six programmes: Industry \& Materials, E-Mobility \& Transport, Energy \& Water Systems, Agriculture \& Ecosystems, AI \& Digital Systems, and Financial Inclusion.
+  \vspace{1.4em}\par
+  {\titlefont\large Disclaimer}\par
+  The views expressed are those of the research team and do not necessarily represent those of the Lab's partners or funders.
+  \vspace{1.4em}\par
+  \copyright{} 2026 Transitions Lab. Published under Creative Commons Attribution 4.0 International (CC BY 4.0). Online version: transitionslab.org/report/\tlabslug.
+  \pagebreak
+}
+
+\newcommand{\creditspage}{%
+  \clearpage\thispagestyle{empty}
+  \vspace*{1.5cm}
+  \noindent\includegraphics[height=12mm]{../../assets/brand/logo-horizontal-black-trim.png}\par\vspace{1.4em}
+  \sectionheading{Credits}
+  \noindent\begin{tabular}{@{}p{3.6cm}@{\hspace{1.2em}}p{10cm}@{}}
+    {\monofont\small\color{mute}PUBLICATION} & \textbf{Transitions Lab Report No. \tlabreportno}, December 2026\newline \tlabtitle \\[1.4em]
+    {\monofont\small\color{mute}WRITTEN BY} & The research team at Transitions Lab \\[1.4em]
+    {\monofont\small\color{mute}PROGRAMME} & \tlabprgname \\[1.4em]
+    {\monofont\small\color{mute}DATA AND CHARTS} & Original Transitions Lab analysis of public data. Every chart names its source. Primary sources: World Bank WDI, Eurostat, IEA, GSMA, FAO, UN Comtrade, operator and government disclosures. Data behind each chart available on request. \\[1.4em]
+    {\monofont\small\color{mute}EDITING AND PRODUCTION} & Transitions Lab \\[1.4em]
+    {\monofont\small\color{mute}DESIGN AND TYPESETTING} & Transitions Lab house style, set in IBM Plex Sans and IBM Plex Mono \\[1.4em]
+    {\monofont\small\color{mute}CONTACT} & Transitions Lab\newline Delft, The Netherlands\newline transitionslab.org \\[1.4em]
+    {\monofont\small\color{mute}LICENCE} & Creative Commons Attribution 4.0 International (CC BY 4.0) \\
+  \end{tabular}
+  \pagebreak
+}
+
+% Contents is written per-paper (the chapter list differs)
+
+\newcommand{\abstractpage}{%
+  \clearpage\thispagestyle{plain}
+  \vspace*{0.8cm}
+  {\monofont\footnotesize\color{mute}TRANSITIONS LAB REPORT NO. \tlabreportno{} · DECEMBER 2026 · \MakeUppercase{\tlabprgname}}\par\vspace{1.0em}
+  {\titlefont\fontsize{30pt}{34pt}\selectfont\color{ink}\tlabtitle\par}\vspace{0.4em}
+  {\lightfont\fontsize{14pt}{18pt}\selectfont\color{prg}\tlabsubtitle\par}
+  \vspace{1.4em}
+  {\titlefont\large Abstract}\par\vspace{0.4em}
+  \noindent\textcolor{prg}{\rule{3cm}{1.5pt}}\par\vspace{0.8em}
+  \tlababstract
+  \vspace{2.0em}
+
+  {\monofont\footnotesize\color{mute}KEYWORDS}\quad \tlabkeywords\par
+  \vspace{0.6em}
+  {\monofont\footnotesize\color{mute}JEL CODES}\quad \tlabjelcodes\par
+  \pagebreak
+}

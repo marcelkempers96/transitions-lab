@@ -268,6 +268,45 @@
   </div>
 </section>
 
+<style>
+  .reports-cta-strip{background:#111110;color:#FAF8F2;}
+  .reports-cta-strip .wrap{max-width:1180px;margin:0 auto;padding:60px max(16px,env(safe-area-inset-left,0px));}
+  .reports-cta-strip__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr);gap:48px;align-items:center;}
+  @media (max-width:900px){.reports-cta-strip__grid{grid-template-columns:1fr;gap:32px;}}
+  .reports-cta-strip__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C99531;font-weight:700;}
+  .reports-cta-strip__text h2{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:clamp(28px,4vw,42px);line-height:1.06;margin:12px 0 18px;max-width:18ch;font-weight:500;}
+  .reports-cta-strip__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:16px;line-height:1.55;color:rgba(250,248,242,0.8);margin:0 0 22px;max-width:48ch;}
+  .reports-cta-strip__text .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:15px;padding:14px 24px;text-decoration:none;letter-spacing:0.02em;}
+  .reports-cta-strip__text .cta:hover{background:#C99531;}
+  .reports-cta-strip__gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;}
+  @media (max-width:600px){.reports-cta-strip__gallery{grid-template-columns:repeat(3,1fr);}}
+  .reports-cta-strip__gallery a{display:block;aspect-ratio:3/4;background:rgba(255,255,255,0.05);padding:6px;transition:transform .2s ease, background .2s ease;}
+  .reports-cta-strip__gallery a:hover{transform:translateY(-2px);background:rgba(255,255,255,0.08);}
+  .reports-cta-strip__gallery img{display:block;width:100%;height:100%;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+  .report-download-banner{background:var(--prg,#111110);color:#fff;padding:32px 0;margin:28px 0;}
+  .report-download-banner .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;}
+  @media (max-width:720px){.report-download-banner .wrap{grid-template-columns:1fr;text-align:left;}}
+  .report-download-banner__thumb{background:rgba(0,0,0,0.3);padding:10px;}
+  .report-download-banner__thumb img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.35);}
+  .report-download-banner__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.75);font-weight:700;}
+  .report-download-banner__text h3{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:24px;line-height:1.15;margin:4px 0 6px;font-weight:600;}
+  .report-download-banner__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.5;margin:0;color:rgba(255,255,255,0.8);}
+  .report-download-banner .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:12px 22px;text-decoration:none;letter-spacing:0.02em;white-space:nowrap;}
+  .report-download-banner .cta:hover{background:#C99531;}
+</style>
+
+<section class="report-download-banner" style="--prg: #1F3A60;">
+  <div class="wrap">
+    <div class="report-download-banner__thumb"><img src="/assets/papers/previews/transitions-lab-2026-report-01-industry.png" alt="Transitions Lab 2026 Report No. 01: Industry & Materials"></div>
+    <div class="report-download-banner__text">
+      <p class="eyebrow">Transitions Lab · 2026 Report No. 01</p>
+      <h3>Industry & Materials</h3>
+      <p>The 2026 picture across critical raw materials, circular industry and the workforce capability behind every plant. &nbsp;·&nbsp; 38-page PDF, open access.</p>
+    </div>
+    <a href="/report-industry" class="cta">Get the PDF &rarr;</a>
+  </div>
+</section>
+
 <footer class="site">
   <div class="wrap">
     <div>
