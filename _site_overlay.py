@@ -19,7 +19,7 @@ Three pieces:
    (data-template="fillable", CSS + JS includes, data-template-main
    on the inner prose container).
 
-Each function is idempotent — if the overlay is already applied, it's
+Each function is idempotent, if the overlay is already applied, it's
 a no-op. Safe to run multiple times.
 """
 from __future__ import annotations
@@ -44,7 +44,7 @@ REPORTS = [
 # Six programmes with their accent colour + preview + title + deck.
 REPORT_DECKS = {
     "industry":     ("#1F3A60", "Industry & Materials",                 "The 2026 picture across critical raw materials, circular industry and the workforce capability behind every plant."),
-    "e-mobility":   ("#B4552F", "E-Mobility & Transport Infrastructure","The 2026 picture across two- and three-wheelers, cars, buses and freight — and the credit architecture behind every switch."),
+    "e-mobility":   ("#B4552F", "E-Mobility & Transport Infrastructure","The 2026 picture across two- and three-wheelers, cars, buses and freight, and the credit architecture behind every switch."),
     "energy-water": ("#1D473A", "Energy & Water Systems",               "The 2026 picture across mini-grids, renewables, water supply and the vendors who deliver what the grid cannot."),
     "agriculture":  ("#C99531", "Agriculture & Ecosystems",             "The 2026 picture across waste-to-value, on-farm technology adoption, coastal monitoring and the verification systems that make outcomes payable."),
     "ai-digital":   ("#4A1F58", "AI & Digital Systems",                 "The 2026 picture across data centres, automation, skills displacement and the infrastructure that makes AI possible."),
@@ -70,56 +70,65 @@ HOMEPAGE_CSS = """<link rel="stylesheet" href="/assets/report-flipbook.css?v=1">
 
 
 def _home_library_cards() -> str:
-    """Six library-style report cards for the horizontal scroll rail."""
+    """Six stripped-down report cards: just the cover + a 'Get the PDF' CTA.
+    No badges, no kicker, no title, no deck, no page count."""
     numbered = [
         ("01","industry"),("02","e-mobility"),("03","energy-water"),
         ("04","agriculture"),("05","ai-digital"),("06","finance"),
     ]
     cards = []
     for no, slug in numbered:
-        colour, title, deck = REPORT_DECKS[slug]
-        pages = REPORT_PAGE_COUNTS[slug]
+        colour, title, _deck = REPORT_DECKS[slug]
         preview = f"transitions-lab-2026-report-{no}-{slug}.png"
-        cards.append(f'''        <a class="library-card" href="/report-{slug}" style="--prg:{colour};">
+        cards.append(f'''        <a class="library-card" href="/report-{slug}" aria-label="Open the {title} report" style="--prg:{colour};">
           <div class="library-card__frame">
-            <span class="library-card__no">REPORT No. {no}</span>
-            <span class="library-card__pages">{pages} PP</span>
-            <img src="/assets/papers/previews/{preview}" alt="{title} cover" loading="lazy">
+            <img src="/assets/papers/previews/{preview}" alt="{title}, 2026 Report No. {no}" loading="lazy">
           </div>
-          <div class="library-card__body">
-            <p class="library-card__kicker">2026 Report</p>
-            <h3 class="library-card__title">{title}</h3>
-            <p class="library-card__deck">{deck}</p>
-            <p class="library-card__foot">
-              <span>Get the PDF &rarr;</span>
-              <span class="type">PDF · OPEN ACCESS</span>
-            </p>
-          </div>
+          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>''')
     return "\n".join(cards)
 
 
 def _home_library_section() -> str:
-    """The prominent library-style reports section for the homepage."""
+    """Stripped-down homepage library: just the 6 covers, scroll indicator."""
     cards = _home_library_cards()
     return f"""
-<!-- 2026 REPORTS — library-style horizontal scroll (prominent, top of page) -->
+<!-- 2026 REPORTS, library-style horizontal scroll (prominent, top of page) -->
 <section class="reports-library" id="library-2026">
   <div class="wrap">
     <div class="reports-library__head">
       <div>
-        <p class="eyebrow">The Lab Library · 2026</p>
-        <h2>Six reports, scroll through, pick one.</h2>
-        <p class="intro">The Transitions Lab 2026 Reports — the year's scoreboard across six programmes, written in plain English, every number sourced. Flip through the covers, open a report, leave your email, keep the PDF.</p>
+        <p class="eyebrow">2026 Reports</p>
+        <h2>The Transitions Lab 2026 reports.</h2>
+        <p class="intro">The year's scoreboard across six programmes.</p>
       </div>
       <a href="/reports" class="reports-library__cta">Open the library &rarr;</a>
     </div>
-    <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
+    <div class="reports-library__rail-wrap">
+      <button type="button" class="reports-library__arrow reports-library__arrow--prev" aria-label="Scroll left">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
 {cards}
+      </div>
+      <button type="button" class="reports-library__arrow reports-library__arrow--next" aria-label="Scroll right">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
     </div>
     <p class="reports-library__hint">← scroll · swipe →</p>
   </div>
 </section>
+<script>
+(function(){{
+  var rail = document.querySelector('.reports-library__rail');
+  if (!rail) return;
+  var prev = document.querySelector('.reports-library__arrow--prev');
+  var next = document.querySelector('.reports-library__arrow--next');
+  function step(){{var c = rail.querySelector('.library-card'); return c ? (c.getBoundingClientRect().width + 22) : 300;}}
+  if (prev) prev.addEventListener('click', function(){{rail.scrollBy({{left: -step(), behavior:'smooth'}});}});
+  if (next) next.addEventListener('click', function(){{rail.scrollBy({{left:  step(), behavior:'smooth'}});}});
+}})();
+</script>
 """
 
 
@@ -163,39 +172,28 @@ EXPERTISE_TO_REPORT = {
 
 
 def apply_expertise_banner(html: str, filename: str) -> str:
-    """Insert a programme-coloured download banner at the bottom of the
-    expertise page. Idempotent.
+    """Strip any previously-injected download banner from the bottom of
+    expertise pages. The user asked to remove it, the homepage library
+    section already promotes the reports prominently, and the small
+    bottom banner felt like clutter.
+    Idempotent: if the banner isn't present, returns html unchanged.
     """
-    slug = EXPERTISE_TO_REPORT.get(filename)
-    if not slug:
+    if 'report-download-banner' not in html:
         return html
-    if 'report-download-banner' in html:
-        return html
-    colour, title, deck = REPORT_DECKS[slug]
-    pages = REPORT_PAGE_COUNTS[slug]
-    no = {"industry":"01","e-mobility":"02","energy-water":"03",
-          "agriculture":"04","ai-digital":"05","finance":"06"}[slug]
-    preview = f"transitions-lab-2026-report-{no}-{slug}.png"
-    banner = f"""
-{HOMEPAGE_CSS}
-<section class="report-download-banner" style="--prg: {colour};">
-  <div class="wrap">
-    <div class="report-download-banner__thumb"><img src="/assets/papers/previews/{preview}" alt="Transitions Lab 2026 Report No. {no}: {title}"></div>
-    <div class="report-download-banner__text">
-      <p class="eyebrow">Transitions Lab · 2026 Report No. {no}</p>
-      <h3>{title}</h3>
-      <p>{deck} &nbsp;·&nbsp; {pages}-page PDF, open access.</p>
-    </div>
-    <a href="/report-{slug}" class="cta">Get the PDF &rarr;</a>
-  </div>
-</section>
-"""
-    # Prefer injecting just before the closing </main>; else before the
-    # footer; else before </body>.
-    for anchor in ("</main>", "<footer", "</body>"):
-        if anchor in html:
-            return html.replace(anchor, banner + "\n" + anchor, 1)
-    return html + banner
+    # Remove the entire banner section and its inline CSS block.
+    html = re.sub(
+        r'<link[^>]*report-flipbook\.css[^>]*>\s*',
+        '', html,
+    )
+    html = re.sub(
+        r'<style>[^<]*report-download-banner.*?</style>\s*',
+        '', html, flags=re.DOTALL,
+    )
+    html = re.sub(
+        r'<section class="report-download-banner".*?</section>\s*',
+        '', html, flags=re.DOTALL,
+    )
+    return html
 
 
 # ─────────────────────────────────────────────── 3. FILLABLE TEMPLATE ──

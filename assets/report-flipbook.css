@@ -87,128 +87,136 @@
   .report-flipbook__nav button{width:36px;height:36px;}
 }
 
-/* Homepage library browser — horizontal scroll of the six reports. */
+/* Homepage library — horizontal scroll of the six 2026 Report covers.
+   Stripped down: just the covers, a small CTA under each, and a prominent
+   scroll affordance (arrows on desktop, visible scrollbar on mobile). */
 
 .reports-library{
   background:linear-gradient(180deg,#141412 0%,#1C1C18 100%);
   color:#FAF8F2;
-  padding:72px 0 64px;
+  padding:64px 0 48px;
+  position:relative;
 }
 .reports-library .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));}
 .reports-library__head{
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;
-  align-items:end;margin-bottom:34px;
+  align-items:end;margin-bottom:28px;
 }
 @media (max-width:720px){.reports-library__head{grid-template-columns:1fr;}}
 .reports-library__head .eyebrow{
   font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:12px;letter-spacing:0.22em;text-transform:uppercase;
+  font-size:11px;letter-spacing:0.22em;text-transform:uppercase;
   color:#C99531;font-weight:700;
 }
 .reports-library__head h2{
   font-family:"Newsreader","IBM Plex Serif",Georgia,serif;
-  font-size:clamp(30px,4.5vw,46px);line-height:1.04;
-  margin:10px 0 0;max-width:22ch;font-weight:500;
+  font-size:clamp(28px,4vw,40px);line-height:1.08;
+  margin:8px 0 0;max-width:24ch;font-weight:500;
   letter-spacing:-0.012em;
 }
 .reports-library__head .intro{
   font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
-  font-size:15.5px;line-height:1.55;
-  color:rgba(250,248,242,0.75);margin:14px 0 0;max-width:52ch;
+  font-size:15px;line-height:1.5;
+  color:rgba(250,248,242,0.75);margin:10px 0 0;max-width:46ch;
 }
 .reports-library__cta{
   display:inline-flex;align-items:center;gap:10px;
   background:#FAF8F2;color:#111110;
   font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
-  font-weight:700;font-size:14.5px;padding:12px 22px;
+  font-weight:700;font-size:14px;padding:11px 20px;
   text-decoration:none;letter-spacing:0.02em;
   white-space:nowrap;
 }
 .reports-library__cta:hover{background:#C99531;}
 
+.reports-library__rail-wrap{
+  position:relative;
+  display:grid;grid-template-columns:48px minmax(0,1fr) 48px;
+  align-items:center;gap:8px;
+}
+@media (max-width:720px){.reports-library__rail-wrap{grid-template-columns:1fr;}}
+.reports-library__arrow{
+  width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(255,255,255,0.25);
+  background:rgba(0,0,0,0.35);color:#FAF8F2;
+  cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+  transition:background .15s ease, transform .15s ease, border-color .15s ease;
+}
+.reports-library__arrow:hover{background:#C99531;border-color:#C99531;color:#111110;transform:scale(1.05);}
+.reports-library__arrow svg{width:18px;height:18px;}
+@media (max-width:720px){.reports-library__arrow{display:none;}}
+
 .reports-library__rail{
   display:grid;grid-auto-flow:column;
-  grid-auto-columns:minmax(280px,320px);
+  grid-auto-columns:minmax(240px,280px);
   gap:22px;
   overflow-x:auto;overflow-y:hidden;
   scroll-snap-type:x mandatory;
-  padding:8px 4px 24px;
+  padding:4px 4px 16px;
   margin:0 -4px;
   -webkit-overflow-scrolling:touch;
   scrollbar-width:thin;
-  scrollbar-color:#C99531 rgba(255,255,255,0.08);
+  scrollbar-color:#C99531 rgba(255,255,255,0.15);
 }
 .reports-library__rail::-webkit-scrollbar{height:8px;}
-.reports-library__rail::-webkit-scrollbar-track{background:rgba(255,255,255,0.06);}
+.reports-library__rail::-webkit-scrollbar-track{background:rgba(255,255,255,0.1);border-radius:4px;}
 .reports-library__rail::-webkit-scrollbar-thumb{background:#C99531;border-radius:4px;}
+.reports-library__rail::-webkit-scrollbar-thumb:hover{background:#D9A741;}
+
+@media (max-width:720px){
+  .reports-library__rail{grid-auto-columns:minmax(200px,230px);gap:14px;}
+}
 
 .library-card{
   scroll-snap-align:start;
-  background:#0E0E0D;
-  display:flex;flex-direction:column;
+  display:flex;flex-direction:column;gap:12px;
   text-decoration:none;color:#FAF8F2;
-  overflow:hidden;
-  transition:transform .25s ease, box-shadow .25s ease;
-  border:1px solid rgba(255,255,255,0.08);
+  transition:transform .25s ease;
 }
-.library-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,0.5);border-color:rgba(255,255,255,0.18);}
+.library-card:hover{transform:translateY(-4px);}
+.library-card:hover .library-card__frame{box-shadow:0 20px 44px rgba(0,0,0,0.55);}
+.library-card:hover .library-card__cta{color:#C99531;}
+
+/* Each card frame: programme-coloured background, cover image on top,
+   subtle gradient overlay so every cover reads with depth (addresses
+   "Energy & Water needs the gradient one"). No badges, no chrome. */
 .library-card__frame{
   position:relative;
-  background:var(--prg,#1F3A60);
   aspect-ratio:3/4;
-  padding:16px;
-  display:flex;align-items:center;justify-content:center;
+  background:var(--prg,#1F3A60);
+  box-shadow:0 10px 24px rgba(0,0,0,0.4);
+  overflow:hidden;
+  transition:box-shadow .25s ease;
 }
-.library-card__frame img{display:block;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 8px 20px rgba(0,0,0,0.4);}
-.library-card__no{
-  position:absolute;top:12px;left:12px;
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:10px;letter-spacing:0.18em;
-  color:rgba(255,255,255,0.9);
-  background:rgba(0,0,0,0.45);padding:4px 8px;border-radius:999px;
+.library-card__frame img{
+  display:block;width:100%;height:100%;object-fit:cover;object-position:center top;
+  position:relative;z-index:1;
 }
-.library-card__pages{
-  position:absolute;top:12px;right:12px;
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:10px;letter-spacing:0.14em;
-  color:rgba(255,255,255,0.9);
-  background:rgba(0,0,0,0.45);padding:4px 8px;border-radius:999px;
+/* Gradient overlay on top of the cover — darker at the bottom to lift
+   the CTA label and give every cover a consistent "gradient" finish. */
+.library-card__frame::after{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(170deg,
+    rgba(255,255,255,0.14) 0%,
+    rgba(255,255,255,0.04) 32%,
+    rgba(0,0,0,0.00) 55%,
+    rgba(0,0,0,0.32) 100%);
+  mix-blend-mode:overlay;
 }
-.library-card__body{
-  padding:18px 20px 22px;
-  display:flex;flex-direction:column;gap:8px;
-  flex:1;
-}
-.library-card__kicker{
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:10px;letter-spacing:0.18em;text-transform:uppercase;
-  color:var(--prg,#C99531);font-weight:700;
-}
-.library-card__title{
-  font-family:"Newsreader","IBM Plex Serif",Georgia,serif;
-  font-size:21px;line-height:1.14;margin:0;font-weight:600;
-  color:#FAF8F2;letter-spacing:-0.005em;
-}
-.library-card__deck{
+
+.library-card__cta{
   font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
-  font-size:13.5px;line-height:1.5;margin:0;
-  color:rgba(250,248,242,0.72);
+  font-weight:700;font-size:14px;
+  color:#FAF8F2;
+  display:inline-flex;align-items:center;gap:6px;
+  letter-spacing:0.01em;
+  transition:color .15s ease;
 }
-.library-card__foot{
-  margin-top:auto;padding-top:14px;
-  border-top:1px solid rgba(255,255,255,0.1);
-  display:flex;align-items:center;justify-content:space-between;
-  font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
-  font-weight:700;font-size:13.5px;color:#FAF8F2;
-}
-.library-card__foot .type{
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-weight:400;font-size:10px;letter-spacing:0.12em;
-  color:rgba(250,248,242,0.55);
-}
+
 .reports-library__hint{
   font-family:"IBM Plex Mono",ui-monospace,monospace;
   font-size:11px;letter-spacing:0.14em;text-transform:uppercase;
-  color:rgba(250,248,242,0.4);
-  margin:4px 0 0;text-align:right;
+  color:rgba(250,248,242,0.55);
+  margin:14px 0 0;text-align:center;
 }
+@media (min-width:721px){.reports-library__hint{display:none;}}
