@@ -158,9 +158,9 @@ kk = kk[kk.year.isin([2000, 2005, 2010, 2015, 2020, 2025])]; kk['year'] = kk.yea
 rc.columns(kk, 'year', list(ksrc.values()), F('fig-kenya-mix'), names=list(ksrc.values()), stacked=True, label_bars=False,
            colours=[FOR, '#4A6C8C', '#4A8C98', SUN, '#8A877F'], ylabel='terawatt-hours a year')
 
-# wind+solar share by world region 2010-2024 (OWID)
+# wind+solar share by world region 2010-2025 (OWID; latest year per region)
 regs = {'Africa': FOR, 'Asia': '#3E5BA9', 'Europe': '#8A877F', 'North America': '#6B3F87', 'South America': '#4A8C98', 'World': INK}
-r = en[en.country.isin(regs) & (en.year >= 2010) & (en.year <= 2024)][['country', 'year', 'wind_share_elec', 'solar_share_elec']].copy()
+r = en[en.country.isin(regs) & (en.year >= 2010) & (en.year <= 2025)][['country', 'year', 'wind_share_elec', 'solar_share_elec']].copy()
 r['sw'] = r.wind_share_elec.fillna(0) + r.solar_share_elec.fillna(0)
 rc.lines(r, 'year', 'sw', 'country', F('fig-windsolar-regions'), highlight=tuple(regs), colours=regs,
          ylabel='% of electricity from wind and solar', unit='%', fmt='{:.1f}')
