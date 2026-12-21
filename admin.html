@@ -308,6 +308,16 @@
   </div>
 
   <div class="section-head" data-tab-group="signups"><h2>Sign-ups</h2><span class="sub" id="subs-head-sub">Members on the list</span></div>
+  <section class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:14px;">
+    <div class="kpi"><div class="n" id="kS-total">—</div><div class="k">Total subscribers</div></div>
+    <div class="kpi"><div class="n" id="kS-7d">—</div><div class="k">Last 7 days</div></div>
+    <div class="kpi"><div class="n" id="kS-30d">—</div><div class="k">Last 30 days</div></div>
+    <div class="kpi"><div class="n" id="kS-oldest">—</div><div class="k">First signup</div></div>
+  </section>
+  <div class="card">
+    <h2>Where subscribers came from <span class="sub">By source tag</span></h2>
+    <div id="t-subs-sources"></div>
+  </div>
   <div class="card">
     <h2>Subscribers <span class="sub" id="subs-sub">Newest first</span></h2>
     <div id="t-subs"></div>
@@ -352,6 +362,11 @@
     heatmap:     document.getElementById('heatmap'),
     heatmapLabs: document.getElementById('heatmap-labels'),
     tSubs:       document.getElementById('t-subs'),
+    kSTotal:     document.getElementById('kS-total'),
+    kS7d:        document.getElementById('kS-7d'),
+    kS30d:       document.getElementById('kS-30d'),
+    kSOldest:    document.getElementById('kS-oldest'),
+    tSubsSources:document.getElementById('t-subs-sources'),
     subsSub:     document.getElementById('subs-sub'),
     copyEmails:  document.getElementById('copy-emails'),
     dlEmails:    document.getElementById('download-emails'),
@@ -491,6 +506,7 @@
     renderTable(el.tCountries, v.countries || [], 'Country', 'Visits', { withBar: true, countryLabel: true });
     renderHeatmap(v.hours || new Array(24).fill(0));
     renderSubs(subs);
+    renderSubsSummary(subs);
     renderReports(subs);
     renderApplications(Array.isArray(d.applicants) ? d.applicants : []);
 
@@ -942,6 +958,42 @@
       });
     });
     host.addEventListener('mouseleave', function(){ tip.classList.remove('is-on'); });
+  }
+
+  function renderSubsSummary(subs){
+    subs = subs || [];
+    var now = Date.now();
+    var dayMs = 86400000;
+    var in7d = 0, in30d = 0;
+    var oldestTs = null;
+    var sources = {};
+    for (var i = 0; i < subs.length; i++){
+      var at = subs[i] && subs[i].at;
+      var ts = at ? new Date(at).getTime() : 0;
+      if (ts){
+        if (!oldestTs || ts < oldestTs) oldestTs = ts;
+        if ((now - ts) <= 7  * dayMs) in7d++;
+        if ((now - ts) <= 30 * dayMs) in30d++;
+      }
+      var src = (subs[i] && subs[i].source) || 'direct';
+      // Collapse all 'report-<slug>' sources into a single bucket for
+      // readability in the per-source overview.
+      if (/^report-/.test(src)) src = 'report-page (any)';
+      else if (/^template-/.test(src)) src = 'template-page (any)';
+      sources[src] = (sources[src]|0) + 1;
+    }
+    el.kSTotal.textContent = fmt(subs.length);
+    el.kS7d.textContent    = fmt(in7d);
+    el.kS30d.textContent   = fmt(in30d);
+    if (oldestTs){
+      var days = Math.max(0, Math.floor((now - oldestTs) / dayMs));
+      el.kSOldest.textContent = days + 'd ago';
+    } else {
+      el.kSOldest.textContent = '—';
+    }
+    var rows = Object.keys(sources).map(function(k){ return [k, sources[k]]; });
+    rows.sort(function(a, b){ return b[1] - a[1]; });
+    renderTable(el.tSubsSources, rows, 'Source', 'Subscribers', { withBar: true });
   }
 
   function renderSubs(subs){
