@@ -82,7 +82,7 @@ def _home_library_cards() -> str:
         preview = f"transitions-lab-2026-report-{no}-{slug}.png"
         cards.append(f'''        <a class="library-card" href="/report-{slug}" aria-label="Open the {title} report" style="--prg:{colour};">
           <div class="library-card__frame">
-            <img src="/assets/papers/previews/{preview}" alt="{title}, 2026 Report No. {no}" loading="lazy">
+            <img src="/assets/papers/previews/{preview}?v=2026-12-21c" alt="{title}, 2026 Report No. {no}" loading="lazy">
           </div>
         </a>''')
     return "\n".join(cards)
