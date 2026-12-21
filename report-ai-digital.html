@@ -159,13 +159,61 @@
     display: inline-block;
     margin-bottom: 14px;
   }
-  .rp-preview__iframe {
+  .rp-flipbook {
+    position: relative;
     width: 100%;
     aspect-ratio: 1414/2000;
-    border: 0;
     background: #fff;
     display: block;
     box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    overflow: hidden;
+    cursor: zoom-in;
+  }
+  .rp-flipbook__page {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: contain;
+    background: #fff;
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  .rp-flipbook__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .rp-flipbook__btn {
+    appearance: none;
+    border: 0;
+    background: rgba(255,255,255,0.14);
+    color: #FAF8F2;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .rp-flipbook__btn:hover:not(:disabled),
+  .rp-flipbook__btn:focus:not(:disabled) {
+    background: #FAF8F2;
+    color: var(--rp-prg);
+    outline: none;
+  }
+  .rp-flipbook__btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .rp-flipbook__btn svg { width: 18px; height: 18px; display: block; }
+  .rp-flipbook__count {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.9);
+    flex: 1;
+    text-align: center;
   }
   @media (max-width: 920px) {
     .rp-preview { position: static; }
@@ -524,13 +572,21 @@
 
         <div class="rp-preview">
           <span class="rp-preview__badge">2026 REPORT No. 05 &middot; PREVIEW</span>
-          <iframe
-            id="rpPdf"
-            class="rp-preview__iframe"
-            src="/assets/papers/transitions-lab-2026-report-05-ai-digital.pdf#view=Fit&toolbar=0&navpanes=0&scrollbar=0"
-            title="AI & Digital Systems - 2026 Report preview"
-            loading="lazy"
-            allow="fullscreen"></iframe>
+          <div class="rp-flipbook" id="rpFlip" role="group" aria-label="Report preview, page by page">
+            <img class="rp-flipbook__page" id="rpFlipImg"
+                 src="/assets/papers/previews/flip/05-ai-digital-01.png?v=2026-12-21c"
+                 alt="AI & Digital Systems - preview page 1"
+                 draggable="false" loading="eager">
+          </div>
+          <div class="rp-flipbook__nav" aria-label="Flipbook navigation">
+            <button type="button" class="rp-flipbook__btn" id="rpFlipPrev" aria-label="Previous page" disabled>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <span class="rp-flipbook__count" id="rpFlipCount">Page 1 of 20</span>
+            <button type="button" class="rp-flipbook__btn" id="rpFlipNext" aria-label="Next page">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
         </div>
 
         <div class="rp-meta">
@@ -563,6 +619,7 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 1</span>
                 <p class="rp-fig__caption">Electricity generation per person and carbon intensity</p>
+                <span class="rp-fig__long" hidden>Bubble chart of generation per capita against grid carbon intensity by country. Data centre operators cluster toward the bubble that is both high-generation and lower-carbon, and the chapter traces how that two-dimensional constraint is now routing site selection for the next wave of compute buildout.</span>
               </div>
             </button>
             <button type="button" class="rp-fig" data-page="18">
@@ -570,6 +627,7 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 2</span>
                 <p class="rp-fig__caption">Bank + mobile-money account ownership, Africa</p>
+                <span class="rp-fig__long" hidden>Account-ownership rates across African economies, split by bank vs mobile money. Kenya, Ghana and Senegal lead; several large markets still trail on the bank side but have climbed fast on mobile money. The split decides which rail an AI-mediated service (credit scoring, insurance, farm advisory) can actually land on.</span>
               </div>
             </button>
             <button type="button" class="rp-fig" data-page="26">
@@ -577,6 +635,7 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 3</span>
                 <p class="rp-fig__caption">People still not using the internet, by region, 2005-2025</p>
+                <span class="rp-fig__long" hidden>Stacked area chart of offline populations by region over two decades. Sub-Saharan Africa is still most of the number and the slope flattens after 2022. The digital-exclusion chapter of the 2026 report builds directly on this line: not all of the world is online, and the share that is not is where any claim about AI's reach has to be tested.</span>
               </div>
             </button>
             </div>
@@ -616,10 +675,9 @@
     }
   } catch(_){}
 
-  // Figure clicks: open the research figure's PNG at full size in a
-  // lightbox, with its caption underneath. The embedded PDF preview
-  // stays as it was; the lightbox is purely for inspecting the single
-  // figure the visitor clicked on.
+  // Lightbox helper used by both the flipbook page (tap to zoom) and
+  // each research-figure card. Opens an overlay containing the image at
+  // its natural size and a caption underneath.
   function openFigureLightbox(src, caption){
     var lb = document.createElement('div');
     lb.className = 'fig-lightbox';
@@ -638,11 +696,55 @@
     document.addEventListener('keydown', onKey);
   }
 
+  // Flipbook: static per-page image with Prev / Next controls. Pages
+  // live under /assets/papers/previews/flip/ with 20 pages per report
+  // pre-rendered from the live PDF. Tapping the page itself opens the
+  // current page in the shared lightbox for a close-up read.
+  var flipImg   = document.getElementById('rpFlipImg');
+  var flipPrev  = document.getElementById('rpFlipPrev');
+  var flipNext  = document.getElementById('rpFlipNext');
+  var flipCount = document.getElementById('rpFlipCount');
+  var flipStage = document.getElementById('rpFlip');
+  var FLIP_BASE  = '/assets/papers/previews/flip/05-ai-digital-';
+  var FLIP_TAIL  = '.png?v=2026-12-21c';
+  var FLIP_TOTAL = 20;
+  var flipPage   = 1;
+
+  function flipRender(){
+    if (!flipImg) return;
+    var padded = (flipPage < 10 ? '0' : '') + flipPage;
+    flipImg.src = FLIP_BASE + padded + FLIP_TAIL;
+    flipImg.alt = 'AI & Digital Systems - preview page ' + flipPage;
+    if (flipCount) flipCount.textContent = 'Page ' + flipPage + ' of ' + FLIP_TOTAL;
+    if (flipPrev) flipPrev.disabled = (flipPage <= 1);
+    if (flipNext) flipNext.disabled = (flipPage >= FLIP_TOTAL);
+  }
+
+  if (flipPrev) flipPrev.addEventListener('click', function(){
+    if (flipPage > 1) { flipPage--; flipRender(); }
+  });
+  if (flipNext) flipNext.addEventListener('click', function(){
+    if (flipPage < FLIP_TOTAL) { flipPage++; flipRender(); }
+  });
+  if (flipStage) flipStage.addEventListener('click', function(ev){
+    // Avoid competing with the buttons (they live outside the stage
+    // but a stray caption/button inside would get caught here).
+    if (ev.target.closest('.rp-flipbook__btn')) return;
+    openFigureLightbox(flipImg.src, 'AI & Digital Systems - Page ' + flipPage);
+  });
+
+  // Keyboard: arrow keys flip pages when the preview region has focus
+  // anywhere inside it.
+  document.addEventListener('keydown', function(ev){
+    if (ev.key === 'ArrowLeft' && flipPrev && !flipPrev.disabled) flipPrev.click();
+    if (ev.key === 'ArrowRight' && flipNext && !flipNext.disabled) flipNext.click();
+  });
+
   document.querySelectorAll('.rp-fig').forEach(function(btn){
     btn.addEventListener('click', function(ev){
       ev.preventDefault();
       var img = btn.querySelector('img');
-      var cap = btn.querySelector('.rp-fig__caption');
+      var cap = btn.querySelector('.rp-fig__long') || btn.querySelector('.rp-fig__caption');
       if (img) openFigureLightbox(img.src, cap ? cap.textContent : '');
     });
   });

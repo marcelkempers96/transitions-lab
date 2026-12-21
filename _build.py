@@ -1922,6 +1922,16 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
       <a href="/readiness-levels">TRL &amp; SRL</a>
     </div>
     <div>
+      <h4>2026 Reports</h4>
+      <a href="/reports">All six reports</a>
+      <a href="/report-industry">01 · Industry &amp; Materials</a>
+      <a href="/report-e-mobility">02 · E-Mobility &amp; Transport</a>
+      <a href="/report-energy-water">03 · Energy &amp; Water Systems</a>
+      <a href="/report-agriculture">04 · Agriculture &amp; Ecosystems</a>
+      <a href="/report-ai-digital">05 · AI &amp; Digital Systems</a>
+      <a href="/report-finance">06 · Financial Inclusion</a>
+    </div>
+    <div>
       <h4>The Lab</h4>
       <a href="/about">About</a>
       <a href="/who-we-serve">Who we serve</a>
