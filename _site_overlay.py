@@ -53,21 +53,8 @@ REPORT_DECKS = {
 REPORT_PAGE_COUNTS = {"industry": 38, "e-mobility": 38, "energy-water": 41,
                       "agriculture": 35, "ai-digital": 35, "finance": 35}
 
-HOMEPAGE_CSS = """<style>
-  .reports-cta-strip{background:#111110;color:#FAF8F2;}
-  .reports-cta-strip .wrap{max-width:1180px;margin:0 auto;padding:60px max(16px,env(safe-area-inset-left,0px));}
-  .reports-cta-strip__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr);gap:48px;align-items:center;}
-  @media (max-width:900px){.reports-cta-strip__grid{grid-template-columns:1fr;gap:32px;}}
-  .reports-cta-strip__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C99531;font-weight:700;}
-  .reports-cta-strip__text h2{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:clamp(28px,4vw,42px);line-height:1.06;margin:12px 0 18px;max-width:18ch;font-weight:500;}
-  .reports-cta-strip__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:16px;line-height:1.55;color:rgba(250,248,242,0.8);margin:0 0 22px;max-width:48ch;}
-  .reports-cta-strip__text .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:15px;padding:14px 24px;text-decoration:none;letter-spacing:0.02em;}
-  .reports-cta-strip__text .cta:hover{background:#C99531;}
-  .reports-cta-strip__gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;}
-  @media (max-width:600px){.reports-cta-strip__gallery{grid-template-columns:repeat(3,1fr);}}
-  .reports-cta-strip__gallery a{display:block;aspect-ratio:3/4;background:rgba(255,255,255,0.05);padding:6px;transition:transform .2s ease, background .2s ease;}
-  .reports-cta-strip__gallery a:hover{transform:translateY(-2px);background:rgba(255,255,255,0.08);}
-  .reports-cta-strip__gallery img{display:block;width:100%;height:100%;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+HOMEPAGE_CSS = """<link rel="stylesheet" href="/assets/report-flipbook.css?v=1">
+<style>
   .report-download-banner{background:var(--prg,#111110);color:#fff;padding:32px 0;margin:28px 0;}
   .report-download-banner .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;}
   @media (max-width:720px){.report-download-banner .wrap{grid-template-columns:1fr;text-align:left;}}
@@ -82,46 +69,85 @@ HOMEPAGE_CSS = """<style>
 """
 
 
-def _home_cta_strip() -> str:
-    covers = "\n".join(
-        f'        <a href="/report-{slug}" title="{title}" style="background:{colour};"><img src="/assets/papers/previews/{preview}" alt="{title} — Report No. {no}" loading="lazy"></a>'
-        for slug, (colour, title, _deck), no, preview in (
-            (slug, REPORT_DECKS[slug], no, f"transitions-lab-2026-report-{no}-{slug}.png")
-            for no, slug in [("01","industry"),("02","e-mobility"),("03","energy-water"),("04","agriculture"),("05","ai-digital"),("06","finance")]
-        )
-    )
+def _home_library_cards() -> str:
+    """Six library-style report cards for the horizontal scroll rail."""
+    numbered = [
+        ("01","industry"),("02","e-mobility"),("03","energy-water"),
+        ("04","agriculture"),("05","ai-digital"),("06","finance"),
+    ]
+    cards = []
+    for no, slug in numbered:
+        colour, title, deck = REPORT_DECKS[slug]
+        pages = REPORT_PAGE_COUNTS[slug]
+        preview = f"transitions-lab-2026-report-{no}-{slug}.png"
+        cards.append(f'''        <a class="library-card" href="/report-{slug}" style="--prg:{colour};">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. {no}</span>
+            <span class="library-card__pages">{pages} PP</span>
+            <img src="/assets/papers/previews/{preview}" alt="{title} cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">{title}</h3>
+            <p class="library-card__deck">{deck}</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>''')
+    return "\n".join(cards)
+
+
+def _home_library_section() -> str:
+    """The prominent library-style reports section for the homepage."""
+    cards = _home_library_cards()
     return f"""
-<!-- 2026 REPORTS — download CTA strip -->
-<section class="reports-cta-strip">
+<!-- 2026 REPORTS — library-style horizontal scroll (prominent, top of page) -->
+<section class="reports-library" id="library-2026">
   <div class="wrap">
-    <div class="reports-cta-strip__grid">
-      <div class="reports-cta-strip__text">
-        <p class="eyebrow">2026 Report Series</p>
-        <h2>Six programmes, six reports, free to download.</h2>
-        <p>The Transitions Lab 2026 Reports — the year's scoreboard across Industry, E-Mobility, Energy &amp; Water, Agriculture, AI &amp; Digital, Financial Inclusion. Open-access PDFs, every number sourced.</p>
-        <a href="/reports" class="cta">Browse all six reports &rarr;</a>
+    <div class="reports-library__head">
+      <div>
+        <p class="eyebrow">The Lab Library · 2026</p>
+        <h2>Six reports, scroll through, pick one.</h2>
+        <p class="intro">The Transitions Lab 2026 Reports — the year's scoreboard across six programmes, written in plain English, every number sourced. Flip through the covers, open a report, leave your email, keep the PDF.</p>
       </div>
-      <div class="reports-cta-strip__gallery">
-{covers}
-      </div>
+      <a href="/reports" class="reports-library__cta">Open the library &rarr;</a>
     </div>
+    <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
+{cards}
+    </div>
+    <p class="reports-library__hint">← scroll · swipe →</p>
   </div>
 </section>
 """
 
 
 def apply_home_overlay(html: str) -> str:
-    """Insert the Reports CTA strip before the Theory Maps section.
-    Returns the html unchanged if the marker isn't there or the strip is
-    already present.
+    """Insert the prominent Library section near the TOP of the homepage
+    (right after FLASH BANNER / before WHAT WE DO). Also strip any older
+    reports-cta-strip block that used to sit before Theory Maps.
+    Idempotent.
     """
-    if 'reports-cta-strip' in html:
+    # Strip old section if it got left behind from a previous overlay.
+    html = re.sub(
+        r'<!--\s*2026 REPORTS[^>]*-->\s*<section class="reports-cta-strip">.*?</section>\s*',
+        '', html, flags=re.DOTALL,
+    )
+
+    if 'reports-library' in html:
         return html
-    theory_marker = '<!-- THEORY MAPS - four compact reference-page cards -->'
-    if theory_marker not in html:
-        return html
-    insertion = HOMEPAGE_CSS + _home_cta_strip() + "\n"
-    return html.replace(theory_marker, insertion + theory_marker, 1)
+
+    insertion = HOMEPAGE_CSS + _home_library_section() + "\n"
+    # Preferred: right after the FLASH BANNER section ends, so visitors
+    # hit it immediately after the hero. Falls back to older anchors.
+    for anchor in (
+        '<!-- WHAT WE DO - service cards on a background video (portrait on mobile, landscape on desktop) -->',
+        '<!-- THEORY MAPS - four compact reference-page cards -->',
+    ):
+        if anchor in html:
+            return html.replace(anchor, insertion + anchor, 1)
+    return html
 
 
 # ─────────────────────────────────────────────────────── 2. EXPERTISE ──

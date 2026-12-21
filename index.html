@@ -155,6 +155,133 @@
   <span class="flash-cue" aria-hidden="true">→</span>
 </a>
 
+<link rel="stylesheet" href="/assets/report-flipbook.css?v=1">
+<style>
+  .report-download-banner{background:var(--prg,#111110);color:#fff;padding:32px 0;margin:28px 0;}
+  .report-download-banner .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;}
+  @media (max-width:720px){.report-download-banner .wrap{grid-template-columns:1fr;text-align:left;}}
+  .report-download-banner__thumb{background:rgba(0,0,0,0.3);padding:10px;}
+  .report-download-banner__thumb img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.35);}
+  .report-download-banner__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.75);font-weight:700;}
+  .report-download-banner__text h3{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:24px;line-height:1.15;margin:4px 0 6px;font-weight:600;}
+  .report-download-banner__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.5;margin:0;color:rgba(255,255,255,0.8);}
+  .report-download-banner .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:12px 22px;text-decoration:none;letter-spacing:0.02em;white-space:nowrap;}
+  .report-download-banner .cta:hover{background:#C99531;}
+</style>
+
+<!-- 2026 REPORTS — library-style horizontal scroll (prominent, top of page) -->
+<section class="reports-library" id="library-2026">
+  <div class="wrap">
+    <div class="reports-library__head">
+      <div>
+        <p class="eyebrow">The Lab Library · 2026</p>
+        <h2>Six reports, scroll through, pick one.</h2>
+        <p class="intro">The Transitions Lab 2026 Reports — the year's scoreboard across six programmes, written in plain English, every number sourced. Flip through the covers, open a report, leave your email, keep the PDF.</p>
+      </div>
+      <a href="/reports" class="reports-library__cta">Open the library &rarr;</a>
+    </div>
+    <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
+        <a class="library-card" href="/report-industry" style="--prg:#1F3A60;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 01</span>
+            <span class="library-card__pages">38 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-01-industry.png" alt="Industry & Materials cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">Industry & Materials</h3>
+            <p class="library-card__deck">The 2026 picture across critical raw materials, circular industry and the workforce capability behind every plant.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+        <a class="library-card" href="/report-e-mobility" style="--prg:#B4552F;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 02</span>
+            <span class="library-card__pages">38 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-02-e-mobility.png" alt="E-Mobility & Transport Infrastructure cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">E-Mobility & Transport Infrastructure</h3>
+            <p class="library-card__deck">The 2026 picture across two- and three-wheelers, cars, buses and freight — and the credit architecture behind every switch.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+        <a class="library-card" href="/report-energy-water" style="--prg:#1D473A;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 03</span>
+            <span class="library-card__pages">41 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-03-energy-water.png" alt="Energy & Water Systems cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">Energy & Water Systems</h3>
+            <p class="library-card__deck">The 2026 picture across mini-grids, renewables, water supply and the vendors who deliver what the grid cannot.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+        <a class="library-card" href="/report-agriculture" style="--prg:#C99531;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 04</span>
+            <span class="library-card__pages">35 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-04-agriculture.png" alt="Agriculture & Ecosystems cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">Agriculture & Ecosystems</h3>
+            <p class="library-card__deck">The 2026 picture across waste-to-value, on-farm technology adoption, coastal monitoring and the verification systems that make outcomes payable.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+        <a class="library-card" href="/report-ai-digital" style="--prg:#4A1F58;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 05</span>
+            <span class="library-card__pages">35 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-05-ai-digital.png" alt="AI & Digital Systems cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">AI & Digital Systems</h3>
+            <p class="library-card__deck">The 2026 picture across data centres, automation, skills displacement and the infrastructure that makes AI possible.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+        <a class="library-card" href="/report-finance" style="--prg:#255E6B;">
+          <div class="library-card__frame">
+            <span class="library-card__no">REPORT No. 06</span>
+            <span class="library-card__pages">35 PP</span>
+            <img src="/assets/papers/previews/transitions-lab-2026-report-06-finance.png" alt="Financial Inclusion cover" loading="lazy">
+          </div>
+          <div class="library-card__body">
+            <p class="library-card__kicker">2026 Report</p>
+            <h3 class="library-card__title">Financial Inclusion</h3>
+            <p class="library-card__deck">The 2026 picture across asset finance, default risk and the question of who gets included and who still does not.</p>
+            <p class="library-card__foot">
+              <span>Get the PDF &rarr;</span>
+              <span class="type">PDF · OPEN ACCESS</span>
+            </p>
+          </div>
+        </a>
+    </div>
+    <p class="reports-library__hint">← scroll · swipe →</p>
+  </div>
+</section>
+
 <!-- WHAT WE DO - service cards on a background video (portrait on mobile, landscape on desktop) -->
 <section class="section-paper what-we-do-section has-video">
   <video class="section-video section-video-mobile" autoplay muted loop playsinline preload="auto" aria-hidden="true">
@@ -738,55 +865,6 @@
       <a class="insight-tail-link insight-tail-link--mobile-only" href="/articles">Read all articles &rarr;</a>
     </div>
     <p style="text-align:center;margin-top:48px;"><a href="/articles" class="btn btn-ghost">See all articles →</a></p>
-  </div>
-</section>
-
-<style>
-  .reports-cta-strip{background:#111110;color:#FAF8F2;}
-  .reports-cta-strip .wrap{max-width:1180px;margin:0 auto;padding:60px max(16px,env(safe-area-inset-left,0px));}
-  .reports-cta-strip__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr);gap:48px;align-items:center;}
-  @media (max-width:900px){.reports-cta-strip__grid{grid-template-columns:1fr;gap:32px;}}
-  .reports-cta-strip__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:#C99531;font-weight:700;}
-  .reports-cta-strip__text h2{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:clamp(28px,4vw,42px);line-height:1.06;margin:12px 0 18px;max-width:18ch;font-weight:500;}
-  .reports-cta-strip__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:16px;line-height:1.55;color:rgba(250,248,242,0.8);margin:0 0 22px;max-width:48ch;}
-  .reports-cta-strip__text .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:15px;padding:14px 24px;text-decoration:none;letter-spacing:0.02em;}
-  .reports-cta-strip__text .cta:hover{background:#C99531;}
-  .reports-cta-strip__gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;}
-  @media (max-width:600px){.reports-cta-strip__gallery{grid-template-columns:repeat(3,1fr);}}
-  .reports-cta-strip__gallery a{display:block;aspect-ratio:3/4;background:rgba(255,255,255,0.05);padding:6px;transition:transform .2s ease, background .2s ease;}
-  .reports-cta-strip__gallery a:hover{transform:translateY(-2px);background:rgba(255,255,255,0.08);}
-  .reports-cta-strip__gallery img{display:block;width:100%;height:100%;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.3);}
-  .report-download-banner{background:var(--prg,#111110);color:#fff;padding:32px 0;margin:28px 0;}
-  .report-download-banner .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;}
-  @media (max-width:720px){.report-download-banner .wrap{grid-template-columns:1fr;text-align:left;}}
-  .report-download-banner__thumb{background:rgba(0,0,0,0.3);padding:10px;}
-  .report-download-banner__thumb img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;box-shadow:0 4px 12px rgba(0,0,0,0.35);}
-  .report-download-banner__text .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.75);font-weight:700;}
-  .report-download-banner__text h3{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:24px;line-height:1.15;margin:4px 0 6px;font-weight:600;}
-  .report-download-banner__text p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.5;margin:0;color:rgba(255,255,255,0.8);}
-  .report-download-banner .cta{display:inline-flex;align-items:center;gap:10px;background:#FAF8F2;color:#111110;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:12px 22px;text-decoration:none;letter-spacing:0.02em;white-space:nowrap;}
-  .report-download-banner .cta:hover{background:#C99531;}
-</style>
-
-<!-- 2026 REPORTS — download CTA strip -->
-<section class="reports-cta-strip">
-  <div class="wrap">
-    <div class="reports-cta-strip__grid">
-      <div class="reports-cta-strip__text">
-        <p class="eyebrow">2026 Report Series</p>
-        <h2>Six programmes, six reports, free to download.</h2>
-        <p>The Transitions Lab 2026 Reports — the year's scoreboard across Industry, E-Mobility, Energy &amp; Water, Agriculture, AI &amp; Digital, Financial Inclusion. Open-access PDFs, every number sourced.</p>
-        <a href="/reports" class="cta">Browse all six reports &rarr;</a>
-      </div>
-      <div class="reports-cta-strip__gallery">
-        <a href="/report-industry" title="Industry & Materials" style="background:#1F3A60;"><img src="/assets/papers/previews/transitions-lab-2026-report-01-industry.png" alt="Industry & Materials — Report No. 01" loading="lazy"></a>
-        <a href="/report-e-mobility" title="E-Mobility & Transport Infrastructure" style="background:#B4552F;"><img src="/assets/papers/previews/transitions-lab-2026-report-02-e-mobility.png" alt="E-Mobility & Transport Infrastructure — Report No. 02" loading="lazy"></a>
-        <a href="/report-energy-water" title="Energy & Water Systems" style="background:#1D473A;"><img src="/assets/papers/previews/transitions-lab-2026-report-03-energy-water.png" alt="Energy & Water Systems — Report No. 03" loading="lazy"></a>
-        <a href="/report-agriculture" title="Agriculture & Ecosystems" style="background:#C99531;"><img src="/assets/papers/previews/transitions-lab-2026-report-04-agriculture.png" alt="Agriculture & Ecosystems — Report No. 04" loading="lazy"></a>
-        <a href="/report-ai-digital" title="AI & Digital Systems" style="background:#4A1F58;"><img src="/assets/papers/previews/transitions-lab-2026-report-05-ai-digital.png" alt="AI & Digital Systems — Report No. 05" loading="lazy"></a>
-        <a href="/report-finance" title="Financial Inclusion" style="background:#255E6B;"><img src="/assets/papers/previews/transitions-lab-2026-report-06-finance.png" alt="Financial Inclusion — Report No. 06" loading="lazy"></a>
-      </div>
-    </div>
   </div>
 </section>
 
