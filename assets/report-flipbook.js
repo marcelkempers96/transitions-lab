@@ -100,7 +100,70 @@
       startX = startY = null; moved = false;
     });
 
+    // Click/tap the current page to open a full-screen lightbox.
+    stage.addEventListener('click', function(e){
+      // Ignore drags.
+      if (moved) { moved = false; return; }
+      var img = pages[idx] && pages[idx].querySelector('img');
+      if (img) openLightbox(img.src, img.alt || '', idx, pages, function(newIdx){
+        idx = newIdx; render();
+      });
+    });
+
     render();
+  }
+
+  // Lightbox: enlarge the current flipbook page, let the viewer pinch-zoom
+  // the image itself even though the page body has user-scalable=no.
+  var LB = null;
+  function openLightbox(src, alt, startIdx, pages, syncIdx){
+    if (LB) closeLightbox();
+    var curIdx = startIdx;
+    LB = create('div', {'class':'report-lightbox', 'role':'dialog', 'aria-label':'Full-size preview'});
+    var inner = create('div', {'class':'report-lightbox__inner'});
+    var img = create('img', {'class':'report-lightbox__img', 'src':src, 'alt':alt});
+    var closeBtn = create('button', {type:'button','class':'report-lightbox__close','aria-label':'Close preview', html:'&times;'});
+    var prevBtn  = create('button', {type:'button','class':'report-lightbox__prev','aria-label':'Previous page', html:ARROW_L});
+    var nextBtn  = create('button', {type:'button','class':'report-lightbox__next','aria-label':'Next page', html:ARROW_R});
+    var hint     = create('p', {'class':'report-lightbox__hint', html:'Pinch or scroll to zoom. Tap × to close.'});
+    inner.appendChild(img);
+    LB.appendChild(inner);
+    LB.appendChild(closeBtn);
+    LB.appendChild(prevBtn);
+    LB.appendChild(nextBtn);
+    LB.appendChild(hint);
+    document.body.appendChild(LB);
+    document.body.classList.add('report-lightbox-open');
+
+    function show(i){
+      curIdx = Math.max(0, Math.min(pages.length-1, i));
+      var pimg = pages[curIdx].querySelector('img');
+      if (pimg) { img.src = pimg.src; img.alt = pimg.alt || ''; }
+      prevBtn.disabled = curIdx === 0;
+      nextBtn.disabled = curIdx === pages.length - 1;
+      if (syncIdx) syncIdx(curIdx);
+    }
+    show(curIdx);
+    prevBtn.addEventListener('click', function(e){e.stopPropagation(); show(curIdx-1);});
+    nextBtn.addEventListener('click', function(e){e.stopPropagation(); show(curIdx+1);});
+    closeBtn.addEventListener('click', closeLightbox);
+    LB.addEventListener('click', function(e){
+      if (e.target === LB || e.target === inner) closeLightbox();
+    });
+    document.addEventListener('keydown', onKey);
+    function onKey(e){
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') show(curIdx-1);
+      else if (e.key === 'ArrowRight') show(curIdx+1);
+    }
+    LB._onKey = onKey;
+  }
+  function closeLightbox(){
+    if (!LB) return;
+    document.removeEventListener('keydown', LB._onKey);
+    LB.remove();
+    document.body.classList.remove('report-lightbox-open');
+    LB = null;
   }
 
   function init(){

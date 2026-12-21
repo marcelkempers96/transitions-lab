@@ -23,6 +23,21 @@
   background:rgba(0,0,0,0.25);
   border-radius:2px;
   user-select:none;
+  cursor:zoom-in;
+  /* The body has user-scalable=no but we still let the viewer pinch
+     this specific element to zoom its image within. */
+  touch-action:pan-y pinch-zoom;
+}
+.report-flipbook__stage::after{
+  content:"Tap to enlarge";
+  position:absolute; bottom:10px; right:12px;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:10px; letter-spacing:0.14em; text-transform:uppercase;
+  color:rgba(255,255,255,0.85);
+  background:rgba(0,0,0,0.55);
+  padding:4px 8px; border-radius:999px;
+  pointer-events:none;
+  opacity:0.9;
 }
 .report-flipbook__track{
   display:flex;
@@ -85,6 +100,71 @@
   .report-flipbook{padding:16px 16px 14px;}
   .report-flipbook__hint{display:none;}
   .report-flipbook__nav button{width:36px;height:36px;}
+}
+
+/* Lightbox: full-screen enlarged view of the current flipbook page.
+   The body sets user-scalable=no at the viewport level, but this
+   image element uses touch-action:pinch-zoom so the viewer can still
+   pinch-zoom the preview itself. */
+body.report-lightbox-open{overflow:hidden;}
+.report-lightbox{
+  position:fixed; inset:0; z-index:9999;
+  background:rgba(14,14,13,0.94);
+  display:flex; align-items:center; justify-content:center;
+  padding:24px;
+  animation:report-lightbox-in .15s ease;
+}
+@keyframes report-lightbox-in{from{opacity:0;}to{opacity:1;}}
+.report-lightbox__inner{
+  position:relative;
+  max-width:100%; max-height:100%;
+  display:flex; align-items:center; justify-content:center;
+  overflow:auto;
+  touch-action:pinch-zoom;
+}
+.report-lightbox__img{
+  max-width:100%; max-height:calc(100vh - 100px);
+  width:auto; height:auto;
+  background:#fff;
+  box-shadow:0 24px 60px rgba(0,0,0,0.6);
+  touch-action:pinch-zoom;
+}
+.report-lightbox__close,
+.report-lightbox__prev,
+.report-lightbox__next{
+  position:absolute;
+  width:48px; height:48px; border-radius:50%;
+  border:1px solid rgba(255,255,255,0.25);
+  background:rgba(0,0,0,0.5); color:#FAF8F2;
+  cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center;
+  font-family:system-ui,sans-serif; font-size:24px; line-height:1;
+  transition:background .15s ease, transform .15s ease;
+}
+.report-lightbox__close{top:20px; right:20px;}
+.report-lightbox__prev{left:16px; top:50%; transform:translateY(-50%);}
+.report-lightbox__next{right:16px; top:50%; transform:translateY(-50%);}
+.report-lightbox__close:hover,
+.report-lightbox__prev:hover:not([disabled]),
+.report-lightbox__next:hover:not([disabled]){background:#C99531; color:#111110; border-color:#C99531;}
+.report-lightbox__prev[disabled],
+.report-lightbox__next[disabled]{opacity:0.3; cursor:default;}
+.report-lightbox__prev svg,
+.report-lightbox__next svg{width:20px; height:20px;}
+.report-lightbox__hint{
+  position:absolute; bottom:16px; left:50%; transform:translateX(-50%);
+  margin:0;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:11px; letter-spacing:0.14em; text-transform:uppercase;
+  color:rgba(255,255,255,0.55);
+  white-space:nowrap;
+}
+@media (max-width:520px){
+  .report-lightbox{padding:12px;}
+  .report-lightbox__close{top:12px; right:12px; width:40px; height:40px;}
+  .report-lightbox__prev{left:8px; width:40px; height:40px;}
+  .report-lightbox__next{right:8px; width:40px; height:40px;}
+  .report-lightbox__img{max-height:calc(100vh - 80px);}
 }
 
 /* Homepage library — horizontal scroll of the six 2026 Report covers.
