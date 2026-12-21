@@ -31,6 +31,8 @@ const URL_RE   = /^https?:\/\/[^\s]+$/i;
 // combined 2026 PM slugs are kept for applications already in flight.
 const ALLOWED_ROLES = new Set([
   'communications',
+  // 2027 generic programme manager (applicant picks focus programmes via the form)
+  'program-manager',
   // 2027 individual programme managers
   'program-manager-energy-systems',
   'program-manager-wash',
@@ -100,6 +102,28 @@ export async function onRequestPost({ request, env }){
         .filter(x => ALLOWED_FOCUS.has(x))))
       .slice(0, 2)
     : [];
+  // CV file upload: {name, type, size, dataBase64}. Validated and, where
+  // present, written to data/applicant-cvs/ via the same GitHub API. The
+  // final path is recorded on the application row (cvFilePath) so admin
+  // can link straight to it.
+  const cvFile = (body && body.cvFile && typeof body.cvFile === 'object') ? body.cvFile : null;
+  const ALLOWED_CV_TYPES = new Set([
+    'application/pdf',
+    'application/msword',
+    'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  ]);
+  if (cvFile){
+    if (typeof cvFile.dataBase64 !== 'string' || !cvFile.dataBase64){
+      return json(400, { error: 'CV file could not be read.' }, CORS);
+    }
+    const approxBytes = Math.ceil(cvFile.dataBase64.length * 0.75);
+    if (approxBytes > 5 * 1024 * 1024){
+      return json(400, { error: 'CV file must be 5 MB or smaller.' }, CORS);
+    }
+    if (cvFile.type && !ALLOWED_CV_TYPES.has(cvFile.type)){
+      return json(400, { error: 'CV file must be a PDF, DOC or DOCX.' }, CORS);
+    }
+  }
 
   if (!name)  return json(400, { error: 'Please tell us your name.' }, CORS);
   if (!email || email.length > 254 || !EMAIL_RE.test(email)){
@@ -144,12 +168,44 @@ export async function onRequestPost({ request, env }){
     return json(200, { ok: true, already: true }, CORS);
   }
 
+  // Upload the CV file first (if any) so its path can be stored on the
+  // application row. Filename: data/applicant-cvs/<timestamp>-<email>.<ext>.
+  let cvFilePath = null;
+  if (cvFile){
+    const safeEmail = email.replace(/[^a-z0-9._-]+/gi, '_').slice(0, 64);
+    const ext = (cvFile.type === 'application/pdf')
+      ? 'pdf'
+      : (cvFile.type === 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' ? 'docx' : 'doc');
+    const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+    cvFilePath = `data/applicant-cvs/${stamp}-${safeEmail}.${ext}`;
+    const upload = {
+      message: `join cv: ${email}`,
+      content: cvFile.dataBase64,
+      branch: BRANCH,
+      committer: { name: 'Transitions Lab join', email: 'marcel@transitionslab.org' },
+    };
+    try {
+      const u = await fetch(`${GH_API}/repos/${REPO}/contents/${cvFilePath}`, {
+        method: 'PUT',
+        headers: Object.assign({}, headers, { 'Content-Type': 'application/json' }),
+        body: JSON.stringify(upload),
+      });
+      if (!u.ok){
+        const txt = await u.text();
+        return json(502, { error: 'CV upload failed', detail: txt.slice(0, 200) }, CORS);
+      }
+    } catch(_){
+      return json(502, { error: 'CV upload unreachable' }, CORS);
+    }
+  }
+
   current.push({
     name, email, role,
     cvUrl:    cvUrl    || null,
     linkedin: linkedin || null,
     message:  message  || null,
     focusAreas: focusAreas.length ? focusAreas : null,
+    cvFilePath: cvFilePath,
     at: new Date().toISOString(),
   });
 

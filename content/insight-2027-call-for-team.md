@@ -15,13 +15,19 @@
 
 The 2026 reports are built around six programmes. The research we did over the year showed us where those programmes are too tight and where they are hiding a question. For 2027 we are restructuring and opening three new seats.
 
+### 1. Energy and Water split into two programmes
+
 **Energy becomes its own programme.** For 2026 we studied Energy and Water together because the infrastructure, the finance and the vendors overlap. They do, but every time we wrote about mini-grids, generation mix or capacity factors we lost the water side of the story, and every time we wrote about water we lost the generation side. Energy in 2027 is grids, generation mix, mini-grids, storage, the demand side (data centres, industry, cooling) and the planning question around all of them.
 
 **Water becomes Water and Sanitation Transitions.** The World Toilet Organization calls it bluntly: 3.4 billion people lack safely-managed sanitation and the engineering, financing and delivery of that system is a research field of its own, not an annex to an energy chapter. WASH Transitions covers drinking water supply, wastewater, faecal-sludge management, hygiene behaviour change, menstrual health, utility finance and the political economy of who gets connected. A toilet is a technology. Who gets one is a research question. We will study it as one.
 
-**Financial Inclusion becomes Gender, Migration and Financial Inclusion.** Our 2026 finance work kept running into the same two patterns: who the account reaches and who the credit reaches are two different stories, and both are shaped by gender and by migration status. Shrinking the programme to accounts alone hid the point. The new programme carries the finance work, and adds the migration-and-remittance system (which is the single biggest flow of money into a lot of the economies we study) and the gendered question of who can actually use an account once they have one.
+### 2. Financial Inclusion becomes Gender, Migration and Financial Inclusion
 
-**Healthcare Transitions is a new programme.** A health system is a technology adoption question at every level: diagnostics, medical devices, hospital information systems, cold-chain logistics, task-shifting, frugal innovation, universal health coverage financing. The twenty years of work on vaccines, telemedicine and point-of-care diagnostics have produced hundreds of pilots and only a few programmes that scaled. That gap is the research. We will study it the way we study every other programme: the adoption, the money, the staff, the user and who is left out.
+Our 2026 finance work kept running into the same two patterns: who the account reaches and who the credit reaches are two different stories, and both are shaped by gender and by migration status. Shrinking the programme to accounts alone hid the point. The new programme carries the finance work, and adds the migration-and-remittance system (which is the single biggest flow of money into a lot of the economies we study) and the gendered question of who can actually use an account once they have one.
+
+### 3. Healthcare Transitions, a new programme
+
+A health system is a technology adoption question at every level: diagnostics, medical devices, hospital information systems, cold-chain logistics, task-shifting, frugal innovation, universal health coverage financing. The twenty years of work on vaccines, telemedicine and point-of-care diagnostics have produced hundreds of pilots and only a few programmes that scaled. That gap is the research. We will study it the way we study every other programme: the adoption, the money, the staff, the user and who is left out.
 
 ---
 

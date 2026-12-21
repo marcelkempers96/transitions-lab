@@ -55,8 +55,8 @@
   .join-section--open .role-card{background:#1A1A17;border-color:rgba(255,255,255,0.1);color:#FAF8F2;}
   .join-section--open .role-card__deck{color:rgba(250,248,242,0.75);}
   .join-section--open .role-card__count{color:rgba(250,248,242,0.6);border-color:rgba(255,255,255,0.15);}
-  .join-section--open .role-card__cta{background:#FAF8F2;color:#111110;}
-  .join-section--open .role-card__cta:hover{background:var(--prg,#C99531);color:#111110;}
+  .join-section--open .role-card__cta{background:var(--prg,#111110);color:#FAF8F2;}
+  .join-section--open .role-card__cta:hover{background:#111110;color:#FAF8F2;}
 
   /* Form modal */
   .join-modal{position:fixed;inset:0;z-index:9999;background:rgba(14,14,13,0.75);display:none;align-items:center;justify-content:center;padding:24px;overflow-y:auto;}
@@ -118,8 +118,8 @@
 <section class="join-section">
   <div class="wrap">
     <div class="join-section__head">
-      <h2>Core roles · four hires</h2>
-      <span class="kicker">Full or part time · remote-first</span>
+      <h2>Core roles</h2>
+      <span class="kicker">Volunteer &middot; 4&ndash;8 hours a week &middot; unpaid &middot; remote</span>
     </div>
 
     <div class="join-grid">
@@ -138,113 +138,32 @@
         </div>
         <p class="role-card__kicker">Communications</p>
         <h3 class="role-card__title">Communications lead</h3>
-        <span class="role-card__count">Hiring 1</span>
+        <span class="role-card__count">Volunteer &middot; 4&ndash;8 h/week</span>
         <p class="role-card__deck">Own how the Lab shows up in writing — newsletters, LinkedIn, the report series, partner updates. You'll work with the research team to turn field findings into pieces people read and share.</p>
         <button type="button" class="role-card__cta" data-role="communications" data-title="Communications lead" data-colour="#B4552F">Apply &rarr;</button>
       </article>
 
-      <!-- PM: ENERGY SYSTEMS -->
+      <!-- PROGRAMME MANAGER (applicant picks their two programmes via the focus picker) -->
       <article class="role-card" style="--prg:#1D473A;">
         <div class="role-card__illo" aria-hidden="true">
-          <!-- Sun + transmission tower -->
+          <!-- Eight small circles for the eight 2027 programmes -->
           <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="24" cy="20" r="7"/>
-            <path d="M24 7v4M24 29v4M37 20h-4M15 20h-4M33.3 10.7l-2.8 2.8M17.5 26.5l-2.8 2.8M33.3 29.3l-2.8-2.8M17.5 13.5l-2.8-2.8"/>
-            <path d="M74 70V30l12-8 12 8v40"/>
-            <path d="M68 70h36"/>
-            <path d="M74 44h24M74 58h24M80 30l12 16M98 30L86 46"/>
+            <circle cx="20" cy="24" r="8"/>
+            <circle cx="40" cy="24" r="8"/>
+            <circle cx="60" cy="24" r="8"/>
+            <circle cx="80" cy="24" r="8"/>
+            <circle cx="100" cy="24" r="8"/>
+            <circle cx="30" cy="54" r="8"/>
+            <circle cx="60" cy="54" r="8"/>
+            <circle cx="90" cy="54" r="8"/>
             <path d="M8 70h104"/>
           </svg>
         </div>
-        <p class="role-card__kicker">Programme Manager · New 2027</p>
-        <h3 class="role-card__title">Programme Manager · Energy Systems</h3>
-        <span class="role-card__count">Hiring 1 · 2027 Report</span>
-        <p class="role-card__deck">Take over the energy side of the 2026 Energy &amp; Water work. Grids, generation mix, storage, demand from data centres and industry. Build the 2027 research plan and run the 2027 Energy Report.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-energy-systems" data-title="Programme Manager · Energy Systems" data-colour="#1D473A">Apply &rarr;</button>
-      </article>
-
-      <!-- PM: WATER & SANITATION (WASH) -->
-      <article class="role-card" style="--prg:#2C5491;">
-        <div class="role-card__illo" aria-hidden="true">
-          <!-- Droplet + tap + toilet silhouette -->
-          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M28 18c10 14 10 22 0 28s-16-2-10-14c2-4 6-10 10-14Z"/>
-            <path d="M58 32h12v4h-4v6l-4 4h10"/>
-            <path d="M82 70V42h16v8c0 6-4 10-8 10"/>
-            <path d="M82 50h16"/>
-            <path d="M8 70h104"/>
-            <path d="M14 66c3-4 6-4 9 0"/>
-          </svg>
-        </div>
-        <p class="role-card__kicker">Programme Manager · New 2027</p>
-        <h3 class="role-card__title">Programme Manager · Water &amp; Sanitation (WASH Transitions)</h3>
-        <span class="role-card__count">Hiring 1 · New programme</span>
-        <p class="role-card__deck">Stand up a new programme. Drinking water, wastewater, faecal-sludge management, hygiene behaviour change, utility finance, menstrual health. First six months is structure: question library, partner map, 2027 report outline.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-wash" data-title="Programme Manager · Water &amp; Sanitation (WASH Transitions)" data-colour="#2C5491">Apply &rarr;</button>
-      </article>
-
-      <!-- PM: GENDER, MIGRATION & FINANCIAL INCLUSION -->
-      <article class="role-card" style="--prg:#255E6B;">
-        <div class="role-card__illo" aria-hidden="true">
-          <!-- People + arrows + coin -->
-          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="22" cy="24" r="7"/>
-            <path d="M12 60c2-10 8-14 14-14"/>
-            <circle cx="42" cy="24" r="7"/>
-            <path d="M32 60c2-10 8-14 14-14"/>
-            <path d="M58 38h26M78 32l6 6-6 6"/>
-            <circle cx="96" cy="38" r="12"/>
-            <path d="M92 38h8M96 32v12"/>
-            <path d="M8 70h104"/>
-          </svg>
-        </div>
-        <p class="role-card__kicker">Programme Manager · Renamed 2027</p>
-        <h3 class="role-card__title">Programme Manager · Gender, Migration &amp; Financial Inclusion</h3>
-        <span class="role-card__count">Hiring 1 · 2027 Report</span>
-        <p class="role-card__deck">Carry the 2026 finance work forward and broaden it. Accounts, credit, remittances, the gender gap in account use, migration and the money that follows it. Prior work in inclusive finance, feminist economics or migration research is directly relevant.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-gender-migration-finance" data-title="Programme Manager · Gender, Migration &amp; Financial Inclusion" data-colour="#255E6B">Apply &rarr;</button>
-      </article>
-
-      <!-- PM: HEALTHCARE TRANSITIONS -->
-      <article class="role-card" style="--prg:#B4552F;">
-        <div class="role-card__illo" aria-hidden="true">
-          <!-- Stethoscope + heart pulse -->
-          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="22" cy="14" r="4"/>
-            <circle cx="42" cy="14" r="4"/>
-            <path d="M22 18c0 10 0 18 10 18s10-8 10-18"/>
-            <path d="M32 36v16"/>
-            <circle cx="32" cy="58" r="8"/>
-            <path d="M28 58h8M32 54v8"/>
-            <path d="M58 40h8l4-10 6 20 4-10h22"/>
-            <path d="M8 70h104"/>
-          </svg>
-        </div>
-        <p class="role-card__kicker">Programme Manager · New 2027</p>
-        <h3 class="role-card__title">Programme Manager · Healthcare Transitions</h3>
-        <span class="role-card__count">Hiring 1 · New programme</span>
-        <p class="role-card__deck">Stand up a new programme. Diagnostics, medical devices, hospital information systems, cold chain, task-shifting, frugal innovation, universal health coverage. First six months is structure: question library, technology map, 2027 report outline.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-healthcare" data-title="Programme Manager · Healthcare Transitions" data-colour="#B4552F">Apply &rarr;</button>
-      </article>
-
-      <!-- PM: EXISTING PROGRAMMES (Industry, E-Mobility, Agriculture, AI & Digital) -->
-      <article class="role-card" style="--prg:#4A1F58;">
-        <div class="role-card__illo" aria-hidden="true">
-          <!-- Four circles for the four existing programmes -->
-          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="30" cy="30" r="14"/>
-            <circle cx="60" cy="30" r="14"/>
-            <circle cx="90" cy="30" r="14"/>
-            <circle cx="45" cy="56" r="14"/>
-            <circle cx="75" cy="56" r="14"/>
-            <path d="M8 70h104"/>
-          </svg>
-        </div>
-        <p class="role-card__kicker">Programme Manager · Existing</p>
-        <h3 class="role-card__title">Programme Manager · Industry, E-Mobility, Agriculture, AI &amp; Digital</h3>
-        <span class="role-card__count">Open · 4 programmes</span>
-        <p class="role-card__deck">Open applications for the four existing programmes, alongside the researchers and partners already running each. Pick the two below that fit you best.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-existing" data-title="Programme Manager · Existing programmes" data-colour="#4A1F58">Apply &rarr;</button>
+        <p class="role-card__kicker">Programme Manager</p>
+        <h3 class="role-card__title">Programme Manager &middot; pick your two programmes</h3>
+        <span class="role-card__count">Volunteer &middot; 4&ndash;8 h/week &middot; 8 programmes</span>
+        <p class="role-card__deck">Run the research for two of the eight 2027 programmes. Shape the research agenda, line up field partners, keep the 2027 report cycle on time. You pick which two programmes you want to focus on inside the form - the new ones (Healthcare, Energy, WASH, Gender/Migration/Finance) and the existing four (Industry, E-Mobility, Agriculture, AI &amp; Digital) are all open.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager" data-title="Programme Manager · pick your two programmes" data-colour="#1D473A">Apply &rarr;</button>
       </article>
 
     </div>
@@ -255,7 +174,7 @@
   <div class="wrap">
     <div class="join-section__head">
       <h2>Open call · join the network</h2>
-      <span class="kicker">Project-based · global · paid where funded</span>
+      <span class="kicker">Volunteer &middot; 4&ndash;8 hours a week &middot; unpaid &middot; remote</span>
     </div>
 
     <div class="join-grid">
@@ -404,6 +323,11 @@
           <input type="url" id="joinFormCv" name="cvUrl" placeholder="https://…">
         </div>
         <div>
+          <label for="joinFormCvFile">Or upload a CV file <span style="text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400">(PDF, DOC, DOCX &middot; up to 5 MB &middot; optional)</span></label>
+          <input type="file" id="joinFormCvFile" name="cvFile" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+          <p class="join-form__hint" id="joinFormCvFileHint">Attach the file directly, or paste a link above - either is fine.</p>
+        </div>
+        <div>
           <label>Focus programmes for 2027 <span style="text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400">(pick up to 2 - everyone on the research side chooses)</span></label>
           <div class="join-form__focus" id="joinFormFocusWrap" role="group" aria-label="Pick up to two programmes to focus on in 2027">
             <label class="focus-opt"><input type="checkbox" name="focus" value="industry"><span>01 · Industry &amp; Materials</span></label>
@@ -508,6 +432,29 @@
     focusWrap.addEventListener('change', syncFocusLimit);
   }
 
+  // Read an uploaded file into base64; resolves with null when none.
+  function readCvFile(){
+    return new Promise(function(resolve, reject){
+      var input = document.getElementById('joinFormCvFile');
+      if (!input || !input.files || !input.files[0]) return resolve(null);
+      var f = input.files[0];
+      if (f.size > 5 * 1024 * 1024) return reject(new Error('CV file must be 5 MB or smaller.'));
+      var r = new FileReader();
+      r.onerror = function(){ reject(new Error('Could not read the CV file.')); };
+      r.onload = function(){
+        var s = String(r.result || '');
+        var i = s.indexOf(',');
+        resolve({
+          name: f.name.slice(0, 200),
+          type: f.type || 'application/octet-stream',
+          size: f.size,
+          dataBase64: i >= 0 ? s.slice(i + 1) : '',
+        });
+      };
+      r.readAsDataURL(f);
+    });
+  }
+
   form.addEventListener('submit', function(e){
     e.preventDefault();
     err.classList.remove('is-shown');
@@ -517,39 +464,42 @@
         focusAreas.push(b.value);
       });
     }
-    var data = {
-      name:     (document.getElementById('joinFormName').value || '').trim(),
-      email:    (document.getElementById('joinFormEmail').value || '').trim(),
-      role:     roleInput.value,
-      linkedin: (document.getElementById('joinFormLinkedin').value || '').trim(),
-      cvUrl:    (document.getElementById('joinFormCv').value || '').trim(),
-      message:  (document.getElementById('joinFormMessage').value || '').trim(),
-      focusAreas: focusAreas,
-    };
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending…';
 
-    fetch('/api/join', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(data),
-    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); })
-      .then(function(res){
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Send application';
-        if (!res.ok || res.body.error){
-          err.textContent = (res.body && res.body.error) || 'Something went wrong. Try again?';
-          err.classList.add('is-shown');
-          return;
-        }
-        form.style.display = 'none';
-        ok.classList.add('is-shown');
-      }).catch(function(){
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Send application';
-        err.textContent = 'Network error. Try again in a moment.';
+    readCvFile().then(function(cvFile){
+      var data = {
+        name:     (document.getElementById('joinFormName').value || '').trim(),
+        email:    (document.getElementById('joinFormEmail').value || '').trim(),
+        role:     roleInput.value,
+        linkedin: (document.getElementById('joinFormLinkedin').value || '').trim(),
+        cvUrl:    (document.getElementById('joinFormCv').value || '').trim(),
+        message:  (document.getElementById('joinFormMessage').value || '').trim(),
+        focusAreas: focusAreas,
+        cvFile:   cvFile,
+      };
+
+      return fetch('/api/join', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); });
+    }).then(function(res){
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send application';
+      if (!res || !res.ok || (res.body && res.body.error)){
+        err.textContent = (res && res.body && res.body.error) || 'Something went wrong. Try again?';
         err.classList.add('is-shown');
-      });
+        return;
+      }
+      form.style.display = 'none';
+      ok.classList.add('is-shown');
+    }).catch(function(e){
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send application';
+      err.textContent = (e && e.message) || 'Network error. Try again in a moment.';
+      err.classList.add('is-shown');
+    });
   });
 })();
 </script>

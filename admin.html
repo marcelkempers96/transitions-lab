@@ -396,9 +396,15 @@
 
   var JOIN_ROLES = {
     'communications':                           {label:'Communications lead',                   colour:'#B4552F'},
-    'program-manager-energy-water':             {label:'PM · Energy & Water',                   colour:'#1D473A'},
-    'program-manager-emobility-agriculture':    {label:'PM · E-Mobility & Agriculture',         colour:'#C99531'},
-    'program-manager-industry-healthcare':      {label:'PM · Industry & Healthcare',            colour:'#1F3A60'},
+    'program-manager':                          {label:'Programme Manager (pick 2)',            colour:'#1D473A'},
+    'program-manager-energy-systems':           {label:'PM · Energy Systems',                   colour:'#1D473A'},
+    'program-manager-wash':                     {label:'PM · WASH Transitions',                 colour:'#2C5491'},
+    'program-manager-gender-migration-finance': {label:'PM · Gender, Migration & Finance',      colour:'#255E6B'},
+    'program-manager-healthcare':               {label:'PM · Healthcare Transitions',           colour:'#B4552F'},
+    'program-manager-existing':                 {label:'PM · Existing programmes',              colour:'#4A1F58'},
+    'program-manager-energy-water':             {label:'PM · Energy & Water (2026)',            colour:'#1D473A'},
+    'program-manager-emobility-agriculture':    {label:'PM · E-Mobility & Agriculture (2026)',  colour:'#C99531'},
+    'program-manager-industry-healthcare':      {label:'PM · Industry & Healthcare (2026)',     colour:'#1F3A60'},
     'volunteer':                                {label:'Volunteer',                             colour:'#4A1F58'},
     'outreach':                                 {label:'Outreach',                              colour:'#255E6B'},
     'data-analysis':                            {label:'Data analysis',                         colour:'#C99531'},
@@ -406,6 +412,16 @@
     'editor':                                   {label:'Editor',                                colour:'#B4552F'},
     'publisher':                                {label:'Publishing',                            colour:'#4A1F58'},
     'other':                                    {label:'Other / general interest',              colour:'#255E6B'},
+  };
+  var FOCUS_LABELS = {
+    'industry':'01 Industry & Materials',
+    'e-mobility':'02 E-Mobility & Transport',
+    'healthcare':'03 Healthcare Transitions',
+    'energy':'04 Energy Systems',
+    'wash':'05 Water & Sanitation (WASH)',
+    'agriculture':'06 Agriculture & Ecosystems',
+    'ai-digital':'07 AI & Digital Systems',
+    'gender-migration-finance':'08 Gender, Migration & Financial Inclusion',
   };
 
   var REPORT_SLUGS = {
@@ -882,23 +898,34 @@
       el.appsListSub.textContent = '0 total';
       return;
     }
-    var rh = '<table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Links</th><th>Message</th><th>When</th></tr></thead><tbody>';
+    var rh = '<table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Focus</th><th>Links</th><th>Message</th><th>When</th></tr></thead><tbody>';
     for (var r2 = 0; r2 < apps.length; r2++){
       var a = apps[r2] || {};
       var when = a.at ? new Date(a.at).toLocaleString() : '';
       var mm = JOIN_ROLES[a.role] || {label:a.role, colour:'#999'};
       var linksHtml = '';
-      if (a.cvUrl)    linksHtml += '<a href="'+esc(a.cvUrl)+'" target="_blank" rel="noopener">CV</a>';
-      if (a.linkedin){ if (linksHtml) linksHtml += ' · '; linksHtml += '<a href="'+esc(a.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>'; }
+      if (a.cvFilePath) linksHtml += '<a href="https://github.com/marcelkempers96/transitions-lab/raw/main/'+esc(a.cvFilePath)+'" target="_blank" rel="noopener">CV file</a>';
+      if (a.cvUrl){ if (linksHtml) linksHtml += ' &middot; '; linksHtml += '<a href="'+esc(a.cvUrl)+'" target="_blank" rel="noopener">CV link</a>'; }
+      if (a.linkedin){ if (linksHtml) linksHtml += ' &middot; '; linksHtml += '<a href="'+esc(a.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>'; }
       if (!linksHtml) linksHtml = '<span style="color:var(--mute)">—</span>';
+      var focusHtml = '';
+      if (Array.isArray(a.focusAreas) && a.focusAreas.length){
+        for (var fi = 0; fi < a.focusAreas.length; fi++){
+          var fv = a.focusAreas[fi];
+          focusHtml += '<div style="font-size:12px;line-height:1.35">'+esc(FOCUS_LABELS[fv] || fv)+'</div>';
+        }
+      } else {
+        focusHtml = '<span style="color:var(--mute)">—</span>';
+      }
       var msg = esc(a.message || '').replace(/\n/g,'<br>');
       if (msg.length > 400) msg = msg.slice(0,400) + '…';
       rh += '<tr>'
          + '<td>'+esc(a.name || '')+'</td>'
          + '<td>'+esc(a.email || '')+'</td>'
          + '<td><span style="display:inline-block;width:8px;height:8px;background:'+mm.colour+';margin-right:6px;"></span>'+esc(mm.label)+'</td>'
+         + '<td>'+focusHtml+'</td>'
          + '<td>'+linksHtml+'</td>'
-         + '<td style="max-width:360px;font-size:13px;line-height:1.45;color:#3C3832">'+msg+'</td>'
+         + '<td style="max-width:320px;font-size:13px;line-height:1.45;color:#3C3832">'+msg+'</td>'
          + '<td style="white-space:nowrap">'+esc(when)+'</td>'
          + '</tr>';
     }
