@@ -71,10 +71,11 @@ wm.world_pair(dict(values=net, bins=[0, 25, 50, 75, 90, 100], colours=BLUES, tit
 
 co2 = rc.owid_co2()
 c24 = co2[(co2.year == 2024) & co2.iso_code.notna() & ~co2.iso_code.astype(str).str.startswith('OWID')]
-luc = dict(zip(c24.iso_code, c24.land_use_change_co2_per_capita))
+c25 = co2[(co2.year == 2025) & co2.iso_code.notna() & ~co2.iso_code.astype(str).str.startswith('OWID')]
+luc = dict(zip(c25.iso_code, c25.land_use_change_co2_per_capita))
 meth = dict(zip(c24.iso_code, c24.methane_per_capita))
 wm.world_pair(dict(values=luc, bins=[-5, 0, 0.5, 1, 3, 100], colours=['#86B09A', '#E4E2DC', '#E8B9A2', '#D58A6A', '#7A3218'],
-                   title='TONNES OF CO2 PER PERSON, 2024', fmt=lambda b: f'{b:g}' if b < 100 else '', heading='CO2 from land-use change'),
+                   title='TONNES OF CO2 PER PERSON, 2025', fmt=lambda b: f'{b:g}' if b < 100 else '', heading='CO2 from land-use change'),
               dict(values=meth, bins=[0, 0.5, 1, 2, 4, 100], colours=SUNS, title='TONNES OF CO2-EQUIVALENT PER PERSON, 2024',
                    fmt=lambda b: f'{b:g}' if b < 100 else '', heading='Methane emissions, all sources'),
               F('fig-world-land-methane'), highlight=HL)

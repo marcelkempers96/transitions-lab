@@ -24,6 +24,7 @@ CHN,2021,1.205,China
 CHN,2022,1.22,China
 CHN,2023,1.32,China
 CHN,2024,1.331,China
+CHN,2025,1.367,China
 IND,2000,0.271,India
 IND,2001,0.265,India
 IND,2002,0.261,India
@@ -49,6 +50,7 @@ IND,2021,0.438,India
 IND,2022,0.474,India
 IND,2023,0.491,India
 IND,2024,0.504,India
+IND,2025,0.495,India
 IDN,2000,0.734,Indonesia
 IDN,2001,0.769,Indonesia
 IDN,2002,0.721,Indonesia
@@ -74,6 +76,7 @@ IDN,2021,0.769,Indonesia
 IDN,2022,0.835,Indonesia
 IDN,2023,0.796,Indonesia
 IDN,2024,0.809,Indonesia
+IDN,2025,0.817,Indonesia
 PHL,2000,0.64,Philippines
 PHL,2001,0.615,Philippines
 PHL,2002,0.567,Philippines
@@ -99,6 +102,7 @@ PHL,2021,0.448,Philippines
 PHL,2022,0.508,Philippines
 PHL,2023,0.496,Philippines
 PHL,2024,0.515,Philippines
+PHL,2025,0.522,Philippines
 THA,2000,1.259,Thailand
 THA,2001,1.181,Thailand
 THA,2002,1.228,Thailand
@@ -124,6 +128,7 @@ THA,2021,1.268,Thailand
 THA,2022,1.475,Thailand
 THA,2023,1.455,Thailand
 THA,2024,1.47,Thailand
+THA,2025,1.461,Thailand
 VNM,2000,0.302,Vietnam
 VNM,2001,0.331,Vietnam
 VNM,2002,0.366,Vietnam
@@ -149,3 +154,4 @@ VNM,2021,0.662,Vietnam
 VNM,2022,0.742,Vietnam
 VNM,2023,0.783,Vietnam
 VNM,2024,0.84,Vietnam
+VNM,2025,0.866,Vietnam

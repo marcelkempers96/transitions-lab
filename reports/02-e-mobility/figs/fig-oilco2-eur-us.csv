@@ -1,15 +1,15 @@
 iso3,value,country,region
-NLD,2.258,Netherlands,Europe & Central Asia
-POL,2.365,Poland,Europe & Central Asia
-GBR,2.407,United Kingdom,Europe & Central Asia
-FRA,2.554,France,Europe & Central Asia
-ITA,2.562,Italy,Europe & Central Asia
-CHE,2.668,Switzerland,Europe & Central Asia
-ESP,2.726,Spain,Europe & Central Asia
-DEU,2.774,Germany,Europe & Central Asia
-SWE,2.81,Sweden,Europe & Central Asia
-FIN,3.312,Finland,Europe & Central Asia
-DNK,3.387,Denmark,Europe & Central Asia
-NOR,3.577,Norway,Europe & Central Asia
-CAN,5.934,Canada,North America
-USA,6.366,United States,North America
+NLD,2.211,Netherlands,Europe & Central Asia
+GBR,2.464,United Kingdom,Europe & Central Asia
+POL,2.466,Poland,Europe & Central Asia
+ITA,2.468,Italy,Europe & Central Asia
+FRA,2.51,France,Europe & Central Asia
+CHE,2.649,Switzerland,Europe & Central Asia
+ESP,2.731,Spain,Europe & Central Asia
+DEU,2.792,Germany,Europe & Central Asia
+SWE,2.811,Sweden,Europe & Central Asia
+DNK,3.12,Denmark,Europe & Central Asia
+FIN,3.294,Finland,Europe & Central Asia
+NOR,3.519,Norway,Europe & Central Asia
+CAN,5.933,Canada,North America
+USA,6.5,United States,North America

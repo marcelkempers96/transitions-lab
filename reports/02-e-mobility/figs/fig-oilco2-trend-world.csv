@@ -24,6 +24,7 @@ BRA,2021,1.466,Brazil
 BRA,2022,1.518,Brazil
 BRA,2023,1.55,Brazil
 BRA,2024,1.545,Brazil
+BRA,2025,1.555,Brazil
 FRA,2000,4.038,France
 FRA,2001,4.173,France
 FRA,2002,4.039,France
@@ -49,6 +50,7 @@ FRA,2021,2.713,France
 FRA,2022,2.7,France
 FRA,2023,2.59,France
 FRA,2024,2.554,France
+FRA,2025,2.51,France
 DEU,2000,4.044,Germany
 DEU,2001,4.136,Germany
 DEU,2002,3.953,Germany
@@ -74,6 +76,7 @@ DEU,2021,2.89,Germany
 DEU,2022,2.942,Germany
 DEU,2023,2.797,Germany
 DEU,2024,2.774,Germany
+DEU,2025,2.792,Germany
 MEX,2000,2.661,Mexico
 MEX,2001,2.742,Mexico
 MEX,2002,2.602,Mexico
@@ -99,6 +102,7 @@ MEX,2021,1.749,Mexico
 MEX,2022,1.818,Mexico
 MEX,2023,1.763,Mexico
 MEX,2024,1.744,Mexico
+MEX,2025,1.727,Mexico
 NOR,2000,4.973,Norway
 NOR,2001,5.167,Norway
 NOR,2002,5.137,Norway
@@ -124,6 +128,7 @@ NOR,2021,4.072,Norway
 NOR,2022,4.058,Norway
 NOR,2023,3.837,Norway
 NOR,2024,3.577,Norway
+NOR,2025,3.519,Norway
 USA,2000,8.652,United States
 USA,2001,8.607,United States
 USA,2002,8.496,United States
@@ -149,3 +154,4 @@ USA,2021,6.445,United States
 USA,2022,6.471,United States
 USA,2023,6.437,United States
 USA,2024,6.366,United States
+USA,2025,6.5,United States

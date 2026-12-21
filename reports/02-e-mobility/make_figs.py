@@ -83,21 +83,23 @@ ALL = [rm.feat_iso(f['properties']) for f in rm.ne()['features']]
 def wbl(ind, year=None):
     d = rc.wb(ind, ALL, start=year) if year else rc.wb(ind, ALL, mrnev=1)
     return dict(zip(d.iso3, d.value)), d
-owid = rc.owid_energy(); ow = owid[(owid.year == 2024) & owid.iso_code.notna() & ~owid.iso_code.astype(str).str.startswith('OWID')]
+LY = 2025  # latest data year; each country uses its latest value from 2022 to LY
+owid = rc.owid_energy(); ow = owid[(owid.year <= LY) & (owid.year >= 2022) & owid.iso_code.notna() & ~owid.iso_code.astype(str).str.startswith('OWID')]
 GREENS = ['#E6EEE9', '#BCD3C5', '#86B09A', '#4E8A6C', '#1D6B55']
 CORALS = ['#F4E1D7', '#E8B9A2', '#D58A6A', '#B4552F', '#7A3218']
 acc, _ = wbl('EG.ELC.ACCS.ZS', 2024)
-ren = dict(zip(ow.iso_code, ow.renewables_share_elec))
-wm.world_pair(dict(values=acc, bins=[0, 25, 50, 75, 90, 100], colours=['#7A3218', '#B4552F', '#D58A6A', '#E3AE94', '#E9CFC1'], title='% OF POPULATION, 2024', fmt=lambda b: f'{b:g}',
+def _lt(col): s = ow.dropna(subset=[col]).sort_values('year').groupby('iso_code').tail(1); return dict(zip(s.iso_code, s[col]))
+ren = _lt('renewables_share_elec')
+wm.world_pair(dict(values=acc, bins=[0, 25, 50, 75, 90, 100], colours=['#7A3218', '#B4552F', '#D58A6A', '#E3AE94', '#E9CFC1'], title='% OF POPULATION, 2025 OR LATEST', fmt=lambda b: f'{b:g}',
                    heading='Access to electricity'),
-              dict(values=ren, bins=[0, 10, 25, 50, 75, 100], colours=GREENS, title='% OF ELECTRICITY GENERATED, 2024', fmt=lambda b: f'{b:g}',
+              dict(values=ren, bins=[0, 10, 25, 50, 75, 100], colours=GREENS, title='% OF ELECTRICITY GENERATED, 2025 OR LATEST', fmt=lambda b: f'{b:g}',
                    heading='Renewable share of electricity'), F('fig-world-access-renew'), highlight=('KEN', 'IND', 'CHN'))
-ci = dict(zip(ow.iso_code, ow.carbon_intensity_elec))
-pce = dict(zip(ow.iso_code, ow.per_capita_electricity))
-wm.world_pair(dict(values=ci, bins=[0, 100, 250, 400, 600, 1000], colours=GREENS[::-1], title='GRAMS OF CO2 PER KWH, 2024', fmt=lambda b: f'{b:g}',
+ci = _lt('carbon_intensity_elec')
+pce = _lt('per_capita_electricity')
+wm.world_pair(dict(values=ci, bins=[0, 100, 250, 400, 600, 1000], colours=GREENS[::-1], title='GRAMS OF CO2 PER KWH, 2025 OR LATEST', fmt=lambda b: f'{b:g}',
                    heading='Carbon intensity of electricity'),
               dict(values=pce, bins=[0, 250, 1000, 3000, 7000, 60000], colours=['#E4E9F0', '#B7C6D6', '#86A0BA', '#4A6C8C', '#2B435C'],
-                   title='KWH PER PERSON, 2024', fmt=lambda b: f'{b/1000:g}k' if b >= 1000 else f'{b:g}', heading='Electricity use per person'),
+                   title='KWH PER PERSON, 2025 OR LATEST', fmt=lambda b: f'{b/1000:g}k' if b >= 1000 else f'{b:g}', heading='Electricity use per person'),
               F('fig-world-carbon-use'), highlight=('KEN', 'IND', 'CHN'))
 urb, _ = wbl('SP.URB.TOTL.IN.ZS'); ug, _ = wbl('SP.URB.GROW')
 wm.world_pair(dict(values=urb, bins=[0, 25, 40, 60, 80, 100], colours=['#F1E6CC', '#E7CF97', '#D9A441', '#B07E22', '#7A5512'],
@@ -109,7 +111,7 @@ print('world done')
 
 
 # ---- Global balance additions (Asia and ASEAN, Latin America and the Caribbean, Europe, North America, world) ----
-# All values are real series: World Bank WDI and Our World in Data (energy and CO2 datasets, 2024 unless stated).
+# All values are real series: World Bank WDI and Our World in Data (energy and CO2 datasets, latest year to 2025 unless stated).
 import regionmap as gm
 import numpy as np
 BLUE, TEAL, GOLD, INKC = '#3E5BA9', '#4A8C98', '#D9A441', '#111110'
@@ -126,16 +128,16 @@ NM = dict(VNM='Vietnam', IDN='Indonesia', THA='Thailand', PHL='Philippines', MYS
           EGY='Egypt', ETH='Ethiopia', MNG='Mongolia', VCT='St Vincent', LCA='St Lucia', GRD='Grenada', ATG='Antigua & Barbuda', KNA='St Kitts & Nevis', DMA='Dominica', GUY='Guyana', BLZ='Belize', SUR='Suriname', FJI='Fiji', MDV='Maldives', BTN='Bhutan', TLS='Timor-Leste')
 def nm(i): return NM.get(i, i)
 ow24 = owid.copy(); ow24 = ow24[ow24.iso_code.notna() & ~ow24.iso_code.astype(str).str.startswith('OWID')]
-def oe(col, year=2024):
-    s = ow24[ow24.year == year].dropna(subset=[col]); return dict(zip(s.iso_code, s[col]))
+def oe(col, year=LY):
+    s = ow24[(ow24.year <= year) & (ow24.year >= 2022)].dropna(subset=[col]).sort_values('year').groupby('iso_code').tail(1); return dict(zip(s.iso_code, s[col]))
 co2 = rc.owid_co2(); co2 = co2[co2.iso_code.notna() & ~co2.iso_code.astype(str).str.startswith('OWID')]
-def oc(col, year=2024):
-    s = co2[co2.year == year].dropna(subset=[col]); return dict(zip(s.iso_code, s[col]))
+def oc(col, year=LY):
+    s = co2[(co2.year <= year) & (co2.year >= 2022)].dropna(subset=[col]).sort_values('year').groupby('iso_code').tail(1); return dict(zip(s.iso_code, s[col]))
 def sub(d, keys): return {k: d[k] for k in keys if k in d}
 def frame(d, keys=None, **extra):
     keys = keys or list(d); df = pd.DataFrame({'iso3': [k for k in keys if k in d], 'value': [d[k] for k in keys if k in d]})
     df['country'] = df.iso3.map(nm); return df
-def ts(df, col, keys, y0=2000, y1=2024, src=None):
+def ts(df, col, keys, y0=2000, y1=LY, src=None):
     s = (src if src is not None else ow24); s = s[(s.iso_code.isin(keys)) & (s.year >= y0) & (s.year <= y1)].dropna(subset=[col])
     out = s[['iso_code', 'year', col]].rename(columns={'iso_code': 'iso3', col: 'value'}); out['country'] = out.iso3.map(nm); return out
 ASEAN = ['VNM', 'IDN', 'THA', 'PHL', 'MYS', 'SGP', 'KHM', 'LAO', 'MMR']
@@ -169,15 +171,15 @@ def lines2(df, x, y, group, out, colours, ylabel='', unit='', fmt='{:.0f}'):
 
 # ======== MAPS (region grids; every panel is one map) ========
 M1 = dict(CHN=(125, 45), IND=(80, 10, 'left'))
-gm.region_grid(CI, F('fig-map-grid-carbon-asia'), ['asean', 'asia'], BIN_CI, COL_CI, 'GRAMS OF CO2 PER KWH, 2024', lambda v: f'{v:g}', 'NO 2024 VALUE',
+gm.region_grid(CI, F('fig-map-grid-carbon-asia'), ['asean', 'asia'], BIN_CI, COL_CI, 'GRAMS OF CO2 PER KWH, 2025 OR LATEST', lambda v: f'{v:g}', 'NO VALUE',
                titles=['Southeast Asia', 'East and South Asia'], ncols=2)
-gm.region_grid(OILC, F('fig-map-oilco2-asia'), ['asean', 'asia'], BIN_OIL, CORALS, 'TONNES OF CO2 FROM OIL PER PERSON, 2024', lambda v: f'{v:g}', 'NO 2024 VALUE',
+gm.region_grid(OILC, F('fig-map-oilco2-asia'), ['asean', 'asia'], BIN_OIL, CORALS, 'TONNES OF CO2 FROM OIL PER PERSON, 2025 OR LATEST', lambda v: f'{v:g}', 'NO VALUE',
                titles=['Southeast Asia', 'East and South Asia'], ncols=2)
-gm.region_grid(OILC, F('fig-map-oilco2-latam'), ['latam', 'caribbean'], BIN_OIL, CORALS, 'TONNES OF CO2 FROM OIL PER PERSON, 2024', lambda v: f'{v:g}', 'NO 2024 VALUE',
+gm.region_grid(OILC, F('fig-map-oilco2-latam'), ['latam', 'caribbean'], BIN_OIL, CORALS, 'TONNES OF CO2 FROM OIL PER PERSON, 2025 OR LATEST', lambda v: f'{v:g}', 'NO VALUE',
                titles=['South America and Mexico', 'Central America and the Caribbean'], ncols=2)
-gm.region_grid(RS, F('fig-map-renew-latam'), ['latam', 'caribbean'], [0, 10, 25, 50, 75, 100], GREENS, 'RENEWABLE SHARE OF ELECTRICITY, %, 2024', lambda v: f'{v:g}', 'NO 2024 VALUE',
+gm.region_grid(RS, F('fig-map-renew-latam'), ['latam', 'caribbean'], [0, 10, 25, 50, 75, 100], GREENS, 'RENEWABLE SHARE OF ELECTRICITY, %, 2025 OR LATEST', lambda v: f'{v:g}', 'NO VALUE',
                titles=['South America and Mexico', 'Central America and the Caribbean'], ncols=2)
-gm.region_grid(CI, F('fig-map-grid-carbon-europe-na'), ['europe', 'namerica'], BIN_CI, COL_CI, 'GRAMS OF CO2 PER KWH, 2024', lambda v: f'{v:g}', 'NO 2024 VALUE',
+gm.region_grid(CI, F('fig-map-grid-carbon-europe-na'), ['europe', 'namerica'], BIN_CI, COL_CI, 'GRAMS OF CO2 PER KWH, 2025 OR LATEST', lambda v: f'{v:g}', 'NO VALUE',
                titles=['Europe', 'North America'], ncols=2)
 FI = ['#E4E9F0', '#B7C6D6', '#86A0BA', '#4A6C8C', '#2B435C']
 gm.region_grid(fimp, F('fig-map-fuelimp-asia'), ['asean', 'asia'], [0, 5, 10, 15, 25, 100], FI, 'FUEL IMPORTS, % OF MERCHANDISE IMPORTS, LATEST YEAR', lambda v: f'{v:g}', 'NO VALUE',
@@ -193,11 +195,11 @@ hb(frame(OILC, ASEAN + ['CHN', 'IND', 'JPN', 'KOR']), F('fig-oilco2-asia'), unit
 hb(frame(OILC, LAC), F('fig-oilco2-lac'), unit=' t', fmt='{:.2f}', hl=('BRA', 'MEX', 'COL', 'CHL', 'JAM', 'DOM'), colour=TEAL, height_per=0.26)
 hb(frame(OILC, EUR + ['USA', 'CAN']), F('fig-oilco2-eur-us'), unit=' t', fmt='{:.2f}', hl=('USA', 'CAN', 'NOR', 'DEU'), colour=INKC, height_per=0.26)
 # 4-5 trends
-cp = co2[(co2.iso_code.isin(ASIA6)) & (co2.year.between(2000, 2024))].dropna(subset=['oil_co2_per_capita'])
+cp = co2[(co2.iso_code.isin(ASIA6)) & (co2.year.between(2000, LY))].dropna(subset=['oil_co2_per_capita'])
 d4 = cp[['iso_code', 'year', 'oil_co2_per_capita']].rename(columns={'iso_code': 'iso3', 'oil_co2_per_capita': 'value'}); d4['country'] = d4.iso3.map(nm)
 lines2(d4, 'year', 'value', 'country', F('fig-oilco2-trend-asia'), colours={nm(k): YL[k] for k in ASIA6}, ylabel='tonnes of CO2 from oil per person', unit=' t', fmt='{:.2f}')
 G5 = ['USA', 'DEU', 'FRA', 'NOR', 'BRA', 'MEX']
-cp = co2[(co2.iso_code.isin(G5)) & (co2.year.between(2000, 2024))].dropna(subset=['oil_co2_per_capita'])
+cp = co2[(co2.iso_code.isin(G5)) & (co2.year.between(2000, LY))].dropna(subset=['oil_co2_per_capita'])
 d5 = cp[['iso_code', 'year', 'oil_co2_per_capita']].rename(columns={'iso_code': 'iso3', 'oil_co2_per_capita': 'value'}); d5['country'] = d5.iso3.map(nm)
 lines2(d5, 'year', 'value', 'country', F('fig-oilco2-trend-world'), colours={nm(k): YL[k] for k in G5}, ylabel='tonnes of CO2 from oil per person', unit=' t', fmt='{:.2f}')
 # 6-9 grid intensity
@@ -207,14 +209,14 @@ hb(frame(CI, EUR + ['USA', 'CAN']), F('fig-carbon-eur-us'), unit=' g', hl=('USA'
 lines2(ts(None, 'carbon_intensity_elec', ASIA6), 'year', 'value', 'country', F('fig-carbon-trend-asia'), colours={nm(k): YL[k] for k in ASIA6}, ylabel='grams of CO2 per kWh', unit=' g')
 # 10-12 dumbbells
 def two(col, keys, y0=2000, y1=2024):
-    a = ow24[(ow24.year == y0) & ow24.iso_code.isin(keys)].set_index('iso_code')[col]; b = ow24[(ow24.year == y1) & ow24.iso_code.isin(keys)].set_index('iso_code')[col]
+    a = ow24[(ow24.year == y0) & ow24.iso_code.isin(keys)].set_index('iso_code')[col]; b = pd.Series(oe(col))[lambda x: x.index.isin(keys)].rename_axis('iso_code')
     d = pd.DataFrame({'a': a, 'b': b}).dropna().reset_index().rename(columns={'iso_code': 'iso3', 'a': f'y{y0}', 'b': f'y{y1}'}); d['country'] = d.iso3.map(nm); return d
 d = two('renewables_share_elec', ASEAN[:4] + ['MYS', 'CHN', 'IND', 'JPN', 'KOR', 'BGD', 'PAK'])
-rc.dumbbell(d, 'y2000', 'y2024', F('fig-renew-2000-2024-asia'), a_name='2000', b_name='2024', b_col=BLUE, unit='%', fmt='{:.0f}', highlight=('VNM', 'IDN', 'THA', 'PHL'), xlabel='renewable share of electricity, %')
+rc.dumbbell(d, 'y2000', 'y2024', F('fig-renew-2000-2024-asia'), a_name='2000', b_name=f'{LY} or latest', b_col=BLUE, unit='%', fmt='{:.0f}', highlight=('VNM', 'IDN', 'THA', 'PHL'), xlabel='renewable share of electricity, %')
 d = two('renewables_share_elec', ['BRA', 'MEX', 'COL', 'CHL', 'ARG', 'PER', 'URY', 'CRI', 'ECU', 'DOM', 'JAM', 'CUB', 'TTO', 'PAN'])
-rc.dumbbell(d, 'y2000', 'y2024', F('fig-renew-2000-2024-lac'), a_name='2000', b_name='2024', b_col=TEAL, unit='%', fmt='{:.0f}', highlight=('BRA', 'MEX', 'COL', 'CHL'), xlabel='renewable share of electricity, %')
+rc.dumbbell(d, 'y2000', 'y2024', F('fig-renew-2000-2024-lac'), a_name='2000', b_name=f'{LY} or latest', b_col=TEAL, unit='%', fmt='{:.0f}', highlight=('BRA', 'MEX', 'COL', 'CHL'), xlabel='renewable share of electricity, %')
 d = two('carbon_intensity_elec', ['USA', 'DEU', 'GBR', 'FRA', 'CHN', 'IND', 'BRA', 'JPN', 'MEX', 'IDN', 'VNM', 'ZAF', 'KEN'])
-rc.dumbbell(d, 'y2000', 'y2024', F('fig-carbon-2000-2024-world'), a_name='2000', b_name='2024', b_col='#2F6B57', unit=' g', fmt='{:.0f}', highlight=('KEN', 'CHN', 'IND'), xlabel='grams of CO2 per kWh')
+rc.dumbbell(d, 'y2000', 'y2024', F('fig-carbon-2000-2024-world'), a_name='2000', b_name=f'{LY} or latest', b_col='#2F6B57', unit=' g', fmt='{:.0f}', highlight=('KEN', 'CHN', 'IND'), xlabel='grams of CO2 per kWh')
 # 13-15 fuel trade
 hb(frame(fimp, ASEAN + ['CHN', 'IND', 'JPN', 'KOR', 'BGD', 'PAK', 'LKA', 'NPL']), F('fig-fuelimp-asia'), unit='%', fmt='{:.0f}', hl=('VNM', 'IDN', 'THA', 'PHL', 'IND'), height_per=0.24)
 hb(frame(fimp, ['JAM', 'DOM', 'CUB', 'HTI', 'TTO', 'BHS', 'BRB', 'PAN', 'GTM', 'HND', 'SLV', 'NIC', 'CRI', 'LCA', 'VCT', 'GRD', 'ATG', 'KNA', 'DMA', 'BLZ']), F('fig-fuelimp-caribbean'), unit='%', fmt='{:.0f}', hl=('JAM', 'DOM', 'HTI', 'BHS', 'BRB'), colour=TEAL, height_per=0.22)
@@ -222,9 +224,9 @@ hb(frame(fexp, ['SAU', 'IRQ', 'KWT', 'OMN', 'QAT', 'ARE', 'IRN', 'KAZ', 'AZE', '
 # 16-17 global comparisons across continents
 G = ['USA', 'DEU', 'FRA', 'GBR', 'CHN', 'IND', 'BRA', 'MEX', 'VNM', 'IDN', 'JPN', 'ZAF', 'KEN']
 cc = co2[co2.iso_code.isin(G)]
-a_ = cc[cc.year == 2000].set_index('iso_code').oil_co2_per_capita; b_ = cc[cc.year == 2024].set_index('iso_code').oil_co2_per_capita
+a_ = cc[cc.year == 2000].set_index('iso_code').oil_co2_per_capita; b_ = cc[cc.year == LY].set_index('iso_code').oil_co2_per_capita
 d = pd.DataFrame({'y2000': a_, 'y2024': b_}).dropna().reset_index().rename(columns={'iso_code': 'iso3'}); d['country'] = d.iso3.map(nm)
-rc.dumbbell(d, 'y2000', 'y2024', F('fig-oilco2-2000-2024-world'), a_name='2000', b_name='2024', b_col='#C2502A', unit=' t', fmt='{:.2f}', highlight=('KEN', 'CHN', 'IND', 'VNM'), xlabel='tonnes of CO2 from oil per person')
+rc.dumbbell(d, 'y2000', 'y2024', F('fig-oilco2-2000-2024-world'), a_name='2000', b_name=f'{LY}', b_col='#C2502A', unit=' t', fmt='{:.2f}', highlight=('KEN', 'CHN', 'IND', 'VNM'), xlabel='tonnes of CO2 from oil per person')
 hb(frame(ELC, ['USA', 'CAN', 'NOR', 'DEU', 'JPN', 'CHN', 'BRA', 'MEX', 'VNM', 'IDN', 'IND', 'KEN', 'ZAF', 'NGA']), F('fig-elec-pp-world'), unit='', fmt='{:,.0f}', hl=('KEN', 'CHN', 'IND', 'VNM'), colour='#2F6B57', height_per=0.26)
 # 18-19 urban
 hb(frame(ugr, ASEAN + ['CHN', 'IND', 'BGD', 'PAK', 'NPL', 'LKA']), F('fig-urbgrowth-asia'), unit='%', fmt='{:.1f}', hl=('VNM', 'IDN', 'THA', 'PHL'), height_per=0.24)

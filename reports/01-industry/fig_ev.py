@@ -1,4 +1,4 @@
-"""Battery-electric car exports (HS 870380), UN Comtrade 2020 and 2024: who exports and where China's and Germany's go."""
+"""Battery-electric car exports (HS 870380), UN Comtrade 2020 and 2025: who exports and where China's and Germany's go."""
 import os
 import numpy as np, pandas as pd
 import matplotlib.pyplot as plt
@@ -39,7 +39,7 @@ def _arc(ax, a, b, w, c, bend=0.25):
 
 
 def flows(out):
-    bi = pd.read_csv(os.path.join(HERE, 'data', 'ev_bilateral_2024.csv'))
+    bi = pd.read_csv(os.path.join(HERE, 'data', 'ev_bilateral_2025.csv'))
     ex = pd.read_csv(os.path.join(HERE, 'data', 'ev_exporters.csv'))
     reg = _region_of()
     bi['region'] = bi['partner_m49'].map(reg).fillna('Middle East & Central Asia')
@@ -69,29 +69,29 @@ def flows(out):
         ax.text(x, y, exp, fontsize=7.4, fontweight='bold', color=CN if exp == 'China' else DE, zorder=7, ha='left')
     x0, x1 = _land_x(); _, y0 = equal_earth(0, -50); _, y1 = equal_earth(0, 78)
     ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_aspect('equal'); ax.axis('off')
-    ax.text(0.0, 1.02, 'WHERE THE CARS GO, 2024, US$ BILLION (LINE WIDTH = VALUE)', transform=ax.transAxes, family=rc.MONO, fontsize=6.4, color='#45433F')
-    # bottom: exporters 2020 vs 2024
+    ax.text(0.0, 1.02, 'WHERE THE CARS GO, 2025, US$ BILLION (LINE WIDTH = VALUE)', transform=ax.transAxes, family=rc.MONO, fontsize=6.4, color='#45433F')
+    # bottom: exporters 2020 vs 2025
     bx = fig.add_axes([0.2, 0.05, 0.44, 0.30])
     e = ex.pivot(index='exporter', columns='year', values='value_usd_bn').fillna(0)
     e = e.rename(index={'Rep. of Korea': 'Korea', 'Czechia': 'Czechia', 'United Kingdom': 'UK', 'USA': 'United States'})
-    e = e.sort_values(2024).iloc[-11:]
+    e = e.sort_values(2025).iloc[-11:]
     if 'South Africa' not in e.index: e.loc['South Africa'] = ex[ex.exporter == 'South Africa'].set_index('year')['value_usd_bn']
-    e = e.sort_values(2024)
+    e = e.sort_values(2025)
     y = np.arange(len(e))
     cols = [CN if n == 'China' else DE if n == 'Germany' else '#8A877F' for n in e.index]
-    bx.barh(y, e[2024], color=cols, height=0.62)
+    bx.barh(y, e[2025], color=cols, height=0.62)
     z = e[2020] > 0
     bx.scatter(e[2020][z], y[z], s=9, facecolor='white', edgecolor=rc.INK, lw=0.6, zorder=3)
     for i, (n, r) in enumerate(e.iterrows()):
         bx.text(-0.6, i, n, ha='right', va='center', fontsize=6.6, color=rc.INK)
-        bx.text(max(r[2024], r[2020]) + 0.8, i, f'{r[2024]:.1f}' if r[2024] >= 0.05 else 'under 0.01', va='center', fontsize=6.2, color=rc.INK)
+        bx.text(max(r[2025], r[2020]) + 0.8, i, f'{r[2025]:.1f}' if r[2025] >= 0.05 else 'under 0.01', va='center', fontsize=6.2, color=rc.INK)
     bx.set_xlim(0, 47); bx.set_yticks([]); bx.spines[['left', 'top', 'right']].set_visible(False)
     bx.tick_params(axis='x', labelsize=6); bx.spines['bottom'].set_color(rc.LINE)
-    bx.set_title('EXPORTS OF BATTERY-ELECTRIC CARS, US$ BILLION\nBARS 2024, OPEN DOTS 2020', loc='left', family=rc.MONO, fontsize=6.2, color='#45433F', pad=3)
+    bx.set_title('EXPORTS OF BATTERY-ELECTRIC CARS, US$ BILLION\nBARS 2025, OPEN DOTS 2020', loc='left', family=rc.MONO, fontsize=6.2, color='#45433F', pad=3)
     # right: units and unit value
     tx = fig.add_axes([0.70, 0.05, 0.29, 0.30]); tx.axis('off')
-    b24 = ex[ex.year == 2024].set_index('exporter')
-    tx.text(0, 1.0, 'CARS SHIPPED, 2024', family=rc.MONO, fontsize=6.2, color='#45433F', va='top')
+    b24 = ex[ex.year == 2025].set_index('exporter')
+    tx.text(0, 1.0, 'CARS SHIPPED, 2025', family=rc.MONO, fontsize=6.2, color='#45433F', va='top')
     yy = 0.80
     for n, c in (('China', CN), ('Germany', DE), ('Rep. of Korea', '#8A877F')):
         u, v = b24.loc[n, 'units'], b24.loc[n, 'value_usd_bn'] * 1e9

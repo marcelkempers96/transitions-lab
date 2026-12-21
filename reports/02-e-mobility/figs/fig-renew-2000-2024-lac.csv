@@ -2,14 +2,14 @@ iso3,y2000,y2024,country
 TTO,0.366,0.105,Trinidad & Tobago
 CUB,6.853,4.014,Cuba
 JAM,4.579,12.602,Jamaica
-DOM,6.995,18.851,Dominican Rep.
-MEX,19.379,21.116,Mexico
-ARG,32.592,34.385,Argentina
-PER,81.978,60.111,Peru
-COL,75.356,61.342,Colombia
+MEX,19.379,23.092,Mexico
+DOM,6.995,23.81,Dominican Rep.
+ARG,32.592,34.58,Argentina
+PER,81.978,63.65,Peru
+CHL,49.83,66.373,Chile
 PAN,70.348,67.982,Panama
-CHL,49.83,70.041,Chile
-ECU,71.51,72.443,Ecuador
-BRA,89.491,87.333,Brazil
-URY,93.412,98.878,Uruguay
-CRI,99.125,99.909,Costa Rica
+COL,75.356,77.025,Colombia
+ECU,71.51,79.399,Ecuador
+BRA,89.491,86.601,Brazil
+URY,93.412,97.822,Uruguay
+CRI,99.125,100.0,Costa Rica

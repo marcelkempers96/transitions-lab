@@ -1,20 +1,20 @@
 iso3,v,country,region
-CHN,-0.076,China,Asia & Pacific
-IND,-0.059,India,Asia & Pacific
-USA,-0.0,United States,North America
-KEN,0.119,Kenya,Sub-Saharan Africa
-THA,0.261,Thailand,Asia & Pacific
-PHL,0.279,Philippines,Asia & Pacific
-MEX,0.398,Mexico,Latin America & Caribbean
-ARG,0.639,Argentina,Latin America & Caribbean
-VNM,0.839,Vietnam,Asia & Pacific
-MMR,1.447,Myanmar,Asia & Pacific
-IDN,1.808,Indonesia,Asia & Pacific
-PER,1.87,Peru,Latin America & Caribbean
-MYS,1.982,Malaysia,Asia & Pacific
-KHM,2.03,Cambodia,Asia & Pacific
-PRY,2.333,Paraguay,Latin America & Caribbean
-COD,4.693,DR Congo,Sub-Saharan Africa
-COL,5.733,Colombia,Latin America & Caribbean
-BRA,6.292,Brazil,Latin America & Caribbean
-BOL,6.926,Bolivia,Latin America & Caribbean
+CHN,-0.081,China,Asia & Pacific
+IND,-0.056,India,Asia & Pacific
+USA,-0.036,United States,North America
+KEN,0.113,Kenya,Sub-Saharan Africa
+THA,0.265,Thailand,Asia & Pacific
+PHL,0.318,Philippines,Asia & Pacific
+MEX,0.446,Mexico,Latin America & Caribbean
+ARG,0.683,Argentina,Latin America & Caribbean
+VNM,0.836,Vietnam,Asia & Pacific
+MMR,1.485,Myanmar,Asia & Pacific
+IDN,1.643,Indonesia,Asia & Pacific
+MYS,1.828,Malaysia,Asia & Pacific
+PRY,1.992,Paraguay,Latin America & Caribbean
+PER,2.022,Peru,Latin America & Caribbean
+KHM,2.082,Cambodia,Asia & Pacific
+COD,4.631,DR Congo,Sub-Saharan Africa
+COL,6.382,Colombia,Latin America & Caribbean
+BRA,6.574,Brazil,Latin America & Caribbean
+BOL,7.244,Bolivia,Latin America & Caribbean
