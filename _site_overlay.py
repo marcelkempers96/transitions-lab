@@ -53,7 +53,7 @@ REPORT_DECKS = {
 REPORT_PAGE_COUNTS = {"industry": 38, "e-mobility": 38, "energy-water": 41,
                       "agriculture": 35, "ai-digital": 35, "finance": 35}
 
-HOMEPAGE_CSS = """<link rel="stylesheet" href="/assets/report-flipbook.css?v=2">
+HOMEPAGE_CSS = """<link rel="stylesheet" href="/assets/report-flipbook.css?v=3">
 <style>
   .report-download-banner{background:var(--prg,#111110);color:#fff;padding:32px 0;margin:28px 0;}
   .report-download-banner .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));display:grid;grid-template-columns:120px minmax(0,1fr) auto;gap:24px;align-items:center;}

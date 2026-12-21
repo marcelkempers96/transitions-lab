@@ -383,9 +383,16 @@ body.report-lightbox-open{overflow:hidden;}
   transition:box-shadow .25s ease;
 }
 .library-card__frame img{
-  display:block;width:100%;height:100%;object-fit:cover;object-position:center top;
+  display:block;width:100%;height:100%;
+  /* Show the WHOLE cover - no cropping. Covers are 1414x2000 (3:4.24)
+     and the frame is 3:4, so a tiny letterbox is possible on top/bottom;
+     the frame background is the programme colour so any letterbox blends
+     in and reads as padding, not as a cut-off. */
+  object-fit:contain;
+  object-position:center center;
   position:relative;z-index:1;
 }
+.library-card__frame{aspect-ratio:1414/2000;}
 /* Gradient overlay on top of the cover — darker at the bottom to lift
    the CTA label and give every cover a consistent "gradient" finish. */
 .library-card__frame::after{
