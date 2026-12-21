@@ -115,25 +115,23 @@
 <style>
   /* Reports landing + per-report download pages ---------------------- */
   .report-hero{
-    background:
-      radial-gradient(ellipse 100% 60% at 50% -10%, rgba(255,255,255,0.35), transparent 65%),
-      radial-gradient(ellipse 80% 40% at 78% 110%, rgba(255,255,255,0.14), transparent 70%),
-      linear-gradient(118deg,
-        #2C5491 0%,
-        #6B2C8A 17%,
-        #B4552F 34%,
-        #E8B24A 50%,
-        #2F7360 70%,
-        #2F7E90 88%,
-        #2C5491 100%);
+    background-color:#4A1F58;
+    background-image:
+      radial-gradient(circle at 10% 10%,  #2C5491 0%, rgba(44,84,145,0)  55%),
+      radial-gradient(circle at 30% 85%,  #6B2C8A 0%, rgba(107,44,138,0) 55%),
+      radial-gradient(circle at 48% 40%,  #B4552F 0%, rgba(180,85,47,0)  50%),
+      radial-gradient(circle at 70% 15%,  #E8B24A 0%, rgba(232,178,74,0) 50%),
+      radial-gradient(circle at 85% 80%,  #2F7360 0%, rgba(47,115,96,0)  55%),
+      radial-gradient(circle at 100% 40%, #2F7E90 0%, rgba(47,126,144,0) 55%);
     color:#FAF8F2;
     padding:72px 0 56px;
     position:relative;
     overflow:hidden;
   }
-  .report-hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,0.28) 0%,rgba(255,255,255,0) 100%);pointer-events:none;mix-blend-mode:overlay;}
+  .report-hero::before{content:"";position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,0.22) 0%,rgba(255,255,255,0) 100%);pointer-events:none;mix-blend-mode:overlay;}
   .report-hero::after{content:"";position:absolute;inset:auto 0 0 0;height:28%;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0.3) 100%);pointer-events:none;}
   .report-hero .wrap{position:relative;z-index:1;}
+  .report-hero .eyebrow{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif !important;font-size:13px !important;letter-spacing:0.14em !important;text-transform:uppercase !important;color:rgba(255,255,255,0.85) !important;font-weight:500 !important;text-shadow:0 1px 8px rgba(0,0,0,0.4);}
   .report-hero h1{text-shadow:0 2px 14px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.35);}
   .report-hero .lede{text-shadow:0 1px 10px rgba(0,0,0,0.4);}
   .report-hero .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));}
@@ -232,7 +230,7 @@
   <div class="wrap">
     <p class="eyebrow">Transitions Lab · 2026 Report Series</p>
     <h1>Six programmes, six reports, published openly.</h1>
-    <p class="lede">The year's scoreboard across the six domains the Lab studies, written in plain English, every number sourced, every claim earned in the field. Pick a report, leave your email, and the full PDF is yours.</p>
+    <p class="lede">The year's scoreboard across six programmes. Pick a report, drop your email, the full PDF is yours.</p>
   </div>
 </section>
 

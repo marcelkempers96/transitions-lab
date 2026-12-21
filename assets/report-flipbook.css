@@ -247,27 +247,21 @@ body.report-lightbox-open{overflow:hidden;}
    Stripped down: just the covers, a small CTA under each, and a prominent
    scroll affordance (arrows on desktop, visible scrollbar on mobile). */
 
-/* BACKGROUND rainbow gradient for the homepage library CONTAINER.
-   No dark veil, no text shadow interference - the rainbow is the
-   whole point of this section. The six programme colours in full
-   saturation (brightened so the band actually reads as a rainbow),
-   plus a soft top-highlight and bottom-shadow for gloss. */
+/* SMOOTH painterly rainbow for the homepage library CONTAINER.
+   Instead of a single linear gradient (which has visible colour
+   bands), we stack six large soft radial clouds, one per programme
+   colour, at different positions. Each radial fades to transparent
+   over 60-70% of its radius, so where any two overlap the eye reads
+   it as a smooth blend. No sharp bands. */
 .reports-library{
-  background:
-    /* Top glossy highlight, like light catching glass. */
-    radial-gradient(ellipse 100% 60% at 50% -10%, rgba(255,255,255,0.35), transparent 65%),
-    /* Second subtle sheen stripe. */
-    radial-gradient(ellipse 80% 40% at 78% 110%, rgba(255,255,255,0.14), transparent 70%),
-    /* THE rainbow: six programme colours, no dark overlay. */
-    linear-gradient(118deg,
-      #2C5491 0%,     /* Industry blue */
-      #6B2C8A 17%,    /* AI purple */
-      #B4552F 34%,    /* E-Mobility orange */
-      #E8B24A 50%,    /* Agriculture gold */
-      #2F7360 70%,    /* Energy/Water forest */
-      #2F7E90 88%,    /* Finance teal */
-      #2C5491 100%    /* loop back to blue for a seamless band */
-    );
+  background-color:#4A1F58;
+  background-image:
+    radial-gradient(circle at 10% 10%,  #2C5491 0%, rgba(44,84,145,0)  55%),  /* Industry blue, top-left */
+    radial-gradient(circle at 30% 85%,  #6B2C8A 0%, rgba(107,44,138,0) 55%),  /* AI purple, bottom-left */
+    radial-gradient(circle at 48% 40%,  #B4552F 0%, rgba(180,85,47,0)  50%),  /* E-Mobility orange, centre */
+    radial-gradient(circle at 70% 15%,  #E8B24A 0%, rgba(232,178,74,0) 50%),  /* Agriculture gold, top-right */
+    radial-gradient(circle at 85% 80%,  #2F7360 0%, rgba(47,115,96,0)  55%),  /* Energy forest, bottom-right */
+    radial-gradient(circle at 100% 40%, #2F7E90 0%, rgba(47,126,144,0) 55%);  /* Finance teal, right edge */
   color:#FAF8F2;
   padding:72px 0 56px;
   position:relative;
@@ -277,7 +271,7 @@ body.report-lightbox-open{overflow:hidden;}
 .reports-library::before{
   content:"";
   position:absolute; inset:0 0 auto 0; height:34%;
-  background:linear-gradient(180deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 100%);
+  background:linear-gradient(180deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 100%);
   pointer-events:none;
   mix-blend-mode:overlay;
 }

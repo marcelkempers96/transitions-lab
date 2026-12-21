@@ -83,6 +83,36 @@ function todayUTC(){ return new Date().toISOString().slice(0, 10); }
 function hourUTC(){  return String(new Date().getUTCHours()); }
 function sleep(ms){  return new Promise(r => setTimeout(r, ms)); }
 
+// Bot / scraper user-agent patterns. Case-insensitive match - if the
+// UA contains any of these tokens the hit is skipped (counted as a bot,
+// never added to the public totals). Keeps the admin-dashboard numbers
+// close to real humans.
+const BOT_PATTERNS = [
+  'bot','spider','crawler','crawling','scrape','scraper',
+  // Named AI / search crawlers
+  'claude','claudebot','claude-web','gptbot','chatgpt','openai',
+  'anthropic','perplexity','perplexitybot','applebot','bingbot',
+  'googlebot','duckduckbot','baiduspider','yandex','sogou','ahrefs',
+  'semrush','mj12','dotbot','facebookexternalhit','meta-external',
+  'twitterbot','linkedinbot','slackbot','discordbot','telegrambot',
+  'whatsapp','pinterest','embedly','skypeuripreview','vkshare',
+  'w3c_validator','lighthouse','headlesschrome','phantomjs',
+  'puppeteer','playwright','selenium','curl','wget','python-requests',
+  'go-http-client','node-fetch','axios','okhttp','ia_archiver',
+  'archive.org','archive_bot','ccbot','sitemap','pingdom','uptime',
+  'preview','prerender','rendertron',
+];
+
+function looksLikeBot(ua){
+  if (!ua) return true; // no UA at all = bot
+  const l = ua.toLowerCase();
+  if (l.length < 12) return true;
+  for (let i = 0; i < BOT_PATTERNS.length; i++){
+    if (l.includes(BOT_PATTERNS[i])) return true;
+  }
+  return false;
+}
+
 export async function onRequestOptions({ request }){
   const origin = request.headers.get('origin') || '';
   return noContent(corsFor(origin));
@@ -98,6 +128,16 @@ export async function onRequestPost({ request, env }){
 
   const token = env.SUBSCRIBER_GITHUB_TOKEN;
   if (!token) return json(500, { error: 'store not configured' }, cors);
+
+  // Bot / scraper filter. The /api/track endpoint only gets called by
+  // the beacon JS on real pages, but bots that execute JS (headless
+  // browsers, LLM crawlers) also fire the beacon. We reject anything
+  // with a bot-looking user agent so the public dashboard shows real
+  // visitors, not Claude/Googlebot/Perplexity/scrapers.
+  const ua = request.headers.get('user-agent') || '';
+  if (looksLikeBot(ua)){
+    return json(200, { ok: true, skipped: 'bot' }, cors);
+  }
 
   // Body is small (< 4 KiB) by design; a malformed body degrades to a
   // quiet skip.
