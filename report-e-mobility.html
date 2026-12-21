@@ -585,7 +585,6 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 1</span>
                 <p class="rp-fig__caption">Rider economics: upfront price vs daily running cost</p>
-                <span class="rp-fig__cta">View in the report &rarr;</span>
               </div>
             </button>
             <button type="button" class="rp-fig" data-page="17">
@@ -593,7 +592,6 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 2</span>
                 <p class="rp-fig__caption">Battery-swap stations per thousand two-wheelers, Africa</p>
-                <span class="rp-fig__cta">View in the report &rarr;</span>
               </div>
             </button>
             <button type="button" class="rp-fig" data-page="24">
@@ -601,11 +599,9 @@
               <div class="rp-fig__body">
                 <span class="rp-fig__kicker">Figure 3</span>
                 <p class="rp-fig__caption">Spiro's launch calendar across Africa</p>
-                <span class="rp-fig__cta">View in the report &rarr;</span>
               </div>
             </button>
             </div>
-            <p class="rp-figs__hint">Click any figure to jump the preview to that page of the PDF. Full report, 10 chapters, available with the download.</p>
           </div>
         </div>
 
@@ -642,31 +638,34 @@
     }
   } catch(_){}
 
-  // Figure clicks: jump the self-hosted PDF preview to that figure's
-  // page. The iframe points at a local PDF, which the browser's native
-  // PDF viewer renders. #page=N in the fragment is the standard way to
-  // address a page; it is same-origin so we update it on the iframe's
-  // contentWindow to avoid reloading the entire PDF on every click.
-  var pdfFrame = document.getElementById('rpPdf');
-  var pdfBase  = pdfFrame ? pdfFrame.getAttribute('src').split('#')[0] : '';
-  function jumpToPage(page){
-    if (!pdfFrame) return;
-    var frag = '#page=' + page + '&view=FitH&toolbar=1&navpanes=0';
-    try {
-      // Same-origin: update just the hash, no reload.
-      pdfFrame.contentWindow.location.replace(pdfBase + frag);
-    } catch(_) {
-      // Fallback: rewrite src (forces a reload but still jumps).
-      pdfFrame.src = pdfBase + frag;
-    }
-    try { pdfFrame.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch(_){}
+  // Figure clicks: open the research figure's PNG at full size in a
+  // lightbox, with its caption underneath. The embedded PDF preview
+  // stays as it was; the lightbox is purely for inspecting the single
+  // figure the visitor clicked on.
+  function openFigureLightbox(src, caption){
+    var lb = document.createElement('div');
+    lb.className = 'fig-lightbox';
+    lb.innerHTML = '<div class="fig-lightbox__bg"></div>'
+      + '<div class="fig-lightbox__card">'
+      + '<img src="' + src + '" alt="' + caption + '">'
+      + '<p class="fig-lightbox__cap">' + caption + '</p>'
+      + '<button type="button" class="fig-lightbox__close" aria-label="Close">&times;</button>'
+      + '</div>';
+    document.body.appendChild(lb);
+    document.body.style.overflow = 'hidden';
+    function close(){ lb.remove(); document.body.style.overflow = ''; document.removeEventListener('keydown', onKey); }
+    function onKey(e){ if (e.key === 'Escape') close(); }
+    lb.querySelector('.fig-lightbox__bg').addEventListener('click', close);
+    lb.querySelector('.fig-lightbox__close').addEventListener('click', close);
+    document.addEventListener('keydown', onKey);
   }
 
   document.querySelectorAll('.rp-fig').forEach(function(btn){
     btn.addEventListener('click', function(ev){
       ev.preventDefault();
-      var page = parseInt(btn.getAttribute('data-page'), 10) || 1;
-      jumpToPage(page);
+      var img = btn.querySelector('img');
+      var cap = btn.querySelector('.rp-fig__caption');
+      if (img) openFigureLightbox(img.src, cap ? cap.textContent : '');
     });
   });
 
