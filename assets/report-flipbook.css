@@ -392,7 +392,7 @@ body.report-lightbox-open{overflow:hidden;}
   object-position:center center;
   position:relative;z-index:1;
 }
-.library-card__frame{aspect-ratio:1414/2000;}
+.library-card__frame{aspect-ratio:4/5;}
 /* Gradient overlay on top of the cover — darker at the bottom to lift
    the CTA label and give every cover a consistent "gradient" finish. */
 .library-card__frame::after{
