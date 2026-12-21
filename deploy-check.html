@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Deploy check · Transitions Lab</title>
+<style>
+  body { font: 16px/1.5 ui-sans-serif, system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 24px; color: #111; background: #fff; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  .ok { color: #1d473a; font-weight: 600; }
+  .marker { background: #f4ead2; padding: 16px 20px; border-left: 4px solid #c99531; margin: 24px 0; font-family: ui-monospace, Menlo, monospace; font-size: 14px; }
+  ul { padding-left: 20px; }
+  a { color: #255e6b; }
+</style>
+</head>
+<body>
+<h1>Deploy check</h1>
+<p class="ok">If you can read this, the Cloudflare Pages deploy is serving the latest commit from <code>main</code>.</p>
+<div class="marker">
+Build marker: 2026-12-21T12:30:00Z<br>
+Commit: bfd9374 (includes reports fix abbc103)<br>
+Expected reports pages: /reports, /report-industry, /report-e-mobility, /report-energy-water, /report-agriculture, /report-ai-digital, /report-finance
+</div>
+
+<h2>Smoke test the reports pages</h2>
+<ul>
+  <li><a href="/reports">/reports</a> — the landing page with six download tiles</li>
+  <li><a href="/report-industry">/report-industry</a></li>
+  <li><a href="/report-e-mobility">/report-e-mobility</a></li>
+  <li><a href="/report-energy-water">/report-energy-water</a></li>
+  <li><a href="/report-agriculture">/report-agriculture</a></li>
+  <li><a href="/report-ai-digital">/report-ai-digital</a></li>
+  <li><a href="/report-finance">/report-finance</a></li>
+</ul>
+
+<p>If any of the links above still show the 404 page, the Cloudflare project is on a different branch or the build command is overriding what's in the repo. Check <strong>Cloudflare dashboard → Pages → transitions-lab → Settings → Builds &amp; deployments</strong>:</p>
+<ul>
+  <li>Production branch should be <code>main</code>.</li>
+  <li>Build command should be <code>python3 _build.py</code> (or blank — either works now).</li>
+  <li>Build output directory should be <code>/</code>.</li>
+</ul>
+</body>
+</html>

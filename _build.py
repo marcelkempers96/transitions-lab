@@ -3216,6 +3216,7 @@ def main() -> None:
     # so leave it alone so a build doesn't delete it.
     PRESERVE_HTML = {
         "admin.html", "strata-demo.html",
+        "deploy-check.html",
         # 2026 Reports — hand-authored download system, kept across builds.
         # The content-driven build has no markdown source for these pages,
         # so without this preserve list they'd be wiped on every deploy
