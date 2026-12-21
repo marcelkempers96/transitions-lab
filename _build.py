@@ -1932,6 +1932,7 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
     </div>
     <div>
       <h4>The Lab</h4>
+      <a href="/join"><strong>Join the team</strong> &middot; 2027 open call</a>
       <a href="/about">About</a>
       <a href="/who-we-serve">Who we serve</a>
       <a href="/for-funders">For Funders</a>

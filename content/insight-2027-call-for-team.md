@@ -33,12 +33,12 @@ That gives us eight programmes in 2027:
 
 - **01. Industry & Materials** · critical raw materials, circular industry, capability
 - **02. E-Mobility & Transport Infrastructure** · riders, swap networks, buses, freight
-- **03. Energy Systems** · grids, generation mix, storage, demand
-- **04. Water & Sanitation (WASH Transitions)** · supply, wastewater, utilities, behaviour change
-- **05. Agriculture & Ecosystems** · soil, carbon, verification, smallholders
-- **06. AI & Digital Systems** · compute, connectivity, capability, the offline
-- **07. Gender, Migration & Financial Inclusion** · accounts, credit, remittances, who is reached
-- **08. Healthcare Transitions** · diagnostics, devices, cold chain, universal coverage, frugal innovation
+- **03. Healthcare Transitions** · diagnostics, devices, cold chain, universal coverage, frugal innovation
+- **04. Energy Systems** · grids, generation mix, storage, demand
+- **05. Water & Sanitation (WASH Transitions)** · supply, wastewater, utilities, behaviour change
+- **06. Agriculture & Ecosystems** · soil, carbon, verification, smallholders
+- **07. AI & Digital Systems** · compute, connectivity, capability, the offline
+- **08. Gender, Migration & Financial Inclusion** · accounts, credit, remittances, who is reached
 
 Each programme publishes a 2027 Report in December 2027. Each programme has a Programme Manager running it.
 
