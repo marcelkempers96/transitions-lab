@@ -357,6 +357,73 @@
     padding-left: 10px;
   }
   .rp-toc__item.is-on .rp-toc__chev { color: var(--rp-prg); transform: translateX(3px); }
+
+  /* Research-figure strip */
+  .rp-toc h3 {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--rp-mute);
+    font-weight: 700;
+    margin: 0 0 14px;
+  }
+  .rp-figs { display: grid; gap: 14px; }
+  .rp-fig {
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 14px;
+    align-items: stretch;
+    background: var(--rp-paper);
+    border: 1px solid #EAE5D3;
+    padding: 10px 12px;
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    transition: background .15s ease, border-color .15s ease, transform .15s ease;
+  }
+  .rp-fig:hover, .rp-fig:focus { background: #FAF1DB; border-color: var(--rp-accent); outline: none; transform: translateY(-1px); }
+  .rp-fig__img {
+    background: #fff;
+    border: 1px solid #EAE5D3;
+    aspect-ratio: 4/3;
+    display: flex; align-items: center; justify-content: center;
+    padding: 6px;
+    overflow: hidden;
+  }
+  .rp-fig__img img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+  .rp-fig__body { display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+  .rp-fig__kicker {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--rp-accent);
+    font-weight: 700;
+  }
+  .rp-fig__caption {
+    margin: 0;
+    font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 14.5px;
+    line-height: 1.4;
+    color: var(--rp-ink);
+  }
+  .rp-fig__cta {
+    margin-top: 4px;
+    font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--rp-prg);
+  }
+  .rp-figs__hint {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+    color: var(--rp-mute);
+    margin: 10px 0 0;
+    line-height: 1.45;
+  }
 </style>
 </head>
 <body data-page="report-ai-digital">
@@ -467,19 +534,34 @@
           </div>
 
           <div class="rp-toc">
-            <h3>What's inside</h3>
-            <ol>
-            <li><button type="button" class="rp-toc__item" data-page="2"><span class="rp-toc__num">01</span><span class="rp-toc__label">2026 highlights</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="6"><span class="rp-toc__num">02</span><span class="rp-toc__label">First sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="12"><span class="rp-toc__num">03</span><span class="rp-toc__label">Second sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="18"><span class="rp-toc__num">04</span><span class="rp-toc__label">Third sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="22"><span class="rp-toc__num">05</span><span class="rp-toc__label">Country and company profiles</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="26"><span class="rp-toc__num">06</span><span class="rp-toc__label">Investment, pricing, policy stack</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="29"><span class="rp-toc__num">07</span><span class="rp-toc__label">Lab field case</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="32"><span class="rp-toc__num">08</span><span class="rp-toc__label">Policy implications</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="34"><span class="rp-toc__num">09</span><span class="rp-toc__label">What's in store for 2027</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            <li><button type="button" class="rp-toc__item" data-page="36"><span class="rp-toc__num">10</span><span class="rp-toc__label">References and notes</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
-            </ol>
+            <h3>Research figures &middot; preview the evidence</h3>
+            <div class="rp-figs">
+            <button type="button" class="rp-fig" data-page="10">
+              <div class="rp-fig__img"><img src="/assets/papers/figures/ai-digital/01-world-electricity.png" alt="Electricity generation per person and carbon intensity" loading="lazy"></div>
+              <div class="rp-fig__body">
+                <span class="rp-fig__kicker">Figure 1</span>
+                <p class="rp-fig__caption">Electricity generation per person and carbon intensity</p>
+                <span class="rp-fig__cta">View in the report &rarr;</span>
+              </div>
+            </button>
+            <button type="button" class="rp-fig" data-page="18">
+              <div class="rp-fig__img"><img src="/assets/papers/figures/ai-digital/02-accounts.png" alt="Bank + mobile-money account ownership, Africa" loading="lazy"></div>
+              <div class="rp-fig__body">
+                <span class="rp-fig__kicker">Figure 2</span>
+                <p class="rp-fig__caption">Bank + mobile-money account ownership, Africa</p>
+                <span class="rp-fig__cta">View in the report &rarr;</span>
+              </div>
+            </button>
+            <button type="button" class="rp-fig" data-page="26">
+              <div class="rp-fig__img"><img src="/assets/papers/figures/ai-digital/03-offline.png" alt="People still not using the internet, by region, 2005-2025" loading="lazy"></div>
+              <div class="rp-fig__body">
+                <span class="rp-fig__kicker">Figure 3</span>
+                <p class="rp-fig__caption">People still not using the internet, by region, 2005-2025</p>
+                <span class="rp-fig__cta">View in the report &rarr;</span>
+              </div>
+            </button>
+            </div>
+            <p class="rp-figs__hint">Click any figure to jump the preview to that page of the PDF. Full report, 10 chapters, available with the download.</p>
           </div>
         </div>
 
@@ -531,7 +613,7 @@
     btn.classList.add('is-on');
   }
 
-  document.querySelectorAll('.rp-toc__item').forEach(function(btn){
+  document.querySelectorAll('.rp-toc__item, .rp-fig').forEach(function(btn){
     btn.addEventListener('click', function(ev){
       ev.preventDefault();
       var page = parseInt(btn.getAttribute('data-page'), 10) || 1;
