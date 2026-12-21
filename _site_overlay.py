@@ -82,7 +82,7 @@ def _home_library_cards() -> str:
         preview = f"transitions-lab-2026-report-{no}-{slug}.png"
         cards.append(f'''        <a class="library-card" href="/report-{slug}" aria-label="Open the {title} report" style="--prg:{colour};">
           <div class="library-card__frame">
-            <img src="/assets/papers/previews/{preview}?v=2026-12-21e" alt="{title}, 2026 Report No. {no}" loading="lazy">
+            <img src="/assets/papers/previews/{preview}?v=2026-12-21f" alt="{title}, 2026 Report No. {no}" loading="lazy">
           </div>
         </a>''')
     return "\n".join(cards)
@@ -222,7 +222,7 @@ def _showcase_block(no: str, slug: str, title: str) -> str:
 {SHOWCASE_CSS}<section class="report-showcase" aria-labelledby="rshow-{slug}">
   <div class="report-showcase__wrap">
     <a class="report-showcase__cover" href="/report-{slug}" aria-label="Open the {title} 2026 Report">
-      <img src="/assets/papers/previews/transitions-lab-2026-report-{no}-{slug}.png?v=2026-12-21e" alt="{title} - Transitions Lab 2026 Report No. {no}" loading="lazy">
+      <img src="/assets/papers/previews/transitions-lab-2026-report-{no}-{slug}.png?v=2026-12-21f" alt="{title} - Transitions Lab 2026 Report No. {no}" loading="lazy">
     </a>
     <div class="report-showcase__text">
       <p class="eyebrow">Transitions Lab &middot; 2026 Report No. {no}</p>
