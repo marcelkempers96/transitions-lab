@@ -539,7 +539,6 @@ NAV = [
     {"slug": "__services", "label": "Work with us", "dropdown": SERVICES},
     {"slug": "__expertise", "label": "Programmes", "dropdown": EXPERTISE},
     {"slug": "__library", "label": "Reading", "dropdown": LIBRARY},
-    {"slug": "__strata", "label": "STRATA", "dropdown": STRATA_NAV},
     {"slug": "contact", "href": "/contact", "label": "Contact"},
 ]
 
