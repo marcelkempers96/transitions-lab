@@ -105,7 +105,6 @@ def _home_library_section() -> str:
     <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
 {cards}
     </div>
-    <p class="reports-library__hint">scroll · swipe</p>
   </div>
 </section>
 """
