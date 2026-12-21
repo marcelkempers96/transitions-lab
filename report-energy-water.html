@@ -41,7 +41,7 @@
       "author":{"@id":"https://transitionslab.org/#org"},
       "encoding":{
         "@type":"MediaObject",
-        "contentUrl":"https://drive.google.com/file/d/1as7SFnqtxcF4ceBHrzT4cuxm8hdhz7UN/view",
+        "contentUrl":"https://transitionslab.org/assets/papers/transitions-lab-2026-report-03-energy-water.pdf",
         "encodingFormat":"application/pdf"
       },
       "image":"https://transitionslab.org/assets/papers/previews/transitions-lab-2026-report-03-energy-water.png"
@@ -424,6 +424,50 @@
     margin: 10px 0 0;
     line-height: 1.45;
   }
+
+  /* Figure lightbox */
+  .fig-lightbox {
+    position: fixed; inset: 0; z-index: 9999;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px;
+    animation: fig-fade .15s ease;
+  }
+  @keyframes fig-fade { from {opacity: 0;} to {opacity: 1;} }
+  .fig-lightbox__bg {
+    position: absolute; inset: 0; background: rgba(14,14,13,.9);
+    cursor: zoom-out;
+  }
+  .fig-lightbox__card {
+    position: relative;
+    background: #fff;
+    max-width: min(1200px, 95vw);
+    max-height: 92vh;
+    padding: 24px;
+    display: flex; flex-direction: column; gap: 14px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.5);
+  }
+  .fig-lightbox__card img {
+    max-width: 100%;
+    max-height: calc(92vh - 110px);
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+  .fig-lightbox__cap {
+    margin: 0;
+    font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 15px; line-height: 1.5;
+    color: var(--rp-ink); text-align: center;
+  }
+  .fig-lightbox__close {
+    position: absolute; top: 10px; right: 10px;
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 0; background: transparent;
+    color: var(--rp-mute); cursor: pointer;
+    font-size: 28px; line-height: 1;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .fig-lightbox__close:hover { background: var(--rp-paper); color: var(--rp-ink); }
 </style>
 </head>
 <body data-page="report-energy-water">
@@ -498,15 +542,15 @@
         <div class="rp-preview">
           <span class="rp-preview__badge">2026 REPORT No. 03 &middot; PREVIEW</span>
           <iframe
+            id="rpPdf"
             class="rp-preview__iframe"
-            src="https://drive.google.com/file/d/1as7SFnqtxcF4ceBHrzT4cuxm8hdhz7UN/preview"
+            src="/assets/papers/transitions-lab-2026-report-03-energy-water.pdf#view=FitH&toolbar=1&navpanes=0"
             title="Energy & Water Systems - 2026 Report preview"
             loading="lazy"
-            allow="fullscreen"
-            referrerpolicy="no-referrer"></iframe>
+            allow="fullscreen"></iframe>
           <div class="rp-preview__foot">
-            <a href="https://drive.google.com/file/d/1as7SFnqtxcF4ceBHrzT4cuxm8hdhz7UN/view" target="_blank" rel="noopener">Open full size &rarr;</a>
-            <a href="https://drive.google.com/drive/folders/1MtzjHbnwloP9AwZJDDJyLSyFBBbzmjU6" target="_blank" rel="noopener">All six reports &rarr;</a>
+            <a href="/assets/papers/transitions-lab-2026-report-03-energy-water.pdf" target="_blank" rel="noopener">Open full size &rarr;</a>
+            <a href="/reports">All six reports &rarr;</a>
           </div>
         </div>
 
@@ -527,7 +571,7 @@
           <div class="rp-unlocked" id="rpUnlocked">
             <h2>You're in. The download is ready.</h2>
             <p>Transitions Lab 2026 Report No. 03 &middot; Energy & Water Systems.</p>
-            <a class="rp-unlocked__dl" href="https://drive.google.com/file/d/1as7SFnqtxcF4ceBHrzT4cuxm8hdhz7UN/view" target="_blank" rel="noopener">
+            <a class="rp-unlocked__dl" href="/assets/papers/transitions-lab-2026-report-03-energy-water.pdf" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
               Download PDF
             </a>
@@ -598,42 +642,31 @@
     }
   } catch(_){}
 
-  // "What's inside" items - scroll the Drive preview into view, reload
-  // the iframe deep-linked at the relevant page. Never links off-site,
-  // so the email gate stays intact.
-  var iframe = document.querySelector('.rp-preview__iframe');
-  var previewWrap = document.querySelector('.rp-preview');
-  // Store the base URL once (strip any existing query/fragment).
-  var baseSrc = iframe ? iframe.src.split('?')[0].split('#')[0] : '';
-
-  function highlight(btn){
-    document.querySelectorAll('.rp-toc__item').forEach(function(b){
-      b.classList.remove('is-on');
-    });
-    btn.classList.add('is-on');
+  // Figure clicks: jump the self-hosted PDF preview to that figure's
+  // page. The iframe points at a local PDF, which the browser's native
+  // PDF viewer renders. #page=N in the fragment is the standard way to
+  // address a page; it is same-origin so we update it on the iframe's
+  // contentWindow to avoid reloading the entire PDF on every click.
+  var pdfFrame = document.getElementById('rpPdf');
+  var pdfBase  = pdfFrame ? pdfFrame.getAttribute('src').split('#')[0] : '';
+  function jumpToPage(page){
+    if (!pdfFrame) return;
+    var frag = '#page=' + page + '&view=FitH&toolbar=1&navpanes=0';
+    try {
+      // Same-origin: update just the hash, no reload.
+      pdfFrame.contentWindow.location.replace(pdfBase + frag);
+    } catch(_) {
+      // Fallback: rewrite src (forces a reload but still jumps).
+      pdfFrame.src = pdfBase + frag;
+    }
+    try { pdfFrame.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch(_){}
   }
 
-  document.querySelectorAll('.rp-toc__item, .rp-fig').forEach(function(btn){
+  document.querySelectorAll('.rp-fig').forEach(function(btn){
     btn.addEventListener('click', function(ev){
       ev.preventDefault();
       var page = parseInt(btn.getAttribute('data-page'), 10) || 1;
-      highlight(btn);
-      // Scroll first, then swap the iframe so the viewer sees the
-      // preview move. On mobile the preview sits above the ToC, so the
-      // scroll brings it back into view; on desktop it's sticky and
-      // already visible, but the scroll is a visible "something
-      // happened" cue either way.
-      if (previewWrap) {
-        previewWrap.scrollIntoView({behavior:'smooth', block:'start'});
-      }
-      if (iframe) {
-        // Force a real reload by changing a cache-buster query param -
-        // just changing the fragment would not trigger a reload, and
-        // Drive's /preview URL does not honour #page=N either. We also
-        // pass page=N so Drive jumps to the right page where it can.
-        var sep = '?';
-        iframe.src = baseSrc + sep + 'page=' + page + '&_r=' + Date.now();
-      }
+      jumpToPage(page);
     });
   });
 
