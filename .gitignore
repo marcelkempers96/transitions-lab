@@ -11,3 +11,9 @@
 
 # Intermediate PDFs inside the tex/ build dir; canonical copies live in outputs/pdfs/
 rita-style/tex/*.pdf
+
+# Natural Earth 10m files that exceed Cloudflare Pages 25MB per-file limit.
+# Only used by rita-style/charts build scripts, not the deployed site.
+# Re-download from https://github.com/nvkelso/natural-earth-vector when needed.
+assets/geodata/ne_10m_admin_1_states_provinces.geojson
+assets/geodata/ne_10m_urban_areas.geojson
