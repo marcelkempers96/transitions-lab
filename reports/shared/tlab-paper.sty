@@ -265,7 +265,7 @@
   {\color{ritaprog}\rule{18mm}{2pt}}\par\vspace{8mm}
   {\color{ritaline}\foreach \n in {1,...,26}{\rule{\linewidth}{0.4pt}\par\vspace{6.4mm}}}%
 }
-\AtEndDocument{\ritanotes}
+\AtEndDocument{\ritanotes\ritabackcover}
 
 % ---- abstract page ----
 \newcommand{\ritaabstract}[3]{%
@@ -451,6 +451,33 @@
 \def\rita@unvspace{\ifx\rita@unvnext\citep\ \else\ifx\rita@unvnext\cite\ \fi\fi}
 \AtBeginDocument{\pdfstringdefDisableCommands{\def\unv{}}}
 \newcommand{\tlabdraftnote}{\rita@credit{Draft status}{Figures marked \textdagger\ come from the Lab's research compilation and are awaiting verification against a primary source. Charts whose source line says ``awaiting verification'' are in the same state. Do not cite this draft.}}
+% ---- back cover: full programme colour, logo, series list ----
+\newcommand{\rita@backitem}[2]{%
+  \ifdefstring{\rita@number}{#1}%
+    {{\color{white}\ttfamily\small\bfseries #1\hspace{3mm}\sffamily\normalsize #2}}%
+    {{\color{white!72!ritaprog}\ttfamily\small #1\hspace{3mm}\sffamily\normalsize #2}}\\[2.2mm]}
+\newcommand{\ritabackcover}{%
+  \clearpage\thispagestyle{empty}\null
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[ritaprog] (current page.south west) rectangle (current page.north east);
+    \ifdefstring{\rita@prog}{EW}{\shade[shading=ritaew,shading angle=-35] (current page.south west) rectangle (current page.north east);}{}%
+    \node[anchor=center,inner sep=0,align=center,text=white] at ($(current page.center)+(0,42mm)$) {%
+      \includegraphics[height=26mm]{\ritalogopath tlab-logo-stacked-colour-white}\\[9mm]
+      {\ttfamily\small TRANSITIONSLAB.ORG}};
+    \node[anchor=north,inner sep=0,align=center,text=white] at ($(current page.center)+(0,8mm)$) {%
+      {\ttfamily\small 2026 REPORT SERIES}\\[2mm]
+      {\sffamily\small Six programmes \textperiodcentered{} Six reports}};
+    \draw[white!55!ritaprog,line width=0.5pt] ($(current page.center)+(-38mm,-12mm)$) -- ($(current page.center)+(38mm,-12mm)$);
+    \node[anchor=north,inner sep=0,align=left] at ($(current page.center)+(0,-20mm)$) {%
+      \rita@backitem{01}{Industry Transitions}
+      \rita@backitem{02}{E-Mobility Transitions}
+      \rita@backitem{03}{Energy and Water Transitions}
+      \rita@backitem{04}{Agriculture Transitions}
+      \rita@backitem{05}{AI and Digital Transitions}
+      \rita@backitem{06}{Finance Transitions}};
+    \node[anchor=south,inner sep=0,align=center,text=white,font=\sffamily\footnotesize] at ($(current page.south)+(0,22mm)$) {Written by the research team at Transitions Lab};
+  \end{tikzpicture}%
+}
 \input{\ritalogopath rita-coverart.tex}
 \input{\ritalogopath rita-icons.tex}
 \endinput

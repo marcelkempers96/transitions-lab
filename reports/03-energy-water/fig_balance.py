@@ -84,6 +84,18 @@ def owc(col, country, year):
     r = en[(en.country == country) & (en.year == year)]; return float(r[col].iloc[0])
 def ws(iso, year): return np.nansum([owv('wind_share_elec', iso, year), owv('solar_share_elec', iso, year)])
 def yr(d): return int(d.year.mode().iloc[0]) if len(d) else 0
+def owl(col, iso, maxyear=2025):
+    r = en[(en.iso_code == iso) & (en.year <= maxyear) & en[col].notna()].sort_values('year')
+    return (float(r[col].iloc[-1]), int(r.year.iloc[-1])) if len(r) else (np.nan, 0)
+def wsy(iso, maxyear=2025):
+    r = en[(en.iso_code == iso) & (en.year <= maxyear) & (en.wind_share_elec.notna() | en.solar_share_elec.notna())].sort_values('year')
+    if not len(r): return (np.nan, 0)
+    y = int(r.year.iloc[-1]); return (ws(iso, y), y)
+def yrs_note(d, col='year', name='country'):
+    # '2025' or '2025 (2024 for X and Y)'
+    top = int(d[col].max()); lag = d[d[col] < top]
+    if not len(lag): return f'{top}'
+    return f"{top} ({join([f'{int(y)} for ' + join(list(g[name])) for y, g in lag.groupby(col)])})"
 
 # ================================================================= ELECTRICITY ACCESS
 SEC = 'access'
@@ -205,58 +217,63 @@ emit(SEC, 'cooking-people', 'Global', 'graph', 'People without clean cooking',
      f"A global clean cooking target is therefore decided as much in India, China, Pakistan and Bangladesh, which together account for {x[x.iso3.isin(['IND','CHN','PAK','BGD'])].m.sum():.0f} million, as in Nigeria and the Democratic Republic of the Congo.", small=False)
 
 # ================================================================= RENEWABLES
+LY = 2025  # latest OWID year; countries without 2025 data fall back to their own latest year where ow() is used
 SEC = 'renewables'
 sub(SEC, 'How the larger systems got their renewables')
-def wsl(isos=None, min_twh=0, year_max=2024):
+def wsl(isos=None, min_twh=0, year_max=LY):
     g = ow('electricity_generation', isos, year_max)
     a = ow('wind_share_elec', isos, year_max).set_index('iso3').value; b = ow('solar_share_elec', isos, year_max).set_index('iso3').value
     x = g.set_index('iso3'); x['value'] = a.add(b, fill_value=0); x['gen'] = x['value'] * 0 + g.set_index('iso3').value
     x = x[x.gen >= min_twh]; return x.reset_index()
-yr24 = lambda: 2024
+yr24 = lambda: LY
 EU = [i for i, c in CONT.items() if c == 'Europe']
-d = wsl(EU, 25).sort_values('value', ascending=False).head(12).sort_values('value'); d['year'] = 2024
+d = wsl(EU, 25).sort_values('value', ascending=False).head(12).sort_values('value')
 rc.hbar(d, 'value', F('ws-europe'), label='country', single=EUR, unit='%', fmt='{:.0f}', height_per=0.3)
 t = d.sort_values('value', ascending=False)
 emit(SEC, 'ws-europe', 'Europe', 'graph', 'Wind and solar in Europe',
      f'In Europe wind and solar already supply \\ritanum{{{t.value.iloc[0]:.0f} per cent}} of electricity in {t.country.iloc[0]}, and more than {t.value.iloc[-1]:.0f} per cent in the top twelve',
-     'Wind and solar as a share of electricity generation in 2024, the twelve European countries with the highest share among those generating at least 25 TWh.',
+     f'Wind and solar as a share of electricity generation in {yrs_note(d)}, the twelve European countries with the highest share among those generating at least 25 TWh.',
      'Note: shares of generation, not capacity; countries generating less than 25 TWh are excluded to avoid very small systems.',
      OWIDS + OWID + '.',
-     f"Europe is where large systems have taken wind and solar furthest. {t.country.iloc[0]} reached \\textbf{{{t.value.iloc[0]:.0f} per cent}} in 2024, followed by {t.country.iloc[1]} ({t.value.iloc[1]:.0f}) and {t.country.iloc[2]} ({t.value.iloc[2]:.0f}), "
+     f"Europe is where large systems have taken wind and solar furthest. {t.country.iloc[0]} reached \\textbf{{{t.value.iloc[0]:.0f} per cent}} in {int(t.year.iloc[0])}, followed by {t.country.iloc[1]} ({t.value.iloc[1]:.0f}) and {t.country.iloc[2]} ({t.value.iloc[2]:.0f}), "
      f"and all twelve countries in {ref('ws-europe')} are above {t.value.iloc[-1]:.0f} per cent, against 6.7 per cent for Africa as a whole. "
      f"Those shares came with the grid problem that opens this report: the queues for connection, and the curtailment when supply outruns the wires.")
 
-WORLDWS = owc('wind_electricity', 'World', 2024) + owc('solar_electricity', 'World', 2024)
+WORLDWS = owc('wind_electricity', 'World', LY) + owc('solar_electricity', 'World', LY)
 AFRWS = owc('wind_electricity', 'Africa', 2024) + owc('solar_electricity', 'Africa', 2024)
 AS = [i for i, c in CONT.items() if c == 'Asia']
-d = wsl(AS, 25).sort_values('value', ascending=False).head(12).sort_values('value'); d['year'] = 2024
+d = wsl(AS, 25).sort_values('value', ascending=False).head(12).sort_values('value')
 rc.hbar(d, 'value', F('ws-asia'), label='country', single=ASIA, unit='%', fmt='{:.0f}', height_per=0.3)
 t = d.sort_values('value', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'ws-asia', 'Asia', 'graph', 'Wind and solar in Asia',
-     f'In Asia wind and solar reach \\ritanum{{{ts.value.iloc[0]:.0f} per cent}} of electricity in {t.country.iloc[0]}; China, at {ts.value.get("CHN", np.nan):.0f} per cent, produces far more in absolute terms',
-     'Wind and solar as a share of electricity generation in 2024, the twelve Asian countries with the highest share among those generating at least 25 TWh.',
+     (f'In Asia wind and solar reach \\ritanum{{{ts.value.iloc[0]:.0f} per cent}} of electricity in {t.country.iloc[0]}; China, at {ts.value.get("CHN", np.nan):.0f} per cent, produces far more in absolute terms' if t.iso3.iloc[0] != 'CHN' else
+      f'China leads Asia with wind and solar at \\ritanum{{{ts.value.iloc[0]:.1f} per cent}} of a {ts.gen["CHN"]:,.0f} TWh system, just ahead of {t.country.iloc[1]} and {t.country.iloc[2]}'),
+     f'Wind and solar as a share of electricity generation in {yrs_note(d)}, the twelve Asian countries with the highest share among those generating at least 25 TWh.',
      'Note: shares of generation; countries generating less than 25 TWh are excluded.',
      OWIDS + OWID + '.',
-     f"Asian shares are lower than Europe's, but the volumes are the largest in the world. {t.country.iloc[0]} and {t.country.iloc[1]} lead at {t.value.iloc[0]:.0f} per cent, followed by {t.country.iloc[2]} ({t.value.iloc[2]:.0f}), {t.country.iloc[3]} ({t.value.iloc[3]:.0f}) and {t.country.iloc[4]} ({t.value.iloc[4]:.0f}) "
+     f"Asian shares are lower than Europe's, but the volumes are the largest in the world. {t.country.iloc[0]} leads at {t.value.iloc[0]:.1f} per cent, followed by {t.country.iloc[1]} ({t.value.iloc[1]:.1f}), {t.country.iloc[2]} ({t.value.iloc[2]:.1f}), {t.country.iloc[3]} ({t.value.iloc[3]:.0f}) and {t.country.iloc[4]} ({t.value.iloc[4]:.0f}) "
      f"({ref('ws-asia')}). China's {ts.value['CHN']:.0f} per cent of a {ts.gen['CHN']:,.0f} TWh system is about \\textbf{{{ts.value['CHN']*ts.gen['CHN']/100:,.0f} TWh}} of wind and solar, {ts.value['CHN']*ts.gen['CHN']/100/AFRWS:.0f} times the {AFRWS:.0f} TWh produced in the whole of Africa in 2024. "
      f"For a report about African access, the Asian figures set the scale of the supply chain that African buyers draw on.")
 
 LACI = [i for i, c in CONT.items() if c == 'Latin America' and i != 'PRI']
-d = wsl(LACI, 10).sort_values('value', ascending=False).head(12).sort_values('value'); d['year'] = 2024
+d = wsl(LACI, 10).sort_values('value', ascending=False).head(12).sort_values('value')
 rc.hbar(d, 'value', F('ws-lac'), label='country', single=LAC, unit='%', fmt='{:.0f}', height_per=0.3)
 t = d.sort_values('value', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'ws-lac', 'Latin America & Caribbean', 'graph', 'Wind and solar in Latin America',
      f'In Latin America {t.country.iloc[0]}, {t.country.iloc[1]} and {t.country.iloc[2]} produce more than \\ritanum{{{t.value.iloc[2]:.0f} per cent}} of electricity from wind and solar',
-     'Wind and solar as a share of electricity generation in 2024, the twelve Latin American and Caribbean countries with the highest share among those generating at least 10 TWh.',
+     f'Wind and solar as a share of electricity generation in {yrs_note(d)}, the twelve Latin American and Caribbean countries with the highest share among those generating at least 10 TWh.',
      'Note: shares of generation; countries generating less than 10 TWh are excluded.',
      OWIDS + OWID + '.',
-     f"Latin America combines large hydro systems with growing wind and solar. {t.country.iloc[0]} reached \\textbf{{{t.value.iloc[0]:.0f} per cent}} in 2024, {t.country.iloc[1]} {t.value.iloc[1]:.0f} and {t.country.iloc[2]} {t.value.iloc[2]:.0f}, "
-     f"while Brazil's {ws('BRA', 2024):.0f} per cent of a {owv('electricity_generation', 'BRA', 2024):,.0f} TWh system is about {ws('BRA', 2024)*owv('electricity_generation', 'BRA', 2024)/100:.0f} TWh ({ref('ws-lac')}). "
-     f"Chile's {ws('CHL', 2024):.0f} per cent is built mostly on solar; the next figures show how.")
+     f"Latin America combines large hydro systems with growing wind and solar. {t.country.iloc[0]} reached \\textbf{{{t.value.iloc[0]:.0f} per cent}} in {int(t.year.iloc[0])}, {t.country.iloc[1]} {t.value.iloc[1]:.0f} and {t.country.iloc[2]} {t.value.iloc[2]:.0f}, "
+     f"while Brazil's {ws('BRA', LY):.0f} per cent of a {owv('electricity_generation', 'BRA', LY):,.0f} TWh system is about {ws('BRA', LY)*owv('electricity_generation', 'BRA', LY)/100:.0f} TWh ({ref('ws-lac')}). "
+     f"Chile's {ws('CHL', LY):.0f} per cent is built mostly on solar; the next figures show how.")
 
-def mix(country, key, years=(2010, 2015, 2020, 2024)):
+def mix(country, key, years=(2010, 2015, 2020, LY)):
     cols = [('coal_electricity', 'Coal', '#3A352D'), ('gas_electricity', 'Gas', '#8A877F'), ('oil_electricity', 'Oil', '#B9B6AE'), ('nuclear_electricity', 'Nuclear', '#6B3F87'),
             ('hydro_electricity', 'Hydro', '#4A6C8C'), ('wind_electricity', 'Wind', '#4A8C98'), ('solar_electricity', 'Solar', SUN)]
+    global YY
+    have = set(en[(en.country == country) & en.electricity_generation.notna()].year)
+    years = tuple(y if y in have else max(h for h in have if h <= y) for y in years); YY = years[-1]
     r = en[(en.country == country) & en.year.isin(years)].set_index('year')
     d = pd.DataFrame({n: r[c].fillna(0) for c, n, _ in cols})
     d['Bioenergy and other'] = (r.biofuel_electricity.fillna(0) + r.other_renewable_exc_biofuel_electricity.fillna(0))
@@ -268,131 +285,131 @@ def mix(country, key, years=(2010, 2015, 2020, 2024)):
 dc, rc_ = mix('Chile', 'mix-chile')
 sh = lambda d, c, y: d.loc[y, c] / d.loc[y].sum() * 100
 emit(SEC, 'mix-chile', 'Latin America & Caribbean', 'graph', "Chile's generation",
-     f"Chile now makes more electricity from solar than from coal: \\ritanum{{{dc.loc[2024,'Solar']:.0f} TWh}} against {dc.loc[2024,'Coal']:.0f} TWh in 2024, from almost nothing in 2010",
-     'Electricity generation in Chile by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Chile now makes more electricity from solar than from coal: \\ritanum{{{dc.loc[LY,'Solar']:.0f} TWh}} against {dc.loc[LY,'Coal']:.0f} TWh in {LY}, from almost nothing in 2010",
+     f'Electricity generation in Chile by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes geothermal; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Chile is the clearest Latin American case of a solar transition. In 2010 coal supplied {sh(dc,'Coal',2010):.0f} per cent of generation and solar almost none; by 2024 solar supplied \\textbf{{{sh(dc,'Solar',2024):.0f} per cent}} and wind {sh(dc,'Wind',2024):.0f}, and coal had fallen to {sh(dc,'Coal',2024):.0f} per cent ({ref('mix-chile')}). "
-     f"Total generation rose from {dc.loc[2010].sum():.0f} to {dc.loc[2024].sum():.0f} TWh over the period, so solar did not only replace coal but also met new demand. "
+     f"Chile is the clearest Latin American case of a solar transition. In 2010 coal supplied {sh(dc,'Coal',2010):.0f} per cent of generation and solar almost none; by {LY} solar supplied \\textbf{{{sh(dc,'Solar',LY):.0f} per cent}} and wind {sh(dc,'Wind',LY):.0f}, and coal had fallen to {sh(dc,'Coal',LY):.0f} per cent ({ref('mix-chile')}). "
+     f"Total generation rose from {dc.loc[2010].sum():.0f} to {dc.loc[LY].sum():.0f} TWh over the period, so solar did not only replace coal but also met new demand. "
      f"The open question in Chile, as elsewhere, is storage and transmission, the subject of the grid and storage sections below.")
 
 db, rb = mix('Brazil', 'mix-brazil')
 emit(SEC, 'mix-brazil', 'Latin America & Caribbean', 'graph', "Brazil's generation",
-     f"Brazil's hydro still supplies \\ritanum{{{sh(db,'Hydro',2024):.0f} per cent}} of electricity, and wind and solar have grown from {sh(db,'Wind',2010)+sh(db,'Solar',2010):.1f} to {sh(db,'Wind',2024)+sh(db,'Solar',2024):.0f} per cent since 2010",
-     'Electricity generation in Brazil by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Brazil's hydro still supplies \\ritanum{{{sh(db,'Hydro',LY):.0f} per cent}} of electricity, and wind and solar have grown from {sh(db,'Wind',2010)+sh(db,'Solar',2010):.1f} to {sh(db,'Wind',LY)+sh(db,'Solar',LY):.0f} per cent since 2010",
+     f'Electricity generation in Brazil by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes sugar-cane bagasse and other biomass; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Brazil is the world's second-largest hydro producer after China, and shows how a renewable base is extended rather than replaced. Hydro supplied {sh(db,'Hydro',2010):.0f} per cent of generation in 2010 and {sh(db,'Hydro',2024):.0f} per cent in 2024, "
-     f"while wind and solar grew from {db.loc[2010,'Wind']+db.loc[2010,'Solar']:.0f} TWh to \\textbf{{{db.loc[2024,'Wind']+db.loc[2024,'Solar']:.0f} TWh}} ({ref('mix-brazil')}). "
-     f"Total generation rose from {db.loc[2010].sum():.0f} to {db.loc[2024].sum():.0f} TWh. Hydro's seasonality and drought risk are why the new wind and solar matter, and why Brazil, like Kenya, is building a system that must balance sun, wind and rain.")
+     f"Brazil is the world's second-largest hydro producer after China, and shows how a renewable base is extended rather than replaced. Hydro supplied {sh(db,'Hydro',2010):.0f} per cent of generation in 2010 and {sh(db,'Hydro',LY):.0f} per cent in {LY}, "
+     f"while wind and solar grew from {db.loc[2010,'Wind']+db.loc[2010,'Solar']:.0f} TWh to \\textbf{{{db.loc[LY,'Wind']+db.loc[LY,'Solar']:.0f} TWh}} ({ref('mix-brazil')}). "
+     f"Total generation rose from {db.loc[2010].sum():.0f} to {db.loc[LY].sum():.0f} TWh. Hydro's seasonality and drought risk are why the new wind and solar matter, and why Brazil, like Kenya, is building a system that must balance sun, wind and rain.")
 
-d = ow('hydro_share_elec', LACI, 2024).query('value > 0'); d = d.merge(ow('electricity_generation', LACI, 2024)[['iso3', 'value']].rename(columns={'value': 'gen'}), on='iso3')
+d = ow('hydro_share_elec', LACI, LY).query('value > 0'); d = d.merge(ow('electricity_generation', LACI, LY)[['iso3', 'value']].rename(columns={'value': 'gen'}), on='iso3')
 d = d[d.gen >= 5].sort_values('value', ascending=False).head(12).sort_values('value')
 rc.hbar(d, 'value', F('hydro-lac'), label='country', single='#4A6C8C', unit='%', fmt='{:.0f}', height_per=0.3)
 t = d.sort_values('value', ascending=False)
 emit(SEC, 'hydro-lac', 'Latin America & Caribbean', 'graph', 'Hydro in Latin America',
      f'Hydro supplies more than \\ritanum{{{t.value.iloc[3]:.0f} per cent}} of electricity in the four most hydro-dependent Latin American countries, from {t.country.iloc[0]} to {t.country.iloc[3]}',
-     'Hydropower as a share of electricity generation, 2024, the twelve Latin American countries with the highest share among those generating at least 5 TWh.',
+     f'Hydropower as a share of electricity generation, {yrs_note(d)}, the twelve Latin American countries with the highest share among those generating at least 5 TWh.',
      'Note: shares of generation; hydro excludes pumped storage.',
      OWIDS + OWID + '.',
-     f"Several Latin American power systems depend almost entirely on water. {t.country.iloc[0]} generated \\textbf{{{t.value.iloc[0]:.0f} per cent}} of its electricity from hydro in 2024, {t.country.iloc[1]} {t.value.iloc[1]:.0f} and {t.country.iloc[2]} {t.value.iloc[2]:.0f} ({ref('hydro-lac')}). "
+     f"Several Latin American power systems depend almost entirely on water. {t.country.iloc[0]} generated \\textbf{{{t.value.iloc[0]:.0f} per cent}} of its electricity from hydro in {int(t.year.iloc[0])}, {t.country.iloc[1]} {t.value.iloc[1]:.0f} and {t.country.iloc[2]} {t.value.iloc[2]:.0f} ({ref('hydro-lac')}). "
      f"A system that relies on rainfall carries the drought risk that southern Africa's hydro systems have shown, which makes storage, interconnection and a second source such as solar as valuable in the Andes and Central America as in Africa.")
 
 # China, US, EU, India wind+solar generation
 ent = {'China': 'China', 'United States': 'United States', 'European Union (27)': 'European Union', 'India': 'India'}
-r = en[en.country.isin(ent) & (en.year >= 2010) & (en.year <= 2024)].copy(); r['twh'] = r.wind_electricity.fillna(0) + r.solar_electricity.fillna(0); r['name'] = r.country.map(ent)
+r = en[en.country.isin(ent) & (en.year >= 2010) & (en.year <= LY)].copy(); r['twh'] = r.wind_electricity.fillna(0) + r.solar_electricity.fillna(0); r['name'] = r.country.map(ent)
 colr = {'China': '#B4552F', 'United States': '#6B3F87', 'European Union': EUR, 'India': ASIA}
 rc.lines(r, 'year', 'twh', 'name', F('ws-twh'), highlight=tuple(ent.values()), colours=colr, ylabel='terawatt-hours of wind and solar a year', unit=' TWh')
 p = r.pivot(index='year', columns='name', values='twh')
 emit(SEC, 'ws-twh', 'Global', 'graph', 'Wind and solar output, four economies',
-     f'China now generates \\ritanum{{{p.China[2024]:,.0f} TWh}} from wind and solar, more than the United States, the European Union and India combined ({p["United States"][2024]+p["European Union"][2024]+p.India[2024]:,.0f} TWh)',
-     'Electricity generated from wind and solar in China, the United States, the European Union and India, 2010 to 2024, TWh.',
+     f'China now generates \\ritanum{{{p.China[LY]:,.0f} TWh}} from wind and solar, more than the United States, the European Union and India combined ({p["United States"][LY]+p["European Union"][LY]+p.India[LY]:,.0f} TWh)',
+     f'Electricity generated from wind and solar in China, the United States, the European Union and India, 2010 to {LY}, TWh.',
      'Note: generation, not capacity; European Union is the 27 member states.',
      OWIDS + OWID + '.',
-     f"The scale of the transition is set in four places. China's wind and solar output rose from {p.China[2010]:.0f} TWh in 2010 to \\textbf{{{p.China[2024]:,.0f} TWh}} in 2024, while the European Union reached {p['European Union'][2024]:,.0f} TWh, the United States {p['United States'][2024]:,.0f} TWh and India {p.India[2024]:,.0f} TWh ({ref('ws-twh')}). "
-     f"All of Africa produced {AFRWS:.0f} TWh. These four markets generate {p.sum(axis=1)[2024]/ WORLDWS*100:.0f} per cent of the world's wind and solar electricity, and the same build-out now competes for the transformers and cable that African grids also need.", small=True)
+     f"The scale of the transition is set in four places. China's wind and solar output rose from {p.China[2010]:.0f} TWh in 2010 to \\textbf{{{p.China[LY]:,.0f} TWh}} in {LY}, while the European Union reached {p['European Union'][LY]:,.0f} TWh, the United States {p['United States'][LY]:,.0f} TWh and India {p.India[LY]:,.0f} TWh ({ref('ws-twh')}). "
+     f"All of Africa produced {AFRWS:.0f} TWh in 2024. These four markets generate {p.sum(axis=1)[LY]/ WORLDWS*100:.0f} per cent of the world's wind and solar electricity, and the same build-out now competes for the transformers and cable that African grids also need.", small=True)
 
 dch, _ = mix('China', 'mix-china')
 emit(SEC, 'mix-china', 'Asia', 'graph', "China's generation",
-     f"China added about \\ritanum{{{dch.loc[2024].sum()-dch.loc[2010].sum():,.0f} TWh}} of generation since 2010, more than the whole of India's system today, and coal still supplies {sh(dch,'Coal',2024):.0f} per cent",
-     'Electricity generation in China by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"China added about \\ritanum{{{dch.loc[LY].sum()-dch.loc[2010].sum():,.0f} TWh}} of generation since 2010, more than the whole of India's system today, and coal still supplies {sh(dch,'Coal',LY):.0f} per cent",
+     f'Electricity generation in China by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass and geothermal; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"China's system is the largest in the world and is changing on every axis at once. Generation rose from {dch.loc[2010].sum():,.0f} TWh in 2010 to \\textbf{{{dch.loc[2024].sum():,.0f} TWh}} in 2024; coal's share fell from {sh(dch,'Coal',2010):.0f} to {sh(dch,'Coal',2024):.0f} per cent, "
-     f"but coal generation still rose from {dch.loc[2010,'Coal']:,.0f} to {dch.loc[2024,'Coal']:,.0f} TWh, because demand grew faster than clean supply ({ref('mix-china')}). "
-     f"Wind and solar went from {dch.loc[2010,'Wind']+dch.loc[2010,'Solar']:.0f} to {dch.loc[2024,'Wind']+dch.loc[2024,'Solar']:,.0f} TWh and hydro from {dch.loc[2010,'Hydro']:,.0f} to {dch.loc[2024,'Hydro']:,.0f} TWh.")
+     f"China's system is the largest in the world and is changing on every axis at once. Generation rose from {dch.loc[2010].sum():,.0f} TWh in 2010 to \\textbf{{{dch.loc[LY].sum():,.0f} TWh}} in {LY}; coal's share fell from {sh(dch,'Coal',2010):.0f} to {sh(dch,'Coal',LY):.0f} per cent, "
+     f"but coal generation still rose from {dch.loc[2010,'Coal']:,.0f} to {dch.loc[LY,'Coal']:,.0f} TWh, because demand grew faster than clean supply ({ref('mix-china')}). "
+     f"Wind and solar went from {dch.loc[2010,'Wind']+dch.loc[2010,'Solar']:.0f} to {dch.loc[LY,'Wind']+dch.loc[LY,'Solar']:,.0f} TWh and hydro from {dch.loc[2010,'Hydro']:,.0f} to {dch.loc[LY,'Hydro']:,.0f} TWh.")
 
 din, _ = mix('India', 'mix-india')
 emit(SEC, 'mix-india', 'Asia', 'graph', "India's generation",
-     f"India's electricity more than doubled since 2010 to {din.loc[2024].sum():,.0f} TWh, and coal still supplies \\ritanum{{{sh(din,'Coal',2024):.0f} per cent}}",
-     'Electricity generation in India by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"India's electricity more than doubled since 2010 to {din.loc[LY].sum():,.0f} TWh, and coal still supplies \\ritanum{{{sh(din,'Coal',LY):.0f} per cent}}",
+     f'Electricity generation in India by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass and geothermal; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"India is the clearest case of a large developing economy meeting rising demand with coal and renewables together. Generation rose from {din.loc[2010].sum():,.0f} TWh in 2010 to \\textbf{{{din.loc[2024].sum():,.0f} TWh}} in 2024, "
-     f"coal from {din.loc[2010,'Coal']:,.0f} to {din.loc[2024,'Coal']:,.0f} TWh and solar from {din.loc[2010,'Solar']:.1f} to {din.loc[2024,'Solar']:.0f} TWh ({ref('mix-india')}). Coal's share rose from {sh(din,'Coal',2010):.0f} to {sh(din,'Coal',2024):.0f} per cent even as solar grew. "
+     f"India is the clearest case of a large developing economy meeting rising demand with coal and renewables together. Generation rose from {din.loc[2010].sum():,.0f} TWh in 2010 to \\textbf{{{din.loc[LY].sum():,.0f} TWh}} in {LY}, "
+     f"coal from {din.loc[2010,'Coal']:,.0f} to {din.loc[LY,'Coal']:,.0f} TWh and solar from {din.loc[2010,'Solar']:.1f} to {din.loc[LY,'Solar']:.0f} TWh ({ref('mix-india')}). Coal's share rose from {sh(din,'Coal',2010):.0f} to {sh(din,'Coal',LY):.0f} per cent even as solar grew. "
      f"For African countries planning for demand growth, India shows that universal access and a fast-growing load can coexist, and that the cleaner share of new supply is decided by how quickly solar and storage can be built.")
 
 # coal share of electricity, Asia
-d = ow('coal_share_elec', ['IDN', 'VNM', 'IND', 'CHN', 'PHL', 'MYS', 'KOR', 'JPN', 'THA', 'PAK', 'BGD', 'TWN', 'KAZ'], 2024)
+d = ow('coal_share_elec', ['IDN', 'VNM', 'IND', 'CHN', 'PHL', 'MYS', 'KOR', 'JPN', 'THA', 'PAK', 'BGD', 'TWN', 'KAZ'], LY)
 d = d.sort_values('value'); d['year'] = d.year.astype(int)
 rc.hbar(d, 'value', F('coal-asia'), label='country', single='#3A352D', unit='%', fmt='{:.0f}', height_per=0.28, xmax=100)
 t = d.sort_values('value', ascending=False)
 emit(SEC, 'coal-asia', 'Asia', 'graph', 'Coal in Asian electricity',
      f'Coal still supplies more than \\ritanum{{half}} of electricity in {int((t.value>50).sum())} of 13 large Asian systems, from {t.country.iloc[0]} ({t.value.iloc[0]:.0f} per cent) to {t[t.value>50].country.iloc[-1]}',
-     'Coal as a share of electricity generation, latest year (2024), thirteen large Asian economies.',
+     f'Coal as a share of electricity generation, latest year ({yrs_note(d)}), thirteen large Asian economies.',
      'Note: shares of generation; ASEAN members shown are Indonesia, Vietnam, the Philippines, Malaysia and Thailand.',
      OWIDS + OWID + '.',
-     f"The coal question is mostly an Asian question. Coal supplied {t.value.iloc[0]:.0f} per cent of generation in {t.country.iloc[0]}, {t.value.iloc[1]:.0f} in {t.country.iloc[1]} and {t.value.iloc[2]:.0f} in {t.country.iloc[2]} in 2024; "
+     f"The coal question is mostly an Asian question. Coal supplied {t.value.iloc[0]:.0f} per cent of generation in {t.country.iloc[0]}, {t.value.iloc[1]:.0f} in {t.country.iloc[1]} and {t.value.iloc[2]:.0f} in {t.country.iloc[2]} in {yrs_note(t.head(3))}; "
      f"among the ASEAN members shown, Indonesia is at {t.set_index('iso3').value['IDN']:.0f} per cent, Vietnam {t.set_index('iso3').value['VNM']:.0f}, the Philippines {t.set_index('iso3').value['PHL']:.0f}, Malaysia {t.set_index('iso3').value['MYS']:.0f} and Thailand {t.set_index('iso3').value['THA']:.0f} ({ref('coal-asia')}). "
-     f"South Africa, at {owv('coal_share_elec', 'ZAF', 2024):.0f} per cent, is the African system closest to these; the large Asian systems are why global coal generation has not yet fallen.")
+     f"South Africa, at {owv('coal_share_elec', 'ZAF', LY):.0f} per cent, is the African system closest to these; the large Asian systems are why global coal generation has not yet fallen.")
 
 ent = {'China': 'China', 'India': 'India', 'United States': 'United States', 'European Union (27)': 'European Union', 'Indonesia': 'Indonesia'}
-r = en[en.country.isin(ent) & (en.year >= 2000) & (en.year <= 2024)].copy(); r['name'] = r.country.map(ent); r['twh'] = r.coal_electricity
+r = en[en.country.isin(ent) & (en.year >= 2000) & (en.year <= LY)].copy(); r['name'] = r.country.map(ent); r['twh'] = r.coal_electricity
 colr = {'China': '#B4552F', 'India': ASIA, 'United States': '#6B3F87', 'European Union': EUR, 'Indonesia': SUN}
 rc.lines(r, 'year', 'twh', 'name', F('coal-twh'), highlight=tuple(ent.values()), colours=colr, ylabel='terawatt-hours of coal power a year', unit=' TWh')
 p = r.pivot(index='year', columns='name', values='twh')
 emit(SEC, 'coal-twh', 'Global', 'graph', 'Coal power since 2000',
-     f'Coal power fell by {p["United States"].max()-p["United States"][2024]:,.0f} TWh in the United States from its peak and {p["European Union"].max()-p["European Union"][2024]:,.0f} TWh in the European Union, while China and India added {p.China[2024]-p.China[2000]+p.India[2024]-p.India[2000]:,.0f} TWh',
-     'Electricity generated from coal in China, India, the United States, the European Union and Indonesia, 2000 to 2024, TWh.',
+     f'Coal power fell by {p["United States"].max()-p["United States"][LY]:,.0f} TWh in the United States from its peak and {p["European Union"].max()-p["European Union"][LY]:,.0f} TWh in the European Union, while China and India added {p.China[LY]-p.China[2000]+p.India[LY]-p.India[2000]:,.0f} TWh',
+     f'Electricity generated from coal in China, India, the United States, the European Union and Indonesia, 2000 to {LY}, TWh.',
      'Note: generation, not capacity; European Union is the 27 member states.',
      OWIDS + OWID + '.',
-     f"The two halves of the world have moved in opposite directions. Coal generation in the United States peaked at {p['United States'].max():,.0f} TWh in {int(p['United States'].idxmax())} and was {p['United States'][2024]:,.0f} TWh in 2024; in the European Union it fell from {p['European Union'].max():,.0f} TWh in {int(p['European Union'].idxmax())} to {p['European Union'][2024]:,.0f} TWh. "
-     f"China's rose from {p.China[2000]:,.0f} to {p.China[2024]:,.0f} TWh and India's from {p.India[2000]:,.0f} to {p.India[2024]:,.0f} TWh ({ref('coal-twh')}), and Indonesia's from {p.Indonesia[2000]:.0f} to {p.Indonesia[2024]:.0f} TWh. "
-     f"The fall in the United States and the European Union combined is {p['United States'].max()-p['United States'][2024]+p['European Union'].max()-p['European Union'][2024]:,.0f} TWh from their peaks, a fraction of what China and India have added.")
+     f"The two halves of the world have moved in opposite directions. Coal generation in the United States peaked at {p['United States'].max():,.0f} TWh in {int(p['United States'].idxmax())} and was {p['United States'][LY]:,.0f} TWh in {LY}; in the European Union it fell from {p['European Union'].max():,.0f} TWh in {int(p['European Union'].idxmax())} to {p['European Union'][LY]:,.0f} TWh. "
+     f"China's rose from {p.China[2000]:,.0f} to {p.China[LY]:,.0f} TWh and India's from {p.India[2000]:,.0f} to {p.India[LY]:,.0f} TWh ({ref('coal-twh')}), and Indonesia's from {p.Indonesia[2000]:.0f} to {p.Indonesia[2024]:.0f} TWh in 2024. "
+     f"The fall in the United States and the European Union combined is {p['United States'].max()-p['United States'][LY]+p['European Union'].max()-p['European Union'][LY]:,.0f} TWh from their peaks, a fraction of what China and India have added.")
 
 dus, _ = mix('United States', 'mix-us')
 emit(SEC, 'mix-us', 'North America', 'graph', "The United States' generation",
-     f"US coal generation fell from {dus.loc[2010,'Coal']:,.0f} to {dus.loc[2024,'Coal']:,.0f} TWh since 2010 while gas, wind and solar grew; the system added {dus.loc[2024].sum()-dus.loc[2010].sum():,.0f} TWh",
-     'Electricity generation in the United States by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"US coal generation fell from {dus.loc[2010,'Coal']:,.0f} to {dus.loc[LY,'Coal']:,.0f} TWh since 2010 while gas, wind and solar grew; the system added {dus.loc[LY].sum()-dus.loc[2010].sum():,.0f} TWh",
+     f'Electricity generation in the United States by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass and geothermal; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"The United States shows the transition without a crisis of access: coal fell from {sh(dus,'Coal',2010):.0f} to {sh(dus,'Coal',2024):.0f} per cent of generation between 2010 and 2024, gas rose from {sh(dus,'Gas',2010):.0f} to {sh(dus,'Gas',2024):.0f} per cent, "
-     f"and wind and solar together from {sh(dus,'Wind',2010)+sh(dus,'Solar',2010):.0f} to \\textbf{{{sh(dus,'Wind',2024)+sh(dus,'Solar',2024):.0f} per cent}} ({ref('mix-us')}). "
-     f"Generation grew by {dus.loc[2024].sum()-dus.loc[2010].sum():,.0f} TWh over the period, and the interconnection queues described at the start of this report hold the next wave of that growth.")
+     f"The United States shows the transition without a crisis of access: coal fell from {sh(dus,'Coal',2010):.0f} to {sh(dus,'Coal',LY):.0f} per cent of generation between 2010 and {LY}, gas rose from {sh(dus,'Gas',2010):.0f} to {sh(dus,'Gas',LY):.0f} per cent, "
+     f"and wind and solar together from {sh(dus,'Wind',2010)+sh(dus,'Solar',2010):.0f} to \\textbf{{{sh(dus,'Wind',LY)+sh(dus,'Solar',LY):.0f} per cent}} ({ref('mix-us')}). "
+     f"Generation grew by {dus.loc[LY].sum()-dus.loc[2010].sum():,.0f} TWh over the period, and the interconnection queues described at the start of this report hold the next wave of that growth.")
 
 deu, _ = mix('European Union (27)', 'mix-eu')
 emit(SEC, 'mix-eu', 'Europe', 'graph', "The European Union's generation",
-     f"In the European Union wind and solar ({sh(deu,'Wind',2024)+sh(deu,'Solar',2024):.0f} per cent) now supply more than coal and gas together ({sh(deu,'Coal',2024)+sh(deu,'Gas',2024):.0f} per cent)" if sh(deu,'Wind',2024)+sh(deu,'Solar',2024) > sh(deu,'Coal',2024)+sh(deu,'Gas',2024) else
-     f"In the European Union coal fell from {sh(deu,'Coal',2010):.0f} to \\ritanum{{{sh(deu,'Coal',2024):.0f} per cent}} of generation since 2010 while wind and solar rose from {sh(deu,'Wind',2010)+sh(deu,'Solar',2010):.0f} to {sh(deu,'Wind',2024)+sh(deu,'Solar',2024):.0f} per cent",
-     'Electricity generation in the European Union (27 member states) by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"In the European Union wind and solar ({sh(deu,'Wind',LY)+sh(deu,'Solar',LY):.0f} per cent) now supply more than coal and gas together ({sh(deu,'Coal',LY)+sh(deu,'Gas',LY):.0f} per cent)" if sh(deu,'Wind',LY)+sh(deu,'Solar',LY) > sh(deu,'Coal',LY)+sh(deu,'Gas',LY) else
+     f"In the European Union coal fell from {sh(deu,'Coal',2010):.0f} to \\ritanum{{{sh(deu,'Coal',LY):.0f} per cent}} of generation since 2010 while wind and solar rose from {sh(deu,'Wind',2010)+sh(deu,'Solar',2010):.0f} to {sh(deu,'Wind',LY)+sh(deu,'Solar',LY):.0f} per cent",
+     f'Electricity generation in the European Union (27 member states) by source, 2010, 2015, 2020 and {LY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass and geothermal; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Europe has changed its mix while total generation fell by {(1-deu.loc[2024].sum()/deu.loc[2010].sum())*100:.0f} per cent, from {deu.loc[2010].sum():,.0f} TWh in 2010 to {deu.loc[2024].sum():,.0f} TWh in 2024 ({ref('mix-eu')}). Coal fell from {sh(deu,'Coal',2010):.0f} to {sh(deu,'Coal',2024):.0f} per cent of the total, nuclear from {sh(deu,'Nuclear',2010):.0f} to {sh(deu,'Nuclear',2024):.0f}, "
-     f"and wind and solar rose from {sh(deu,'Wind',2010)+sh(deu,'Solar',2010):.0f} to \\textbf{{{sh(deu,'Wind',2024)+sh(deu,'Solar',2024):.0f} per cent}}. With demand flat or falling this is a replacement story; in Africa, where most of the growth in demand is still to come, the same build-out is an addition story.")
+     f"Europe has changed its mix while total generation fell by {(1-deu.loc[LY].sum()/deu.loc[2010].sum())*100:.0f} per cent, from {deu.loc[2010].sum():,.0f} TWh in 2010 to {deu.loc[LY].sum():,.0f} TWh in {LY} ({ref('mix-eu')}). Coal fell from {sh(deu,'Coal',2010):.0f} to {sh(deu,'Coal',LY):.0f} per cent of the total, nuclear from {sh(deu,'Nuclear',2010):.0f} to {sh(deu,'Nuclear',LY):.0f}, "
+     f"and wind and solar rose from {sh(deu,'Wind',2010)+sh(deu,'Solar',2010):.0f} to \\textbf{{{sh(deu,'Wind',LY)+sh(deu,'Solar',LY):.0f} per cent}}. With demand flat or falling this is a replacement story; in Africa, where most of the growth in demand is still to come, the same build-out is an addition story.")
 
 # carbon intensity of electricity
 def ci_chart(isos, key, colour=None, region=None, head=None):
-    d = ow('carbon_intensity_elec', isos, 2024).sort_values('value'); d['year'] = d.year.astype(int)
+    d = ow('carbon_intensity_elec', isos, LY).sort_values('value'); d['year'] = d.year.astype(int)
     return d
 d = ci_chart([i for i in EU if i in ('NOR', 'SWE', 'FRA', 'FIN', 'ESP', 'DNK', 'GBR', 'ITA', 'DEU', 'NLD', 'POL', 'GRC', 'PRT', 'BEL', 'AUT')], 'x')
 rc.hbar(d, 'value', F('carbon-europe'), label='country', single=EUR, unit='', fmt='{:.0f}', height_per=0.26)
 t = d.sort_values('value'); ts = t.set_index('iso3')
 emit(SEC, 'carbon-europe', 'Europe', 'graph', 'Carbon intensity in Europe',
      f'Electricity in Europe ranges from \\ritanum{{{t.value.iloc[0]:.0f} grams}} of CO2 per kWh in {t.country.iloc[0]} to {t.value.iloc[-1]:.0f} in {t.country.iloc[-1]}, a factor of {t.value.iloc[-1]/t.value.iloc[0]:.0f} inside one continent',
-     'Carbon intensity of electricity generation, grams of CO2-equivalent per kilowatt-hour, 2024, fifteen European countries.',
+     f'Carbon intensity of electricity generation, grams of CO2-equivalent per kilowatt-hour, {yrs_note(d)}, fifteen European countries.',
      'Note: lifecycle emissions from generation as estimated by Ember; imports are not counted.',
      OWIDS + OWID + '.',
-     f"A single market can hold very different systems. In 2024 electricity from {t.country.iloc[0]} emitted {t.value.iloc[0]:.0f} grams of CO2-equivalent per kWh, from {t.country.iloc[1]} {t.value.iloc[1]:.0f} and from {t.country.iloc[2]} {t.value.iloc[2]:.0f}, "
+     f"A single market can hold very different systems. In {yrs_note(t.head(3))} electricity from {t.country.iloc[0]} emitted {t.value.iloc[0]:.0f} grams of CO2-equivalent per kWh, from {t.country.iloc[1]} {t.value.iloc[1]:.0f} and from {t.country.iloc[2]} {t.value.iloc[2]:.0f}, "
      f"while {t.country.iloc[-1]} emitted {t.value.iloc[-1]:.0f} and {t.country.iloc[-2]} {t.value.iloc[-2]:.0f} ({ref('carbon-europe')}). The difference is the share of hydro, nuclear, wind and solar against coal and gas, and it determines how much carbon a given kilowatt-hour of electric cooking or electric transport displaces.")
 
 d = ci_chart(['NOR', 'BRA', 'FRA', 'CHL', 'USA', 'DEU', 'MEX', 'VNM', 'CHN', 'IND', 'IDN', 'JPN', 'ZAF', 'KEN', 'POL', 'AUS', 'JAM', 'ARG'], 'x')
@@ -400,38 +417,40 @@ rc.hbar(d, 'value', F('carbon-world'), label='country', fmt='{:.0f}', height_per
 t = d.sort_values('value'); ts = t.set_index('iso3')
 emit(SEC, 'carbon-world', 'Global', 'graph', 'Carbon intensity of electricity',
      f'A kilowatt-hour in {ccy("IDN")} or {ccy("IND")} emits about {ts.value["IND"]/ts.value["BRA"]:.0f} times as much as one in Brazil; Kenya, at {ts.value["KEN"]:.0f} grams, is cleaner than {ccy("USA")} or {ccy("CHN")}',
-     'Carbon intensity of electricity generation, grams of CO2-equivalent per kilowatt-hour, 2024, selected countries on five continents.',
+     f'Carbon intensity of electricity generation, grams of CO2-equivalent per kilowatt-hour, {yrs_note(d)}, selected countries on five continents.',
      'Note: lifecycle emissions from generation as estimated by Ember.',
      OWIDS + OWID + '.',
-     f"The carbon content of a kilowatt-hour is set by the grid it comes from. Brazil emitted {ts.value['BRA']:.0f} grams of CO2-equivalent per kWh in 2024, France {ts.value['FRA']:.0f}, Kenya {ts.value['KEN']:.0f} and Chile {ts.value['CHL']:.0f}; "
-     f"the United States emitted {ts.value['USA']:.0f}, China {ts.value['CHN']:.0f}, India {ts.value['IND']:.0f}, Indonesia {ts.value['IDN']:.0f} and South Africa {ts.value['ZAF']:.0f} ({ref('carbon-world')}). "
+     f"The carbon content of a kilowatt-hour is set by the grid it comes from. Brazil emitted {ts.value['BRA']:.0f} grams of CO2-equivalent per kWh in {int(ts.year['BRA'])}, France {ts.value['FRA']:.0f}, Kenya {ts.value['KEN']:.0f} and Chile {ts.value['CHL']:.0f}; "
+     f"the United States emitted {ts.value['USA']:.0f}, China {ts.value['CHN']:.0f}, India {ts.value['IND']:.0f}, Indonesia {ts.value['IDN']:.0f} (in {int(ts.year['IDN'])}) and South Africa {ts.value['ZAF']:.0f} ({ref('carbon-world')}). "
      f"Electrification therefore reduces emissions most where the grid is already clean or cleaning fast, a point that matters for electric cooking and for the mini-grids in Chapter~\\ref{{sec:minigrids}}.", small=False)
 
 iso_s = ['AUS', 'NLD', 'CHL', 'ESP', 'DEU', 'GRC', 'JPN', 'HUN', 'USA', 'CHN', 'IND', 'BRA', 'MEX', 'VNM', 'PAK', 'ZAF']
-d = pd.DataFrame({'iso3': iso_s, 'a': [owv('solar_share_elec', i, 2015) for i in iso_s], 'b': [owv('solar_share_elec', i, 2024) for i in iso_s]}).dropna()
-d['country'] = d.iso3.map(ccy)
-rc.dumbbell(d, 'a', 'b', F('solar-change'), label='country', a_name='2015', b_name='2024', a_col=GREY, b_col=SUN, unit='%', fmt='{:.0f}', highlight=('CHL', 'PAK', 'ZAF'), xlabel='% of electricity from solar')
+_l = [owl('solar_share_elec', i, LY) for i in iso_s]
+d = pd.DataFrame({'iso3': iso_s, 'a': [owv('solar_share_elec', i, 2015) for i in iso_s], 'b': [v for v, _ in _l], 'year': [y for _, y in _l]}).dropna()
+d['country'] = d.iso3.map(ccy); SCY = yrs_note(d)
+rc.dumbbell(d, 'a', 'b', F('solar-change'), label='country', a_name='2015', b_name='latest', a_col=GREY, b_col=SUN, unit='%', fmt='{:.0f}', highlight=('CHL', 'PAK', 'ZAF'), xlabel='% of electricity from solar')
 t = d.sort_values('b', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'solar-change', 'Global', 'graph', 'Solar share since 2015',
      f'Solar supplies {t.b.iloc[0]:.0f} per cent of electricity in {t.country.iloc[0]} and {t.b.iloc[1]:.0f} in {t.country.iloc[1]}; in 2015 no country in this set was above {t.a.max():.0f} per cent',
-     'Solar as a share of electricity generation in 2015 and 2024, sixteen countries on five continents.',
+     f'Solar as a share of electricity generation in 2015 and the latest year, {SCY}, sixteen countries on five continents.',
      'Note: shares of generation; only solar, not wind.',
      OWIDS + OWID + '.',
-     f"Solar has moved from a niche to a system-level source in a decade on every continent. In {t.country.iloc[0]} it supplied \\textbf{{{t.b.iloc[0]:.0f} per cent}} of electricity in 2024, up from {t.a.iloc[0]:.1f} in 2015, and in {t.country.iloc[1]} {t.b.iloc[1]:.0f} per cent ({ref('solar-change')}). "
+     f"Solar has moved from a niche to a system-level source in a decade on every continent. In {t.country.iloc[0]} it supplied \\textbf{{{t.b.iloc[0]:.0f} per cent}} of electricity in {int(t.year.iloc[0])}, up from {t.a.iloc[0]:.1f} in 2015, and in {t.country.iloc[1]} {t.b.iloc[1]:.0f} per cent ({ref('solar-change')}). "
      f"Pakistan went from {ts.a['PAK']:.1f} to {ts.b['PAK']:.0f} per cent and Chile from {ts.a['CHL']:.1f} to {ts.b['CHL']:.0f}, against {ts.b['ZAF']:.0f} per cent for South Africa, whose statistics miss much of its rooftop solar (Chapter~\\ref{{sec:renewables}}).", small=False)
 
 asean = ['VNM', 'THA', 'PHL', 'IDN', 'MYS', 'SGP', 'KHM', 'MMR', 'LAO']
-d = pd.DataFrame({'iso3': asean, 'a': [ws(i, 2015) for i in asean], 'b': [ws(i, 2024) for i in asean]}); d['country'] = d.iso3.map(ccy)
-d = d[d.b > 0]
-rc.dumbbell(d, 'a', 'b', F('asean-ws'), label='country', a_name='2015', b_name='2024', a_col=GREY, b_col=ASIA, unit='%', fmt='{:.1f}', highlight=('VNM',), xlabel='% of electricity from wind and solar')
+_l = [wsy(i, LY) for i in asean]
+d = pd.DataFrame({'iso3': asean, 'a': [ws(i, 2015) for i in asean], 'b': [v for v, _ in _l], 'year': [y for _, y in _l]}); d['country'] = d.iso3.map(ccy)
+d = d[d.b > 0]; ACY = yrs_note(d)
+rc.dumbbell(d, 'a', 'b', F('asean-ws'), label='country', a_name='2015', b_name='latest', a_col=GREY, b_col=ASIA, unit='%', fmt='{:.1f}', highlight=('VNM',), xlabel='% of electricity from wind and solar')
 t = d.sort_values('b', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'asean-ws', 'Asia', 'graph', 'Wind and solar in ASEAN',
-     f'Within ASEAN, \\ritanum{{{t.country.iloc[0]}}} moved from {t.a.iloc[0]:.1f} to {t.b.iloc[0]:.0f} per cent wind and solar in nine years, while {ccy('IDN')}, the largest system, is at {ts.b['IDN']:.1f} per cent',
-     'Wind and solar as a share of electricity generation, 2015 and 2024, ASEAN members with data.',
+     f'Within ASEAN, \\ritanum{{{t.country.iloc[0]}}} moved from {t.a.iloc[0]:.1f} to {t.b.iloc[0]:.0f} per cent wind and solar in {int(t.year.iloc[0])-2015} years, while {ccy('IDN')}, the largest system, is at {ts.b['IDN']:.1f} per cent',
+     f'Wind and solar as a share of electricity generation, 2015 and latest year, {ACY}, ASEAN members with data.',
      'Note: shares of generation; Brunei and Timor-Leste are not shown.',
      OWIDS + OWID + '.',
-     f"South-East Asia's renewable transition is uneven. {t.country.iloc[0]} rose from {t.a.iloc[0]:.1f} to \\textbf{{{t.b.iloc[0]:.0f} per cent}} between 2015 and 2024, {t.country.iloc[1]} from {t.a.iloc[1]:.1f} to {t.b.iloc[1]:.0f}, "
-     f"while Indonesia, the region's largest system, reached {ts.b['IDN']:.1f} per cent and the Philippines {ts.b['PHL']:.1f} ({ref('asean-ws')}). "
+     f"South-East Asia's renewable transition is uneven. {t.country.iloc[0]} rose from {t.a.iloc[0]:.1f} to \\textbf{{{t.b.iloc[0]:.0f} per cent}} between 2015 and {int(t.year.iloc[0])}, {t.country.iloc[1]} from {t.a.iloc[1]:.1f} to {t.b.iloc[1]:.0f}, "
+     f"while Indonesia, the region's largest system, reached {ts.b['IDN']:.1f} per cent in {int(ts.year['IDN'])} and the Philippines {ts.b['PHL']:.1f} ({ref('asean-ws')}). "
      f"The ASEAN grid, with its coal-heavy mix and growing demand, faces the same sequencing choice as many African systems: connect and add supply first, or decarbonise as it grows.")
 
 CARI = CAR + ['PRI']
@@ -440,7 +459,7 @@ rc.hbar(d, 'value', F('caribbean-oil'), label='country', single='#6E6658', unit=
 t = d.sort_values('value', ascending=False); n90 = int((t.value >= 80).sum())
 emit(SEC, 'caribbean-oil', 'Latin America & Caribbean', 'graph', 'Oil in Caribbean electricity',
      f'In the Caribbean, \\ritanum{{{n90} of {len(t)}}} island and coastal systems burn oil for at least four-fifths of their electricity',
-     'Oil as a share of electricity generation, 2024 or the latest year since 2022, Caribbean islands and the Guianas, Belize and Puerto Rico.',
+     f'Oil as a share of electricity generation, latest year available ({int(d.year.min())} to {int(d.year.max())}), Caribbean islands and the Guianas, Belize and Puerto Rico.',
      'Note: shares of generation; Guyana and Suriname are on the mainland but belong to the Caribbean community. Trinidad and Tobago generates from its own gas, not oil.',
      OWIDS + OWID + '.',
      f"The Caribbean is the world's clearest case of diesel dependence. Oil supplied {t.value.iloc[0]:.0f} per cent of electricity in {t.country.iloc[0]}, {t.value.iloc[1]:.0f} in {t.country.iloc[1]} and {t.value.iloc[2]:.0f} in {t.country.iloc[2]}, "
@@ -452,10 +471,10 @@ rc.hbar(d, 'value', F('caribbean-re'), label='country', single=FOR, unit='%', fm
 t = d.sort_values('value', ascending=False)
 emit(SEC, 'caribbean-re', 'Latin America & Caribbean', 'graph', 'Renewables in Caribbean electricity',
      f'Only {t.country.iloc[0]} and {t.country.iloc[1]} are above 25 per cent renewable ({t.value.iloc[0]:.0f} and {t.value.iloc[1]:.0f}); the median Caribbean system is at \\ritanum{{{t.value.median():.0f} per cent}}',
-     'Renewable electricity (hydro, wind, solar, bioenergy and geothermal) as a share of generation, 2024 or the latest year since 2022, Caribbean islands, the Guianas, Belize and Puerto Rico.',
+     f'Renewable electricity (hydro, wind, solar, bioenergy and geothermal) as a share of generation, latest year available ({int(d.year.min())} to {int(d.year.max())}), Caribbean islands, the Guianas, Belize and Puerto Rico.',
      'Note: shares of generation; behind-the-meter solar is not fully counted.',
      OWIDS + OWID + '.',
-     f"The renewable share in the Caribbean is low. {t.country.iloc[0]} reached {t.value.iloc[0]:.0f} per cent in 2024 and {t.country.iloc[1]} {t.value.iloc[1]:.0f}, but the median of the {len(t)} systems is {t.value.median():.0f} per cent "
+     f"The renewable share in the Caribbean is low. {t.country.iloc[0]} reached {t.value.iloc[0]:.0f} per cent in {int(t.year.iloc[0])} and {t.country.iloc[1]} {t.value.iloc[1]:.0f}, but the median of the {len(t)} systems is {t.value.median():.0f} per cent "
      f"and {int((t.value<10).sum())} of them are below 10 per cent ({ref('caribbean-re')}). Solar is {t.set_index('iso3').solar['DOM']:.0f} per cent of the Dominican Republic's electricity and {t.set_index('iso3').solar['BRB']:.0f} per cent of Barbados's, the highest in the group, "
      f"so island solar is still at the start of the curve that Chile and Pakistan have climbed.")
 
@@ -467,11 +486,11 @@ rc.hbar(d, 'value', F('caribbean-kwh'), label='country', single=LAC, unit='', fm
 t = d.sort_values('value', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'caribbean-kwh', 'Latin America & Caribbean', 'graph', 'Electricity per person in the Caribbean',
      f'Electricity generated per person runs from {t.value.iloc[-1]:,.0f} kWh in Haiti to {t.value.iloc[0]:,.0f} kWh in {t.country.iloc[0]}, a factor of {t.value.iloc[0]/t.value.iloc[-1]:.0f} inside one region',
-     'Electricity generation per person, kilowatt-hours a year, 2024 or the latest year since 2022, Caribbean islands, the Guianas, Belize and Puerto Rico.',
+     f'Electricity generation per person, kilowatt-hours a year, latest year available ({int(d.year.min())} to {int(d.year.max())}), Caribbean islands, the Guianas, Belize and Puerto Rico.',
      'Note: generation divided by population; tourism-heavy islands generate for visitors as well as residents.',
      OWIDS + OWID + '.',
-     f"Access counts connections; use measures what the connection delivers. Haiti generated about \\textbf{{{ts.value['HTI']:,.0f} kWh}} per person in 2024, while {t.country.iloc[0]} generated {t.value.iloc[0]:,.0f}, {t.country.iloc[1]} {t.value.iloc[1]:,.0f} and Jamaica {ts.value['JAM']:,.0f} ({ref('caribbean-kwh')}). "
-     f"For comparison, Kenya generated {owv('per_capita_electricity', 'KEN', 2024):,.0f} kWh per person and Nigeria {owv('per_capita_electricity', 'NGA', 2024):,.0f}, so Haiti's figure is below even the African average of {owc('per_capita_electricity', 'Africa', 2024):,.0f}, while the richer islands are in the range of Southern Europe.")
+     f"Access counts connections; use measures what the connection delivers. Haiti generated about \\textbf{{{ts.value['HTI']:,.0f} kWh}} per person in {int(ts.year['HTI'])}, while {t.country.iloc[0]} generated {t.value.iloc[0]:,.0f}, {t.country.iloc[1]} {t.value.iloc[1]:,.0f} and Jamaica {ts.value['JAM']:,.0f} ({ref('caribbean-kwh')}). "
+     f"For comparison, Kenya generated {owv('per_capita_electricity', 'KEN', LY):,.0f} kWh per person and Nigeria {owv('per_capita_electricity', 'NGA', LY):,.0f}, so Haiti's figure is below even the African average of {owc('per_capita_electricity', 'Africa', 2024):,.0f}, while the richer islands are in the range of Southern Europe.")
 
 d = wbl('EG.ELC.ACCS.RU.ZS').set_index('iso3'); u = wbl('EG.ELC.ACCS.UR.ZS').set_index('iso3')
 x = pd.DataFrame({'a': d.value, 'b': u.value}).dropna(); x = x[x.index.map(lambda i: CONT.get(i) not in ('Africa', None, 'Other'))]
@@ -487,16 +506,17 @@ emit(SEC, 'access-ur-world', 'Global', 'graph', 'Town and village outside Africa
      f"while the other ten countries shown have gaps of {x.gap.iloc[2:].min():.0f} to {x.gap.iloc[2:].max():.0f} points. The widest African gap among the countries in Figure~\\ref{{fig:accur}} is {AFGAP:.0f} points, so outside Haiti the last mile is shorter in Asia and the Americas than in Africa.")
 
 iso_p = ['USA', 'NOR', 'DEU', 'JPN', 'CHN', 'BRA', 'MEX', 'VNM', 'IDN', 'IND', 'PHL', 'KEN', 'NGA', 'ZAF', 'ETH', 'HTI', 'JAM', 'BGD']
-d = pd.DataFrame({'iso3': iso_p, 'value': [owv('per_capita_electricity', i, 2024) for i in iso_p]}); d['country'] = d.iso3.map(ccy); d['year'] = 2024
+_l = [owl('per_capita_electricity', i, LY) for i in iso_p]
+d = pd.DataFrame({'iso3': iso_p, 'value': [v for v, _ in _l], 'year': [y for _, y in _l]}); d['country'] = d.iso3.map(ccy)
 rc.hbar(d, 'value', F('kwh-world'), label='country', fmt='{:,.0f}', height_per=0.21, highlight=('KEN', 'NGA', 'HTI', 'IND'))
 t = d.sort_values('value', ascending=False); ts = t.set_index('iso3')
 emit(SEC, 'kwh-world', 'Global', 'graph', 'Electricity per person',
      f'A person in the United States uses {ts.value["USA"]/ts.value["IND"]:.0f} times the electricity generated per head in India and {ts.value["USA"]/ts.value["KEN"]:.0f} times the figure for Kenya',
-     'Electricity generation per person, kilowatt-hours a year, 2024, eighteen countries on five continents.',
+     f'Electricity generation per person, kilowatt-hours a year, {yrs_note(d)}, eighteen countries on five continents.',
      'Note: generation divided by population, including industrial use; not household consumption.',
      OWIDS + OWID + '.',
-     f"Access is a threshold; use is a ladder. In 2024 generation per person was {ts.value['NOR']:,.0f} kWh in Norway, {ts.value['USA']:,.0f} in the United States, {ts.value['CHN']:,.0f} in China, {ts.value['VNM']:,.0f} in Vietnam and {ts.value['IND']:,.0f} in India, "
-     f"against {ts.value['KEN']:,.0f} in Kenya, {ts.value['NGA']:,.0f} in Nigeria and {ts.value['HTI']:,.0f} in Haiti ({ref('kwh-world')}). A household can have access at every rung and still lack the supply to cook, cool or run a business, which is why the connection numbers earlier in this chapter are the start, not the end, of the problem.", small=False)
+     f"Access is a threshold; use is a ladder. In {LY} generation per person was {ts.value['NOR']:,.0f} kWh in Norway, {ts.value['USA']:,.0f} in the United States, {ts.value['CHN']:,.0f} in China, {ts.value['VNM']:,.0f} in Vietnam and {ts.value['IND']:,.0f} in India, "
+     f"against {ts.value['KEN']:,.0f} in Kenya, {ts.value['NGA']:,.0f} in Nigeria and {ts.value['HTI']:,.0f} in Haiti in {int(ts.year['HTI'])} ({ref('kwh-world')}). A household can have access at every rung and still lack the supply to cook, cool or run a business, which is why the connection numbers earlier in this chapter are the start, not the end, of the problem.", small=False)
 
 # ================================================================= GRIDS
 SEC = 'grids'
@@ -519,28 +539,29 @@ emit(SEC, 'losses-world', 'Global', 'graph', 'Grid losses outside Africa',
 SEC = 'utilities'
 sub(SEC, 'Demand, mix and efficiency worldwide')
 big = ['CHN', 'IND', 'USA', 'IDN', 'VNM', 'BRA', 'MEX', 'SAU', 'TUR', 'EGY', 'PAK', 'THA', 'PHL', 'KOR', 'JPN', 'DEU', 'FRA', 'ARE', 'ZAF', 'NGA']
-dm = en[en.iso_code.isin(big) & en.year.isin([2015, 2024])].pivot(index='iso_code', columns='year', values='electricity_demand').dropna()
-dm['chg'] = dm[2024] - dm[2015]; dm = dm.sort_values('chg', ascending=False).head(12).reset_index().rename(columns={'iso_code': 'iso3'}); dm['country'] = dm.iso3.map(ccy)
-dm['value'] = dm.chg; dm['year'] = 2024
+_dl = {i: owl('electricity_demand', i, LY) for i in big}
+dm = pd.DataFrame({'iso3': big, 'a': [owv('electricity_demand', i, 2015) for i in big], 'b': [_dl[i][0] for i in big], 'year': [_dl[i][1] for i in big]}).dropna().set_index('iso3')
+dm['chg'] = dm.b - dm.a; dm = dm.sort_values('chg', ascending=False).head(12).reset_index(); dm['country'] = dm.iso3.map(ccy)
+dm['value'] = dm.chg; DMY = yrs_note(dm)
 rc.hbar(dm, 'value', F('demand-growth'), label='country', fmt='{:,.0f}', unit=' TWh', height_per=0.3)
 t = dm; tot = t.chg.sum()
 emit(SEC, 'demand-growth', 'Global', 'graph', 'Growth in electricity demand',
-     f'China added {t.chg.iloc[0]:,.0f} TWh of electricity demand between 2015 and 2024, {t.chg.iloc[0]/t.chg.iloc[1]:.0f} times India, the next largest; the United States added {t.set_index("iso3").chg["USA"]:,.0f} TWh',
-     'Change in electricity demand, 2015 to 2024, TWh, the twelve largest increases among twenty large economies.',
+     f'China added {t.chg.iloc[0]:,.0f} TWh of electricity demand between 2015 and {int(t.year.iloc[0])}, {t.chg.iloc[0]/t.chg.iloc[1]:.0f} times India, the next largest; the United States added {t.set_index("iso3").chg["USA"]:,.0f} TWh',
+     f'Change in electricity demand, 2015 to {DMY}, TWh, the twelve largest increases among twenty large economies.',
      'Note: demand is generation plus net imports; the twenty countries are a selection of large economies and not the whole world.',
      OWIDS + OWID + '.',
-     f"Utilities everywhere are being asked to carry more load. Between 2015 and 2024 demand rose by {t.chg.iloc[0]:,.0f} TWh in {t.country.iloc[0]}, {t.chg.iloc[1]:,.0f} TWh in {t.country.iloc[1]} and {t.chg.iloc[2]:,.0f} TWh in {t.country.iloc[2]} ({ref('demand-growth')}). "
+     f"Utilities everywhere are being asked to carry more load. Between 2015 and {int(t.year.iloc[0])} demand rose by {t.chg.iloc[0]:,.0f} TWh in {t.country.iloc[0]}, {t.chg.iloc[1]:,.0f} TWh in {t.country.iloc[1]} and {t.chg.iloc[2]:,.0f} TWh in {t.country.iloc[2]} ({ref('demand-growth')}). "
      f"The growth in China alone exceeds the whole of Africa's 2024 generation ({owc('electricity_generation', 'Africa', 2024):,.0f} TWh) by a factor of {t.chg.iloc[0]/owc('electricity_generation', 'Africa', 2024):.1f}. "
      f"Load growth of this size is the common thread between the data-centre queues in the United States and the connection backlog in sub-Saharan Africa.", small=False)
 
-x = ow('renewables_share_elec', None, 2024).set_index('iso3').value.rename('re'); y = ow('per_capita_electricity', None, 2024).set_index('iso3').value.rename('kwh')
-pp = ow('population', None, 2024) if 'population' in en else None
+x = ow('renewables_share_elec', None, LY).set_index('iso3').value.rename('re'); y = ow('per_capita_electricity', None, LY).set_index('iso3').value.rename('kwh')
+pp = ow('population', None, LY) if 'population' in en else None
 s_ = pd.concat([x, y], axis=1).dropna(); s_ = s_[s_.index.isin(NAME) & (s_.kwh > 20)].reset_index(); s_['country'] = s_.iso3.map(ccy)
 rc.scatter(s_, 'kwh', 're', F('re-vs-kwh'), highlight=('NOR', 'ISL', 'BRA', 'CHN', 'IND', 'USA', 'DEU', 'KEN', 'NGA', 'ETH', 'PRY', 'ZAF', 'IDN', 'URY', 'NPL'), xlabel='electricity generated per person, kWh a year (log scale)', ylabel='% of electricity from renewables', logx=True)
 si = s_.set_index('iso3'); hi = s_[(s_.kwh > 3000)]; lo = s_[(s_.kwh < 500)]
 emit(SEC, 're-vs-kwh', 'Global', 'graph', 'Renewables and electricity use',
      f'Renewable electricity is not a matter of wealth: among {len(hi)} countries using more than 3,000 kWh per person the renewable share runs from {hi.re.min():.0f} to {hi.re.max():.0f} per cent',
-     'Renewable share of electricity generation against electricity generated per person, all countries with data, latest year up to 2024.',
+     f'Renewable share of electricity generation against electricity generated per person, all countries with data, latest year up to {LY}.',
      'Note: log scale on the horizontal axis; renewables include hydro, wind, solar, bioenergy and geothermal.',
      OWIDS + OWID + '.',
      f"The share of renewables and the level of electricity use are only loosely related. Of the {len(hi)} countries generating more than 3,000 kWh per person, the renewable share ranges from {hi.re.min():.0f} to {hi.re.max():.0f} per cent, "
@@ -764,56 +785,56 @@ emit(SEC, 're-final-world', 'Global', 'graph', 'Renewables in final energy',
 SEC = 'renewables'
 din_, _ = mix('Indonesia', 'mix-indonesia')
 emit(SEC, 'mix-indonesia', 'Asia', 'graph', "Indonesia's generation",
-     f"Indonesia's coal generation rose from {din_.loc[2010,'Coal']:.0f} to {din_.loc[2024,'Coal']:.0f} TWh since 2010 and coal now supplies \\ritanum{{{sh(din_,'Coal',2024):.0f} per cent}}; solar is {sh(din_,'Solar',2024):.1f} per cent",
-     'Electricity generation in Indonesia by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Indonesia's coal generation rose from {din_.loc[2010,'Coal']:.0f} to {din_.loc[YY,'Coal']:.0f} TWh since 2010 and coal now supplies \\ritanum{{{sh(din_,'Coal',YY):.0f} per cent}}; solar is {sh(din_,'Solar',YY):.1f} per cent",
+     f'Electricity generation in Indonesia by source, 2010, 2015, 2020 and {YY}, TWh; labels show the total.',
      'Note: bioenergy and other includes geothermal and biomass; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Indonesia is South-East Asia's largest system and one of its most coal-dependent. Generation rose from {din_.loc[2010].sum():.0f} to \\textbf{{{din_.loc[2024].sum():.0f} TWh}} between 2010 and 2024 and coal's share from {sh(din_,'Coal',2010):.0f} to {sh(din_,'Coal',2024):.0f} per cent ({ref('mix-indonesia')}). "
-     f"Hydro, geothermal and bioenergy supply {sh(din_,'Hydro',2024)+sh(din_,'Bioenergy and other',2024):.0f} per cent, and wind and solar {sh(din_,'Wind',2024)+sh(din_,'Solar',2024):.1f} per cent. With access at {acc.value['IDN']:.1f} per cent and clean cooking at {ck.value['IDN']:.0f} per cent, Indonesia has largely finished its access programme; the fuel mix is the unfinished part.")
+     f"Indonesia is South-East Asia's largest system and one of its most coal-dependent. Generation rose from {din_.loc[2010].sum():.0f} to \\textbf{{{din_.loc[YY].sum():.0f} TWh}} between 2010 and {YY} and coal's share from {sh(din_,'Coal',2010):.0f} to {sh(din_,'Coal',YY):.0f} per cent ({ref('mix-indonesia')}). "
+     f"Hydro, geothermal and bioenergy supply {sh(din_,'Hydro',YY)+sh(din_,'Bioenergy and other',YY):.0f} per cent, and wind and solar {sh(din_,'Wind',YY)+sh(din_,'Solar',YY):.1f} per cent. With access at {acc.value['IDN']:.1f} per cent and clean cooking at {ck.value['IDN']:.0f} per cent, Indonesia has largely finished its access programme; the fuel mix is the unfinished part.")
 dvn, _ = mix('Vietnam', 'mix-vietnam')
 emit(SEC, 'mix-vietnam', 'Asia', 'graph', "Vietnam's generation",
-     f"Vietnam more than tripled its generation since 2010 to {dvn.loc[2024].sum():.0f} TWh; solar grew from nothing to {dvn.loc[2024,'Solar']:.0f} TWh and coal from {dvn.loc[2010,'Coal']:.0f} to {dvn.loc[2024,'Coal']:.0f} TWh",
-     'Electricity generation in Vietnam by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Vietnam more than tripled its generation since 2010 to {dvn.loc[YY].sum():.0f} TWh; solar grew from nothing to {dvn.loc[YY,'Solar']:.0f} TWh and coal from {dvn.loc[2010,'Coal']:.0f} to {dvn.loc[YY,'Coal']:.0f} TWh",
+     f'Electricity generation in Vietnam by source, 2010, 2015, 2020 and {YY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Vietnam shows how fast a manufacturing economy can add supply. Generation rose from {dvn.loc[2010].sum():.0f} TWh in 2010 to \\textbf{{{dvn.loc[2024].sum():.0f} TWh}} in 2024, with coal up from {dvn.loc[2010,'Coal']:.0f} to {dvn.loc[2024,'Coal']:.0f} TWh and hydro at {dvn.loc[2024,'Hydro']:.0f} TWh ({ref('mix-vietnam')}). "
-     f"Solar went from {dvn.loc[2015,'Solar']:.1f} TWh in 2015 to {dvn.loc[2024,'Solar']:.0f} TWh in 2024, {sh(dvn,'Solar',2024):.0f} per cent of generation, and wind added {dvn.loc[2024,'Wind']:.0f} TWh.")
+     f"Vietnam shows how fast a manufacturing economy can add supply. Generation rose from {dvn.loc[2010].sum():.0f} TWh in 2010 to \\textbf{{{dvn.loc[YY].sum():.0f} TWh}} in {YY}, with coal up from {dvn.loc[2010,'Coal']:.0f} to {dvn.loc[YY,'Coal']:.0f} TWh and hydro at {dvn.loc[YY,'Hydro']:.0f} TWh ({ref('mix-vietnam')}). "
+     f"Solar went from {dvn.loc[2015,'Solar']:.1f} TWh in 2015 to {dvn.loc[YY,'Solar']:.0f} TWh in {YY}, {sh(dvn,'Solar',YY):.0f} per cent of generation, and wind added {dvn.loc[YY,'Wind']:.0f} TWh.")
 dmx, _ = mix('Mexico', 'mix-mexico')
 emit(SEC, 'mix-mexico', 'Latin America & Caribbean', 'graph', "Mexico's generation",
-     f"Mexico generates {sh(dmx,'Gas',2024):.0f} per cent of its electricity from gas and {sh(dmx,'Wind',2024)+sh(dmx,'Solar',2024):.0f} per cent from wind and solar, up from {sh(dmx,'Wind',2010)+sh(dmx,'Solar',2010):.1f} per cent in 2010",
-     'Electricity generation in Mexico by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Mexico generates {sh(dmx,'Gas',YY):.0f} per cent of its electricity from gas and {sh(dmx,'Wind',YY)+sh(dmx,'Solar',YY):.0f} per cent from wind and solar, up from {sh(dmx,'Wind',2010)+sh(dmx,'Solar',2010):.1f} per cent in 2010",
+     f'Electricity generation in Mexico by source, 2010, 2015, 2020 and {YY}, TWh; labels show the total.',
      'Note: bioenergy and other includes geothermal and biomass; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Mexico's system runs on gas. Gas supplied {sh(dmx,'Gas',2010):.0f} per cent of generation in 2010 and \\textbf{{{sh(dmx,'Gas',2024):.0f} per cent}} in 2024, while oil fell from {sh(dmx,'Oil',2010):.0f} to {sh(dmx,'Oil',2024):.0f} per cent ({ref('mix-mexico')}). "
-     f"Wind and solar rose from {dmx.loc[2010,'Wind']+dmx.loc[2010,'Solar']:.0f} to {dmx.loc[2024,'Wind']+dmx.loc[2024,'Solar']:.0f} TWh. In Africa, Nigeria ({owv('gas_share_elec', 'NGA', 2024):.0f} per cent) and Egypt ({owv('gas_share_elec', 'EGY', 2024):.0f} per cent) have gas systems of a similar kind.")
+     f"Mexico's system runs on gas. Gas supplied {sh(dmx,'Gas',2010):.0f} per cent of generation in 2010 and \\textbf{{{sh(dmx,'Gas',YY):.0f} per cent}} in {YY}, while oil fell from {sh(dmx,'Oil',2010):.0f} to {sh(dmx,'Oil',YY):.0f} per cent ({ref('mix-mexico')}). "
+     f"Wind and solar rose from {dmx.loc[2010,'Wind']+dmx.loc[2010,'Solar']:.0f} to {dmx.loc[YY,'Wind']+dmx.loc[YY,'Solar']:.0f} TWh. In Africa, Nigeria ({owv('gas_share_elec', 'NGA', YY):.0f} per cent) and Egypt ({owv('gas_share_elec', 'EGY', YY):.0f} per cent) have gas systems of a similar kind.")
 dde, _ = mix('Germany', 'mix-germany')
 emit(SEC, 'mix-germany', 'Europe', 'graph', "Germany's generation",
-     f"Germany's wind and solar generation rose from {dde.loc[2010,'Wind']+dde.loc[2010,'Solar']:.0f} to {dde.loc[2024,'Wind']+dde.loc[2024,'Solar']:.0f} TWh since 2010 while nuclear fell from {dde.loc[2010,'Nuclear']:.0f} to {dde.loc[2024,'Nuclear']:.0f} TWh",
-     'Electricity generation in Germany by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+     f"Germany's wind and solar generation rose from {dde.loc[2010,'Wind']+dde.loc[2010,'Solar']:.0f} to {dde.loc[YY,'Wind']+dde.loc[YY,'Solar']:.0f} TWh since 2010 while nuclear fell from {dde.loc[2010,'Nuclear']:.0f} to {dde.loc[YY,'Nuclear']:.0f} TWh",
+     f'Electricity generation in Germany by source, 2010, 2015, 2020 and {YY}, TWh; labels show the total.',
      'Note: bioenergy and other includes biomass and other renewables; sources below 0.5 TWh in every year are omitted.',
      OWIDS + OWID + '.',
-     f"Germany is Europe's largest system and the clearest case of replacing two sources at once. Wind and solar supplied \\textbf{{{sh(dde,'Wind',2024)+sh(dde,'Solar',2024):.0f} per cent}} of generation in 2024, up from {sh(dde,'Wind',2010)+sh(dde,'Solar',2010):.0f} per cent in 2010, "
-     f"while nuclear fell from {sh(dde,'Nuclear',2010):.0f} to {sh(dde,'Nuclear',2024):.0f} per cent and coal from {sh(dde,'Coal',2010):.0f} to {sh(dde,'Coal',2024):.0f} per cent ({ref('mix-germany')}). "
-     f"Germany's wind and solar output of {dde.loc[2024,'Wind']+dde.loc[2024,'Solar']:.0f} TWh is {(dde.loc[2024,'Wind']+dde.loc[2024,'Solar'])/AFRWS:.1f} times that of the whole of Africa ({AFRWS:.0f} TWh).")
+     f"Germany is Europe's largest system and the clearest case of replacing two sources at once. Wind and solar supplied \\textbf{{{sh(dde,'Wind',YY)+sh(dde,'Solar',YY):.0f} per cent}} of generation in {YY}, up from {sh(dde,'Wind',2010)+sh(dde,'Solar',2010):.0f} per cent in 2010, "
+     f"while nuclear fell from {sh(dde,'Nuclear',2010):.0f} to {sh(dde,'Nuclear',YY):.0f} per cent and coal from {sh(dde,'Coal',2010):.0f} to {sh(dde,'Coal',YY):.0f} per cent ({ref('mix-germany')}). "
+     f"Germany's wind and solar output of {dde.loc[YY,'Wind']+dde.loc[YY,'Solar']:.0f} TWh is {(dde.loc[YY,'Wind']+dde.loc[YY,'Solar'])/AFRWS:.1f} times that of the whole of Africa ({AFRWS:.0f} TWh in 2024).")
 
 
 def mix_emit(country, key, scope, tail, name=None, adj=None, the=None):
     d_, _ = mix(country, key)
     nm = name or country; adj = adj or nm + "'s"; the = the or nm
-    tot10, tot24 = d_.loc[2010].sum(), d_.loc[2024].sum()
-    lead = d_.loc[2024].idxmax(); w10, w24 = sh(d_, 'Wind', 2010) + sh(d_, 'Solar', 2010), sh(d_, 'Wind', 2024) + sh(d_, 'Solar', 2024)
+    tot10, tot24 = d_.loc[2010].sum(), d_.loc[YY].sum()
+    lead = d_.loc[YY].idxmax(); w10, w24 = sh(d_, 'Wind', 2010) + sh(d_, 'Solar', 2010), sh(d_, 'Wind', YY) + sh(d_, 'Solar', YY)
     emit('renewables', key, scope, 'graph', f"{adj} generation",
-         f"{adj} generation went from {tot10:,.0f} to {tot24:,.0f} TWh since 2010; {lead.lower()} supplies \\ritanum{{{sh(d_, lead, 2024):.0f} per cent}} and wind and solar {w24:.0f} per cent",
-         f'Electricity generation in {the} by source, 2010, 2015, 2020 and 2024, TWh; labels show the total.',
+         f"{adj} generation went from {tot10:,.0f} to {tot24:,.0f} TWh since 2010; {lead.lower()} supplies \\ritanum{{{sh(d_, lead, YY):.0f} per cent}} and wind and solar {w24:.0f} per cent",
+         f'Electricity generation in {the} by source, 2010, 2015, 2020 and {YY}, TWh; labels show the total.',
          'Note: bioenergy and other includes biomass, geothermal and other renewables; sources below 0.5 TWh in every year are omitted.',
          OWIDS + OWID + '.',
-         f"{adj} generation rose from {tot10:,.0f} TWh in 2010 to \\textbf{{{tot24:,.0f} TWh}} in 2024 ({ref(key)}). {lead} is the largest source at {sh(d_, lead, 2024):.0f} per cent in 2024, from {sh(d_, lead, 2010):.0f} per cent in 2010, "
+         f"{adj} generation rose from {tot10:,.0f} TWh in 2010 to \\textbf{{{tot24:,.0f} TWh}} in {YY} ({ref(key)}). {lead} is the largest source at {sh(d_, lead, YY):.0f} per cent in {YY}, from {sh(d_, lead, 2010):.0f} per cent in 2010, "
          f"and wind and solar together went from {w10:.1f} to {w24:.0f} per cent. " + tail(d_))
-mix_emit('Pakistan', 'mix-pakistan', 'Asia', lambda d: f"Solar alone reached {d.loc[2024,'Solar']:.0f} TWh in 2024, from {d.loc[2020,'Solar']:.1f} TWh in 2020, and hydro ({sh(d,'Hydro',2024):.0f} per cent) and nuclear ({sh(d,'Nuclear',2024):.0f}) together supply {sh(d,'Hydro',2024)+sh(d,'Nuclear',2024):.0f} per cent, more than gas.")
-mix_emit('Philippines', 'mix-philippines', 'Asia', lambda d: f"Gas supplies {sh(d,'Gas',2024):.0f} per cent, while hydro, geothermal and bioenergy together supply {sh(d,'Hydro',2024)+sh(d,'Bioenergy and other',2024):.0f} per cent.", name='Philippines', adj='Philippine', the='the Philippines')
-mix_emit('Japan', 'mix-japan', 'Asia', lambda d: f"Nuclear moved from {sh(d,'Nuclear',2010):.0f} to {sh(d,'Nuclear',2024):.0f} per cent and gas from {sh(d,'Gas',2010):.0f} to {sh(d,'Gas',2024):.0f} per cent, while solar grew from {d.loc[2010,'Solar']:.1f} to {d.loc[2024,'Solar']:.0f} TWh.")
-mix_emit('Colombia', 'mix-colombia', 'Latin America & Caribbean', lambda d: f"Gas supplied {sh(d,'Gas',2024):.0f} per cent and coal {sh(d,'Coal',2024):.0f} per cent, and solar has grown from none to {d.loc[2024,'Solar']:.1f} TWh.")
-mix_emit('Thailand', 'mix-thailand', 'Asia', lambda d: f"Gas is {sh(d,'Gas',2024):.0f} per cent and coal {sh(d,'Coal',2024):.0f} per cent of a system that has grown by {(d.loc[2024].sum()-d.loc[2010].sum()):.0f} TWh since 2010.")
+mix_emit('Pakistan', 'mix-pakistan', 'Asia', lambda d: f"Solar alone reached {d.loc[YY,'Solar']:.0f} TWh in {YY}, from {d.loc[2020,'Solar']:.1f} TWh in 2020, and hydro ({sh(d,'Hydro',YY):.0f} per cent) and nuclear ({sh(d,'Nuclear',YY):.0f}) together supply {sh(d,'Hydro',YY)+sh(d,'Nuclear',YY):.0f} per cent, more than gas.")
+mix_emit('Philippines', 'mix-philippines', 'Asia', lambda d: f"Gas supplies {sh(d,'Gas',YY):.0f} per cent, while hydro, geothermal and bioenergy together supply {sh(d,'Hydro',YY)+sh(d,'Bioenergy and other',YY):.0f} per cent.", name='Philippines', adj='Philippine', the='the Philippines')
+mix_emit('Japan', 'mix-japan', 'Asia', lambda d: f"Nuclear moved from {sh(d,'Nuclear',2010):.0f} to {sh(d,'Nuclear',YY):.0f} per cent and gas from {sh(d,'Gas',2010):.0f} to {sh(d,'Gas',YY):.0f} per cent, while solar grew from {d.loc[2010,'Solar']:.1f} to {d.loc[YY,'Solar']:.0f} TWh.")
+mix_emit('Colombia', 'mix-colombia', 'Latin America & Caribbean', lambda d: f"Gas supplied {sh(d,'Gas',YY):.0f} per cent and coal {sh(d,'Coal',YY):.0f} per cent, and solar has grown from none to {d.loc[YY,'Solar']:.1f} TWh.")
+mix_emit('Thailand', 'mix-thailand', 'Asia', lambda d: f"Gas is {sh(d,'Gas',YY):.0f} per cent and coal {sh(d,'Coal',YY):.0f} per cent of a system that has grown by {(d.loc[YY].sum()-d.loc[2010].sum()):.0f} TWh since 2010.")
 
 # ================================================================= MAPS
 MAPS = {}   # key -> (scope list, section)
@@ -835,38 +856,38 @@ emit_map('cooking', 'map-cooking', ['Asia', 'Latin America & Caribbean', 'Latin 
          f"The three maps in {ref('map-cooking')} show where the cooking gap sits outside Africa. In Asia the low values are in Laos ({ckv['LAO']:.0f} per cent), Bangladesh ({ckv['BGD']:.0f}), Nepal ({ckv['NPL']:.0f}) and Myanmar ({ckv['MMR']:.0f}), with India at {ckv['IND']:.0f}; "
          f"in the Americas the pattern is one country, Haiti ({ckv['HTI']:.0f} per cent), and a Central American band of 51 to 63 per cent from Guatemala to Nicaragua.")
 
-wsv = {i: float(ws(i, 2024)) for i in NAME if not np.isnan(owv('electricity_generation', i, 2024))}
-wsv = {i: v for i, v in wsv.items() if owv('electricity_generation', i, 2024) >= 1}
+_g = {i: owl('electricity_generation', i, LY) for i in NAME}
+wsv = {i: float(ws(i, y)) for i, (g, y) in _g.items() if y and g >= 1}
 EUV = [i for i in wsv if CONT.get(i) == 'Europe']; EUN = sum(wsv[i] >= 15 for i in EUV)
-gm.region_grid(wsv, F('map-ws'), ['europe', 'namerica', 'asia'], [0, 2, 5, 15, 30, 100.01], SUNS, '% OF ELECTRICITY FROM WIND AND SOLAR, 2024',
+gm.region_grid(wsv, F('map-ws'), ['europe', 'namerica', 'asia'], [0, 2, 5, 15, 30, 100.01], SUNS, f'% OF ELECTRICITY FROM WIND AND SOLAR, {LY} OR LATEST',
                lambda v: f'{v:.0f}%', 'NO DATA', titles=['Europe', 'North America', 'Asia'],
                labels={'europe': {'DNK': (2, 66, 'right'), 'DEU': (24, 46, 'left')}, 'namerica': {'MEX': (-112, 18, 'right')}, 'asia': {'CHN': (118, 40), 'IND': (66, 2, 'left')}})
 emit_map('renewables', 'map-ws', ['Europe', 'North America', 'Asia'], 'Maps: wind and solar in Europe, North America and Asia',
          f'Wind and solar supply {wsv["DNK"]:.0f} per cent of electricity in Denmark and {wsv["DEU"]:.0f} in Germany, against {wsv["USA"]:.0f} in the United States and {wsv["CHN"]:.0f} in China',
-         'Wind and solar as a share of electricity generation, 2024 (latest year with data), Europe (left), North America (centre) and Asia (right). Darker means a larger share.',
+         f'Wind and solar as a share of electricity generation, latest year with data ({LY} for most countries), Europe (left), North America (centre) and Asia (right). Darker means a larger share.',
          'Note: shares of generation. Countries with less than 1 TWh of generation are not shown. Hatched: no value. Lambert azimuthal equal-area projections.',
          OWIDS + OWID + '; boundaries Natural Earth \\citep{naturalearth2026}.',
          f"The maps in {ref('map-ws')} set the African figure against the three other big regions. {EUN} of the {len(EUV)} European countries on the map are at 15 per cent or more, with Denmark at {wsv['DNK']:.0f}; "
          f"the United States ({wsv['USA']:.0f} per cent) and Mexico ({wsv['MEX']:.0f}) are below the European leaders; in Asia, China ({wsv['CHN']:.0f}), Vietnam ({wsv['VNM']:.0f}) and Pakistan ({wsv['PAK']:.0f}) are ahead of India ({wsv['IND']:.0f}), Indonesia ({wsv['IDN']:.1f}) and Thailand ({wsv['THA']:.0f}).")
 
 oilv = {i: float(v) for i, v in ow('oil_share_elec', CARI + ['GTM', 'HND', 'NIC', 'SLV', 'CRI', 'PAN', 'MEX', 'COL', 'VEN'], 2025, 2022).set_index('iso3').value.items()}
-gm.region_map(oilv, F('map-caribbean-oil'), 'caribbean', [0, 10, 30, 60, 90, 100.01], GREYS, 'OIL AS % OF ELECTRICITY GENERATION, 2024 OR LATEST YEAR',
+gm.region_map(oilv, F('map-caribbean-oil'), 'caribbean', [0, 10, 30, 60, 90, 100.01], GREYS, 'OIL AS % OF ELECTRICITY GENERATION, LATEST YEAR',
               lambda v: f'{v:.0f}%', 'NO DATA', labels={'HTI': (-72, 24, 'left'), 'JAM': (-80, 13, 'right'), 'DOM': (-68, 22, 'left'), 'BHS': (-80, 26, 'left')})
 emit_map('renewables', 'map-caribbean-oil', ['Latin America & Caribbean'], 'Map: oil in Caribbean electricity',
          f'Almost every island in the eastern Caribbean burns oil for more than 85 per cent of its electricity; Trinidad and Tobago, with its own gas, is the exception',
-         'Oil as a share of electricity generation, 2024 or the latest year since 2022, Central America and the Caribbean. Darker means more oil. Small islands are marked by a circle.',
+         f'Oil as a share of electricity generation, latest year available (2022 to {LY}), Central America and the Caribbean. Darker means more oil. Small islands are marked by a circle.',
          'Note: shares of generation. Hatched: no value in the dataset. Lambert azimuthal equal-area projection; borders as drawn by Natural Earth imply no judgement on their legal status.',
          OWIDS + OWID + '; boundaries Natural Earth \\citep{naturalearth2026}.',
          f"The map in {ref('map-caribbean-oil')} shows the geography of the diesel dependence described above. Haiti ({oilv['HTI']:.0f} per cent), Cuba ({oilv['CUB']:.0f}) and the whole chain of small islands from the Bahamas to Grenada burn oil for most of their power, "
          f"while Jamaica ({oilv['JAM']:.0f}), Belize ({oilv['BLZ']:.0f}) and the Dominican Republic ({oilv['DOM']:.0f}) have broken the pattern with gas, hydro, wind or solar, and Trinidad and Tobago ({oilv['TTO']:.1f}) runs on its own natural gas.")
 
-hy = {i: float(v) for i, v in ow('hydro_share_elec', LACI, 2024).set_index('iso3').value.items()}
+hy = {i: float(v) for i, v in ow('hydro_share_elec', LACI, LY).set_index('iso3').value.items()}
 NH = sum(1 for k, v in hy.items() if k in LACI and v >= 50)
-gm.region_map(hy, F('map-hydro-lac'), 'latam', [0, 10, 30, 50, 75, 100.01], BLUES, 'HYDRO AS % OF ELECTRICITY GENERATION, 2024',
+gm.region_map(hy, F('map-hydro-lac'), 'latam', [0, 10, 30, 50, 75, 100.01], BLUES, f'HYDRO AS % OF ELECTRICITY GENERATION, {LY} OR LATEST',
               lambda v: f'{v:.0f}%', 'NO DATA', labels={'PRY': (-52, -34, 'left'), 'BRA': (-34, -1, 'right'), 'CHL': (-85, -45, 'right'), 'VEN': (-76, 14, 'right')})
 emit_map('renewables', 'map-hydro-lac', ['Latin America & Caribbean'], 'Map: hydro in Latin America',
          f'Hydro supplies half or more of electricity in {NH} Latin American countries, from {hy["PRY"]:.0f} per cent in Paraguay to {min(v for k, v in hy.items() if k in LACI and v >= 50):.0f} in the least dependent of them',
-         'Hydropower as a share of electricity generation, 2024, Latin America and the Caribbean. Darker means more hydro.',
+         f'Hydropower as a share of electricity generation, latest year with data ({LY} for most countries), Latin America and the Caribbean. Darker means more hydro.',
          'Note: shares of generation; hydro excludes pumped storage. Hatched: no value. Lambert azimuthal equal-area projection.',
          OWIDS + OWID + '; boundaries Natural Earth \\citep{naturalearth2026}.',
          f"The map in {ref('map-hydro-lac')} shows the continent's reliance on water for power. Paraguay ({hy['PRY']:.0f} per cent), Venezuela ({hy['VEN']:.0f}), Costa Rica ({hy['CRI']:.0f}), Ecuador ({hy['ECU']:.0f}) and Brazil ({hy['BRA']:.0f}) all draw more than half of their power from rivers, "

@@ -1,13 +1,13 @@
 iso3,year,value,country,gen,region
+BOL,2025,27.88,Bolivia,13.63,Latin America & Caribbean
+SLV,2025,30.341,El Salvador,6.46,Latin America & Caribbean
 HND,2024,30.449,Honduras,12.48,Latin America & Caribbean
-SLV,2024,32.619,El Salvador,6.53,Latin America & Caribbean
-URY,2024,33.657,Uruguay,13.37,Latin America & Caribbean
 GTM,2024,39.899,Guatemala,15.79,Latin America & Caribbean
+BRA,2025,51.781,Brazil,750.53,Latin America & Caribbean
 PAN,2024,53.09,Panama,13.43,Latin America & Caribbean
-PER,2024,53.972,Peru,59.29,Latin America & Caribbean
-COL,2024,54.835,Colombia,89.14,Latin America & Caribbean
-BRA,2024,55.411,Brazil,745.72,Latin America & Caribbean
-ECU,2024,70.423,Ecuador,32.66,Latin America & Caribbean
-CRI,2024,72.727,Costa Rica,11.0,Latin America & Caribbean
+PER,2025,56.056,Peru,60.44,Latin America & Caribbean
+COL,2025,69.168,Colombia,90.36,Latin America & Caribbean
+CRI,2025,74.785,Costa Rica,12.81,Latin America & Caribbean
+ECU,2025,77.896,Ecuador,36.6,Latin America & Caribbean
 VEN,2024,91.102,Venezuela,80.13,Latin America & Caribbean
-PRY,2024,99.434,Paraguay,42.41,Latin America & Caribbean
+PRY,2025,99.471,Paraguay,45.35,Latin America & Caribbean

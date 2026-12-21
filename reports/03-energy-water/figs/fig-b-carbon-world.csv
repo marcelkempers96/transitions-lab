@@ -1,19 +1,19 @@
 iso3,year,value,country,region
-NOR,2024,29.66,Norway,Europe & Central Asia
-FRA,2024,40.48,France,Europe & Central Asia
-KEN,2024,85.22,Kenya,Sub-Saharan Africa
-BRA,2024,106.06,Brazil,Latin America & Caribbean
-CHL,2024,259.87,Chile,Latin America & Caribbean
-DEU,2024,336.38,Germany,Europe & Central Asia
-ARG,2024,344.83,Argentina,Latin America & Caribbean
-USA,2024,383.78,United States,North America
-MEX,2024,483.14,Mexico,Latin America & Caribbean
-JPN,2024,483.43,Japan,Asia & Pacific
-VNM,2024,484.32,Vietnam,Asia & Pacific
-AUS,2024,553.83,Australia,Asia & Pacific
-CHN,2024,555.4,China,Asia & Pacific
+NOR,2025,28.11,Norway,Europe & Central Asia
+FRA,2025,41.44,France,Europe & Central Asia
+KEN,2025,95.44,Kenya,Sub-Saharan Africa
+BRA,2025,109.95,Brazil,Latin America & Caribbean
+CHL,2025,289.49,Chile,Latin America & Caribbean
+DEU,2025,329.65,Germany,Europe & Central Asia
+ARG,2025,346.0,Argentina,Latin America & Caribbean
+USA,2025,384.4,United States,North America
+VNM,2025,460.73,Vietnam,Asia & Pacific
+MEX,2025,474.02,Mexico,Latin America & Caribbean
+JPN,2025,477.26,Japan,Asia & Pacific
+AUS,2025,525.18,Australia,Asia & Pacific
+CHN,2025,525.34,China,Asia & Pacific
 JAM,2024,563.01,Jamaica,Latin America & Caribbean
-POL,2024,608.18,Poland,Europe & Central Asia
+POL,2025,588.6,Poland,Europe & Central Asia
+IND,2025,670.13,India,Asia & Pacific
 IDN,2024,680.25,Indonesia,Asia & Pacific
-IND,2024,705.4,India,Asia & Pacific
-ZAF,2024,717.36,South Africa,Sub-Saharan Africa
+ZAF,2025,699.29,South Africa,Sub-Saharan Africa

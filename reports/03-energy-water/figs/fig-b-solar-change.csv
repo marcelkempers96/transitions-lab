@@ -1,17 +1,17 @@
-iso3,a,b,country
-USA,0.956,6.918,United States
-IND,0.541,7.025,India
-MEX,0.064,7.241,Mexico
-ZAF,0.96,7.393,South Africa
-CHN,0.679,8.318,China
-VNM,0.006,8.518,Vietnam
-JPN,3.353,9.514,Japan
-BRA,0.01,9.564,Brazil
-PAK,0.337,11.334,Pakistan
-DEU,5.958,14.946,Germany
-AUS,2.441,17.828,Australia
-NLD,1.018,17.837,Netherlands
-GRC,7.64,19.727,Greece
-ESP,5.001,20.748,Spain
-CHL,1.655,22.783,Chile
-HUN,0.462,24.211,Hungary
+iso3,a,b,year,country
+MEX,0.064,7.379,2025,Mexico
+VNM,0.006,7.432,2025,Vietnam
+ZAF,0.96,8.024,2025,South Africa
+USA,0.956,8.603,2025,United States
+IND,0.541,9.415,2025,India
+JPN,3.353,9.813,2025,Japan
+CHN,0.679,11.102,2025,China
+BRA,0.01,11.81,2025,Brazil
+DEU,5.958,17.907,2025,Germany
+PAK,0.337,18.771,2025,Pakistan
+AUS,2.441,19.589,2025,Australia
+NLD,1.018,21.117,2025,Netherlands
+ESP,5.001,21.849,2025,Spain
+GRC,7.64,22.173,2025,Greece
+CHL,1.655,25.062,2025,Chile
+HUN,0.462,27.286,2025,Hungary
