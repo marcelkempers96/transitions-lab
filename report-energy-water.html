@@ -311,6 +311,11 @@
     transition: transform 0.15s ease, color 0.15s ease;
   }
   .rp-toc__item:hover .rp-toc__chev { color: var(--rp-accent); transform: translateX(3px); }
+  .rp-toc__item.is-on {
+    background: #FAF1DB;
+    padding-left: 10px;
+  }
+  .rp-toc__item.is-on .rp-toc__chev { color: var(--rp-prg); transform: translateX(3px); }
 </style>
 </head>
 <body data-page="report-energy-water">
@@ -470,23 +475,41 @@
     }
   } catch(_){}
 
-  // "What's inside" items - scroll the Drive preview into view and jump
-  // the iframe to the relevant page. Never links off-site, so the email
-  // gate stays intact.
+  // "What's inside" items - scroll the Drive preview into view, reload
+  // the iframe deep-linked at the relevant page. Never links off-site,
+  // so the email gate stays intact.
   var iframe = document.querySelector('.rp-preview__iframe');
   var previewWrap = document.querySelector('.rp-preview');
-  var baseSrc = iframe ? iframe.src : '';
+  // Store the base URL once (strip any existing query/fragment).
+  var baseSrc = iframe ? iframe.src.split('?')[0].split('#')[0] : '';
+
+  function highlight(btn){
+    document.querySelectorAll('.rp-toc__item').forEach(function(b){
+      b.classList.remove('is-on');
+    });
+    btn.classList.add('is-on');
+  }
+
   document.querySelectorAll('.rp-toc__item').forEach(function(btn){
     btn.addEventListener('click', function(ev){
       ev.preventDefault();
       var page = parseInt(btn.getAttribute('data-page'), 10) || 1;
-      if (iframe) {
-        // Google Drive's preview URL accepts #page=N for deep-linking
-        // into the PDF viewer. Falls back to page 1 if Drive ignores it.
-        iframe.src = baseSrc.split('#')[0] + '#page=' + page;
-      }
+      highlight(btn);
+      // Scroll first, then swap the iframe so the viewer sees the
+      // preview move. On mobile the preview sits above the ToC, so the
+      // scroll brings it back into view; on desktop it's sticky and
+      // already visible, but the scroll is a visible "something
+      // happened" cue either way.
       if (previewWrap) {
         previewWrap.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+      if (iframe) {
+        // Force a real reload by changing a cache-buster query param -
+        // just changing the fragment would not trigger a reload, and
+        // Drive's /preview URL does not honour #page=N either. We also
+        // pass page=N so Drive jumps to the right page where it can.
+        var sep = '?';
+        iframe.src = baseSrc + sep + 'page=' + page + '&_r=' + Date.now();
       }
     });
   });
