@@ -8,6 +8,6 @@ Location: Delft, The Netherlands
 Field partners, interview respondents, and the communities who open their time to this work.
 
 /* SITE */
-Last update: 2026-12-17
+Last update: 2026-12-21
 Language: English
 Doctype: HTML5

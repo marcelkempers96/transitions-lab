@@ -3214,7 +3214,20 @@ def main() -> None:
     # assets, content, config files.
     # admin.html is hand-authored, hidden, and not part of the content build,
     # so leave it alone so a build doesn't delete it.
-    PRESERVE_HTML = {"admin.html", "strata-demo.html"}
+    PRESERVE_HTML = {
+        "admin.html", "strata-demo.html",
+        # 2026 Reports — hand-authored download system, kept across builds.
+        # The content-driven build has no markdown source for these pages,
+        # so without this preserve list they'd be wiped on every deploy
+        # and /reports + /report-<slug> would 404.
+        "reports.html",
+        "report-industry.html",
+        "report-e-mobility.html",
+        "report-energy-water.html",
+        "report-agriculture.html",
+        "report-ai-digital.html",
+        "report-finance.html",
+    }
     for old in ROOT.glob("*.html"):
         if old.name in PRESERVE_HTML:
             continue
@@ -3274,6 +3287,31 @@ def main() -> None:
     # tags carry fresh asset-hash cache busters.
     (ROOT / "strata-demo.html").write_text(build_strata_demo_shell(), encoding="utf-8")
     print("[app]   strata-demo.html")
+
+    # 5c. 2026 Reports — hand-authored download system kept across
+    # builds (see PRESERVE_HTML above). Register each page for the
+    # sitemap so crawlers find them.
+    for _rpage in ["/reports", "/report-industry", "/report-e-mobility",
+                   "/report-energy-water", "/report-agriculture",
+                   "/report-ai-digital", "/report-finance"]:
+        if (ROOT / (_rpage.lstrip("/") + ".html")).exists():
+            written.append(_rpage)
+    print("[reports] 7 report pages registered")
+
+    # 5d. Post-build overlays: re-apply manual edits that would
+    # otherwise be wiped by the content build on every deploy.
+    # Lives in _site_overlay.py to keep this script readable.
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "_site_overlay", ROOT / "_site_overlay.py")
+        if spec and spec.loader:
+            _ov = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(_ov)
+            for _line in _ov.apply_all():
+                print("[overlay]", _line)
+    except Exception as _e:  # noqa: BLE001
+        print(f"[overlay failed] {_e}")
 
     # 6. Sitemap
     (ROOT / "sitemap.xml").write_text(build_sitemap(written), encoding="utf-8")

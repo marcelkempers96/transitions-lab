@@ -41,7 +41,7 @@
 <meta name="twitter:image" content="https://transitionslab.org/assets/og-image.png">
 <meta name="twitter:image:alt" content="Transitions Lab | Technology Adoption &amp; Transition Research">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/theme.css?v=0a457ece">
+<link rel="stylesheet" href="/assets/theme.css?v=7cde7e59">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://transitionslab.org/#website","url":"https://transitionslab.org/","name":"Transitions Lab","alternateName":"transitionslab.org","description":"Transitions Lab is an independent research team. We build deep, honest understanding of socio-technical transitions in the places they actually happen, so human values and lived experience shape how technologies arrive.","inLanguage":"en-GB","publisher":{"@id":"https://transitionslab.org/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://transitionslab.org/articles?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://transitionslab.org/#org","name":"Transitions Lab","legalName":"Transitions Lab B.V.","url":"https://transitionslab.org/","logo":"https://transitionslab.org/assets/logo-dark.png","foundingLocation":"Delft, The Netherlands","vatID":"","taxID":"42170233","identifier":{"@type":"PropertyValue","propertyID":"KVK","value":"42170233"},"address":{"@type":"PostalAddress","streetAddress":"Stieltjesweg 302 A","postalCode":"2628 CK","addressLocality":"Delft","addressCountry":"NL"},"sameAs":["https://www.linkedin.com/company/transitions-lab-org/"]}]}</script>
 </head>
@@ -326,349 +326,419 @@
   </div>
 </section>
 
-<!-- LATEST INSIGHTS — scrollable rail with programme-coloured line diagrams -->
-<section class="section-white insights-rail-section">
-  <style>
-    .insights-rail-section .insight-rail-wrap{position:relative;}
-    .insight-rail{
-      display:grid;
-      grid-auto-flow:column;
-      grid-auto-columns:360px;
-      gap:20px;
-      overflow-x:auto;
-      scroll-snap-type:x mandatory;
-      scroll-behavior:smooth;
-      padding:4px 0 24px;
-      scrollbar-width:none;
-    }
-    .insight-rail::-webkit-scrollbar{display:none;}
-    @media (max-width:720px){
-      .insight-rail{grid-auto-columns:min(84vw,340px);}
-    }
-    .insight-rail > .insight-card{
-      scroll-snap-align:start;
-      min-width:0;
-      background:#FAF8F2;
-      border:1px solid #D8D3C3;
-      display:flex;
-      flex-direction:column;
-      overflow:hidden;
-      transition:transform .25s ease, box-shadow .25s ease;
-      text-decoration:none;
-      color:#111110;
-      border-radius:0;
-      min-height:280px;
-    }
-    .insight-rail > .insight-card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,0.06);}
-    .insight-rail .card-strip{
-      padding:13px 18px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      color:#fff;
-    }
-    .insight-rail .card-strip .kicker{
-      font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-      font-weight:600;
-      font-size:11px;
-      letter-spacing:0.18em;
-      color:#fff;
-      text-transform:uppercase;
-    }
-    .insight-rail .card-strip .num{
-      font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-      font-size:11px;
-      color:rgba(255,255,255,0.72);
-    }
-    .insight-rail .body{
-      padding:24px 24px 24px;
-      display:flex;
-      flex-direction:column;
-      gap:16px;
-      flex:1;
-    }
-    .insight-rail .body h3{
-      font-family:"IBM Plex Serif","Spectral",Georgia,"Times New Roman",serif;
-      font-weight:600;
-      font-size:22px;
-      line-height:1.22;
-      letter-spacing:-0.005em;
-      margin:0;
-      text-wrap:balance;
-    }
-    .insight-rail .body p{
-      font-family:"IBM Plex Sans",-apple-system,system-ui,sans-serif;
-      font-size:14.5px;
-      line-height:1.55;
-      opacity:0.9;
-      margin:0;
-    }
-    .insight-rail .read{
-      margin-top:auto;
-      padding-top:14px;
-      border-top:1px solid #D8D3C3;
-      font-family:"IBM Plex Sans",-apple-system,system-ui,sans-serif;
-      font-weight:600;
-      font-size:15px;
-      color:#111110;
-      align-self:stretch;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-    }
-    .insight-rail .read .date{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;color:#6E6A60;letter-spacing:0.08em;font-weight:500;}
-    .insight-rail-ctrl{
-      display:flex;
-      align-items:center;
-      gap:16px;
-      margin-top:14px;
-    }
-    .insight-rail-progress{
-      flex:1;
-      height:3px;
-      background:#D8D3C3;
-      position:relative;
-      border-radius:2px;
-      overflow:hidden;
-    }
-    .insight-rail-progress-fill{
-      position:absolute;
-      left:0;top:0;bottom:0;
-      background:#111110;
-      transition:width .2s ease, margin-left .2s ease;
-      border-radius:2px;
-    }
-    .insight-rail-count{
-      font-family:"IBM Plex Mono",ui-monospace,monospace;
-      font-size:11px;
-      letter-spacing:0.1em;
-      color:#6E6A60;
-      text-transform:uppercase;
-      min-width:9ch;
-      text-align:right;
-    }
-    .insight-rail-btn{
-      width:42px;height:42px;border-radius:999px;
-      border:1px solid #D8D3C3;background:#FAF8F2;color:#111110;
-      display:inline-flex;align-items:center;justify-content:center;
-      cursor:pointer;font-size:16px;line-height:1;
-      transition:background .15s ease, border-color .15s ease, color .15s ease;
-    }
-    .insight-rail-btn:hover:not(:disabled){background:#111110;color:#FAF8F2;border-color:#111110;}
-    .insight-rail-btn:focus-visible{outline:2px solid #111110;outline-offset:3px;}
-    .insight-rail-btn:disabled{opacity:0.35;cursor:default;}
-    /* Line-art diagram defaults */
-    .ia-ln{stroke:#fff;stroke-width:0.9;fill:none;stroke-linecap:round;stroke-linejoin:round;}
-    .ia-ln2{stroke:#fff;stroke-width:1.3;fill:none;stroke-linecap:round;stroke-linejoin:round;}
-    .ia-fln{stroke:#fff;stroke-width:0.5;fill:#fff;}
-    .ia-acc{fill:#D4A137;stroke:#fff;stroke-width:0.5;}
-    .ia-star{fill:#fff;opacity:0.9;}
-  </style>
-
-  
-
+<!-- LATEST INSIGHTS - three cards with coloured stripes -->
+<section class="section-white">
   <div class="wrap">
     <div class="section-head reveal">
       <p class="eyebrow">Latest insights</p>
       <h2>Independent reading of the transitions we study.</h2>
-      <p>Published openly, alongside our commissioned work. The same evidence-first posture, applied to the big picture. Scroll for more.</p>
+      <p>Published openly, alongside our commissioned work. The same evidence-first posture, applied to the big picture.</p>
     </div>
-    <div class="insight-rail-wrap">
-      <div class="insight-rail" id="insightRail" role="region" aria-label="Insights" tabindex="0">
-
-        <a class="insight-card" href="/insight-right-where-it-can-be-counted">
-          <div class="card-strip" style="background:#255E6B;">
-            <span class="kicker">Insight · Finance · Global</span><span class="num">01/12</span>
-          </div>
-          <div class="body">
-            <h3>The right exists where it can be counted.</h3>
-            <p>Kenya has capped what it will sell and withheld land carbon from trading. Indonesia has sent grants to 300 community groups instead. Two opposite instruments in one week, same measurement problem.</p>
-            <span class="read">Read &rarr;<span class="date">DEC 10</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-fuel-price-not-theirs">
-          <div class="card-strip" style="background:#1D473A;">
-            <span class="kicker">Insight · Energy · Asia</span><span class="num">02/12</span>
-          </div>
-          <div class="body">
-            <h3>The fuel price was never theirs to set.</h3>
-            <p>Coal overtook gas in Bangladeshi generation this year. When an importing nation removes a subsidy, what it removes is not a price; it is a buffer on a price it never controlled, and the buffer is now gone.</p>
-            <span class="read">Read &rarr;<span class="date">DEC 03</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-strategic-not-financeable">
-          <div class="card-strip" style="background:#1F3A60;">
-            <span class="kicker">Insight · Industry · EU</span><span class="num">03/12</span>
-          </div>
-          <div class="body">
-            <h3>Strategic projects are not yet financeable.</h3>
-            <p>The CRMA first list named 47 projects across lithium, cobalt, nickel, tungsten and rare earths. Twenty-three of them need a financing instrument that does not yet exist for their stage.</p>
-            <span class="read">Read &rarr;<span class="date">NOV 24</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-four-hours-at-the-hub">
-          <div class="card-strip" style="background:#B4552F;">
-            <span class="kicker">Insight · E-Mobility · Africa</span><span class="num">04/12</span>
-          </div>
-          <div class="body">
-            <h3>Four hours at the hub, and a weekly gap on Friday.</h3>
-            <p>Kenya's electric boda boda story is told per kilometre. From the back of a Roam bike and at the hub, it reads very differently. A rider owing 530 shillings a day cannot spend four of them waiting for a battery to charge.</p>
-            <span class="read">Read &rarr;<span class="date">NOV 18</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-ten-winners-slowest">
-          <div class="card-strip" style="background:#4A1F58;">
-            <span class="kicker">Insight · AI &amp; Digital · Europe</span><span class="num">05/12</span>
-          </div>
-          <div class="body">
-            <h3>Europe picked ten strategic sectors for AI; they are adopting it slowest.</h3>
-            <p>AI use in the EU's ten strategic sectors rose from 7 to 18 per cent. In the economy those sectors were carved out of, it went from 8 to 20. The gap widened.</p>
-            <span class="read">Read &rarr;<span class="date">NOV 11</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-see-the-field-not-the-bargain">
-          <div class="card-strip" style="background:#255E6B;">
-            <span class="kicker">Insight · Finance · Africa</span><span class="num">06/12</span>
-          </div>
-          <div class="body">
-            <h3>See the field, not the bargain.</h3>
-            <p>Two financings this month make the same bet on smallholder agriculture, one by satellite and one by registry. Making an action observable changes who can be paid for it, not who gets paid.</p>
-            <span class="read">Read &rarr;<span class="date">NOV 06</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-more-than-it-can-plug-in">
-          <div class="card-strip" style="background:#1D473A;">
-            <span class="kicker">Insight · Energy · Global</span><span class="num">07/12</span>
-          </div>
-          <div class="body">
-            <h3>More than it can plug in.</h3>
-            <p>Around 2,500 GW of projects wait in connection queues. The constraint has moved from the cost of generation to the right to deliver it, and the biggest industrial users have started buying their way out.</p>
-            <span class="read">Read &rarr;<span class="date">OCT 30</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-values-in-the-niche">
-          <div class="card-strip" style="background:#1F3A60;">
-            <span class="kicker">Insight · Industry · NL</span><span class="num">08/12</span>
-          </div>
-          <div class="body">
-            <h3>Values in the niche.</h3>
-            <p>A shared thermal utility, a shared permitting envelope, a public coordinator and a university within reach. The Moerdijk Pyrolyse Proeftuin halves per-firm capex and shortens commissioning by 18 months.</p>
-            <span class="read">Read &rarr;<span class="date">OCT 22</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-doesnt-wait-for-you-to-rebuild">
-          <div class="card-strip" style="background:#2F3A42;">
-            <span class="kicker">Insight · Measurement · Asia</span><span class="num">09/12</span>
-          </div>
-          <div class="body">
-            <h3>Doesn't wait for you to rebuild.</h3>
-            <p>Adaptation is assessed one event at a time. New JRC work on the Philippines and Vietnam points at the variable that decides outcomes: whether recovery finishes before the next storm starts.</p>
-            <span class="read">Read &rarr;<span class="date">OCT 14</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-hidden-energy-economy">
-          <div class="card-strip" style="background:#B4552F;">
-            <span class="kicker">Insight · E-Mobility · Africa</span><span class="num">10/12</span>
-          </div>
-          <div class="body">
-            <h3>The hidden energy economy.</h3>
-            <p>A charging cabinet in Nairobi's Industrial Area, protected by riders who will not even tell a familiar researcher where it is, is what the shortage of charged batteries looks like when someone decides to sell a solution to it.</p>
-            <span class="read">Read &rarr;<span class="date">OCT 07</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-china-ships-the-factory">
-          <div class="card-strip" style="background:#1F3A60;">
-            <span class="kicker">Insight · Industry · China</span><span class="num">11/12</span>
-          </div>
-          <div class="body">
-            <h3>China ships the factory.</h3>
-            <p>The export has stopped being the car. The export is now the factory that makes the car, and the terms that come with it. Which country gets to build the next generation of Chinese plants is the policy question.</p>
-            <span class="read">Read &rarr;<span class="date">SEP 29</span></span>
-          </div>
-        </a>
-
-        <a class="insight-card" href="/insight-warning-arrived-nobody-moved">
-          <div class="card-strip" style="background:#2F3A42;">
-            <span class="kicker">Insight · Measurement · Europe</span><span class="num">12/12</span>
-          </div>
-          <div class="body">
-            <h3>The warning arrived; nobody moved.</h3>
-            <p>Seven in ten adults in England saw a heat-health alert this summer. Four in ten took no action, and the commonest reason was not confusion but irrelevance. A single conversion rate will not locate that loss.</p>
-            <span class="read">Read &rarr;<span class="date">SEP 22</span></span>
-          </div>
-        </a>
-
-      </div>
-
-      <div class="insight-rail-ctrl">
-        <button class="insight-rail-btn" data-rail-dir="prev" aria-label="Previous insight" disabled>&larr;</button>
-        <button class="insight-rail-btn" data-rail-dir="next" aria-label="Next insight">&rarr;</button>
-        <div class="insight-rail-progress"><div class="insight-rail-progress-fill" id="insightRailFill" style="width:40%;"></div></div>
-        <span class="insight-rail-count" id="insightRailCount">01 — 04 / 12</span>
-      </div>
+    <div class="insight-row insight-pool">
+      <a class="insight-card has-photo" href="/insight-encyclopedia-for-the-two-wheeler">
+        <div class="card-photo">
+          <img src="/assets/img/insight-encyclopedia-for-the-two-wheeler-hero.jpg?v=d17792e1" alt="The Motopedia home page: dark photograph of a classic motorcycle engine, with headline 'Learn how motorcycles work, and how to work on them.' and tiles for 3D Overview, Cockpit, Bike builder, Wiring Lab, Course and Under the Engine." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>A free, open, visual encyclopedia of the motorcycle, 500 bikes, 369 3D models, 208 parts, 300+ diagnosed problems, is one of the quiet pieces of infrastructure that lets year four of the electric transition hold. Why the Lab is now publishing jointly with Motopedia.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-doesnt-wait-for-you-to-rebuild">
+        <div class="card-photo">
+          <img src="/assets/img/insight-doesnt-wait-for-you-to-rebuild-hero.jpg?v=da4cc4a1" alt="A coastal street partway through reconstruction, half the roofs new and the other half under tarpaulins, scaffolding standing, a dark bank of cloud building offshore." loading="lazy">
+          <span class="kicker">Insight &middot; Measurement &middot; Asia</span>
+        </div>
+        <div class="body">
+          <p>Adaptation is assessed one event at a time. New JRC work on the Philippines and Vietnam points at the variable that decides outcomes: whether recovery finishes before the next storm starts.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-see-the-field-not-the-bargain">
+        <div class="card-photo">
+          <img src="/assets/img/insight-see-the-field-not-the-bargain-hero.jpg?v=5204c162" alt="A woman collecting shea nuts under scattered trees, a phone on a lanyard at her chest showing a registration screen, a buying station with a weighing scale in the distance." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Two financings this month make the same bet on smallholder agriculture, one by satellite and one by registry. Making an action observable changes who can be paid for it, not who gets paid.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-more-than-it-can-plug-in">
+        <div class="card-photo">
+          <img src="/assets/img/insight-more-than-it-can-plug-in-hero.jpg?v=abc51aa4" alt="A completed solar array in low afternoon light with its inverter cabinets closed and a substation in the middle distance, the connecting line between them unfinished and ending at a bare steel pylon." loading="lazy">
+          <span class="kicker">Insight &middot; Energy &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Around 2,500 GW of projects wait in connection queues. The constraint has moved from the cost of generation to the right to deliver it, and the biggest industrial users have started buying their way out.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-warning-arrived-nobody-moved">
+        <div class="card-photo">
+          <img src="/assets/img/insight-warning-arrived-nobody-moved-hero.jpg?v=a504f81a" alt="A line-art sequence of narrowing gateways left to right, a crowd of small figures entering the widest gateway and a single figure emerging from the narrowest carrying a water bottle, with small groups standing in the gaps." loading="lazy">
+          <span class="kicker">Insight &middot; Measurement &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Seven in ten adults in England saw a heat-health alert this summer. Four in ten took no action, and the commonest reason was not confusion but irrelevance. A single conversion rate will not locate that loss.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-right-where-it-can-be-counted">
+        <div class="card-photo">
+          <img src="/assets/img/insight-right-where-it-can-be-counted-hero.jpg?v=15d23485" alt="A line-art balance scale: on one pan a stack of certificates tied with a ribbon, on the other a weighing cylinder half filled and marked with a question mark; behind the scale a forest canopy drawn in outline and partly erased." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Kenya has capped what it will sell and withheld land carbon from trading. Indonesia has sent grants to 300 community groups instead. Two opposite instruments in one week, same measurement problem.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-sized-to-the-rules">
+        <div class="card-photo">
+          <img src="/assets/img/insight-sized-to-the-rules-hero.jpg?v=ff9edad9" alt="A line-art factory roof carrying a modest run of solar panels that stops well short of the roof's edge, with a metering cabinet on the wall below." loading="lazy">
+          <span class="kicker">Insight &middot; Energy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Unilever's new array covers about 30% of its Nairobi factory's electricity. That figure is not caution; it is what Kenya's net-metering rules make worth building, and it shows where the value accrues.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-four-hours-at-the-hub">
+        <div class="card-photo">
+          <img src="/assets/img/insight-four-hours-at-the-hub-hero.jpg?v=c2d569f9" alt="Electric boda boda riders at a Roam charging hub in Nairobi, a line of Bolt- and Roam-branded bikes parked beside a solar-canopied container with the ROAM sign above." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Kenya's electric boda boda story is told per kilometre. From the back of a Roam bike and at the hub, it reads very differently. A rider owing 530 shillings a day cannot spend four of them waiting for a battery to charge.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-hands-never-still">
+        <div class="card-photo">
+          <img src="/assets/img/insight-hands-never-still-hero.jpg?v=353c2602" alt="Three jua kali fundis working on a motorcycle at a roadside workshop in Nairobi, a chain and sprocket laid out on the pavement, the wheel off and parts spread across a rag." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Nairobi's informal mechanics keep petrol boda bodas running on an open market of Indian originals and Chinese copies. Electric motorcycles route repair through operators' service centres instead. A field essay from two rounds of interviews.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-hidden-energy-economy">
+        <div class="card-photo">
+          <img src="/assets/img/insight-hidden-energy-economy-hero.jpg?v=08ee6c3e" alt="The unofficial charging site behind a fabrication yard in Nairobi: a solar panel bolted above a corrugated-iron door, a locker cabinet visible inside the open gate, an electric boda boda with a green 100% Electric sticker waiting outside." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>A hidden battery-charging cabinet in Nairobi's Industrial Area, protected by riders who will not even tell a familiar researcher where it is, is what the shortage of charged batteries looks like when someone decides to sell a solution to it.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-the-charger-and-the-tax">
+        <div class="card-photo">
+          <img src="/assets/img/insight-the-charger-and-the-tax-hero.jpg?v=b7efde2c" alt="A boda-boda rider on an electric motorcycle at a solar-canopied charging station on the edge of Nairobi, Mount Longonot and the city skyline on the horizon, a yellow fast-charger cable in the foreground." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Ruto directed duty-free import for 100,000 EVs and signed a US$3bn charging-hub MOU. The Finance Bill 2026 proposes 16% VAT on the same vehicles, batteries and chargers.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-ten-winners-slowest">
+        <div class="card-photo">
+          <img src="/assets/img/insight-ten-winners-slowest-hero.jpg?v=8e51b0d2" alt="A European factory floor with a newly installed AI dashboard mounted on a stanchion beside an older control panel, two workers walking past without looking up." loading="lazy">
+          <span class="kicker">Insight &middot; AI &amp; Digital &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>AI use in the EU's ten strategic sectors rose from 7 to 18 per cent. In the economy those sectors were carved out of, it went from 8 to 20. The gap widened.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-salad-lying-about-its-age">
+        <div class="card-photo">
+          <img src="/assets/img/insight-salad-lying-about-its-age-hero.jpg?v=ae15898f" alt="A bagged ready-to-eat salad on a chilled supermarket shelf with a printed USE BY date, and a small sensor module beside it with an indicator light." loading="lazy">
+          <span class="kicker">Insight &middot; Agriculture &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>A Horizon project can predict spoilage from sensors instead of a printed date. In its own files is the finding that should slow everyone down: the treatment that keeps salad fresh longer does nothing to the pathogens.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-nothing-to-fix">
+        <div class="card-photo">
+          <img src="/assets/img/insight-nothing-to-fix-hero.jpg?v=42a31331" alt="Three apprentices around a cutaway electric motor in a training workshop, the instructor pointing at the stator; through the windows behind them an empty industrial plot with surveying markers." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Africa Skills Week is in Harare with a roadmap for turning training into industrial value. The plants that would do the teaching are still being negotiated, and the skill that matters has never been transferable by certificate.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-why-a-policy-travels">
+        <div class="card-photo">
+          <img src="/assets/img/insight-why-a-policy-travels-hero.jpg?v=818fa085" alt="An identical mechanical component drawn being fitted into four different machines with differently shaped housings, in a workshop with Dutch rooftops visible through tall windows." loading="lazy">
+          <span class="kicker">Insight &middot; Method &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Forty European contexts, five governance configurations, and no best one. A null result that is really an instruction: characterise the context with the same care as the instrument.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-fuel-price-not-theirs">
+        <div class="card-photo">
+          <img src="/assets/img/insight-fuel-price-not-theirs-hero.jpg?v=3f59f318" alt="An LNG tanker moored at a regasification terminal with pipelines running to a gas power station, and a coal plant with a full plume on the far bank of the estuary." loading="lazy">
+          <span class="kicker">Insight &middot; Energy &middot; Asia</span>
+        </div>
+        <div class="body">
+          <p>Coal overtook gas in Bangladeshi generation in July. The terminals work, the plants work; the one variable the country did not control turned out to be the one that decided whether any of it would run.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-twenty-million-to-move">
+        <div class="card-photo">
+          <img src="/assets/img/insight-twenty-million-to-move-hero.jpg?v=e79715e2" alt="Two surveyors in high-vis vests with a blueprint on a trestle table, looking out across a desert site towards an outlined green hydrogen facility and the sea." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>AfDB puts $20m of reimbursable preparation support behind four African green hydrogen projects worth $23bn. The ratio is the story, and so is one word in the instrument: reimbursable.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-china-ships-the-factory">
+        <div class="card-photo">
+          <img src="/assets/img/insight-china-ships-the-factory-hero.jpg?v=dc66a82e" alt="A shipping container at a tropical port with a Chinese industrial robot arm packed inside, two workers inspecting it, with the assembly line of a new EV plant visible through the open shutter beyond." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Ten overseas Chinese EV plants running, five more under build. The map matters more than the tariff headlines, and the mineral chain behind every plant still runs back to China.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-permit-is-not-the-project">
+        <div class="card-photo">
+          <img src="/assets/img/insight-permit-is-not-the-project-hero.jpg?v=e5a64b4b" alt="Line-art scene: a stopwatch in the foreground stopped at a short reading, sitting on a stamped permit document; behind it and much larger, an unbuilt processing plant drawn in outline with scaffolding, a group of small figures holding placards at its gate, and a courthouse in the far distance." loading="lazy">
+          <span class="kicker">Insight &middot; EU Policy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Europe is measuring application-to-decision time. The number that decides whether a plant gets built is decision-to-operation, and nobody publishes it.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-factory-and-the-town">
+        <div class="card-photo">
+          <img src="/assets/img/insight-factory-and-the-town-hero.jpg?v=e2691dc9" alt="Line-art scene: a large steelworks with cooling towers and a blast furnace drawn in outline at the top of the frame, and beneath it, connected by fine radiating lines, a dense town of small buildings so that the works and the town read as one structure." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Taranto's blast furnaces are being closed by court order. The displaced-worker evidence says most of the loss is not unemployment. It is lower wages, permanently.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-the-saving-is-agreed">
+        <div class="card-photo">
+          <img src="/assets/img/insight-the-saving-is-agreed-hero.jpg?v=a01b454b" alt="Field photograph of a Spiro Smart Energy Network battery-swap station in Nairobi: a red Spiro-branded electric boda boda parked beside a bank of numbered green swap lockers under a green and blue canopy, riders in yellow and green hi-vis vests queuing at the kiosk, a KFC storefront in the background. Transitions Lab field research, 2026." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Twenty-three interviews with riders, mechanics, a lender's agent, a manufacturer and a policy advocate in Nairobi. Nobody disputes that an electric motorcycle is cheaper to run - and very little else about the transition is settled.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-values-in-the-niche">
+        <div class="card-photo">
+          <img src="/assets/img/insight-values-in-the-niche-hero.jpg?v=0" alt="Pyrolysis process plant at dusk against a deep blue sky: tall vertical distillation column with white access ladders and platforms, an orange flare stack burning on the right, horizontal and vertical process piping threading through the structure." loading="lazy">
+          <span class="kicker">Insight &middot; Circular Economy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Whether waste pyrolysis is being developed responsibly in the Netherlands turns less on its chemistry than on whether the actors around it share a value system strong enough to carry an immature technology to market. A case study of the Pyrolyse Proeftuin Zuid-Nederland at Moerdijk, with a working paper behind it.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-when-is-a-mine-green">
+        <div class="card-photo">
+          <img src="/assets/img/insight-when-is-a-mine-green-hero.jpg?v=3e89f5c2" alt="Line-art scene: a set of old balance scales, with a wind turbine, a battery and a power line stacked on one pan, and on the other pan a river, a small settlement and a hillside, the two pans hanging almost level, with a label plate on the central column that has been left blank." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Europe is deciding how sustainable finance frameworks should treat critical minerals mining. It sounds like a classification question. It is really a distributional one.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-extent-of-the-market">
+        <div class="card-photo">
+          <img src="/assets/img/insight-extent-of-the-market-hero.jpg?v=d52fb636" alt="Line-art scene: fifty-four small identical workshops each containing a complete miniature production line, drawn in a crowded grid; beside them, one large open-sided factory whose production line runs continuously across three separate ground sections divided by dotted border lines." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>The AfCFTA Secretariat wants two or three cross-border anchor projects rather than fifty-four national strategies. Adam Smith explained why in 1776, and the obstacles are not tariffs.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-who-buys-the-outcome">
+        <div class="card-photo">
+          <img src="/assets/img/insight-who-buys-the-outcome-hero.jpg?v=bf3e9b94" alt="Line-art scene: a single farmer standing in a field holding one invoice, with five separate arrows running from the field outward to a water utility building, a town hall, an insurance office, a food company warehouse and a distant row of houses; only one thin line returns to the farmer's hand." loading="lazy">
+          <span class="kicker">Insight &middot; Agriculture &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>The Commission's carbon farming buyers club identifies the right problem. A farmer produces six outputs, one has a price, and the other five beneficiaries are not on the invoice.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-local-content-local-benefit">
+        <div class="card-photo">
+          <img src="/assets/img/insight-local-content-local-benefit-hero.jpg?v=23040c72" alt="Line-art scene: a mine gate with a single tender box mounted beside it, and three contractor vans queued at the gate each with a bid envelope, while behind the vans a group of workers stands holding wage slips; an arrow runs from the workers' slips toward the bid envelopes." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Ghana is transferring mining work to Ghanaian contractors and workers warn wages will fall. Competition among sellers to one buyer transmits the pressure to labour by design.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-no-going-back">
+        <div class="card-photo">
+          <img src="/assets/img/insight-no-going-back-hero.jpg?v=eb2f8dd8" alt="Line-art scene: a wetland drawn in three overlapping states, a faint historical version with reeds and wading birds, a present version with lower water and different vegetation, and a solid future version containing unfamiliar species, with three small groups of figures standing at the edge pointing at different versions." loading="lazy">
+          <span class="kicker">Insight &middot; EU Policy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>A &euro;40 million European research programme has opened on novel ecosystems. Once a historical baseline is off the table, restoration becomes a choice about which future counts.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-scheduled-not-summoned">
+        <div class="card-photo">
+          <img src="/assets/img/insight-scheduled-not-summoned-hero.jpg?v=edab3409" alt="Line-art comparison: on the left a saloon car with one passenger and three empty seats, drawn with a smartphone icon above it showing an instant summons; on the right the same car with four passengers seated, drawn with a clock and a route line above it showing a planned departure." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>A Lagos operator is halving mobility fares by scheduling passengers rather than summoning them. It removed the most expensive feature in urban mobility, which is spontaneity.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-first-customer">
+        <div class="card-photo">
+          <img src="/assets/img/insight-first-customer-hero.jpg?v=76817463" alt="Line-art scene: a small factory with a finished prototype product on a pallet at its gate, and a queue of municipal and corporate buyers standing some distance away, each looking at the next person rather than at the product, with an empty space directly in front of the pallet where the first buyer would stand." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Europe is reforming procurement to weight quality, resilience and supply chains against price. The first buyer pays for everybody else, and lowest-price tendering makes it worse.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-survey-first-act-of-the-mine">
+        <div class="card-photo">
+          <img src="/assets/img/insight-survey-first-act-of-the-mine-hero.jpg?v=74665e93" alt="Line-art: a small satellite in orbit emitting straight optical rays and concentric radar arcs through a band of cloud onto a landscape of contour lines, with a locked archive cabinet standing at the edge between the landscape and small figures." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>Congo is spending $180 million to map what is under its own ground and intends to keep the result in a state databank with tiered access. Owning the survey is the negotiation, conducted in advance.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-adoption-is-the-research">
+        <div class="card-photo">
+          <img src="/assets/img/insight-adoption-is-the-research-hero.jpg?v=4b70292d" alt="Line-art kitchen scene: a clean improved cookstove standing unlit and dusty with a pot stacked on top as storage, while beside it a traditional three-stone fire is in use with a cooking pot over it and a figure tending it." loading="lazy">
+          <span class="kicker">Insight &middot; Agriculture &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Europe has identified the gap between research and uptake. Filling it means treating uptake as science rather than outreach, with a method, a budget line and an independent evaluator.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-strategic-not-financeable">
+        <div class="card-photo">
+          <img src="/assets/img/insight-strategic-not-financeable-hero.jpg?v=781b0851" alt="Line-art scene: a processing plant drawn in outline as an unbuilt proposal on a drawing board, with a large ornate stamp reading STRATEGIC pressed across it, while beside the board a banker's desk holds a closed ledger and a calendar with no date circled." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Twenty-three of sixty EU strategic critical mineral projects may not reach a final investment decision. Instruments that raise the mean and instruments that narrow the distribution are not the same thing.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-the-mandate-is-the-mine">
+        <div class="card-photo">
+          <img src="/assets/img/insight-the-mandate-is-the-mine-hero.jpg?v=1e176258" alt="Line-art scene: a mandate scroll acting as the floor of a mine shaft, with a drill rig standing on top of it and a conveyor belt carrying symbolic fuel barrels upward out of the pit." loading="lazy">
+          <span class="kicker">Insight &middot; Industrial Policy &middot; Africa</span>
+        </div>
+        <div class="body">
+          <p>A R47 billion synthetic aviation fuel project in the Northern Cape is being built against demand that exists only because of an EU quota. The resource underneath this asset is legislative.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-trough-before-the-dividend">
+        <div class="card-photo">
+          <img src="/assets/img/insight-trough-before-the-dividend-hero.jpg?v=28d5d776" alt="Line-art scene: a farm balance sheet drawn as a long line that dips sharply in year two before rising; a farmer stands at the bottom of the trough looking up, with a bank's loan folder closed beside them." loading="lazy">
+          <span class="kicker">Insight &middot; Agriculture &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>European farm-resilience evidence shows the practice is profitable across ten years and unaffordable in year two. Adaptive capacity is a balance-sheet variable, not a knowledge variable.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-who-pays-decides">
+        <div class="card-photo">
+          <img src="/assets/img/insight-who-pays-decides-hero.jpg?v=1bc52f67" alt="Line-art scene: a hyperscale data centre on one side and a cluster of smaller demand points on the other, with a single power line running to the data centre and a thinner shared line to the rest." loading="lazy">
+          <span class="kicker">Insight &middot; Energy &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Firm clean power has a buyer willing to pay a premium. That solves the hardest problem in energy innovation and hands the direction of technical change to one class of customer.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-when-the-agent-pays">
+        <div class="card-photo">
+          <img src="/assets/img/insight-when-the-agent-pays-hero.jpg?v=cb662cac" alt="Line-art scene: an elder handing a payment card to a younger relative on one side, and on the other a human handing the same card to a stylised robot agent standing at a payment terminal; both are drawn under the same arching legal rubric at the top." loading="lazy">
+          <span class="kicker">Insight &middot; AI &amp; Digital &middot; Asia</span>
+        </div>
+        <div class="body">
+          <p>India is extending a family delegation framework to software agents on UPI. The mechanism transfers and the thing that made it safe does not.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-whose-field-becomes-a-wetland">
+        <div class="card-photo">
+          <img src="/assets/img/insight-whose-field-becomes-a-wetland-hero.jpg?v=06ff3a6e" alt="Line-art scene: a plot of farmland being converted into a wetland, with the farmer standing at the gate holding a notice, and in the distance a city skyline whose residents are depicted holding small symbolic benefits." loading="lazy">
+          <span class="kicker">Insight &middot; EU Policy &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Europe's restoration law's hard part is allocation. Costs are concentrated and benefits are diffuse, which predicts who organises and where the sites end up.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-a-thousand-cars-one-risk">
+        <div class="card-photo">
+          <img src="/assets/img/insight-a-thousand-cars-one-risk-hero.jpg?v=5b411b0d" alt="Line-art scene: a thousand identical driverless taxis drawn in a dense city grid, with every single car bearing the same stylised circuit motif across its roof, and one shared cloud icon above the whole fleet." loading="lazy">
+          <span class="kicker">Insight &middot; E-Mobility &middot; Americas</span>
+        </div>
+        <div class="body">
+          <p>Tesla put around a thousand driverless Cybercabs on Austin streets. A taxi fleet with drivers is a thousand independent risks. A robotaxi fleet is one risk repeated a thousand times.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-load-that-grows-when-hot">
+        <div class="card-photo">
+          <img src="/assets/img/insight-load-that-grows-when-hot-hero.jpg?v=db523a9d" alt="Line-art scene: a horizontal flat line labelled plan on the left, next to an irregular rising curve labelled actual on the right that spikes on a hot afternoon alongside residential cooling peaks, drawn against a shared sun motif." loading="lazy">
+          <span class="kicker">Insight &middot; Energy &middot; Global</span>
+        </div>
+        <div class="body">
+          <p>Data centres are planned as flat demand. Cooling load rises with temperature, which is the same day the rest of the system peaks. That is not baseload, and grid planning treats it as the opposite.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-card has-photo" href="/insight-evidence-arrives-too-early">
+        <div class="card-photo">
+          <img src="/assets/img/insight-evidence-arrives-too-early-hero.jpg?v=c684b8f8" alt="Line-art scene: a very long horizontal chart of a climate projection stretching far beyond the edges of a desk, being read by an official whose own desk calendar shows only eighteen months, with the far end of the chart hanging off the table and curling onto the floor." loading="lazy">
+          <span class="kicker">Insight &middot; Finance &middot; Europe</span>
+        </div>
+        <div class="body">
+          <p>Hungary's central bank is considering climate scenarios in monetary policy. Climate models run to 2100. Monetary policy runs to two years. Carney called it the tragedy of the horizon.</p>
+          <span class="read">Read &rarr;</span>
+        </div>
+      </a>
+      <a class="insight-tail-link insight-tail-link--mobile-only" href="/articles">Read all articles &rarr;</a>
     </div>
-    <p style="text-align:center;margin-top:48px;"><a href="/articles" class="btn btn-ghost">See all articles &rarr;</a></p>
+    <p style="text-align:center;margin-top:48px;"><a href="/articles" class="btn btn-ghost">See all articles →</a></p>
   </div>
-  <script>
-    (function(){
-      var rail=document.getElementById('insightRail');
-      var count=document.getElementById('insightRailCount');
-      var fill=document.getElementById('insightRailFill');
-      var btns=document.querySelectorAll('[data-rail-dir]');
-      if(!rail)return;
-      function pad(n){return n<10?'0'+n:''+n;}
-      function visibleRange(){
-        var cards=rail.querySelectorAll('.insight-card');
-        if(!cards.length)return{from:1,to:1,total:0};
-        var total=cards.length;
-        var railW=rail.clientWidth;
-        var cardW=cards[0].getBoundingClientRect().width+20;
-        var startIdx=Math.max(0,Math.round(rail.scrollLeft/cardW));
-        var perView=Math.max(1,Math.floor(railW/cardW));
-        var endIdx=Math.min(total-1,startIdx+perView-1);
-        return{from:startIdx+1,to:endIdx+1,total:total};
-      }
-      function render(){
-        var r=visibleRange();
-        count.textContent=pad(r.from)+' \u2014 '+pad(r.to)+' / '+pad(r.total);
-        var slice=((r.to-r.from+1)/r.total)*100;
-        fill.style.width=Math.max(8,slice)+'%';
-        fill.style.marginLeft=(((r.from-1)/r.total)*100)+'%';
-        var atStart=rail.scrollLeft<4;
-        var atEnd=rail.scrollLeft>rail.scrollWidth-rail.clientWidth-4;
-        btns.forEach(function(b){
-          if(b.dataset.railDir==='prev')b.disabled=atStart;
-          if(b.dataset.railDir==='next')b.disabled=atEnd;
-        });
-      }
-      function step(dir){
-        var cards=rail.querySelectorAll('.insight-card');
-        if(!cards.length)return;
-        var cardW=cards[0].getBoundingClientRect().width+20;
-        rail.scrollBy({left:dir*cardW*2,behavior:'smooth'});
-      }
-      btns.forEach(function(b){
-        b.addEventListener('click',function(){step(b.dataset.railDir==='next'?1:-1);});
-      });
-      rail.addEventListener('scroll',function(){window.requestAnimationFrame(render);},{passive:true});
-      rail.addEventListener('keydown',function(e){
-        if(e.key==='ArrowRight'){step(1);e.preventDefault();}
-        if(e.key==='ArrowLeft'){step(-1);e.preventDefault();}
-      });
-      window.addEventListener('resize',render);
-      render();
-    })();
-  </script>
 </section>
 
 <style>
@@ -698,7 +768,7 @@
   .report-download-banner .cta:hover{background:#C99531;}
 </style>
 
-<!-- 2026 REPORTS - download CTA strip -->
+<!-- 2026 REPORTS — download CTA strip -->
 <section class="reports-cta-strip">
   <div class="wrap">
     <div class="reports-cta-strip__grid">
