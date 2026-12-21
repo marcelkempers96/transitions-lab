@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d" preserveAspectRatio="xMidYMid meet">
+  <title id="t">Three new programmes for 2027: Energy, Water &amp; Sanitation (WASH), Healthcare</title>
+  <desc id="d">A line illustration of three overlapping programme circles on a warm cream background, each labelled with its programme name, with small line-art motifs inside (a transmission tower for Energy, a droplet and tap for Water &amp; Sanitation, a stethoscope for Healthcare). A small stick figure stands in the overlap between the three circles.</desc>
+  <!-- background -->
+  <rect width="1200" height="600" fill="#F5EFDF"/>
+  <!-- ambient dots -->
+  <g fill="#C99531" opacity="0.5">
+    <circle cx="90" cy="110" r="3"/>
+    <circle cx="1110" cy="140" r="4"/>
+    <circle cx="200" cy="520" r="3"/>
+    <circle cx="1040" cy="500" r="3"/>
+    <circle cx="600" cy="90" r="2"/>
+  </g>
+  <!-- circles -->
+  <g fill="none" stroke-width="2.4">
+    <!-- Energy (left) -->
+    <circle cx="430" cy="320" r="190" stroke="#1D473A" opacity="0.9"/>
+    <!-- Water &amp; Sanitation (right) -->
+    <circle cx="770" cy="320" r="190" stroke="#2C5491" opacity="0.9"/>
+    <!-- Healthcare (bottom) -->
+    <circle cx="600" cy="430" r="190" stroke="#B4552F" opacity="0.9"/>
+  </g>
+  <!-- Energy motif: pylon -->
+  <g stroke="#1D473A" stroke-width="2" fill="none">
+    <line x1="340" y1="300" x2="340" y2="230"/>
+    <line x1="330" y1="260" x2="350" y2="260"/>
+    <line x1="325" y1="245" x2="355" y2="245"/>
+    <line x1="340" y1="300" x2="320" y2="310"/>
+    <line x1="340" y1="300" x2="360" y2="310"/>
+    <circle cx="340" cy="220" r="5" fill="#C99531" stroke="none"/>
+  </g>
+  <text x="340" y="195" font-family="Hanken Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#1D473A" text-anchor="middle">ENERGY</text>
+  <!-- Water &amp; Sanitation motif: droplet + tap -->
+  <g stroke="#2C5491" stroke-width="2" fill="none">
+    <!-- droplet -->
+    <path d="M860 250 C 876 275, 876 295, 860 305 C 844 295, 844 275, 860 250 Z" fill="#2C5491" opacity="0.15"/>
+    <path d="M860 250 C 876 275, 876 295, 860 305 C 844 295, 844 275, 860 250 Z"/>
+    <!-- tap -->
+    <path d="M820 300 L840 300 L840 315 L835 320 L845 320 L850 315"/>
+    <line x1="828" y1="300" x2="828" y2="290"/>
+    <circle cx="828" cy="287" r="3" fill="#C99531" stroke="none"/>
+  </g>
+  <text x="840" y="200" font-family="Hanken Grotesk, Arial, sans-serif" font-size="20" font-weight="700" fill="#2C5491" text-anchor="middle">WATER &amp; SANITATION</text>
+  <text x="840" y="220" font-family="IBM Plex Mono, Menlo, monospace" font-size="13" letter-spacing="0.08em" fill="#2C5491" text-anchor="middle">WASH TRANSITIONS</text>
+  <!-- Healthcare motif: stethoscope / cross -->
+  <g stroke="#B4552F" stroke-width="2" fill="none">
+    <circle cx="600" cy="520" r="12" fill="#B4552F" opacity="0.15"/>
+    <circle cx="600" cy="520" r="12"/>
+    <path d="M600 508 C 592 492, 580 484, 580 475 C 580 467, 584 462, 592 462"/>
+    <path d="M600 508 C 608 492, 620 484, 620 475 C 620 467, 616 462, 608 462"/>
+    <!-- cross -->
+    <line x1="600" y1="470" x2="600" y2="458"/>
+    <line x1="594" y1="464" x2="606" y2="464"/>
+  </g>
+  <text x="600" y="565" font-family="Hanken Grotesk, Arial, sans-serif" font-size="22" font-weight="700" fill="#B4552F" text-anchor="middle">HEALTHCARE</text>
+  <!-- centre overlap: tiny figure -->
+  <g stroke="#111110" stroke-width="2" fill="none">
+    <circle cx="600" cy="340" r="8" fill="#FFFFFF"/>
+    <line x1="600" y1="348" x2="600" y2="378"/>
+    <line x1="600" y1="378" x2="588" y2="400"/>
+    <line x1="600" y1="378" x2="612" y2="400"/>
+    <line x1="600" y1="358" x2="585" y2="370"/>
+    <line x1="600" y1="358" x2="615" y2="370"/>
+  </g>
+  <!-- arrow from figure pointing right-up to 2027 marker -->
+  <g stroke="#111110" stroke-width="1.6" fill="none">
+    <path d="M620 345 C 700 320, 820 300, 980 180" stroke-dasharray="4 5"/>
+    <polygon points="980,180 986,193 970,195" fill="#C99531" stroke="none"/>
+  </g>
+  <text x="1010" y="180" font-family="Newsreader, Georgia, serif" font-size="32" font-weight="600" fill="#111110">2027</text>
+  <text x="1010" y="205" font-family="IBM Plex Mono, Menlo, monospace" font-size="12" letter-spacing="0.15em" fill="#6E6A60">TRANSITIONS LAB</text>
+</svg>

@@ -75,6 +75,12 @@
   .join-form input:focus, .join-form textarea:focus{outline:2px solid var(--prg,#C99531);outline-offset:-1px;}
   .join-form textarea{min-height:120px;resize:vertical;}
   .join-form__hint{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:12.5px;color:var(--mute);margin:2px 0 0;line-height:1.45;}
+  .join-form__focus{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:4px;}
+  @media (max-width:520px){.join-form__focus{grid-template-columns:1fr;}}
+  .focus-opt{display:flex;align-items:center;gap:8px;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:13.5px;color:#111110;font-weight:500;letter-spacing:0;text-transform:none;padding:6px 0;cursor:pointer;line-height:1.3;}
+  .focus-opt input{width:16px;height:16px;flex:0 0 16px;accent-color:#111110;cursor:pointer;margin:0;}
+  .focus-opt.is-disabled{opacity:0.45;cursor:not-allowed;}
+  .focus-opt.is-disabled input{cursor:not-allowed;}
   .join-form__submit{background:#111110;color:#FAF8F2;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:14px 22px;border:0;cursor:pointer;margin-top:4px;letter-spacing:0.02em;}
   .join-form__submit:hover{background:var(--prg,#C99531);}
   .join-form__submit:disabled{opacity:0.6;cursor:not-allowed;}
@@ -137,71 +143,108 @@
         <button type="button" class="role-card__cta" data-role="communications" data-title="Communications lead" data-colour="#B4552F">Apply &rarr;</button>
       </article>
 
-      <!-- PM: ENERGY & WATER -->
+      <!-- PM: ENERGY SYSTEMS -->
       <article class="role-card" style="--prg:#1D473A;">
         <div class="role-card__illo" aria-hidden="true">
-          <!-- Sun + water tower -->
+          <!-- Sun + transmission tower -->
           <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="26" cy="20" r="7"/>
-            <path d="M26 7v4M26 29v4M39 20h-4M17 20h-4M35.3 10.7l-2.8 2.8M19.5 26.5l-2.8 2.8M35.3 29.3l-2.8-2.8M19.5 13.5l-2.8-2.8"/>
-            <path d="M70 70V38l20-14 20 14v32"/>
-            <path d="M80 70V50h20v20"/>
+            <circle cx="24" cy="20" r="7"/>
+            <path d="M24 7v4M24 29v4M37 20h-4M15 20h-4M33.3 10.7l-2.8 2.8M17.5 26.5l-2.8 2.8M33.3 29.3l-2.8-2.8M17.5 13.5l-2.8-2.8"/>
+            <path d="M74 70V30l12-8 12 8v40"/>
+            <path d="M68 70h36"/>
+            <path d="M74 44h24M74 58h24M80 30l12 16M98 30L86 46"/>
             <path d="M8 70h104"/>
-            <path d="M46 68c3-4 6-4 9 0s6 4 9 0"/>
           </svg>
         </div>
-        <p class="role-card__kicker">Programme Manager</p>
-        <h3 class="role-card__title">Programme Manager · Energy &amp; Water</h3>
-        <span class="role-card__count">Hiring 1 · 2 programmes</span>
-        <p class="role-card__deck">Run the Energy &amp; Water research track: mini-grids, renewables, water supply, measurement at the household meter. You'll shape the research agenda, line up field partners, and keep the 2026-27 report cycle on time.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-energy-water" data-title="Programme Manager · Energy &amp; Water" data-colour="#1D473A">Apply &rarr;</button>
+        <p class="role-card__kicker">Programme Manager · New 2027</p>
+        <h3 class="role-card__title">Programme Manager · Energy Systems</h3>
+        <span class="role-card__count">Hiring 1 · 2027 Report</span>
+        <p class="role-card__deck">Take over the energy side of the 2026 Energy &amp; Water work. Grids, generation mix, storage, demand from data centres and industry. Build the 2027 research plan and run the 2027 Energy Report.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-energy-systems" data-title="Programme Manager · Energy Systems" data-colour="#1D473A">Apply &rarr;</button>
       </article>
 
-      <!-- PM: E-MOBILITY & AGRICULTURE -->
-      <article class="role-card" style="--prg:#C99531;">
+      <!-- PM: WATER & SANITATION (WASH) -->
+      <article class="role-card" style="--prg:#2C5491;">
         <div class="role-card__illo" aria-hidden="true">
-          <!-- Scooter + tree -->
+          <!-- Droplet + tap + toilet silhouette -->
           <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="24" cy="60" r="8"/>
-            <circle cx="56" cy="60" r="8"/>
-            <path d="M24 60l14-24h8l-6 24"/>
-            <path d="M46 36h10"/>
-            <path d="M56 60l-4-18"/>
-            <path d="M52 42h-4"/>
-            <path d="M88 68V48"/>
-            <path d="M88 48c-6 0-10-4-10-10s4-10 10-10 10 4 10 10-4 10-10 10Z"/>
-            <path d="M88 32v-4M80 36h-4M100 36h-4"/>
+            <path d="M28 18c10 14 10 22 0 28s-16-2-10-14c2-4 6-10 10-14Z"/>
+            <path d="M58 32h12v4h-4v6l-4 4h10"/>
+            <path d="M82 70V42h16v8c0 6-4 10-8 10"/>
+            <path d="M82 50h16"/>
             <path d="M8 70h104"/>
+            <path d="M14 66c3-4 6-4 9 0"/>
           </svg>
         </div>
-        <p class="role-card__kicker">Programme Manager</p>
-        <h3 class="role-card__title">Programme Manager · E-Mobility &amp; Agriculture</h3>
-        <span class="role-card__count">Hiring 1 · 2 programmes</span>
-        <p class="role-card__deck">Lead two sibling tracks: two- and three-wheeler electrification in East Africa and Asia, and smallholder agriculture / soil &amp; carbon verification. You'll bridge finance, field evidence and policy.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-emobility-agriculture" data-title="Programme Manager · E-Mobility &amp; Agriculture" data-colour="#C99531">Apply &rarr;</button>
+        <p class="role-card__kicker">Programme Manager · New 2027</p>
+        <h3 class="role-card__title">Programme Manager · Water &amp; Sanitation (WASH Transitions)</h3>
+        <span class="role-card__count">Hiring 1 · New programme</span>
+        <p class="role-card__deck">Stand up a new programme. Drinking water, wastewater, faecal-sludge management, hygiene behaviour change, utility finance, menstrual health. First six months is structure: question library, partner map, 2027 report outline.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-wash" data-title="Programme Manager · Water &amp; Sanitation (WASH Transitions)" data-colour="#2C5491">Apply &rarr;</button>
       </article>
 
-      <!-- PM: INDUSTRY & HEALTHCARE -->
-      <article class="role-card" style="--prg:#1F3A60;">
+      <!-- PM: GENDER, MIGRATION & FINANCIAL INCLUSION -->
+      <article class="role-card" style="--prg:#255E6B;">
         <div class="role-card__illo" aria-hidden="true">
-          <!-- Factory + stethoscope silhouette -->
+          <!-- People + arrows + coin -->
           <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 70V36l14 10V36l14 10V36l14 10V70H12Z"/>
-            <path d="M18 54h4M28 54h4M38 54h4M48 54h4M18 62h4M28 62h4M38 62h4M48 62h4"/>
-            <path d="M78 18c0 10 0 18 10 18s10-8 10-18"/>
-            <circle cx="78" cy="14" r="3"/>
-            <circle cx="98" cy="14" r="3"/>
-            <path d="M88 36v18"/>
-            <circle cx="88" cy="60" r="7"/>
-            <path d="M88 57v6M85 60h6"/>
+            <circle cx="22" cy="24" r="7"/>
+            <path d="M12 60c2-10 8-14 14-14"/>
+            <circle cx="42" cy="24" r="7"/>
+            <path d="M32 60c2-10 8-14 14-14"/>
+            <path d="M58 38h26M78 32l6 6-6 6"/>
+            <circle cx="96" cy="38" r="12"/>
+            <path d="M92 38h8M96 32v12"/>
             <path d="M8 70h104"/>
           </svg>
         </div>
-        <p class="role-card__kicker">Programme Manager</p>
-        <h3 class="role-card__title">Programme Manager · Industry &amp; Healthcare</h3>
-        <span class="role-card__count">Hiring 1 · 2 programmes</span>
-        <p class="role-card__deck">Run the Industry &amp; Materials track and stand up our new Healthcare programme. Critical raw materials, circular industry, workforce capability — plus medical supply chains and health-system technology adoption. New programme, strong mandate.</p>
-        <button type="button" class="role-card__cta" data-role="program-manager-industry-healthcare" data-title="Programme Manager · Industry &amp; Healthcare" data-colour="#1F3A60">Apply &rarr;</button>
+        <p class="role-card__kicker">Programme Manager · Renamed 2027</p>
+        <h3 class="role-card__title">Programme Manager · Gender, Migration &amp; Financial Inclusion</h3>
+        <span class="role-card__count">Hiring 1 · 2027 Report</span>
+        <p class="role-card__deck">Carry the 2026 finance work forward and broaden it. Accounts, credit, remittances, the gender gap in account use, migration and the money that follows it. Prior work in inclusive finance, feminist economics or migration research is directly relevant.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-gender-migration-finance" data-title="Programme Manager · Gender, Migration &amp; Financial Inclusion" data-colour="#255E6B">Apply &rarr;</button>
+      </article>
+
+      <!-- PM: HEALTHCARE TRANSITIONS -->
+      <article class="role-card" style="--prg:#B4552F;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Stethoscope + heart pulse -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="22" cy="14" r="4"/>
+            <circle cx="42" cy="14" r="4"/>
+            <path d="M22 18c0 10 0 18 10 18s10-8 10-18"/>
+            <path d="M32 36v16"/>
+            <circle cx="32" cy="58" r="8"/>
+            <path d="M28 58h8M32 54v8"/>
+            <path d="M58 40h8l4-10 6 20 4-10h22"/>
+            <path d="M8 70h104"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Programme Manager · New 2027</p>
+        <h3 class="role-card__title">Programme Manager · Healthcare Transitions</h3>
+        <span class="role-card__count">Hiring 1 · New programme</span>
+        <p class="role-card__deck">Stand up a new programme. Diagnostics, medical devices, hospital information systems, cold chain, task-shifting, frugal innovation, universal health coverage. First six months is structure: question library, technology map, 2027 report outline.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-healthcare" data-title="Programme Manager · Healthcare Transitions" data-colour="#B4552F">Apply &rarr;</button>
+      </article>
+
+      <!-- PM: EXISTING PROGRAMMES (Industry, E-Mobility, Agriculture, AI & Digital) -->
+      <article class="role-card" style="--prg:#4A1F58;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Four circles for the four existing programmes -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="30" cy="30" r="14"/>
+            <circle cx="60" cy="30" r="14"/>
+            <circle cx="90" cy="30" r="14"/>
+            <circle cx="45" cy="56" r="14"/>
+            <circle cx="75" cy="56" r="14"/>
+            <path d="M8 70h104"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Programme Manager · Existing</p>
+        <h3 class="role-card__title">Programme Manager · Industry, E-Mobility, Agriculture, AI &amp; Digital</h3>
+        <span class="role-card__count">Open · 4 programmes</span>
+        <p class="role-card__deck">Open applications for the four existing programmes, alongside the researchers and partners already running each. Pick the two below that fit you best.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-existing" data-title="Programme Manager · Existing programmes" data-colour="#4A1F58">Apply &rarr;</button>
       </article>
 
     </div>
@@ -361,6 +404,20 @@
           <input type="url" id="joinFormCv" name="cvUrl" placeholder="https://…">
         </div>
         <div>
+          <label>Focus programmes for 2027 <span style="text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400">(pick up to 2 - everyone on the research side chooses)</span></label>
+          <div class="join-form__focus" id="joinFormFocusWrap" role="group" aria-label="Pick up to two programmes to focus on in 2027">
+            <label class="focus-opt"><input type="checkbox" name="focus" value="industry"><span>01 · Industry &amp; Materials</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="e-mobility"><span>02 · E-Mobility &amp; Transport</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="energy"><span>03 · Energy Systems</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="wash"><span>04 · Water &amp; Sanitation (WASH Transitions)</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="agriculture"><span>05 · Agriculture &amp; Ecosystems</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="ai-digital"><span>06 · AI &amp; Digital Systems</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="gender-migration-finance"><span>07 · Gender, Migration &amp; Financial Inclusion</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="healthcare"><span>08 · Healthcare Transitions</span></label>
+          </div>
+          <p class="join-form__hint" id="joinFormFocusHint">Up to two. Leave blank if the role is not research-track.</p>
+        </div>
+        <div>
           <label for="joinFormMessage">Short message</label>
           <textarea id="joinFormMessage" name="message" placeholder="Why this role? What have you built or run before?"></textarea>
           <p class="join-form__hint">We need at least one of LinkedIn, CV link, or a message so we can learn about you.</p>
@@ -428,9 +485,38 @@
     if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
   });
 
+  // Focus checkbox limiter: never let more than 2 be ticked.
+  var focusWrap = document.getElementById('joinFormFocusWrap');
+  var focusHint = document.getElementById('joinFormFocusHint');
+  function syncFocusLimit(){
+    if (!focusWrap) return;
+    var boxes = focusWrap.querySelectorAll('input[type="checkbox"][name="focus"]');
+    var ticked = 0;
+    boxes.forEach(function(b){ if (b.checked) ticked++; });
+    boxes.forEach(function(b){
+      var lab = b.closest('.focus-opt');
+      if (!b.checked && ticked >= 2){ b.disabled = true; if (lab) lab.classList.add('is-disabled'); }
+      else                         { b.disabled = false; if (lab) lab.classList.remove('is-disabled'); }
+    });
+    if (focusHint){
+      focusHint.textContent = ticked === 0
+        ? 'Up to two. Leave blank if the role is not research-track.'
+        : (ticked === 2 ? 'Two selected. Uncheck one to swap.' : 'One selected. Pick one more if it fits.');
+    }
+  }
+  if (focusWrap){
+    focusWrap.addEventListener('change', syncFocusLimit);
+  }
+
   form.addEventListener('submit', function(e){
     e.preventDefault();
     err.classList.remove('is-shown');
+    var focusAreas = [];
+    if (focusWrap){
+      focusWrap.querySelectorAll('input[type="checkbox"][name="focus"]:checked').forEach(function(b){
+        focusAreas.push(b.value);
+      });
+    }
     var data = {
       name:     (document.getElementById('joinFormName').value || '').trim(),
       email:    (document.getElementById('joinFormEmail').value || '').trim(),
@@ -438,6 +524,7 @@
       linkedin: (document.getElementById('joinFormLinkedin').value || '').trim(),
       cvUrl:    (document.getElementById('joinFormCv').value || '').trim(),
       message:  (document.getElementById('joinFormMessage').value || '').trim(),
+      focusAreas: focusAreas,
     };
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending…';

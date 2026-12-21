@@ -25,14 +25,23 @@ const UA   = 'transitionslab-join/1.0';
 const EMAIL_RE = /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i;
 const URL_RE   = /^https?:\/\/[^\s]+$/i;
 
-// Six core "named" roles plus the open-interest roles. Join requests
-// for anything else are rejected to stop spam from writing arbitrary
-// role labels into our store.
+// Named roles plus the open-interest roles. 2027 opens new programme
+// manager slots (Energy, WASH, Gender/Migration/Finance, Healthcare)
+// alongside a catch-all for the existing four programmes. The old
+// combined 2026 PM slugs are kept for applications already in flight.
 const ALLOWED_ROLES = new Set([
   'communications',
+  // 2027 individual programme managers
+  'program-manager-energy-systems',
+  'program-manager-wash',
+  'program-manager-gender-migration-finance',
+  'program-manager-healthcare',
+  'program-manager-existing',
+  // 2026 combined programme managers (kept for backwards compatibility)
   'program-manager-energy-water',
   'program-manager-emobility-agriculture',
   'program-manager-industry-healthcare',
+  // open-interest roles
   'volunteer',
   'outreach',
   'data-analysis',
@@ -40,6 +49,19 @@ const ALLOWED_ROLES = new Set([
   'editor',
   'publisher',
   'other',
+]);
+
+// The eight 2027 research programmes an applicant can pick up to two of
+// as their focus. Anything not in this set is discarded on write.
+const ALLOWED_FOCUS = new Set([
+  'industry',
+  'e-mobility',
+  'energy',
+  'wash',
+  'agriculture',
+  'ai-digital',
+  'gender-migration-finance',
+  'healthcare',
 ]);
 
 const CORS = {
@@ -70,6 +92,14 @@ export async function onRequestPost({ request, env }){
   const cvUrl   = s(body && body.cvUrl,    512);
   const linkedin= s(body && body.linkedin, 512);
   const message = s(body && body.message, 4000);
+  // focus areas: max 2, filtered against the allowlist
+  const focusAreas = Array.isArray(body && body.focusAreas)
+    ? Array.from(new Set(body.focusAreas
+        .filter(x => typeof x === 'string')
+        .map(x => x.trim().toLowerCase())
+        .filter(x => ALLOWED_FOCUS.has(x))))
+      .slice(0, 2)
+    : [];
 
   if (!name)  return json(400, { error: 'Please tell us your name.' }, CORS);
   if (!email || email.length > 254 || !EMAIL_RE.test(email)){
@@ -119,6 +149,7 @@ export async function onRequestPost({ request, env }){
     cvUrl:    cvUrl    || null,
     linkedin: linkedin || null,
     message:  message  || null,
+    focusAreas: focusAreas.length ? focusAreas : null,
     at: new Date().toISOString(),
   });
 

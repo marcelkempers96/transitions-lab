@@ -35,6 +35,7 @@
  <div class="filter-group" data-group="month">
  <span class="filter-label">When</span>
  <button type="button" class="filter-chip is-all is-active" data-value="">All</button>
+ <button type="button" class="filter-chip" data-value="2026-12">Dec 2026</button>
  <button type="button" class="filter-chip" data-value="2026-11">Nov 2026</button>
  <button type="button" class="filter-chip" data-value="2026-10">Oct 2026</button>
  <button type="button" class="filter-chip" data-value="2026-09">Sep 2026</button>
@@ -50,7 +51,15 @@
  <p class="filter-empty" hidden>No articles match that combination. <button type="button" class="filter-reset">Reset filters</button></p>
 </div>
 
-<div class="article-list"><div class="article-item has-thumb" data-category="transitions" data-geography="europe" data-month="2026-11">
+<div class="article-list"><div class="article-item has-thumb" data-category="method" data-geography="europe" data-month="2026-12">
+ <a class="article-thumb-link" href="/insight-2027-call-for-team"><img class="article-thumb" src="/assets/img/insight-2027-call-for-team-hero.svg" alt="Line illustration of three overlapping programme circles - Energy, Water & Sanitation, Healthcare - with a small figure standing in the overlap, representing the three new research programmes opening at Transitions Lab in 2027."></a>
+ <div class="article-body">
+ <a class="article-title" href="/insight-2027-call-for-team">The 2027 Call for the Team</a>
+ <div class="article-meta">21 December 2026</div>
+ <div class="article-chips"><span class="article-chip chip-cat chip-cat-method">Method</span> <span class="article-chip chip-geo chip-geo-europe">Europe</span></div>
+ <p class="article-desc">We are hiring. The 2026 Reports go out this month and three new programmes open alongside the existing ones: Energy as its own track, Water & Sanitation (WASH Transitions) and Healthcare Transitions, with Financial Inclusion broadened to Gender, Migration & Financial Inclusion.</p>
+ </div>
+ </div><div class="article-item has-thumb" data-category="transitions" data-geography="europe" data-month="2026-11">
  <a class="article-thumb-link" href="/insight-values-in-the-niche"><img class="article-thumb" src="/assets/img/insight-values-niche-hero.jpg" alt="Pyrolysis process plant at dusk against a deep blue sky: tall vertical distillation column with white access ladders and platforms, an orange flare stack burning on the right, horizontal and vertical process piping threading through the structure."></a>
  <div class="article-body">
  <a class="article-title" href="/insight-values-in-the-niche">Values in the Niche: A Dutch Testing Ground for Waste Pyrolysis</a>
