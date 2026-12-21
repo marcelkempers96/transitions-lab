@@ -282,8 +282,11 @@
     font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
     font-size: 15px;
     color: var(--rp-ink);
-    text-decoration: none;
+    background: transparent;
+    border: 0;
     border-bottom: 1px solid #EAE5D3;
+    text-align: left;
+    cursor: pointer;
     transition: background 0.15s ease, padding-left 0.15s ease;
   }
   .rp-toc li:last-child .rp-toc__item { border-bottom: 0; }
@@ -420,16 +423,16 @@
           <div class="rp-toc">
             <h3>What's inside</h3>
             <ol>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">01</span><span class="rp-toc__label">2026 highlights</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">02</span><span class="rp-toc__label">First sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">03</span><span class="rp-toc__label">Second sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">04</span><span class="rp-toc__label">Third sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">05</span><span class="rp-toc__label">Country and company profiles</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">06</span><span class="rp-toc__label">Investment, pricing, policy stack</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">07</span><span class="rp-toc__label">Lab field case</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">08</span><span class="rp-toc__label">Policy implications</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">09</span><span class="rp-toc__label">What's in store for 2027</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
-            <li><a href="https://drive.google.com/file/d/1WNDAU2TO434PHGaWHPFC5sxJwCtkd4sY/view" target="_blank" rel="noopener" class="rp-toc__item"><span class="rp-toc__num">10</span><span class="rp-toc__label">References and notes</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></a></li>
+            <li><button type="button" class="rp-toc__item" data-page="2"><span class="rp-toc__num">01</span><span class="rp-toc__label">2026 highlights</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="6"><span class="rp-toc__num">02</span><span class="rp-toc__label">First sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="12"><span class="rp-toc__num">03</span><span class="rp-toc__label">Second sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="18"><span class="rp-toc__num">04</span><span class="rp-toc__label">Third sub-area</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="22"><span class="rp-toc__num">05</span><span class="rp-toc__label">Country and company profiles</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="26"><span class="rp-toc__num">06</span><span class="rp-toc__label">Investment, pricing, policy stack</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="29"><span class="rp-toc__num">07</span><span class="rp-toc__label">Lab field case</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="32"><span class="rp-toc__num">08</span><span class="rp-toc__label">Policy implications</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="34"><span class="rp-toc__num">09</span><span class="rp-toc__label">What's in store for 2027</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
+            <li><button type="button" class="rp-toc__item" data-page="36"><span class="rp-toc__num">10</span><span class="rp-toc__label">References and notes</span><span class="rp-toc__chev" aria-hidden="true">&rsaquo;</span></button></li>
             </ol>
           </div>
         </div>
@@ -457,12 +460,36 @@
 
   function emailOK(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
 
+  // Carry the unlocked state across all six report pages so an email
+  // only has to be entered once. The flag is set on first successful
+  // unlock below and checked here on load.
   try {
     if (localStorage.getItem('tl_report_unlocked_v1')) {
       box.style.display = 'none';
       ok.classList.add('is-shown');
     }
   } catch(_){}
+
+  // "What's inside" items - scroll the Drive preview into view and jump
+  // the iframe to the relevant page. Never links off-site, so the email
+  // gate stays intact.
+  var iframe = document.querySelector('.rp-preview__iframe');
+  var previewWrap = document.querySelector('.rp-preview');
+  var baseSrc = iframe ? iframe.src : '';
+  document.querySelectorAll('.rp-toc__item').forEach(function(btn){
+    btn.addEventListener('click', function(ev){
+      ev.preventDefault();
+      var page = parseInt(btn.getAttribute('data-page'), 10) || 1;
+      if (iframe) {
+        // Google Drive's preview URL accepts #page=N for deep-linking
+        // into the PDF viewer. Falls back to page 1 if Drive ignores it.
+        iframe.src = baseSrc.split('#')[0] + '#page=' + page;
+      }
+      if (previewWrap) {
+        previewWrap.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
 
   form.addEventListener('submit', function(ev){
     ev.preventDefault();
