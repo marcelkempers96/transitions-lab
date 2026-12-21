@@ -133,6 +133,80 @@
   </div>
 </section>
 
+
+
+<!-- report-showcase -->
+<style>
+  /* Report showcase - rainbow gradient painterly mesh */
+  .report-showcase{
+    background-color:#4A1F58;
+    background-image:
+      radial-gradient(circle at 10% 10%, #2C5491 0%, rgba(44,84,145,0) 55%),
+      radial-gradient(circle at 30% 85%, #6B2C8A 0%, rgba(107,44,138,0) 55%),
+      radial-gradient(circle at 48% 40%, #B4552F 0%, rgba(180,85,47,0) 50%),
+      radial-gradient(circle at 70% 15%, #E8B24A 0%, rgba(232,178,74,0) 50%),
+      radial-gradient(circle at 85% 80%, #2F7360 0%, rgba(47,115,96,0) 55%),
+      radial-gradient(circle at 100% 40%, #2F7E90 0%, rgba(47,126,144,0) 55%);
+    padding:56px 0;
+    color:#FAF8F2;
+  }
+  .report-showcase__wrap{
+    max-width:1180px;margin:0 auto;
+    padding:0 max(16px,env(safe-area-inset-left,0px));
+    display:grid;
+    grid-template-columns:minmax(0,220px) minmax(0,1fr);
+    gap:40px;align-items:center;
+  }
+  @media (max-width:720px){
+    .report-showcase__wrap{grid-template-columns:1fr;gap:28px;text-align:left;}
+  }
+  .report-showcase__cover{display:block;}
+  .report-showcase__cover img{
+    display:block;width:100%;height:auto;
+    aspect-ratio:1414/2000;object-fit:contain;
+    box-shadow:0 18px 44px rgba(0,0,0,.45);
+  }
+  .report-showcase__text .eyebrow{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:rgba(255,255,255,.75);font-weight:700;
+    margin:0 0 10px;
+  }
+  .report-showcase__text h2{
+    font-family:"Newsreader","IBM Plex Serif",Georgia,serif;
+    font-size:clamp(26px,3.6vw,36px);line-height:1.1;
+    letter-spacing:-.01em;margin:0 0 10px;font-weight:500;color:#fff;
+    text-wrap:balance;
+  }
+  .report-showcase__text p{
+    font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
+    font-size:16px;line-height:1.55;color:rgba(255,255,255,.88);
+    margin:0 0 22px;max-width:52ch;
+  }
+  .report-showcase__cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:#FAF8F2;color:#111110;
+    font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
+    font-weight:700;font-size:14.5px;letter-spacing:.02em;
+    padding:12px 22px;text-decoration:none;
+  }
+  .report-showcase__cta:hover{background:#E8B24A;color:#111110;}
+</style>
+<section class="report-showcase" aria-labelledby="rshow-e-mobility">
+  <div class="report-showcase__wrap">
+    <a class="report-showcase__cover" href="/report-e-mobility" aria-label="Open the E-Mobility & Transport 2026 Report">
+      <img src="/assets/papers/previews/transitions-lab-2026-report-02-e-mobility.png?v=2026-12-21c" alt="E-Mobility & Transport - Transitions Lab 2026 Report No. 02" loading="lazy">
+    </a>
+    <div class="report-showcase__text">
+      <p class="eyebrow">Transitions Lab &middot; 2026 Report No. 02</p>
+      <h2 id="rshow-e-mobility">E-Mobility & Transport</h2>
+      <p>The 2026 picture for this programme, in one PDF. Numbers sourced, figures previewable, the full report behind an email.</p>
+      <a class="report-showcase__cta" href="/report-e-mobility">Read the 2026 Report &rarr;</a>
+    </div>
+  </div>
+</section>
+<!-- /report-showcase -->
+
 <section class="light">
   <div class="wrap-prose">
     <div class="prose">
@@ -143,6 +217,8 @@
   <ul>
     <li><a href="#ra-riders">Rider and operator economics</a></li>
     <li><a href="#ra-batteries">Batteries, charging and swap infrastructure</a></li>
+    <li><a href="#ra-buses">Buses and public fleets</a></li>
+    <li><a href="#ra-freight">Freight and last-mile logistics</a></li>
   </ul>
 </div>
 <div class="sdg-block">
@@ -160,6 +236,8 @@
 <h2>Inside the programme</h2>
 <p><span class="ra-name" id="ra-riders">Rider and operator economics</span> starts from the daily cash-flow arithmetic of the people doing the work. A boda-boda rider, a matatu operator, a scheduled-shuttle driver: what does the vehicle earn today, net of fuel or charging, financing and maintenance, and how many hours of the day is it certain to be earning at all. The Lab studies the load factor, the fare, and the point at which a switch from petrol to electric stops being a policy question and becomes a decision the rider makes for themselves.</p>
 <p><span class="ra-name" id="ra-batteries">Batteries, charging and swap infrastructure</span> is the physical system that decides whether the switch holds. Home charging, swap networks, standards and after-sales all sit inside a single question about make-or-buy and where the risk parks overnight. The Lab looks at how a swap network's density, uptime and pricing behave once a fleet is depending on it, who sets the standard, and who is included in the resulting network.</p>
+<p><span class="ra-name" id="ra-buses">Buses and public fleets</span> are the slower, larger transition inside the same question. A city bus operator or a school fleet crosses to electric on the depot's charging curve, the route's day profile and the contract that tells the driver what the day looks like. The Lab tracks where depot economics make or break the switch, what warranty claims and uptime look like once a route is being run on it, and how a procurement chooses between an outright buy, a lease and a per-kilometre service.</p>
+<p><span class="ra-name" id="ra-freight">Freight and last-mile logistics</span> is where electric pays first in some segments and not at all in others. Short-haul urban distribution and platform delivery are already crossing; long-haul and cold chain are not, and the reasons are specific. The Lab studies the split, and the harder question of who finances the vehicle when the cargo, the driver and the fleet operator belong to three different firms.</p>
 <hr>
 <h2>The market, in brief</h2>
 <ul>

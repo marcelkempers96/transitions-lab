@@ -161,29 +161,12 @@
   }
   .rp-preview__iframe {
     width: 100%;
-    aspect-ratio: 3/4;
+    aspect-ratio: 1414/2000;
     border: 0;
     background: #fff;
     display: block;
     box-shadow: 0 12px 32px rgba(0,0,0,0.45);
   }
-  .rp-preview__foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-top: 14px;
-    flex-wrap: wrap;
-  }
-  .rp-preview__foot a {
-    font-family: "IBM Plex Mono", ui-monospace, monospace;
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    color: rgba(255,255,255,0.85);
-    text-decoration: none;
-    transition: color 0.15s ease;
-  }
-  .rp-preview__foot a:hover { color: var(--rp-accent); }
   @media (max-width: 920px) {
     .rp-preview { position: static; }
   }
@@ -544,14 +527,10 @@
           <iframe
             id="rpPdf"
             class="rp-preview__iframe"
-            src="/assets/papers/transitions-lab-2026-report-04-agriculture.pdf#view=FitH&toolbar=1&navpanes=0"
+            src="/assets/papers/transitions-lab-2026-report-04-agriculture.pdf#view=Fit&toolbar=0&navpanes=0&scrollbar=0"
             title="Agriculture & Ecosystems - 2026 Report preview"
             loading="lazy"
             allow="fullscreen"></iframe>
-          <div class="rp-preview__foot">
-            <a href="/assets/papers/transitions-lab-2026-report-04-agriculture.pdf" target="_blank" rel="noopener">Open full size &rarr;</a>
-            <a href="/reports">All six reports &rarr;</a>
-          </div>
         </div>
 
         <div class="rp-meta">
@@ -563,7 +542,6 @@
                 <input type="email" name="email" required placeholder="you@organisation.eu" autocomplete="email" aria-label="Your email">
                 <button type="submit">Download</button>
               </div>
-              <p class="rp-form__consent">One or two emails a year about Transitions Lab reports. No tracking pixels, no third-party sharing. See our <a href="/privacy">privacy note</a>.</p>
               <p class="rp-form__err" id="rpFormErr"></p>
             </form>
           </div>

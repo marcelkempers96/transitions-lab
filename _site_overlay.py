@@ -140,13 +140,120 @@ def apply_home_overlay(html: str) -> str:
 # ─────────────────────────────────────────────────────── 2. EXPERTISE ──
 
 EXPERTISE_TO_REPORT = {
-    "expertise-manufacturing.html": "industry",
-    "expertise-e-mobility.html":    "e-mobility",
-    "expertise-energy.html":        "energy-water",
-    "expertise-agriculture.html":   "agriculture",
-    "expertise-ai-digital.html":    "ai-digital",
-    "expertise-finance.html":       "finance",
+    "expertise-manufacturing.html": ("01", "industry",     "Industry & Materials"),
+    "expertise-e-mobility.html":    ("02", "e-mobility",   "E-Mobility & Transport"),
+    "expertise-energy.html":        ("03", "energy-water", "Energy & Water Systems"),
+    "expertise-agriculture.html":   ("04", "agriculture",  "Agriculture & Ecosystems"),
+    "expertise-ai-digital.html":    ("05", "ai-digital",   "AI & Digital Systems"),
+    "expertise-finance.html":       ("06", "finance",      "Financial Inclusion"),
 }
+
+
+SHOWCASE_CSS = """<style>
+  /* Report showcase - rainbow gradient painterly mesh */
+  .report-showcase{
+    background-color:#4A1F58;
+    background-image:
+      radial-gradient(circle at 10% 10%, #2C5491 0%, rgba(44,84,145,0) 55%),
+      radial-gradient(circle at 30% 85%, #6B2C8A 0%, rgba(107,44,138,0) 55%),
+      radial-gradient(circle at 48% 40%, #B4552F 0%, rgba(180,85,47,0) 50%),
+      radial-gradient(circle at 70% 15%, #E8B24A 0%, rgba(232,178,74,0) 50%),
+      radial-gradient(circle at 85% 80%, #2F7360 0%, rgba(47,115,96,0) 55%),
+      radial-gradient(circle at 100% 40%, #2F7E90 0%, rgba(47,126,144,0) 55%);
+    padding:56px 0;
+    color:#FAF8F2;
+  }
+  .report-showcase__wrap{
+    max-width:1180px;margin:0 auto;
+    padding:0 max(16px,env(safe-area-inset-left,0px));
+    display:grid;
+    grid-template-columns:minmax(0,220px) minmax(0,1fr);
+    gap:40px;align-items:center;
+  }
+  @media (max-width:720px){
+    .report-showcase__wrap{grid-template-columns:1fr;gap:28px;text-align:left;}
+  }
+  .report-showcase__cover{display:block;}
+  .report-showcase__cover img{
+    display:block;width:100%;height:auto;
+    aspect-ratio:1414/2000;object-fit:contain;
+    box-shadow:0 18px 44px rgba(0,0,0,.45);
+  }
+  .report-showcase__text .eyebrow{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:rgba(255,255,255,.75);font-weight:700;
+    margin:0 0 10px;
+  }
+  .report-showcase__text h2{
+    font-family:"Newsreader","IBM Plex Serif",Georgia,serif;
+    font-size:clamp(26px,3.6vw,36px);line-height:1.1;
+    letter-spacing:-.01em;margin:0 0 10px;font-weight:500;color:#fff;
+    text-wrap:balance;
+  }
+  .report-showcase__text p{
+    font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
+    font-size:16px;line-height:1.55;color:rgba(255,255,255,.88);
+    margin:0 0 22px;max-width:52ch;
+  }
+  .report-showcase__cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:#FAF8F2;color:#111110;
+    font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;
+    font-weight:700;font-size:14.5px;letter-spacing:.02em;
+    padding:12px 22px;text-decoration:none;
+  }
+  .report-showcase__cta:hover{background:#E8B24A;color:#111110;}
+</style>
+"""
+
+SHOWCASE_EXISTING_RE = re.compile(
+    r'<!-- report-showcase -->.*?<!-- /report-showcase -->\n?',
+    re.DOTALL,
+)
+SHOWCASE_SPLIT_RE = re.compile(
+    r'(</section>\s*)(<section class="light">)',
+    re.DOTALL,
+)
+
+
+def _showcase_block(no: str, slug: str, title: str) -> str:
+    return f"""<!-- report-showcase -->
+{SHOWCASE_CSS}<section class="report-showcase" aria-labelledby="rshow-{slug}">
+  <div class="report-showcase__wrap">
+    <a class="report-showcase__cover" href="/report-{slug}" aria-label="Open the {title} 2026 Report">
+      <img src="/assets/papers/previews/transitions-lab-2026-report-{no}-{slug}.png?v=2026-12-21c" alt="{title} - Transitions Lab 2026 Report No. {no}" loading="lazy">
+    </a>
+    <div class="report-showcase__text">
+      <p class="eyebrow">Transitions Lab &middot; 2026 Report No. {no}</p>
+      <h2 id="rshow-{slug}">{title}</h2>
+      <p>The 2026 picture for this programme, in one PDF. Numbers sourced, figures previewable, the full report behind an email.</p>
+      <a class="report-showcase__cta" href="/report-{slug}">Read the 2026 Report &rarr;</a>
+    </div>
+  </div>
+</section>
+<!-- /report-showcase -->
+"""
+
+
+def apply_expertise_showcase(html: str, filename: str) -> str:
+    """Inject the rainbow-gradient report showcase directly below the page
+    hero on each expertise-* page. Idempotent: strips any previous version
+    first so a re-run does not duplicate the block.
+    """
+    spec = EXPERTISE_TO_REPORT.get(filename)
+    if not spec:
+        return html
+    no, slug, title = spec
+
+    html = SHOWCASE_EXISTING_RE.sub("", html)
+    block = _showcase_block(no, slug, title)
+    new_html, n = SHOWCASE_SPLIT_RE.subn(
+        lambda m, b=block: m.group(1) + "\n" + b + "\n" + m.group(2),
+        html,
+        count=1,
+    )
+    return new_html if n else html
 
 
 def apply_expertise_banner(html: str, filename: str) -> str:
@@ -194,12 +301,13 @@ def apply_fillable_template(html: str, filename: str) -> str:
             '<link rel="stylesheet" href="/assets/template-fillable.css?v=1">\n<link rel="stylesheet" href="/assets/theme.css',
             1,
         )
-    # <body>: add the data attributes
-    html = re.sub(
-        r'<body([^>]*)data-page="' + re.escape(slug) + r'"([^>]*)>',
-        lambda m: f'<body{m.group(1)}data-page="{slug}" data-template="fillable" data-template-source="{slug}"{m.group(2)}>',
-        html, count=1,
-    )
+    # <body>: add the data attributes (idempotent — skip when already there)
+    if 'data-template="fillable"' not in html:
+        html = re.sub(
+            r'<body([^>]*)data-page="' + re.escape(slug) + r'"([^>]*)>',
+            lambda m: f'<body{m.group(1)}data-page="{slug}" data-template="fillable" data-template-source="{slug}"{m.group(2)}>',
+            html, count=1,
+        )
     # inner prose container: add data-template-main. Match the first
     # <div class="prose"> that sits inside .wrap-prose (same pattern the
     # content build emits).
@@ -238,9 +346,10 @@ def apply_all():
             continue
         before = p.read_text(encoding="utf-8")
         after = apply_expertise_banner(before, fname)
+        after = apply_expertise_showcase(after, fname)
         if after != before:
             p.write_text(after, encoding="utf-8")
-            report.append(f"{fname}: +download banner")
+            report.append(f"{fname}: +report-showcase")
 
     for fname in FILLABLE_TEMPLATES:
         p = ROOT / fname
