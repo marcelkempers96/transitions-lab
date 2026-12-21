@@ -171,30 +171,50 @@ body.report-lightbox-open{overflow:hidden;}
    Stripped down: just the covers, a small CTA under each, and a prominent
    scroll affordance (arrows on desktop, visible scrollbar on mobile). */
 
-/* Rainbow gradient of the six programme colours: Industry blue,
-   AI purple, E-Mobility orange, Agriculture gold, Energy/Water forest,
-   Finance teal. Light veil so the colour band shows through properly
-   while keeping the title readable. */
+/* Glossy rainbow gradient: six brightened programme colours for the base
+   band, a diagonal white highlight layered on top to fake a glass sheen,
+   and a soft bottom vignette so the covers lift against the lower edge.
+   Each layer stacks via multiple backgrounds. */
 .reports-library{
   background:
-    linear-gradient(180deg, rgba(14,14,13,0.28), rgba(14,14,13,0.42)),
-    linear-gradient(115deg,
-      #1F3A60 0%,
-      #4A1F58 20%,
-      #B4552F 42%,
-      #C99531 60%,
-      #1D473A 80%,
-      #255E6B 100%);
+    /* Top-left glossy highlight, like light catching glass. */
+    radial-gradient(ellipse 80% 55% at 22% 0%, rgba(255,255,255,0.28), transparent 60%),
+    /* Second gloss stripe lower down, lighter. */
+    radial-gradient(ellipse 60% 40% at 78% 110%, rgba(255,255,255,0.10), transparent 70%),
+    /* Bottom vignette to seat the cover rail. */
+    linear-gradient(180deg, rgba(14,14,13,0) 55%, rgba(14,14,13,0.35) 100%),
+    /* The rainbow: brighter versions of the six programme colours so the
+       band actually reads as a rainbow, not a dark wash. */
+    linear-gradient(118deg,
+      #2C5491 0%,     /* Industry blue, brightened */
+      #7B2F8E 18%,    /* AI purple, brightened */
+      #D96A3B 38%,    /* E-Mobility orange, brightened */
+      #E8B24A 58%,    /* Agriculture gold, brightened */
+      #2F7360 78%,    /* Energy/Water forest, brightened */
+      #2F7E90 100%    /* Finance teal, brightened */
+    );
   color:#FAF8F2;
-  padding:64px 0 48px;
+  padding:72px 0 56px;
   position:relative;
+  overflow:hidden;
+}
+/* Thin specular stripe across the top edge — the "wet-ink" highlight. */
+.reports-library::before{
+  content:"";
+  position:absolute; inset:0 0 auto 0; height:38%;
+  background:linear-gradient(180deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 100%);
+  pointer-events:none;
+  mix-blend-mode:overlay;
 }
 /* Add a subtle text shadow so the H2 and intro stay readable on the
    brighter patches of the rainbow. */
 .reports-library__head h2,
 .reports-library__head .intro{
-  text-shadow:0 2px 12px rgba(0,0,0,0.45);
+  text-shadow:0 2px 14px rgba(0,0,0,0.55), 0 1px 3px rgba(0,0,0,0.35);
 }
+.reports-library__head .intro{color:rgba(255,255,255,0.88);}
+.reports-library__cta{box-shadow:0 8px 24px rgba(0,0,0,0.25);}
+.reports-library__head, .reports-library__rail{position:relative; z-index:1;}
 .reports-library .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));}
 .reports-library__head{
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;
