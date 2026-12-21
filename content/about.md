@@ -10,9 +10,6 @@
   <p>A technology only matters when it meets a person, in a place. Not the specification, not the pilot deck, not the aggregate figure. The daily arithmetic of the household, the shift, the field, the shop counter. That is where the Lab starts, and where it reports back to.</p>
 </div>
 
-<figure>
-  <img src="/assets/img/about-conference.jpg" alt="A packed audience in a modern glass-walled venue with black pendant lamps overhead, facing a presenter off-frame; the front rows are a mix of researchers, funders and practitioners of many nationalities, and a bilingual Japanese-English programme is visible on a screen at the back." class="diagram">
-</figure>
 
 ---
 
@@ -22,10 +19,6 @@ Every transition of this decade, electric mobility, grid decarbonisation, critic
 
 Promoters measure their own progress and are rewarded for the story. Regulators wait for public complaints. Funders read what beneficiaries are coached to say. The result is a long list of transitions that look good on paper and land poorly in practice, and another list of transitions that quietly work and never get the credit, funding or policy that would let them scale. In both cases, the cost of the gap is paid by the people the technology is supposed to serve.
 
-<figure>
- <img src="/assets/img/photo-coastal-community.jpg" alt="A coastal community at golden hour: corrugated-roof houses and small vegetable plots on a slope above the water, a fleet of small fishing boats moored in the inlet, a rooftop solar array in the middle distance, three women tending a vegetable garden in the foreground with a child beside them, a wooden pier reaching into the bay." class="diagram">
- <figcaption>A transition is a collection of daily decisions in places like this one. The Lab exists because almost nobody is measuring those decisions honestly, at the scale the decisions themselves are taken.</figcaption>
-</figure>
 
 <section class="statement has-video" style="margin:28px 0 8px;border-radius:var(--card-radius);overflow:hidden;">
   <video class="statement-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
@@ -49,10 +42,6 @@ Three commitments hold the mission together:
 - **Primary field evidence.** The default source is direct contact with the people a technology is meeting. Interviews, observation, counted records on the ground. Secondary data when it answers a question field work cannot, never as a substitute for field work.
 - **Open publication.** Field findings publish openly whenever a client's confidentiality allows, with the method, the sources, and the room to be wrong.
 
-<figure>
- <img src="/assets/img/photo-field-interview.jpg" alt="A field interview inside a mud-brick home: a woman in a red patterned top with beaded jewellery is mid-sentence, hands resting in her lap; the Lab researcher sits opposite her on a low wooden stool with a notebook open on his knee, pen in hand, listening; a small fire-cooking shelf with jars and metal pots is visible to the left, a timber wall and woven basket behind." class="diagram">
- <figcaption>A field interview in a household kitchen. The Lab's mission runs through a conversation like this one, done well, recorded carefully, and reported honestly.</figcaption>
-</figure>
 
 ---
 
@@ -62,10 +51,6 @@ A decade from now, every socio-technical transition of consequence carries a pub
 
 That is a long horizon. The Lab's part of it is small, specific and measurable: to be the evidence partner a reasonable institution turns to when it needs to know what is actually happening on the ground, and to leave behind, on every engagement, a published trail that outlasts the engagement itself.
 
-<figure>
- <img src="/assets/img/photo-industrial-inspection.jpg" alt="An African engineer in dark-blue coveralls, blue hard hat, safety glasses and blue nitrile gloves walks between two polished stainless-steel pressure vessels in an industrial process hall, a clipboard tucked under one arm, yellow process piping and valves running along the wall behind, skylights overhead." class="diagram">
- <figcaption>Technical literacy inside a plant, social-science fieldcraft outside it, held together by the same discipline. The Lab's vision is that these two sit in the same report.</figcaption>
-</figure>
 
 ---
 
@@ -91,9 +76,6 @@ We **work under contract** for organisations that need evidence they cannot gene
 
 Based in **Delft, The Netherlands**. Low-connectivity, multilingual, informal, dispersed settings. Through researchers and partners who already speak the language and know the place.
 
-<figure>
-  <img src="/assets/img/about-delft-station.jpg" alt="Delft station and Gemeente Delft building on a bright day: a modern glass structure with vertical fritted panels reflecting the sky, low canopies over the entrances and a paved plaza in front." class="diagram">
-</figure>
 
 ---
 
