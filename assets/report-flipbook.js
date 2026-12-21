@@ -168,6 +168,25 @@
 
   function init(){
     qsa(document, '.report-flipbook').forEach(wire);
+    wireToc();
+  }
+
+  // Clickable What's-inside items: each .toc-item has a data-page attr;
+  // on click we open the flipbook lightbox at that page.
+  function wireToc(){
+    var fb = document.querySelector('.report-flipbook');
+    if (!fb) return;
+    var pages = qsa(fb, '.report-flipbook__page');
+    if (!pages.length) return;
+    qsa(document, '.toc-item').forEach(function(btn){
+      btn.addEventListener('click', function(ev){
+        ev.preventDefault();
+        var p = parseInt(btn.getAttribute('data-page'), 10) || 1;
+        var startIdx = Math.max(0, Math.min(pages.length - 1, p - 1));
+        var img = pages[startIdx].querySelector('img');
+        if (img) openLightbox(img.src, img.alt || '', startIdx, pages, function(){});
+      });
+    });
   }
 
   if (document.readyState === 'loading') {

@@ -106,6 +106,44 @@
    The body sets user-scalable=no at the viewport level, but this
    image element uses touch-action:pinch-zoom so the viewer can still
    pinch-zoom the preview itself. */
+/* Clickable "What's inside" items: each list item opens the flipbook
+   lightbox at its matching preview page. */
+.report-contents--clickable ol{list-style:none;padding:0;margin:0;counter-reset:toc;}
+.report-contents--clickable ol li{counter-increment:toc;margin:0 0 4px 0;}
+.report-contents--clickable .toc-item{
+  display:flex;align-items:center;gap:14px;width:100%;
+  background:transparent;border:0;border-bottom:1px solid #EAE5D3;
+  padding:14px 4px;
+  font:inherit;color:#111110;text-align:left;cursor:pointer;
+  transition:background .15s ease, padding-left .15s ease;
+}
+.report-contents--clickable .toc-item:hover,
+.report-contents--clickable .toc-item:focus{
+  background:#FAF1DB;
+  padding-left:10px;
+  outline:none;
+}
+.report-contents--clickable .toc-item::before{
+  content:counter(toc, decimal-leading-zero);
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:11px;letter-spacing:0.12em;
+  color:#6E6A60;font-weight:700;
+  flex:0 0 28px;
+}
+.report-contents--clickable .toc-item > span{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:11px;letter-spacing:0.08em;color:#6E6A60;
+  margin-left:8px;
+}
+.report-contents--clickable .toc-item .toc-item__chev{
+  margin-left:auto;font-size:18px;color:#6E6A60;
+  transition:transform .15s ease, color .15s ease;
+}
+.report-contents--clickable .toc-item:hover .toc-item__chev{
+  color:#C99531;transform:translateX(3px);
+}
+.report-contents--clickable li:last-child .toc-item{border-bottom:0;}
+
 body.report-lightbox-open{overflow:hidden;}
 .report-lightbox{
   position:fixed; inset:0; z-index:9999;
