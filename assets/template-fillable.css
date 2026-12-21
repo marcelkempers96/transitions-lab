@@ -1,0 +1,334 @@
+/* Transitions Lab · Fillable Template layer.
+ *
+ * Progressive-enhancement styles for /impact-tracking-template,
+ * /interview-guide and any page marked with data-template="fillable":
+ *   - responsive tables that never truncate a heading
+ *   - fillable cells + interactive checklists
+ *   - mobile step-by-step navigation (desktop stays on continuous scroll)
+ *   - a single PDF-export CTA at the end
+ *
+ * All styles are scoped to [data-template="fillable"] so they do not
+ * touch any other page.
+ */
+
+[data-template="fillable"] .tbl {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+[data-template="fillable"] .tbl th,
+[data-template="fillable"] .tbl td {
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid #D8D3C3;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+[data-template="fillable"] .tbl thead th {
+  background: #F2E6A8;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #3C3832;
+  /* Don't wrap heading words into one-letter columns. */
+  white-space: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+
+[data-template="fillable"] .table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 18px 0 24px;
+  border: 1px solid #D8D3C3;
+  background: #FAF8F2;
+}
+[data-template="fillable"] .table-wrap .tbl {
+  border: 0;
+}
+[data-template="fillable"] .table-wrap .tbl th,
+[data-template="fillable"] .table-wrap .tbl td {
+  border-top: 0;
+  border-bottom: 1px solid #D8D3C3;
+}
+
+/* Fillable cells — invisible input over the td, no restyling of cell. */
+[data-template="fillable"] .tbl td input.cell,
+[data-template="fillable"] .tbl td textarea.cell {
+  font: inherit;
+  width: 100%;
+  min-height: 28px;
+  padding: 2px 4px;
+  margin: -2px -4px;
+  border: 0;
+  background: transparent;
+  color: #111110;
+  outline: none;
+  resize: vertical;
+  box-sizing: border-box;
+  display: block;
+}
+[data-template="fillable"] .tbl td input.cell:focus,
+[data-template="fillable"] .tbl td textarea.cell:focus {
+  background: #FFF9E0;
+  box-shadow: inset 0 0 0 2px #C99531;
+}
+
+/* Interactive checklist — real checkbox + label. */
+[data-template="fillable"] .checklist {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 24px;
+  border: 1px solid #D8D3C3;
+  background: #FAF8F2;
+}
+[data-template="fillable"] .checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid #D8D3C3;
+  font-size: 15px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+[data-template="fillable"] .checklist li:last-child { border-bottom: 0; }
+[data-template="fillable"] .checklist input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: #C99531;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+[data-template="fillable"] .checklist li.checked {
+  background: rgba(201, 149, 49, 0.08);
+}
+[data-template="fillable"] .checklist li.checked > span.lbl {
+  text-decoration: line-through;
+  color: #6E6A60;
+}
+
+/* Mobile: switch tables to stacked "field cards" ---------------------- */
+@media (max-width: 720px) {
+  [data-template="fillable"] .table-wrap {
+    border: 0;
+    background: transparent;
+    overflow: visible;
+    margin: 14px 0 20px;
+  }
+  [data-template="fillable"] .tbl,
+  [data-template="fillable"] .tbl thead,
+  [data-template="fillable"] .tbl tbody,
+  [data-template="fillable"] .tbl tr,
+  [data-template="fillable"] .tbl th,
+  [data-template="fillable"] .tbl td { display: block; }
+  [data-template="fillable"] .tbl thead { display: none; }
+  [data-template="fillable"] .tbl tr {
+    background: #FAF8F2;
+    border: 1px solid #D8D3C3;
+    margin-bottom: 14px;
+    padding: 4px 0;
+  }
+  [data-template="fillable"] .tbl td {
+    border: 0;
+    border-bottom: 1px solid #ECE4CF;
+    padding: 12px 16px;
+    position: relative;
+    padding-top: 30px;
+  }
+  [data-template="fillable"] .tbl tr td:last-child { border-bottom: 0; }
+  [data-template="fillable"] .tbl td::before {
+    content: attr(data-label);
+    position: absolute;
+    top: 8px;
+    left: 16px;
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    color: #6E6A60;
+    text-transform: uppercase;
+    font-weight: 700;
+    display: block;
+  }
+}
+
+/* Step-by-step navigation (mobile only) ------------------------------ */
+@media (max-width: 720px) {
+  [data-template="fillable"] [data-step] { display: none; }
+  [data-template="fillable"][data-step-mode="on"] [data-step].active { display: block; }
+  [data-template="fillable"]:not([data-step-mode="on"]) [data-step] { display: block; }
+}
+[data-template="fillable"][data-step-mode="on"] [data-step] { display: none; }
+[data-template="fillable"][data-step-mode="on"] [data-step].active { display: block; }
+
+.tf-stepper {
+  position: sticky;
+  bottom: 0;
+  background: #FAF8F2;
+  border-top: 1px solid #D8D3C3;
+  padding: 14px max(16px, env(safe-area-inset-left, 0px)) max(14px, env(safe-area-inset-bottom, 0px));
+  z-index: 50;
+  display: none;
+}
+@media (max-width: 720px) {
+  [data-template="fillable"][data-step-mode="on"] .tf-stepper { display: block; }
+}
+.tf-stepper__row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.tf-stepper button {
+  font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 12px 18px;
+  border: 1px solid #D8D3C3;
+  background: #FAF8F2;
+  color: #111110;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+}
+.tf-stepper button.primary { background: #111110; color: #FAF8F2; border-color: #111110; }
+.tf-stepper button:disabled { opacity: 0.35; cursor: default; }
+.tf-stepper__status {
+  text-align: center;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #6E6A60;
+  text-transform: uppercase;
+}
+.tf-stepper__progress {
+  grid-column: 1 / -1;
+  height: 3px;
+  background: #D8D3C3;
+  margin-top: 10px;
+  position: relative;
+  border-radius: 2px;
+  overflow: hidden;
+}
+.tf-stepper__progress-fill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  background: #C99531;
+  transition: width .2s ease;
+  border-radius: 2px;
+}
+
+.tf-mode-toggle {
+  margin: 14px 0 6px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  color: #6E6A60;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+@media (min-width: 721px) { .tf-mode-toggle { display: none; } }
+.tf-mode-toggle button {
+  font-family: inherit;
+  font-size: 12px;
+  padding: 7px 12px;
+  background: transparent;
+  border: 1px solid #D8D3C3;
+  cursor: pointer;
+  color: #3C3832;
+  letter-spacing: 0.05em;
+}
+.tf-mode-toggle button[aria-pressed="true"] {
+  background: #111110;
+  color: #FAF8F2;
+  border-color: #111110;
+}
+
+/* Generate-PDF CTA at the very end ----------------------------------- */
+.tf-export {
+  background: #111110;
+  color: #FAF8F2;
+  padding: 36px 24px;
+  margin: 48px 0 24px;
+}
+.tf-export h3 {
+  font-family: "Newsreader", "IBM Plex Serif", Georgia, serif;
+  font-size: clamp(22px, 3vw, 28px);
+  line-height: 1.15;
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+.tf-export p {
+  font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.5;
+  margin: 0 0 18px;
+  color: rgba(250, 248, 242, 0.8);
+  max-width: 56ch;
+}
+.tf-export .tf-export__meta {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  color: rgba(250, 248, 242, 0.5);
+  letter-spacing: 0.1em;
+  margin-top: 16px;
+  text-transform: uppercase;
+}
+.tf-export__gate {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  max-width: 480px;
+}
+@media (max-width: 520px) { .tf-export__gate { grid-template-columns: 1fr; } }
+.tf-export__gate input[type="email"] {
+  font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 15px;
+  padding: 12px 14px;
+  border: 1px solid rgba(250, 248, 242, 0.25);
+  background: rgba(250, 248, 242, 0.05);
+  color: #FAF8F2;
+  outline: none;
+  border-radius: 0;
+}
+.tf-export__gate input[type="email"]:focus {
+  border-color: #C99531;
+  background: rgba(250, 248, 242, 0.1);
+}
+.tf-export__gate input[type="email"]::placeholder { color: rgba(250, 248, 242, 0.45); }
+.tf-export__gate button,
+.tf-export__ready button {
+  font-family: "Hanken Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 22px;
+  background: #C99531;
+  color: #111110;
+  border: 0;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.tf-export__gate button:hover,
+.tf-export__ready button:hover { filter: brightness(0.92); }
+.tf-export__ready { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.tf-export__err {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  color: #FFB89B;
+  margin-top: 8px;
+  min-height: 1em;
+}
+.tf-export__progress {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: rgba(250, 248, 242, 0.65);
+  text-transform: uppercase;
+}

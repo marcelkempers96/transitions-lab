@@ -11,3 +11,41 @@
 /strata-app.html               /strata-guide             301
 /strata-data-sources           /strata-method            301
 /strata-data-sources.html      /strata-method            301
+
+# 2026 Reports — safety nets for common slug variants so a miss-typed
+# URL lands on the right download page rather than the 404.
+/reports.html                  /reports                  301
+/report                        /reports                  301
+/report/                       /reports                  301
+/2026-reports                  /reports                  301
+/2026-report                   /reports                  301
+/report-industry.html          /report-industry          301
+/report-industry-materials     /report-industry          301
+/report-e-mobility.html        /report-e-mobility        301
+/report-emobility              /report-e-mobility        301
+/report-mobility               /report-e-mobility        301
+/report-transport              /report-e-mobility        301
+/report-energy-water.html      /report-energy-water      301
+/report-energy                 /report-energy-water      301
+/report-water                  /report-energy-water      301
+/report-agriculture.html       /report-agriculture       301
+/report-agriculture-ecosystems /report-agriculture       301
+/report-food                   /report-agriculture       301
+/report-ai-digital.html        /report-ai-digital        301
+/report-ai                     /report-ai-digital        301
+/report-digital                /report-ai-digital        301
+/report-finance.html           /report-finance           301
+/report-financial              /report-finance           301
+/report-financial-inclusion    /report-finance           301
+/report/industry               /report-industry          301
+/report/e-mobility             /report-e-mobility        301
+/report/energy-water           /report-energy-water      301
+/report/agriculture            /report-agriculture       301
+/report/ai-digital             /report-ai-digital        301
+/report/finance                /report-finance           301
+/reports/industry              /report-industry          301
+/reports/e-mobility            /report-e-mobility        301
+/reports/energy-water          /report-energy-water      301
+/reports/agriculture           /report-agriculture       301
+/reports/ai-digital            /report-ai-digital        301
+/reports/finance               /report-finance           301
