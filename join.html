@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the Lab · Transitions Lab</title>
+<meta name="description" content="Open roles at Transitions Lab — Communications, Programme Managers across Energy &amp; Water, E-Mobility &amp; Agriculture, Industry &amp; Healthcare, plus volunteer, outreach, data analysis, verification, editor and publisher opportunities.">
+<meta name="robots" content="index, follow">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join Transitions Lab">
+<meta property="og:description" content="Open roles at Transitions Lab — Communications, three Programme Managers, and an open call for volunteers, editors, data analysts and verification specialists.">
+<meta property="og:url" content="https://transitionslab.org/join">
+<link rel="canonical" href="https://transitionslab.org/join">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/theme.css?v=0a457ece">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<style>
+  :root{
+    --bg:#FAF8F2;
+    --ink:#111110;
+    --rule:#D8D3C3;
+    --mute:#6E6A60;
+    --accent:#C99531;
+  }
+  .join-hero{background:#111110;color:#FAF8F2;padding:72px 0 56px;}
+  .join-hero .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));}
+  .join-hero .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);font-weight:700;}
+  .join-hero h1{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:clamp(36px,6vw,64px);line-height:1.02;letter-spacing:-0.015em;margin:14px 0 22px;max-width:18ch;font-weight:500;text-wrap:balance;}
+  .join-hero .lede{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:clamp(16px,1.6vw,19px);line-height:1.55;color:rgba(250,248,242,0.8);max-width:62ch;}
+
+  .join-section{background:var(--bg);padding:64px 0;}
+  .join-section .wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));}
+  .join-section__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px;}
+  .join-section__head h2{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:clamp(26px,3.6vw,34px);line-height:1.1;margin:0;font-weight:500;letter-spacing:-0.01em;}
+  .join-section__head .kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:var(--mute);font-weight:700;}
+
+  .join-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;}
+  .role-card{background:#fff;border:1px solid var(--rule);display:flex;flex-direction:column;padding:28px 26px;position:relative;transition:transform .2s ease, box-shadow .2s ease;}
+  .role-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,0.07);}
+  .role-card__illo{height:88px;margin-bottom:16px;display:flex;align-items:center;justify-content:flex-start;}
+  .role-card__illo svg{height:76px;width:auto;color:var(--prg,#111110);}
+  .role-card__kicker{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--prg,#B4552F);font-weight:700;}
+  .role-card__title{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:22px;line-height:1.16;margin:6px 0 10px;font-weight:600;letter-spacing:-0.005em;}
+  .role-card__deck{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.5;color:#3C3832;margin:0 0 18px;flex:1;}
+  .role-card__count{display:inline-block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:0.14em;color:var(--mute);padding:3px 8px;border:1px solid var(--rule);margin-bottom:12px;text-transform:uppercase;}
+  .role-card__cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#111110;color:#FAF8F2;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:12px 20px;text-decoration:none;cursor:pointer;border:0;transition:background .15s ease;}
+  .role-card__cta:hover{background:var(--prg,#C99531);}
+
+  .join-section--open{background:#111110;color:#FAF8F2;}
+  .join-section--open .join-section__head h2{color:#FAF8F2;}
+  .join-section--open .join-section__head .kicker{color:var(--accent);}
+  .join-section--open .role-card{background:#1A1A17;border-color:rgba(255,255,255,0.1);color:#FAF8F2;}
+  .join-section--open .role-card__deck{color:rgba(250,248,242,0.75);}
+  .join-section--open .role-card__count{color:rgba(250,248,242,0.6);border-color:rgba(255,255,255,0.15);}
+  .join-section--open .role-card__cta{background:#FAF8F2;color:#111110;}
+  .join-section--open .role-card__cta:hover{background:var(--prg,#C99531);color:#111110;}
+
+  /* Form modal */
+  .join-modal{position:fixed;inset:0;z-index:9999;background:rgba(14,14,13,0.75);display:none;align-items:center;justify-content:center;padding:24px;overflow-y:auto;}
+  .join-modal.is-open{display:flex;}
+  .join-modal__inner{background:var(--bg);max-width:620px;width:100%;position:relative;max-height:calc(100vh - 48px);overflow-y:auto;}
+  .join-modal__head{background:var(--prg,#111110);color:#FAF8F2;padding:26px 28px;position:relative;}
+  .join-modal__head .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.75);font-weight:700;}
+  .join-modal__head h3{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:28px;line-height:1.1;margin:6px 0 0;font-weight:500;letter-spacing:-0.01em;}
+  .join-modal__close{position:absolute;top:20px;right:20px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,0.3);border:1px solid rgba(255,255,255,0.2);color:#FAF8F2;cursor:pointer;font-size:20px;line-height:1;display:inline-flex;align-items:center;justify-content:center;}
+  .join-modal__close:hover{background:var(--accent);color:#111110;border-color:var(--accent);}
+  .join-modal__body{padding:24px 28px 28px;}
+  .join-modal__body .deck{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;line-height:1.55;color:#3C3832;margin:0 0 20px;}
+  .join-form{display:grid;gap:14px;}
+  .join-form label{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute);font-weight:700;display:block;margin-bottom:4px;}
+  .join-form input, .join-form textarea{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:15px;padding:12px 14px;border:1px solid var(--rule);background:#fff;color:#111110;width:100%;border-radius:0;}
+  .join-form input:focus, .join-form textarea:focus{outline:2px solid var(--prg,#C99531);outline-offset:-1px;}
+  .join-form textarea{min-height:120px;resize:vertical;}
+  .join-form__hint{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:12.5px;color:var(--mute);margin:2px 0 0;line-height:1.45;}
+  .join-form__submit{background:#111110;color:#FAF8F2;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:14px 22px;border:0;cursor:pointer;margin-top:4px;letter-spacing:0.02em;}
+  .join-form__submit:hover{background:var(--prg,#C99531);}
+  .join-form__submit:disabled{opacity:0.6;cursor:not-allowed;}
+  .join-form__error{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:13px;color:#9A2A2A;margin:4px 0 0;display:none;}
+  .join-form__error.is-shown{display:block;}
+  .join-form__success{background:#1D473A;color:#FAF8F2;padding:18px 20px;display:none;}
+  .join-form__success.is-shown{display:block;}
+  .join-form__success h4{font-family:"Newsreader","IBM Plex Serif",Georgia,serif;font-size:20px;margin:0 0 6px;font-weight:600;}
+  .join-form__success p{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:14px;line-height:1.5;margin:0;color:rgba(250,248,242,0.85);}
+</style>
+</head>
+<body data-page="join">
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="/" class="brand" aria-label="Transitions Lab, home"><img src="/assets/logo-dark.png" alt="Transitions Lab" class="brand-logo"></a>
+    <nav id="menu">
+      <a href="/about">About</a>
+      <a href="/what-we-do">What we do</a>
+      <a href="/articles">Reading</a>
+      <a href="/reports">2026 Reports</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="join-hero">
+  <div class="wrap">
+    <p class="eyebrow">Transitions Lab · join the team</p>
+    <h1>Help us read the transition, in the field.</h1>
+    <p class="lede">We study how technologies meet real people and turn what we find into evidence institutions and innovators can act on. We're now hiring four core roles and running an open call for volunteers, editors, data analysts and verification specialists. If one of these sounds like you, drop us your details below.</p>
+  </div>
+</section>
+
+<section class="join-section">
+  <div class="wrap">
+    <div class="join-section__head">
+      <h2>Core roles · four hires</h2>
+      <span class="kicker">Full or part time · remote-first</span>
+    </div>
+
+    <div class="join-grid">
+
+      <!-- COMMUNICATIONS -->
+      <article class="role-card" style="--prg:#B4552F;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Speech bubble over a horizon -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 48h104"/>
+            <circle cx="24" cy="48" r="2.5" fill="currentColor"/>
+            <circle cx="96" cy="48" r="2.5" fill="currentColor"/>
+            <path d="M34 10h52a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H66l-10 10v-10H34a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6Z"/>
+            <path d="M42 22h36M42 30h26"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Communications</p>
+        <h3 class="role-card__title">Communications lead</h3>
+        <span class="role-card__count">Hiring 1</span>
+        <p class="role-card__deck">Own how the Lab shows up in writing — newsletters, LinkedIn, the report series, partner updates. You'll work with the research team to turn field findings into pieces people read and share.</p>
+        <button type="button" class="role-card__cta" data-role="communications" data-title="Communications lead" data-colour="#B4552F">Apply &rarr;</button>
+      </article>
+
+      <!-- PM: ENERGY & WATER -->
+      <article class="role-card" style="--prg:#1D473A;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Sun + water tower -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="26" cy="20" r="7"/>
+            <path d="M26 7v4M26 29v4M39 20h-4M17 20h-4M35.3 10.7l-2.8 2.8M19.5 26.5l-2.8 2.8M35.3 29.3l-2.8-2.8M19.5 13.5l-2.8-2.8"/>
+            <path d="M70 70V38l20-14 20 14v32"/>
+            <path d="M80 70V50h20v20"/>
+            <path d="M8 70h104"/>
+            <path d="M46 68c3-4 6-4 9 0s6 4 9 0"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Programme Manager</p>
+        <h3 class="role-card__title">Programme Manager · Energy &amp; Water</h3>
+        <span class="role-card__count">Hiring 1 · 2 programmes</span>
+        <p class="role-card__deck">Run the Energy &amp; Water research track: mini-grids, renewables, water supply, measurement at the household meter. You'll shape the research agenda, line up field partners, and keep the 2026-27 report cycle on time.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-energy-water" data-title="Programme Manager · Energy &amp; Water" data-colour="#1D473A">Apply &rarr;</button>
+      </article>
+
+      <!-- PM: E-MOBILITY & AGRICULTURE -->
+      <article class="role-card" style="--prg:#C99531;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Scooter + tree -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="24" cy="60" r="8"/>
+            <circle cx="56" cy="60" r="8"/>
+            <path d="M24 60l14-24h8l-6 24"/>
+            <path d="M46 36h10"/>
+            <path d="M56 60l-4-18"/>
+            <path d="M52 42h-4"/>
+            <path d="M88 68V48"/>
+            <path d="M88 48c-6 0-10-4-10-10s4-10 10-10 10 4 10 10-4 10-10 10Z"/>
+            <path d="M88 32v-4M80 36h-4M100 36h-4"/>
+            <path d="M8 70h104"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Programme Manager</p>
+        <h3 class="role-card__title">Programme Manager · E-Mobility &amp; Agriculture</h3>
+        <span class="role-card__count">Hiring 1 · 2 programmes</span>
+        <p class="role-card__deck">Lead two sibling tracks: two- and three-wheeler electrification in East Africa and Asia, and smallholder agriculture / soil &amp; carbon verification. You'll bridge finance, field evidence and policy.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-emobility-agriculture" data-title="Programme Manager · E-Mobility &amp; Agriculture" data-colour="#C99531">Apply &rarr;</button>
+      </article>
+
+      <!-- PM: INDUSTRY & HEALTHCARE -->
+      <article class="role-card" style="--prg:#1F3A60;">
+        <div class="role-card__illo" aria-hidden="true">
+          <!-- Factory + stethoscope silhouette -->
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 70V36l14 10V36l14 10V36l14 10V70H12Z"/>
+            <path d="M18 54h4M28 54h4M38 54h4M48 54h4M18 62h4M28 62h4M38 62h4M48 62h4"/>
+            <path d="M78 18c0 10 0 18 10 18s10-8 10-18"/>
+            <circle cx="78" cy="14" r="3"/>
+            <circle cx="98" cy="14" r="3"/>
+            <path d="M88 36v18"/>
+            <circle cx="88" cy="60" r="7"/>
+            <path d="M88 57v6M85 60h6"/>
+            <path d="M8 70h104"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Programme Manager</p>
+        <h3 class="role-card__title">Programme Manager · Industry &amp; Healthcare</h3>
+        <span class="role-card__count">Hiring 1 · 2 programmes</span>
+        <p class="role-card__deck">Run the Industry &amp; Materials track and stand up our new Healthcare programme. Critical raw materials, circular industry, workforce capability — plus medical supply chains and health-system technology adoption. New programme, strong mandate.</p>
+        <button type="button" class="role-card__cta" data-role="program-manager-industry-healthcare" data-title="Programme Manager · Industry &amp; Healthcare" data-colour="#1F3A60">Apply &rarr;</button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="join-section join-section--open">
+  <div class="wrap">
+    <div class="join-section__head">
+      <h2>Open call · join the network</h2>
+      <span class="kicker">Project-based · global · paid where funded</span>
+    </div>
+
+    <div class="join-grid">
+
+      <!-- VOLUNTEER -->
+      <article class="role-card" style="--prg:#4A1F58;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="60" cy="24" r="10"/>
+            <path d="M44 60c2-12 10-18 16-18s14 6 16 18"/>
+            <path d="M22 62c1-6 5-9 9-9s8 3 9 9"/>
+            <circle cx="31" cy="42" r="6"/>
+            <path d="M80 62c1-6 5-9 9-9s8 3 9 9"/>
+            <circle cx="89" cy="42" r="6"/>
+            <path d="M8 70h104"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Volunteer</h3>
+        <p class="role-card__deck">Open hours, open scope. Walk field sites, help at workshops, translate, transcribe. The easiest way to get close to the research.</p>
+        <button type="button" class="role-card__cta" data-role="volunteer" data-title="Volunteer" data-colour="#4A1F58">Apply &rarr;</button>
+      </article>
+
+      <!-- OUTREACH -->
+      <article class="role-card" style="--prg:#255E6B;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="60" cy="42" r="26"/>
+            <path d="M34 42h52M60 16c8 10 8 42 0 52M60 16c-8 10-8 42 0 52M44 24c10 6 22 6 32 0M44 60c10-6 22-6 32 0"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Outreach</h3>
+        <p class="role-card__deck">Help the Lab reach the places and partners that most need the evidence. Convenings, regional meet-ups, partner intros.</p>
+        <button type="button" class="role-card__cta" data-role="outreach" data-title="Outreach" data-colour="#255E6B">Apply &rarr;</button>
+      </article>
+
+      <!-- DATA ANALYSIS -->
+      <article class="role-card" style="--prg:#C99531;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 68h100"/>
+            <path d="M22 60V44"/>
+            <path d="M38 60V32"/>
+            <path d="M54 60V48"/>
+            <path d="M70 60V24"/>
+            <path d="M86 60V36"/>
+            <path d="M102 60V18"/>
+            <path d="M12 20h100"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Data analysis</h3>
+        <p class="role-card__deck">Clean, model, and chart. If you know your way around Python, pandas, geopandas, and don't mind messy field data, say hi.</p>
+        <button type="button" class="role-card__cta" data-role="data-analysis" data-title="Data analysis" data-colour="#C99531">Apply &rarr;</button>
+      </article>
+
+      <!-- VERIFICATION -->
+      <article class="role-card" style="--prg:#1D473A;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M60 10L22 26v22c0 16 18 26 38 32 20-6 38-16 38-32V26L60 10Z"/>
+            <path d="M42 46l12 12 24-26"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Verification</h3>
+        <p class="role-card__deck">Walk a claim back to its source. Help us stand behind every number in a report: on-the-ground checks, document provenance, source audits.</p>
+        <button type="button" class="role-card__cta" data-role="verification" data-title="Verification" data-colour="#1D473A">Apply &rarr;</button>
+      </article>
+
+      <!-- EDITOR -->
+      <article class="role-card" style="--prg:#B4552F;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 18h56v46H24z"/>
+            <path d="M32 28h32M32 36h40M32 44h28M32 52h36"/>
+            <path d="M88 20l10 10-24 24-12 2 2-12Z"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Editor</h3>
+        <p class="role-card__deck">Make our writing clearer. Edit insight pieces, case studies, the 2026 reports. House style: plain English, every number sourced.</p>
+        <button type="button" class="role-card__cta" data-role="editor" data-title="Editor" data-colour="#B4552F">Apply &rarr;</button>
+      </article>
+
+      <!-- PUBLISHER -->
+      <article class="role-card" style="--prg:#4A1F58;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 18h56v46H24z"/>
+            <path d="M24 26h56M32 36h40M32 44h32M32 52h26"/>
+            <path d="M88 44l12 12-8 8-12-12"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Publishing</h3>
+        <p class="role-card__deck">Package the research for the web, LinkedIn, newsletters, the admin system. Light web / typesetting / design-ops mix.</p>
+        <button type="button" class="role-card__cta" data-role="publisher" data-title="Publishing" data-colour="#4A1F58">Apply &rarr;</button>
+      </article>
+
+      <!-- OTHER -->
+      <article class="role-card" style="--prg:#255E6B;">
+        <div class="role-card__illo" aria-hidden="true">
+          <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M60 10v60M30 40h60"/>
+            <circle cx="60" cy="40" r="26"/>
+          </svg>
+        </div>
+        <p class="role-card__kicker">Open</p>
+        <h3 class="role-card__title">Other / general interest</h3>
+        <p class="role-card__deck">Don't see a fit above? If you want to help the Lab in another way, tell us what and how.</p>
+        <button type="button" class="role-card__cta" data-role="other" data-title="Other / general interest" data-colour="#255E6B">Apply &rarr;</button>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- Application modal -->
+<div class="join-modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="join-modal__inner">
+    <div class="join-modal__head" id="joinModalHead" style="--prg:#111110;">
+      <p class="eyebrow">Apply</p>
+      <h3 id="joinModalTitle">Role</h3>
+      <button type="button" class="join-modal__close" id="joinModalClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="join-modal__body">
+      <p class="deck">Short form. We read every submission.</p>
+      <form class="join-form" id="joinForm" novalidate>
+        <input type="hidden" name="role" id="joinFormRole" value="">
+        <div>
+          <label for="joinFormName">Your name</label>
+          <input type="text" id="joinFormName" name="name" required autocomplete="name">
+        </div>
+        <div>
+          <label for="joinFormEmail">Email</label>
+          <input type="email" id="joinFormEmail" name="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div>
+          <label for="joinFormLinkedin">LinkedIn URL <span style="text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400">(optional)</span></label>
+          <input type="url" id="joinFormLinkedin" name="linkedin" placeholder="https://linkedin.com/in/…">
+        </div>
+        <div>
+          <label for="joinFormCv">CV link <span style="text-transform:none;letter-spacing:0;color:var(--mute);font-weight:400">(Google Drive, Dropbox, personal site — optional)</span></label>
+          <input type="url" id="joinFormCv" name="cvUrl" placeholder="https://…">
+        </div>
+        <div>
+          <label for="joinFormMessage">Short message</label>
+          <textarea id="joinFormMessage" name="message" placeholder="Why this role? What have you built or run before?"></textarea>
+          <p class="join-form__hint">We need at least one of LinkedIn, CV link, or a message so we can learn about you.</p>
+        </div>
+        <button type="submit" class="join-form__submit" id="joinFormSubmit">Send application</button>
+        <p class="join-form__error" id="joinFormError"></p>
+      </form>
+      <div class="join-form__success" id="joinFormSuccess">
+        <h4>Got it — thank you.</h4>
+        <p>We've logged your application and we'll get back to you by email within a week.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site" style="margin-top:0;">
+  <div class="wrap">
+    <p style="font-family:'Hanken Grotesk',sans-serif;font-size:13px;color:var(--mute);margin:24px 0;">© Transitions Lab · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var modal     = document.getElementById('joinModal');
+  var head      = document.getElementById('joinModalHead');
+  var title     = document.getElementById('joinModalTitle');
+  var closeBtn  = document.getElementById('joinModalClose');
+  var form      = document.getElementById('joinForm');
+  var roleInput = document.getElementById('joinFormRole');
+  var err       = document.getElementById('joinFormError');
+  var ok        = document.getElementById('joinFormSuccess');
+  var submitBtn = document.getElementById('joinFormSubmit');
+
+  function openModal(role, titleText, colour){
+    roleInput.value = role;
+    title.innerHTML = titleText;
+    head.style.setProperty('--prg', colour || '#111110');
+    form.style.display = 'grid';
+    ok.classList.remove('is-shown');
+    err.classList.remove('is-shown');
+    form.reset();
+    roleInput.value = role;
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){
+      var first = document.getElementById('joinFormName');
+      if (first) first.focus();
+    }, 50);
+  }
+  function closeModal(){
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.role-card__cta'), function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.dataset.role, btn.dataset.title, btn.dataset.colour);
+    });
+  });
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    err.classList.remove('is-shown');
+    var data = {
+      name:     (document.getElementById('joinFormName').value || '').trim(),
+      email:    (document.getElementById('joinFormEmail').value || '').trim(),
+      role:     roleInput.value,
+      linkedin: (document.getElementById('joinFormLinkedin').value || '').trim(),
+      cvUrl:    (document.getElementById('joinFormCv').value || '').trim(),
+      message:  (document.getElementById('joinFormMessage').value || '').trim(),
+    };
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    fetch('/api/join', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    }).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, body: j}; }); })
+      .then(function(res){
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send application';
+        if (!res.ok || res.body.error){
+          err.textContent = (res.body && res.body.error) || 'Something went wrong. Try again?';
+          err.classList.add('is-shown');
+          return;
+        }
+        form.style.display = 'none';
+        ok.classList.add('is-shown');
+      }).catch(function(){
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send application';
+        err.textContent = 'Network error. Try again in a moment.';
+        err.classList.add('is-shown');
+      });
+  });
+})();
+</script>
+</body>
+</html>

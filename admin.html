@@ -193,6 +193,28 @@
     <div id="t-report-emails"></div>
   </div>
 
+  <div class="section-head"><h2>Join applications</h2><span class="sub" id="joins-head-sub">People applying for roles on /join</span></div>
+  <section class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:14px">
+    <div class="kpi"><div class="n" id="k-apps-total">—</div><div class="k">Applications total</div></div>
+    <div class="kpi"><div class="n" id="k-apps-today">—</div><div class="k">Today</div></div>
+    <div class="kpi"><div class="n" id="k-apps-7d">—</div><div class="k">Last 7d</div></div>
+    <div class="kpi"><div class="n" id="k-apps-30d">—</div><div class="k">Last 30d</div></div>
+  </section>
+  <div class="grid-2">
+    <div class="card">
+      <h2>Applications per role <span class="sub" id="apps-break-sub">All roles</span></h2>
+      <div id="t-apps-breakdown"></div>
+    </div>
+    <div class="card">
+      <h2>Applications over time <span class="sub" id="apps-time-sub">Daily totals</span></h2>
+      <svg class="chart" id="chart-apps" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Applications <span class="sub" id="apps-list-sub">Newest first</span></h2>
+    <div id="t-apps"></div>
+  </div>
+
   <div class="section-head"><h2>Visits</h2><span class="sub">Line trends</span></div>
   <div class="grid-2">
     <div class="card">
@@ -294,6 +316,31 @@
     reportsBreakSub: document.getElementById('reports-break-sub'),
     reportsTimeSub:  document.getElementById('reports-time-sub'),
     reportsEmailsSub:document.getElementById('reports-emails-sub'),
+    // Applications (join)
+    kAppsTotal:      document.getElementById('k-apps-total'),
+    kAppsToday:      document.getElementById('k-apps-today'),
+    kApps7d:         document.getElementById('k-apps-7d'),
+    kApps30d:        document.getElementById('k-apps-30d'),
+    tAppsBreak:      document.getElementById('t-apps-breakdown'),
+    chartApps:       document.getElementById('chart-apps'),
+    tApps:           document.getElementById('t-apps'),
+    appsBreakSub:    document.getElementById('apps-break-sub'),
+    appsTimeSub:     document.getElementById('apps-time-sub'),
+    appsListSub:     document.getElementById('apps-list-sub'),
+  };
+
+  var JOIN_ROLES = {
+    'communications':                           {label:'Communications lead',                   colour:'#B4552F'},
+    'program-manager-energy-water':             {label:'PM · Energy & Water',                   colour:'#1D473A'},
+    'program-manager-emobility-agriculture':    {label:'PM · E-Mobility & Agriculture',         colour:'#C99531'},
+    'program-manager-industry-healthcare':      {label:'PM · Industry & Healthcare',            colour:'#1F3A60'},
+    'volunteer':                                {label:'Volunteer',                             colour:'#4A1F58'},
+    'outreach':                                 {label:'Outreach',                              colour:'#255E6B'},
+    'data-analysis':                            {label:'Data analysis',                         colour:'#C99531'},
+    'verification':                             {label:'Verification',                          colour:'#1D473A'},
+    'editor':                                   {label:'Editor',                                colour:'#B4552F'},
+    'publisher':                                {label:'Publishing',                            colour:'#4A1F58'},
+    'other':                                    {label:'Other / general interest',              colour:'#255E6B'},
   };
 
   var REPORT_SLUGS = {
@@ -395,6 +442,7 @@
     renderHeatmap(v.hours || new Array(24).fill(0));
     renderSubs(subs);
     renderReports(subs);
+    renderApplications(Array.isArray(d.applicants) ? d.applicants : []);
 
     // Content-performance subheader: how many of the top pages are articles.
     var arts = articlesOnly(v.pages || []);
@@ -637,6 +685,106 @@
     rh += '</tbody></table>';
     el.tReportEmails.innerHTML = rh;
     el.reportsEmailsSub.textContent = fmt(reportSubs.length) + ' total';
+  }
+
+  function renderApplications(apps){
+    apps = apps || [];
+    var today = new Date().toISOString().slice(0,10);
+    var dayMs = 86400000;
+    var now = Date.now();
+    var in7d = 0, in30d = 0, inToday = 0;
+    for (var i = 0; i < apps.length; i++){
+      var at = apps[i].at || '';
+      var d = at ? at.slice(0,10) : '';
+      if (d === today) inToday++;
+      var ts = at ? new Date(at).getTime() : 0;
+      if (ts && (now - ts) <= 7  * dayMs) in7d++;
+      if (ts && (now - ts) <= 30 * dayMs) in30d++;
+    }
+    el.kAppsTotal.textContent = fmt(apps.length);
+    el.kAppsToday.textContent = fmt(inToday);
+    el.kApps7d.textContent    = fmt(in7d);
+    el.kApps30d.textContent   = fmt(in30d);
+
+    // Per-role breakdown
+    var counts = {};
+    for (var r in JOIN_ROLES) counts[r] = 0;
+    for (var j = 0; j < apps.length; j++){
+      var role = apps[j].role || 'other';
+      counts[role] = (counts[role]|0) + 1;
+    }
+    var ordered = Object.keys(JOIN_ROLES).sort(function(a,b){ return (counts[b]|0) - (counts[a]|0); });
+    var tot = 0; for (var sk in counts) tot += counts[sk];
+    var maxV = 0; for (var sk2 in counts) if (counts[sk2] > maxV) maxV = counts[sk2];
+    if (maxV === 0) maxV = 1;
+
+    var breakHtml = '<table><thead><tr><th>Role</th><th class="n">Applications</th></tr></thead><tbody>';
+    for (var k = 0; k < ordered.length; k++){
+      var ro = ordered[k];
+      var m = JOIN_ROLES[ro];
+      var c = counts[ro]|0;
+      var w = Math.round((c / maxV) * 100);
+      breakHtml += '<tr>'
+           + '<td class="path">'
+           +   '<span style="display:inline-block;width:10px;height:10px;background:'+m.colour+';margin-right:8px;vertical-align:baseline;"></span>'
+           +   esc(m.label)
+           +   '<span class="bar"><span style="width:'+w+'%;background:'+m.colour+'"></span></span>'
+           + '</td>'
+           + '<td class="n">'+fmt(c)+' <span class="pct">'+pct(c, tot)+'</span></td>'
+           + '</tr>';
+    }
+    breakHtml += '</tbody></table>';
+    el.tAppsBreak.innerHTML = breakHtml;
+    el.appsBreakSub.textContent = fmt(tot) + ' total · ' + Object.keys(JOIN_ROLES).length + ' roles';
+
+    // Over-time bar chart
+    var byDay = {};
+    for (var m2 = 0; m2 < apps.length; m2++){
+      var at2 = apps[m2].at || '';
+      var d2 = at2 ? at2.slice(0,10) : '';
+      if (!d2) continue;
+      byDay[d2] = (byDay[d2]|0) + 1;
+    }
+    var series = [];
+    var start = new Date(); start.setUTCHours(0,0,0,0); start.setUTCDate(start.getUTCDate() - 29);
+    for (var dd = 0; dd < 30; dd++){
+      var t2 = new Date(start); t2.setUTCDate(start.getUTCDate() + dd);
+      var iso = t2.toISOString().slice(0,10);
+      series.push([iso, byDay[iso] || 0]);
+    }
+    renderBarSeries(el.chartApps, series, { tooltip: 'applications' });
+    el.appsTimeSub.textContent = 'Last 30 days · ' + fmt(in30d) + ' applications';
+
+    // Full list (newest first) with name/email/role/links and message preview.
+    apps.sort(function(a,b){ return (b && b.at || '').localeCompare(a && a.at || ''); });
+    if (!apps.length){
+      el.tApps.innerHTML = '<div class="empty">No applications yet. Once someone submits the form on /join, they will appear here with their CV and LinkedIn links.</div>';
+      el.appsListSub.textContent = '0 total';
+      return;
+    }
+    var rh = '<table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Links</th><th>Message</th><th>When</th></tr></thead><tbody>';
+    for (var r2 = 0; r2 < apps.length; r2++){
+      var a = apps[r2] || {};
+      var when = a.at ? new Date(a.at).toLocaleString() : '';
+      var mm = JOIN_ROLES[a.role] || {label:a.role, colour:'#999'};
+      var linksHtml = '';
+      if (a.cvUrl)    linksHtml += '<a href="'+esc(a.cvUrl)+'" target="_blank" rel="noopener">CV</a>';
+      if (a.linkedin){ if (linksHtml) linksHtml += ' · '; linksHtml += '<a href="'+esc(a.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a>'; }
+      if (!linksHtml) linksHtml = '<span style="color:var(--mute)">—</span>';
+      var msg = esc(a.message || '').replace(/\n/g,'<br>');
+      if (msg.length > 400) msg = msg.slice(0,400) + '…';
+      rh += '<tr>'
+         + '<td>'+esc(a.name || '')+'</td>'
+         + '<td>'+esc(a.email || '')+'</td>'
+         + '<td><span style="display:inline-block;width:8px;height:8px;background:'+mm.colour+';margin-right:6px;"></span>'+esc(mm.label)+'</td>'
+         + '<td>'+linksHtml+'</td>'
+         + '<td style="max-width:360px;font-size:13px;line-height:1.45;color:#3C3832">'+msg+'</td>'
+         + '<td style="white-space:nowrap">'+esc(when)+'</td>'
+         + '</tr>';
+    }
+    rh += '</tbody></table>';
+    el.tApps.innerHTML = rh;
+    el.appsListSub.textContent = fmt(apps.length) + ' total';
   }
 
   // Bar chart variant of renderLineSeries. Each series point gets a bar.

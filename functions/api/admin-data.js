@@ -134,13 +134,16 @@ export async function onRequestGet({ request, env }){
   const headers = ghHeaders(token, UA);
 
   let subscribers = [];
+  let applicants  = [];
   let visitsRaw   = { days: {} };
   try {
-    const [subs, vis] = await Promise.all([
+    const [subs, apps, vis] = await Promise.all([
       readFile('data/subscribers.json', headers),
-      readFile('data/visits.json', headers),
+      readFile('data/applicants.json',  headers),
+      readFile('data/visits.json',      headers),
     ]);
     if (Array.isArray(subs)) subscribers = subs;
+    if (Array.isArray(apps)) applicants  = apps;
     if (vis && typeof vis === 'object') visitsRaw = vis;
   } catch(e){
     return json(502, { error: 'store read failed', detail: String(e).slice(0, 200) }, CORS);
@@ -150,6 +153,7 @@ export async function onRequestGet({ request, env }){
     ok: true,
     updatedAt: new Date().toISOString(),
     subscribers,
+    applicants,
     visits: summariseVisits(visitsRaw),
   }, CORS);
 }
