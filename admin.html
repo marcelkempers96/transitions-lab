@@ -125,14 +125,13 @@
 
 <div id="gate" class="gate" hidden>
   <h1>Lab console</h1>
-  <p>Paste the admin key to see analytics and subscribers.</p>
+  <p>Enter the admin code to see visitor stats, sign-ups and report-download tracking.</p>
   <form id="gate-form" class="row">
-    <input id="gate-key" class="inp" type="password" autocomplete="off" placeholder="admin key" aria-label="admin key">
+    <input id="gate-key" class="inp" type="password" autocomplete="off" inputmode="numeric" placeholder="0001" aria-label="admin code">
     <button class="btn" type="submit">Unlock</button>
   </form>
   <div id="gate-err" class="err" hidden></div>
-  <p class="hint">The key is the <code class="inline">ADMIN_KEY</code> env var set in Vercel.
-    If you don't have it yet, create one in Vercel → Project → Settings → Environment Variables, then redeploy.</p>
+  <p class="hint">The code is <code class="inline">0001</code>. If it does not work, the <code class="inline">ADMIN_KEY</code> env var in Cloudflare Pages needs to be set to <code class="inline">0001</code> (Settings → Environment Variables → <code class="inline">ADMIN_KEY</code> = 0001 → redeploy).</p>
 </div>
 
 <main id="app" hidden>
@@ -170,6 +169,29 @@
     <div class="kpi"><div class="n" id="k-avg">—</div><div class="k">Avg / day (all)</div></div>
     <div class="kpi"><div class="n" id="k-subs">—</div><div class="k">Subscribers</div></div>
   </section>
+
+  <section class="kpis" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:22px">
+    <div class="kpi"><div class="n" id="k-reports">—</div><div class="k">2026 Report downloads</div></div>
+    <div class="kpi"><div class="n" id="k-reports-today">—</div><div class="k">Report emails today</div></div>
+    <div class="kpi"><div class="n" id="k-reports-7d">—</div><div class="k">Report emails · 7d</div></div>
+    <div class="kpi"><div class="n" id="k-reports-30d">—</div><div class="k">Report emails · 30d</div></div>
+  </section>
+
+  <div class="section-head"><h2>2026 Report downloads</h2><span class="sub">Email submissions on the six report pages</span></div>
+  <div class="grid-2">
+    <div class="card">
+      <h2>Downloads per report <span class="sub" id="reports-break-sub">Who people picked</span></h2>
+      <div id="t-reports-breakdown"></div>
+    </div>
+    <div class="card">
+      <h2>Downloads over time <span class="sub" id="reports-time-sub">Daily totals</span></h2>
+      <svg class="chart" id="chart-reports" viewBox="0 0 600 170" preserveAspectRatio="none"></svg>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Report emails <span class="sub" id="reports-emails-sub">Newest first</span></h2>
+    <div id="t-report-emails"></div>
+  </div>
 
   <div class="section-head"><h2>Visits</h2><span class="sub">Line trends</span></div>
   <div class="grid-2">
@@ -261,6 +283,26 @@
     subsSub:     document.getElementById('subs-sub'),
     copyEmails:  document.getElementById('copy-emails'),
     dlEmails:    document.getElementById('download-emails'),
+    // Report downloads tracking
+    kReports:        document.getElementById('k-reports'),
+    kReportsToday:   document.getElementById('k-reports-today'),
+    kReports7d:      document.getElementById('k-reports-7d'),
+    kReports30d:     document.getElementById('k-reports-30d'),
+    tReportsBreak:   document.getElementById('t-reports-breakdown'),
+    chartReports:    document.getElementById('chart-reports'),
+    tReportEmails:   document.getElementById('t-report-emails'),
+    reportsBreakSub: document.getElementById('reports-break-sub'),
+    reportsTimeSub:  document.getElementById('reports-time-sub'),
+    reportsEmailsSub:document.getElementById('reports-emails-sub'),
+  };
+
+  var REPORT_SLUGS = {
+    'report-industry':      {label:'Industry & Materials',              no:'01', colour:'#1F3A60'},
+    'report-e-mobility':    {label:'E-Mobility & Transport',            no:'02', colour:'#B4552F'},
+    'report-energy-water':  {label:'Energy & Water Systems',            no:'03', colour:'#1D473A'},
+    'report-agriculture':   {label:'Agriculture & Ecosystems',          no:'04', colour:'#C99531'},
+    'report-ai-digital':    {label:'AI & Digital Systems',              no:'05', colour:'#4A1F58'},
+    'report-finance':       {label:'Financial Inclusion',               no:'06', colour:'#255E6B'},
   };
 
   var state = {
@@ -352,6 +394,7 @@
     renderTable(el.tCountries, v.countries || [], 'Country', 'Visits', { withBar: true, countryLabel: true });
     renderHeatmap(v.hours || new Array(24).fill(0));
     renderSubs(subs);
+    renderReports(subs);
 
     // Content-performance subheader: how many of the top pages are articles.
     var arts = articlesOnly(v.pages || []);
@@ -500,6 +543,128 @@
       labs += '<div style="text-align:center">'+(h2 % 3 === 0 ? h2 : '')+'</div>';
     }
     el.heatmapLabs.innerHTML = labs;
+  }
+
+  function renderReports(allSubs){
+    // Filter subscribers whose source matches one of the six report pages.
+    var reportSubs = (allSubs || []).filter(function(s){
+      return s && s.source && REPORT_SLUGS[s.source];
+    });
+
+    // Headline KPIs
+    var today = new Date().toISOString().slice(0,10);
+    var dayMs = 86400000;
+    var now = Date.now();
+    var in7d = 0, in30d = 0, inToday = 0;
+    for (var i = 0; i < reportSubs.length; i++){
+      var at = reportSubs[i].at || '';
+      var d = at ? at.slice(0,10) : '';
+      if (d === today) inToday++;
+      var ts = at ? new Date(at).getTime() : 0;
+      if (ts && (now - ts) <= 7  * dayMs) in7d++;
+      if (ts && (now - ts) <= 30 * dayMs) in30d++;
+    }
+    el.kReports.textContent      = fmt(reportSubs.length);
+    el.kReportsToday.textContent = fmt(inToday);
+    el.kReports7d.textContent    = fmt(in7d);
+    el.kReports30d.textContent   = fmt(in30d);
+
+    // Downloads per report — breakdown table with programme-coloured bars.
+    var counts = {};
+    for (var slug in REPORT_SLUGS) counts[slug] = 0;
+    for (var j = 0; j < reportSubs.length; j++) counts[reportSubs[j].source] = (counts[reportSubs[j].source]|0) + 1;
+    var ordered = Object.keys(REPORT_SLUGS).sort(function(a,b){ return (counts[b]|0) - (counts[a]|0); });
+    var tot = 0; for (var s in counts) tot += counts[s];
+    var maxV = 0; for (var s2 in counts) if (counts[s2] > maxV) maxV = counts[s2];
+    if (maxV === 0) maxV = 1;
+
+    var html = '<table><thead><tr><th>Report</th><th class="n">Downloads</th></tr></thead><tbody>';
+    for (var k = 0; k < ordered.length; k++){
+      var slug = ordered[k];
+      var meta = REPORT_SLUGS[slug];
+      var c = counts[slug]|0;
+      var w = Math.round((c / maxV) * 100);
+      html += '<tr>'
+           + '<td class="path">'
+           +   '<span style="display:inline-block;width:10px;height:10px;background:'+meta.colour+';margin-right:8px;vertical-align:baseline;"></span>'
+           +   '<strong>No. '+meta.no+'</strong> &middot; '+esc(meta.label)
+           +   '<span class="bar"><span style="width:'+w+'%;background:'+meta.colour+'"></span></span>'
+           + '</td>'
+           + '<td class="n">'+fmt(c)+' <span class="pct">'+pct(c, tot)+'</span></td>'
+           + '</tr>';
+    }
+    html += '</tbody></table>';
+    el.tReportsBreak.innerHTML = html;
+    el.reportsBreakSub.textContent = fmt(tot) + ' total · ' + Object.keys(REPORT_SLUGS).length + ' reports';
+
+    // Downloads over time — daily counts, last 30 days.
+    var byDay = {};
+    for (var m = 0; m < reportSubs.length; m++){
+      var at2 = reportSubs[m].at || '';
+      var d2 = at2 ? at2.slice(0,10) : '';
+      if (!d2) continue;
+      byDay[d2] = (byDay[d2]|0) + 1;
+    }
+    // Build the last 30 calendar days so a quiet day shows as zero.
+    var series = [];
+    var start = new Date(); start.setUTCHours(0,0,0,0); start.setUTCDate(start.getUTCDate() - 29);
+    for (var dd = 0; dd < 30; dd++){
+      var t = new Date(start); t.setUTCDate(start.getUTCDate() + dd);
+      var iso = t.toISOString().slice(0,10);
+      series.push([iso, byDay[iso] || 0]);
+    }
+    renderBarSeries(el.chartReports, series, { tooltip: 'report downloads' });
+    el.reportsTimeSub.textContent = 'Last 30 days · ' + fmt(in30d) + ' downloads';
+
+    // Report-emails table (filtered subscriber list).
+    reportSubs.sort(function(a,b){ return (b && b.at || '').localeCompare(a && a.at || ''); });
+    if (!reportSubs.length){
+      el.tReportEmails.innerHTML = '<div class="empty">No report-page downloads yet. Once someone drops their email on /report-&lt;slug&gt;, it will appear here.</div>';
+      el.reportsEmailsSub.textContent = '0 total';
+      return;
+    }
+    var rh = '<table><thead><tr><th>Email</th><th>Downloaded</th><th>Report</th></tr></thead><tbody>';
+    for (var r = 0; r < reportSubs.length; r++){
+      var sub = reportSubs[r] || {};
+      var when = sub.at ? new Date(sub.at).toLocaleString() : '';
+      var mm = REPORT_SLUGS[sub.source] || {label: sub.source, no: '', colour: '#999'};
+      rh += '<tr>'
+         + '<td>'+esc(sub.email || '')+'</td>'
+         + '<td>'+esc(when)+'</td>'
+         + '<td><span style="display:inline-block;width:8px;height:8px;background:'+mm.colour+';margin-right:6px;"></span>No. '+mm.no+' · '+esc(mm.label)+'</td>'
+         + '</tr>';
+    }
+    rh += '</tbody></table>';
+    el.tReportEmails.innerHTML = rh;
+    el.reportsEmailsSub.textContent = fmt(reportSubs.length) + ' total';
+  }
+
+  // Bar chart variant of renderLineSeries. Each series point gets a bar.
+  function renderBarSeries(host, series, opts){
+    opts = opts || {};
+    var w = 600, h = 170, padL = 10, padR = 10, padT = 12, padB = 22;
+    if (!series.length){ host.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No data yet.</text>'; return; }
+    var max = 0;
+    for (var i = 0; i < series.length; i++) if ((series[i][1]|0) > max) max = series[i][1]|0;
+    if (max === 0) max = 1;
+    var n = series.length;
+    var bw = (w - padL - padR) / n;
+    var barW = Math.max(2, bw - 3);
+    var svg = '';
+    var midY = (padT + (h - padT - padB) * 0.5).toFixed(1);
+    svg += '<line class="grid" x1="'+padL+'" y1="'+midY+'" x2="'+(w-padR)+'" y2="'+midY+'"></line>';
+    for (var j = 0; j < n; j++){
+      var v = series[j][1]|0;
+      var bh = (h - padT - padB) * (v / max);
+      var bx = padL + bw * j + (bw - barW) / 2;
+      var by = h - padB - bh;
+      svg += '<rect x="'+bx.toFixed(1)+'" y="'+by.toFixed(1)+'" width="'+barW.toFixed(1)+'" height="'+bh.toFixed(1)+'">'
+          + '<title>'+esc(series[j][0])+': '+v+' '+esc(opts.tooltip || 'value')+'</title></rect>';
+    }
+    svg += '<text x="'+padL+'" y="'+(h - 4)+'">'+esc(series[0][0])+'</text>';
+    svg += '<text x="'+(w - padR)+'" y="'+(h - 4)+'" text-anchor="end">'+esc(series[n-1][0])+'</text>';
+    svg += '<text x="'+(w - padR)+'" y="'+(padT + 2)+'" text-anchor="end" style="fill:var(--butter-ink);font-weight:500">peak '+max+'</text>';
+    host.innerHTML = svg;
   }
 
   function renderSubs(subs){
