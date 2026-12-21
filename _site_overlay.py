@@ -70,8 +70,8 @@ HOMEPAGE_CSS = """<link rel="stylesheet" href="/assets/report-flipbook.css?v=1">
 
 
 def _home_library_cards() -> str:
-    """Six stripped-down report cards: just the cover + a 'Get the PDF' CTA.
-    No badges, no kicker, no title, no deck, no page count."""
+    """Six stripped-down report cards: just the cover. No label underneath
+    (the whole card is a link; the cover already says which report it is)."""
     numbered = [
         ("01","industry"),("02","e-mobility"),("03","energy-water"),
         ("04","agriculture"),("05","ai-digital"),("06","finance"),
@@ -84,7 +84,6 @@ def _home_library_cards() -> str:
           <div class="library-card__frame">
             <img src="/assets/papers/previews/{preview}" alt="{title}, 2026 Report No. {no}" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>''')
     return "\n".join(cards)
 
@@ -103,31 +102,12 @@ def _home_library_section() -> str:
       </div>
       <a href="/reports" class="reports-library__cta">Open the library &rarr;</a>
     </div>
-    <div class="reports-library__rail-wrap">
-      <button type="button" class="reports-library__arrow reports-library__arrow--prev" aria-label="Scroll left">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
+    <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
 {cards}
-      </div>
-      <button type="button" class="reports-library__arrow reports-library__arrow--next" aria-label="Scroll right">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
     </div>
-    <p class="reports-library__hint">← scroll · swipe →</p>
+    <p class="reports-library__hint">scroll · swipe</p>
   </div>
 </section>
-<script>
-(function(){{
-  var rail = document.querySelector('.reports-library__rail');
-  if (!rail) return;
-  var prev = document.querySelector('.reports-library__arrow--prev');
-  var next = document.querySelector('.reports-library__arrow--next');
-  function step(){{var c = rail.querySelector('.library-card'); return c ? (c.getBoundingClientRect().width + 22) : 300;}}
-  if (prev) prev.addEventListener('click', function(){{rail.scrollBy({{left: -step(), behavior:'smooth'}});}});
-  if (next) next.addEventListener('click', function(){{rail.scrollBy({{left:  step(), behavior:'smooth'}});}});
-}})();
-</script>
 """
 
 

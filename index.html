@@ -179,66 +179,41 @@
       </div>
       <a href="/reports" class="reports-library__cta">Open the library &rarr;</a>
     </div>
-    <div class="reports-library__rail-wrap">
-      <button type="button" class="reports-library__arrow reports-library__arrow--prev" aria-label="Scroll left">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
+    <div class="reports-library__rail" role="list" aria-label="2026 Reports library">
         <a class="library-card" href="/report-industry" aria-label="Open the Industry & Materials report" style="--prg:#1F3A60;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-01-industry.png" alt="Industry & Materials, 2026 Report No. 01" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
         <a class="library-card" href="/report-e-mobility" aria-label="Open the E-Mobility & Transport Infrastructure report" style="--prg:#B4552F;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-02-e-mobility.png" alt="E-Mobility & Transport Infrastructure, 2026 Report No. 02" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
         <a class="library-card" href="/report-energy-water" aria-label="Open the Energy & Water Systems report" style="--prg:#1D473A;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-03-energy-water.png" alt="Energy & Water Systems, 2026 Report No. 03" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
         <a class="library-card" href="/report-agriculture" aria-label="Open the Agriculture & Ecosystems report" style="--prg:#C99531;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-04-agriculture.png" alt="Agriculture & Ecosystems, 2026 Report No. 04" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
         <a class="library-card" href="/report-ai-digital" aria-label="Open the AI & Digital Systems report" style="--prg:#4A1F58;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-05-ai-digital.png" alt="AI & Digital Systems, 2026 Report No. 05" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
         <a class="library-card" href="/report-finance" aria-label="Open the Financial Inclusion report" style="--prg:#255E6B;">
           <div class="library-card__frame">
             <img src="/assets/papers/previews/transitions-lab-2026-report-06-finance.png" alt="Financial Inclusion, 2026 Report No. 06" loading="lazy">
           </div>
-          <span class="library-card__cta">Get the PDF &rarr;</span>
         </a>
-      </div>
-      <button type="button" class="reports-library__arrow reports-library__arrow--next" aria-label="Scroll right">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
     </div>
-    <p class="reports-library__hint">← scroll · swipe →</p>
+    <p class="reports-library__hint">scroll · swipe</p>
   </div>
 </section>
-<script>
-(function(){
-  var rail = document.querySelector('.reports-library__rail');
-  if (!rail) return;
-  var prev = document.querySelector('.reports-library__arrow--prev');
-  var next = document.querySelector('.reports-library__arrow--next');
-  function step(){var c = rail.querySelector('.library-card'); return c ? (c.getBoundingClientRect().width + 22) : 300;}
-  if (prev) prev.addEventListener('click', function(){rail.scrollBy({left: -step(), behavior:'smooth'});});
-  if (next) next.addEventListener('click', function(){rail.scrollBy({left:  step(), behavior:'smooth'});});
-})();
-</script>
 
 <!-- WHAT WE DO - service cards on a background video (portrait on mobile, landscape on desktop) -->
 <section class="section-paper what-we-do-section has-video">

@@ -91,8 +91,20 @@
    Stripped down: just the covers, a small CTA under each, and a prominent
    scroll affordance (arrows on desktop, visible scrollbar on mobile). */
 
+/* Rainbow gradient of the six programme colours, overlaid with a dark
+   veil so the title + covers stay legible. Each stop is a programme:
+   Industry blue, AI purple, E-Mobility orange, Agriculture gold,
+   Energy/Water forest, Finance teal. */
 .reports-library{
-  background:linear-gradient(180deg,#141412 0%,#1C1C18 100%);
+  background:
+    linear-gradient(180deg, rgba(14,14,13,0.82), rgba(14,14,13,0.82)),
+    linear-gradient(115deg,
+      #1F3A60 0%,
+      #4A1F58 20%,
+      #B4552F 42%,
+      #C99531 60%,
+      #1D473A 80%,
+      #255E6B 100%);
   color:#FAF8F2;
   padding:64px 0 48px;
   position:relative;
