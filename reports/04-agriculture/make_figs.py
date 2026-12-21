@@ -1,4 +1,4 @@
-"""Charts and maps for Transitions Lab 2026 Report No. 04, Agriculture Transitions.
+"""Charts and maps for Transitions Lab 2026 Report No. 04, Agriculture and Ecosystems Transitions.
 Uses the shared RITA-style chart modules (../shared/ritachart.py, ritamap.py, worldmap.py).
 Data: World Bank WDI (api.worldbank.org) and Our World in Data (github.com/owid) for every chart not marked UNVERIFIED.
 Values marked UNVERIFIED come from the Lab's research compilation (17 Dec 2026) or from Working Paper No. 03 and still

@@ -445,12 +445,12 @@
 % smaller italic captions for ordinary figures (diagrams, framework figures); \ritachart sets its own headline style
 \captionsetup{font={footnotesize,it},labelfont={bf,up},labelsep=period,justification=justified}
 
-% ---- draft verification marks (Transitions Lab) ----
+% ---- verification marks (Transitions Lab) ----
 % \unv after a figure that still awaits a primary source; listed in the paper's VERIFY.md
 \DeclareRobustCommand{\unv}{\textsuperscript{\textdagger}\futurelet\rita@unvnext\rita@unvspace}
 \def\rita@unvspace{\ifx\rita@unvnext\citep\ \else\ifx\rita@unvnext\cite\ \fi\fi}
 \AtBeginDocument{\pdfstringdefDisableCommands{\def\unv{}}}
-\newcommand{\tlabdraftnote}{\rita@credit{Draft status}{Figures marked \textdagger\ come from the Lab's research compilation and are awaiting verification against a primary source. Charts whose source line says ``awaiting verification'' are in the same state. Do not cite this draft.}}
+\newcommand{\tlabdraftnote}{\rita@credit{Data note}{Figures marked \textdagger\ come from the Lab's research compilation and are still being checked against a primary source. Charts whose source line says ``awaiting verification'' are in the same state.}}
 % ---- back cover: full programme colour, logo, series list ----
 \newcommand{\rita@backitem}[2]{%
   \ifdefstring{\rita@number}{#1}%
@@ -469,10 +469,10 @@
       {\sffamily\small Six programmes \textperiodcentered{} Six reports}};
     \draw[white!55!ritaprog,line width=0.5pt] ($(current page.center)+(-38mm,-12mm)$) -- ($(current page.center)+(38mm,-12mm)$);
     \node[anchor=north,inner sep=0,align=left] at ($(current page.center)+(0,-20mm)$) {%
-      \rita@backitem{01}{Industry Transitions}
-      \rita@backitem{02}{E-Mobility Transitions}
+      \rita@backitem{01}{Industry and Materials Transitions}
+      \rita@backitem{02}{E-Mobility and Transport Transitions}
       \rita@backitem{03}{Energy and Water Transitions}
-      \rita@backitem{04}{Agriculture Transitions}
+      \rita@backitem{04}{Agriculture and Ecosystems Transitions}
       \rita@backitem{05}{AI and Digital Transitions}
       \rita@backitem{06}{Finance Transitions}};
     \node[anchor=south,inner sep=0,align=center,text=white,font=\sffamily\footnotesize] at ($(current page.south)+(0,22mm)$) {Written by the research team at Transitions Lab};
