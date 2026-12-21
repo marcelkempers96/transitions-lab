@@ -394,13 +394,13 @@
 \newcommand{\ritapoint}[1]{\item #1}
 \newcommand{\ritamsg}[4]{%
   \stepcounter{ritamsg}%
-  \noindent\begin{minipage}[t]{11mm}{\fontsize{20}{20}\selectfont\bfseries\color{ritaprog}\two@digits{\value{ritamsg}}}\end{minipage}%
-  \begin{minipage}[t]{\dimexpr\linewidth-11mm-\ifx\relax#4\relax0mm\else30mm\fi\relax}
+  \noindent\begin{minipage}[t]{11mm}\vspace{0pt}\vspace{-2.6mm}{\fontsize{20}{20}\selectfont\bfseries\color{ritaprog}\two@digits{\value{ritamsg}}}\end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-11mm-\ifx\relax#4\relax0mm\else30mm\fi\relax}\vspace{0pt}\vspace{-2.6mm}
     {\fontsize{12.5}{15.5}\selectfont\bfseries\raggedright #1\par}\vspace{1.2mm}
     {\small\raggedright #2\par}
     \if\relax\detokenize{#3}\relax\else\vspace{1mm}{\footnotesize\begin{itemize}[leftmargin=1.1em,itemsep=0.6mm,topsep=0.5mm,label={\color{ritaprog}\rule[0.35ex]{1.1ex}{1.1ex}}]#3\end{itemize}}\fi
   \end{minipage}%
-  \ifx\relax#4\relax\else\begin{minipage}[t]{30mm}\vspace{0pt}\hfill#4\end{minipage}\fi
+  \ifx\relax#4\relax\else\begin{minipage}[t]{30mm}\vspace{0pt}\vspace{-1mm}\hfill#4\end{minipage}\fi
   \par\vspace{3.2mm}{\color{ritaline}\rule{\linewidth}{0.4pt}}\par\vspace{3.2mm}}
 % Small visuals for key messages.
 % \ritadonut{percent}{label}: ring filled to the percentage.
@@ -418,6 +418,19 @@
   \node[anchor=north west,font=\ttfamily\fontsize{5.5}{6.5}\selectfont,text=ritamute,inner sep=0] at (0,7.3) {\MakeUppercase{#2}};
   \fill[ritaprog] (0,-6) rectangle ({26*(#3/\rmax)},-1.5); \node[anchor=south west,font=\sffamily\bfseries\footnotesize,inner sep=0] at (0,-0.7) {#3#5};
   \node[anchor=north west,font=\ttfamily\fontsize{5.5}{6.5}\selectfont,text=ritamute,inner sep=0] at (0,-6.7) {\MakeUppercase{#4}};
+\end{tikzpicture}}
+% \ritaslope{a}{label a}{b}{label b}{unit}: a two-point line chart, e.g. 2022 to 2025.
+\newcommand{\ritaslope}[5]{\begin{tikzpicture}[x=1mm,y=1mm]
+  \pgfmathsetmacro{\rmax}{max(#1,#3)}
+  \coordinate (a) at (3,{3+14*#1/\rmax}); \coordinate (b) at (25,{3+14*#3/\rmax});
+  \draw[ritaline, line width=0.4pt] (0,0) -- (28,0);
+  \draw[ritaline, dashed, line width=0.3pt] (3,0) -- (a); \draw[ritaline, dashed, line width=0.3pt] (25,0) -- (b);
+  \draw[ritaprog, line width=1.3pt] (a) -- (b);
+  \fill[ritachgrey] (a) circle (1.1); \fill[ritaprog] (b) circle (1.1);
+  \node[anchor=south west,font=\sffamily\bfseries\footnotesize,inner sep=0] at ([xshift=-1.5mm,yshift=1.8mm]a) {#1#5};
+  \node[anchor=south east,font=\sffamily\bfseries\footnotesize,inner sep=0] at ([xshift=1.5mm,yshift=1.8mm]b) {#3#5};
+  \node[anchor=north west,font=\ttfamily\fontsize{5.5}{6.5}\selectfont,text=ritamute,inner sep=0] at (0,-1.3) {\MakeUppercase{#2}};
+  \node[anchor=north east,font=\ttfamily\fontsize{5.5}{6.5}\selectfont,text=ritamute,inner sep=0] at (28,-1.3) {\MakeUppercase{#4}};
 \end{tikzpicture}}
 \colorlet{ritachgrey}{chartgrey}
 \AtBeginDocument{\colorlet{ritaprogdark}{ritaprog!80!black}\colorlet{ritasubc}{\rita@subcol}\colorlet{ritaicline}{\rita@iccol}}

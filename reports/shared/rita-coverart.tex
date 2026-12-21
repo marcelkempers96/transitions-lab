@@ -173,41 +173,16 @@
 
 % ---- Agriculture 2026: terraced fields, a farmer, a small kiln with smoke, trees, a mangrove coast ----
 \newcommand{\rita@art@agriculture}{%
-  % ground, ending at the shore
-  \draw[ra] (0,0) -- (146,0);
-  % sun and faint arcs
-  \foreach \r in {13,19}{\draw[rafaint] (62,72) circle (\r);}
-  \fill[raacc] (62,72) circle (9);
-  % terraced hillside: five tiers (one in accent) with crop ticks
-  \begin{scope}[xscale=0.8]
-  \fill[raacc] (13,9) -- (19,18) -- (77,18) -- (83,9) -- cycle;
-  \foreach \i in {0,1,2,3,4}{\draw[ra] (4+\i*9,\i*9) -- (10+\i*9,\i*9+9) -- (86-\i*9,\i*9+9) -- (92-\i*9,\i*9);}
-  \foreach \i/\n in {0/8,1/6,2/4,3/2}{\foreach \k in {0,...,\n}{\draw[rafaint] (15+\i*9+\k*7,\i*9+1.8) -- (16.4+\i*9+\k*7,\i*9+7.2);}}
+  % satellite over converging field rows and a sun: the Chapter 1 scene, drawn large in the cover colour
+  \draw[ra] (0,0) -- (166,0);
+  \begin{scope}[shift={(18,0)}, scale=2.6,
+      sl/.style={ra}, slfaint/.style={rafaint},
+      slacc/.style={fill=white, fill opacity=0.85, draw=none},
+      slw/.style={ra, fill=ritaprog},
+      agaccd/.style={ra, fill=white, fill opacity=0.85}]
+    \colorlet{ritaicline}{white}
+    \csname rita@sc@ag-01\endcsname
   \end{scope}
-  % trees
-  \foreach \tx/\ts in {84/2.1, 96/1.5}{%
-    \draw[ra] (\tx,0) -- (\tx,6.5*\ts); \draw[ra, fill=ritaprog] (\tx,9.2*\ts) circle (4.4*\ts);}
-  % farmer with a hoe
-  \draw[ra] (112,27.6) circle (2.8); \draw[ra] (106.4,30.2) -- (117.6,30.2); \draw[ra] (109.6,30.2) arc (180:0:2.4);
-  \draw[ra] (112,24.8) -- (112,12) (112,12) -- (108.4,0) (112,12) -- (115.6,0);
-  \draw[ra] (112,22.5) -- (118.6,16);
-  \draw[ra] (117,24) -- (126,2) (126,2) -- (130.6,4) -- (129.2,6.6) -- (126.8,5.4);
-  % small kiln with smoke
-  \draw[ra] (134,0) -- (134,11) -- (146,11) -- (146,0); \draw[ra] (134,4) -- (146,4);
-  \draw[ra] (141,11) -- (141,19) -- (144,19) -- (144,11);
-  \fill[raacc] (137,0.01) rectangle (140,4);
-  \draw[rafaint] (142.5,21) .. controls (138,26) and (147,30) .. (142.5,36) .. controls (138,42) and (146,46) .. (142,52);
-  % coastline: sea waves and two mangroves with prop roots
-  \draw[rafaint] (146,0) -- (166,0);
-  \foreach \wx/\wy in {148/-2.4,155/-2.4,162/-2.4,151/-5,158/-5}{\draw[rafaint] (\wx,\wy+1.4) .. controls (\wx+1.6,\wy+2.8) and (\wx+3.4,\wy+0.2) .. (\wx+5,\wy+1.4);}
-  \draw[ra] (153,16) -- (153,22);
-  \draw[ra] (153,18) .. controls (150,18) and (147,14) .. (147,4) (153,18) .. controls (152,14) and (151,10) .. (151,3)
-    (153,18) .. controls (154,14) and (156,10) .. (156,3) (153,18) .. controls (156,18) and (159,14) .. (159.5,5);
-  \draw[ra, fill=ritaprog] (153,25.6) ellipse (7.6 and 5);
-  \draw[rafaint] (149,26.4) arc (190:300:4);
-  \draw[ra] (163,12) -- (163,14) (163,13) .. controls (161.6,12) and (161,9) .. (160.8,6) (163,13) .. controls (164.4,12) and (165,9) .. (165.2,6);
-  \draw[ra, fill=ritaprog] (163,17.4) ellipse (3.6 and 2.6);
-  \rita@stars{10/72, 30/80, 90/84, 110/62, 132/70, 160/76, 100/40}
 }
 
 % ---- Energy and Water 2026: wind and sun, a pylon line, a water tower feeding a kiosk tap ----
