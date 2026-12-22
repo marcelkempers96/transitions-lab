@@ -75,10 +75,11 @@
   .join-form input:focus, .join-form textarea:focus{outline:2px solid var(--prg,#C99531);outline-offset:-1px;}
   .join-form textarea{min-height:120px;resize:vertical;}
   .join-form__hint{font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:12.5px;color:var(--mute);margin:2px 0 0;line-height:1.45;}
-  .join-form__focus{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:4px;}
+  .join-form__focus{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(44px,auto);column-gap:18px;row-gap:0;margin-top:8px;}
   @media (max-width:520px){.join-form__focus{grid-template-columns:1fr;}}
-  .focus-opt{display:flex;align-items:center;gap:8px;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:13.5px;color:#111110;font-weight:500;letter-spacing:0;text-transform:none;padding:6px 0;cursor:pointer;line-height:1.3;}
-  .focus-opt input{width:16px;height:16px;flex:0 0 16px;accent-color:#111110;cursor:pointer;margin:0;}
+  .focus-opt{display:flex;align-items:flex-start;gap:10px;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-size:13.5px;color:#111110;font-weight:500;letter-spacing:0;text-transform:none;padding:10px 0;cursor:pointer;line-height:1.35;}
+  .focus-opt input{width:16px;height:16px;flex:0 0 16px;accent-color:#111110;cursor:pointer;margin:2px 0 0;}
+  .focus-opt span{display:block;}
   .focus-opt.is-disabled{opacity:0.45;cursor:not-allowed;}
   .focus-opt.is-disabled input{cursor:not-allowed;}
   .join-form__submit{background:#111110;color:#FAF8F2;font-family:"Hanken Grotesk","IBM Plex Sans",system-ui,sans-serif;font-weight:700;font-size:14.5px;padding:14px 22px;border:0;cursor:pointer;margin-top:4px;letter-spacing:0.02em;}
@@ -119,7 +120,6 @@
   <div class="wrap">
     <div class="join-section__head">
       <h2>Core roles</h2>
-      <span class="kicker">Volunteer &middot; 4&ndash;8 hours a week &middot; unpaid &middot; remote</span>
     </div>
 
     <div class="join-grid">
@@ -138,7 +138,6 @@
         </div>
         <p class="role-card__kicker">Communications</p>
         <h3 class="role-card__title">Communications lead</h3>
-        <span class="role-card__count">Volunteer &middot; 4&ndash;8 h/week</span>
         <p class="role-card__deck">Own how the Lab shows up in writing — newsletters, LinkedIn, the report series, partner updates. You'll work with the research team to turn field findings into pieces people read and share.</p>
         <button type="button" class="role-card__cta" data-role="communications" data-title="Communications lead" data-colour="#B4552F">Apply &rarr;</button>
       </article>
@@ -161,7 +160,6 @@
         </div>
         <p class="role-card__kicker">Programme Manager</p>
         <h3 class="role-card__title">Programme Manager &middot; pick your two programmes</h3>
-        <span class="role-card__count">Volunteer &middot; 4&ndash;8 h/week &middot; 8 programmes</span>
         <p class="role-card__deck">Run the research for two of the eight 2027 programmes. Shape the research agenda, line up field partners, keep the 2027 report cycle on time. You pick which two programmes you want to focus on inside the form - the new ones (Healthcare, Energy, WASH, Gender/Migration/Finance) and the existing four (Industry, E-Mobility, Agriculture, AI &amp; Digital) are all open.</p>
         <button type="button" class="role-card__cta" data-role="program-manager" data-title="Programme Manager · pick your two programmes" data-colour="#1D473A">Apply &rarr;</button>
       </article>
@@ -174,7 +172,6 @@
   <div class="wrap">
     <div class="join-section__head">
       <h2>Open call · join the network</h2>
-      <span class="kicker">Volunteer &middot; 4&ndash;8 hours a week &middot; unpaid &middot; remote</span>
     </div>
 
     <div class="join-grid">
@@ -334,7 +331,7 @@
             <label class="focus-opt"><input type="checkbox" name="focus" value="e-mobility"><span>02 · E-Mobility &amp; Transport</span></label>
             <label class="focus-opt"><input type="checkbox" name="focus" value="healthcare"><span>03 · Healthcare Transitions</span></label>
             <label class="focus-opt"><input type="checkbox" name="focus" value="energy"><span>04 · Energy Systems</span></label>
-            <label class="focus-opt"><input type="checkbox" name="focus" value="wash"><span>05 · Water &amp; Sanitation (WASH Transitions)</span></label>
+            <label class="focus-opt"><input type="checkbox" name="focus" value="wash"><span>05 · Water &amp; Sanitation (WASH)</span></label>
             <label class="focus-opt"><input type="checkbox" name="focus" value="agriculture"><span>06 · Agriculture &amp; Ecosystems</span></label>
             <label class="focus-opt"><input type="checkbox" name="focus" value="ai-digital"><span>07 · AI &amp; Digital Systems</span></label>
             <label class="focus-opt"><input type="checkbox" name="focus" value="gender-migration-finance"><span>08 · Gender, Migration &amp; Financial Inclusion</span></label>
