@@ -659,36 +659,53 @@
   }
 
   // Build a cumulative series from a subscriber list and draw it.
+  // Always cover a 30-day window ending today so the chart reads as
+  // calendar time: days before the first sign-up stay flat at zero,
+  // days after each sign-up carry the running total forward.
   function renderSubsGrowth(subs){
-    if (!subs || !subs.length){
-      el.chartSubs.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No sign-ups yet.</text>';
-      el.subsGrowthSub.textContent = 'Cumulative';
-      return;
-    }
+    var WINDOW = 30; // days
     var byDay = {};
-    for (var i = 0; i < subs.length; i++){
-      var at = (subs[i] && subs[i].at) || '';
-      var d  = at ? at.slice(0, 10) : '';
-      if (!d) continue;
+    var firstTs = null;
+    var totalEver = 0;
+    (subs || []).forEach(function(s){
+      var at = s && s.at;
+      var d  = at ? String(at).slice(0, 10) : '';
+      if (!d) return;
       byDay[d] = (byDay[d] || 0) + 1;
-    }
-    var days = Object.keys(byDay).sort();
-    if (!days.length){
-      el.chartSubs.innerHTML = '<text x="10" y="20" style="fill:var(--mute)">No dated sign-ups.</text>';
-      return;
-    }
-    // Fill missing days between first and last so the line reads as calendar time.
+      totalEver++;
+      var ts = new Date(d + 'T00:00:00Z').getTime();
+      if (firstTs === null || ts < firstTs) firstTs = ts;
+    });
+
+    // Window = last WINDOW days, UTC-anchored to today.
+    var end = new Date();
+    end.setUTCHours(0, 0, 0, 0);
+    var start = new Date(end);
+    start.setUTCDate(end.getUTCDate() - (WINDOW - 1));
+
+    // Running total up to (but not including) the window start.
+    var runningBefore = 0;
+    (subs || []).forEach(function(s){
+      var d = s && s.at ? String(s.at).slice(0, 10) : '';
+      if (!d) return;
+      if (new Date(d + 'T00:00:00Z').getTime() < start.getTime()) runningBefore++;
+    });
+
     var out = [];
-    var start = new Date(days[0] + 'T00:00:00Z');
-    var end   = new Date(days[days.length - 1] + 'T00:00:00Z');
-    var running = 0;
+    var running = runningBefore;
     for (var t = new Date(start); t <= end; t.setUTCDate(t.getUTCDate() + 1)){
       var iso = t.toISOString().slice(0, 10);
       running += (byDay[iso] || 0);
       out.push([iso, running]);
     }
+
     renderLineSeries(el.chartSubs, out, { tooltip: 'subscribers' });
-    el.subsGrowthSub.innerHTML = running + ' total &middot; ' + out.length + ' days';
+
+    var inWindow = running - runningBefore;
+    var daysLabel = (totalEver === 1) ? '1 sign-up' : (totalEver + ' sign-ups');
+    el.subsGrowthSub.innerHTML =
+      'Last ' + WINDOW + ' days &middot; ' + fmt(running) + ' total &middot; +' +
+      fmt(inWindow) + ' in window';
   }
 
   function renderTable(host, rows, headL, headR, opts){
