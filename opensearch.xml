@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Transitions Lab</ShortName>
+  <Description>Search Transitions Lab: research across energy, water, mobility, agriculture, AI, industry and finance.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image height="16" width="16" type="image/x-icon">https://transitionslab.org/assets/favicon.ico</Image>
+  <Image height="192" width="192" type="image/png">https://transitionslab.org/assets/icon-192.png</Image>
+  <Url type="text/html" method="get" template="https://transitionslab.org/articles?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://transitionslab.org/opensearch.xml"/>
+  <moz:SearchForm>https://transitionslab.org/articles</moz:SearchForm>
+  <SearchForm>https://transitionslab.org/articles</SearchForm>
+  <Developer>Transitions Lab</Developer>
+  <Contact>marcel@transitionslab.org</Contact>
+  <Attribution>© Transitions Lab · CC BY 4.0 where marked</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-GB</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+</OpenSearchDescription>

@@ -49,3 +49,23 @@
 /reports/agriculture           /report-agriculture       301
 /reports/ai-digital            /report-ai-digital        301
 /reports/finance               /report-finance           301
+
+
+# Well-known standards
+/.well-known/change-password   /contact                 302
+/change-password               /contact                 302
+
+# Convenient deep links for the 2027 call and the join page
+/call                           /insight-2027-call-for-team   302
+/call-for-team                  /insight-2027-call-for-team   302
+/apply                          /join                         302
+/hire                           /join                         302
+/team                           /join                         302
+
+# Convenient alternate paths for key reports
+/industry                       /report-industry              302
+/e-mobility                     /report-e-mobility            302
+/energy-water                   /report-energy-water          302
+/agriculture                    /report-agriculture           302
+/ai-digital                     /report-ai-digital            302
+/finance                        /report-finance               302

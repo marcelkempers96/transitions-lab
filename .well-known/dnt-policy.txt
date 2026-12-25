@@ -1,0 +1,20 @@
+Do Not Track Compliance Policy
+==============================
+
+Transitions Lab respects the Do Not Track (DNT) HTTP header.
+
+When a visitor sends DNT:1, we do not store, process, or share any
+personal data derived from their visit beyond the aggregate, non-
+identifying page-view counts needed to keep the site running.
+
+- No third-party analytics loaded.
+- No advertising, no tracking pixels, no cross-site identifiers.
+- Server access logs: IP addresses hashed within 24 hours, discarded
+  in 7 days. Required to detect abuse.
+- Forms: the data you give us is used to reply to you and for the
+  stated purpose only. Never sold, never shared without your consent.
+
+This policy is modelled on the EFF's DNT Policy, version 2.0,
+https://www.eff.org/dnt-policy . Review date: 2026-12-25.
+
+Contact: marcel@transitionslab.org

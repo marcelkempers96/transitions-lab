@@ -2,3 +2,6 @@ Contact: mailto:marcel@transitionslab.org
 Expires: 2027-12-25T23:59:59Z
 Preferred-Languages: en, nl
 Canonical: https://transitionslab.org/.well-known/security.txt
+Policy: https://transitionslab.org/privacy
+Acknowledgments: https://transitionslab.org/about
+Hiring: https://transitionslab.org/join

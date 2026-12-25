@@ -1,22 +1,107 @@
 # Cloudflare Pages static headers.
-# Mirrors the headers block in vercel.json so the two hosts behave the same
-# while both are serving the same commits.
+# Expanded for SEO + security + Core Web Vitals. See also vercel.json.
 
+# ───── cached assets (everything under /assets served long-lived) ─────
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+  Access-Control-Allow-Origin: *
 
+# ───── PDF reports: still long-cached, but with explicit Content-Type and
+# ───── Content-Disposition inline so Google indexes them like web pages ─
+/assets/papers/*.pdf
+  Content-Type: application/pdf
+  Content-Disposition: inline
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: all, noarchive
+  Access-Control-Allow-Origin: *
+
+# ───── HTML pages: always revalidate (so edits reach users fast) ─────
 /*.html
   Cache-Control: no-store, no-cache, must-revalidate
+  Content-Language: en-GB
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
+# ───── The 2026 report landing pages get extra signals so Google treats
+# ───── them like article pages even though they're a landing + email gate
+/report-industry
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+/report-e-mobility
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+/report-energy-water
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+/report-agriculture
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+/report-ai-digital
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+/report-finance
+  X-Robots-Tag: all, max-image-preview:large, max-snippet:-1
+  Content-Language: en-GB
+
+# ───── XML files (sitemaps, feeds, opensearch) ─────
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600
+/sitemap-index.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/sitemap-articles.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/sitemap-reports.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/sitemap-case-studies.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/sitemap-images.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/opensearch.xml
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+  Cache-Control: public, max-age=86400
+/feed.xml
+  Content-Type: application/rss+xml; charset=utf-8
+  Cache-Control: public, max-age=3600
+/feed.json
+  Content-Type: application/feed+json; charset=utf-8
+  Cache-Control: public, max-age=3600
 
+# ───── plain-text well-knowns ─────
 /robots.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600
+/humans.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
+/.well-known/dnt-policy.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400
 
+# ───── site-wide security + SEO headers ─────
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-XSS-Protection: 0
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-site
+  X-UA-Compatible: IE=edge
+  Link: </assets/theme.css>; rel=preload; as=style
+  Link: </feed.xml>; rel=alternate; type="application/rss+xml"; title="Transitions Lab"
+  Link: </sitemap-index.xml>; rel=sitemap
+  Link: </opensearch.xml>; rel=search; type="application/opensearchdescription+xml"; title="Transitions Lab search"
+  Vary: Accept-Encoding, Accept-Language

@@ -1739,6 +1739,11 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
         if iso_date:
             page["datePublished"] = iso_date
             page["dateModified"] = iso_date
+        # Speakable schema → Google Assistant / voice reading of the intro.
+        page["speakable"] = {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [".article-standfirst", "h1", ".article-meta"],
+        }
     elif slug.startswith("case-"):
         page = {
             "@context": "https://schema.org",
@@ -1779,6 +1784,189 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
             "isPartOf": {"@id": f"{SITE_URL}/#website"},
             "publisher": org_ref,
             "about": {"@type":"Thing","name":"Transitions Lab case studies"},
+        }
+    elif slug == "join":
+        # Each active role becomes a JobPosting with employmentType VOLUNTEER.
+        # Google picks these up for the Jobs experience and for Google
+        # for Nonprofits discovery.
+        roles = [
+            ("Communications lead",                    "communications",                      "#B4552F",
+             "Own how the Lab shows up in writing: newsletters, LinkedIn, the report series, partner updates."),
+            ("Programme Manager · pick your two programmes", "program-manager",                 "#1D473A",
+             "Run the research for two of the eight 2027 programmes. Shape the research agenda, line up field partners."),
+            ("Volunteer",                              "volunteer",                           "#4A1F58",
+             "Open hours, open scope. Walk field sites, help at workshops, translate, transcribe."),
+            ("Outreach",                               "outreach",                            "#255E6B",
+             "Help the Lab reach the places and partners that most need the evidence."),
+            ("Data analysis",                          "data-analysis",                       "#C99531",
+             "Clean, model, chart. Python, pandas, geopandas. Work with messy field data."),
+            ("Verification",                           "verification",                        "#1D473A",
+             "Walk a claim back to its source. Help us stand behind every number in a report."),
+            ("Editor",                                 "editor",                              "#B4552F",
+             "Make our writing clearer. Edit insight pieces, case studies, the 2026 reports."),
+            ("Publishing",                             "publisher",                           "#4A1F58",
+             "Package the research for the web, LinkedIn, newsletters, the admin system."),
+        ]
+        postings = []
+        for role_title, role_slug, _colour, role_desc in roles:
+            postings.append({
+                "@type": "JobPosting",
+                "title": role_title,
+                "description": role_desc,
+                "datePosted": "2026-12-22",
+                "validThrough": "2027-06-30T23:59:00+01:00",
+                "employmentType": "VOLUNTEER",
+                "jobLocationType": "TELECOMMUTE",
+                "applicantLocationRequirements": {"@type":"Country","name":"Worldwide"},
+                "hiringOrganization": {"@id": f"{SITE_URL}/#org", "name":"Transitions Lab"},
+                "url": f"{SITE_URL}/join#{role_slug}",
+                "directApply": True,
+                "identifier": {"@type":"PropertyValue","name":"Transitions Lab role","value": role_slug},
+                "baseSalary": {"@type":"MonetaryAmount","currency":"EUR",
+                               "value":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitText":"YEAR"}},
+                "workHours": "4 to 8 hours per week",
+            })
+        page = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+        }
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Open volunteer roles at Transitions Lab",
+            "numberOfItems": len(postings),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i+1, "item": p}
+                for i, p in enumerate(postings)
+            ],
+        })
+    elif slug == "about":
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "mainEntity": {"@id": f"{SITE_URL}/#org"},
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+        })
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type":"Question","name":"What does Transitions Lab do?",
+                 "acceptedAnswer":{"@type":"Answer","text":"Independent research on how technology meets real people. Field studies, impact measurement, evidence reports, work with funders and consortia across energy, water, mobility, agriculture, AI, industry and finance."}},
+                {"@type":"Question","name":"Where is Transitions Lab based?",
+                 "acceptedAnswer":{"@type":"Answer","text":"Delft, The Netherlands. The research is global. Fieldwork sites include East Africa, South-East Asia, Latin America and across Europe."}},
+                {"@type":"Question","name":"Does Transitions Lab publish openly?",
+                 "acceptedAnswer":{"@type":"Answer","text":"Yes. The 2026 Report Series and every insight piece on the site are open access under Creative Commons CC BY 4.0. You can read, share and build on them with attribution."}},
+                {"@type":"Question","name":"How can I work with Transitions Lab?",
+                 "acceptedAnswer":{"@type":"Answer","text":"Commissioned research: start a study by writing to the Lab. Open roles: see the /join page for the 2027 volunteer call. Partnerships: the team is active across European Commission projects, academic consortia and field partners."}},
+            ],
+        })
+        page = {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+        }
+    elif slug == "contact":
+        page = {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+            "mainEntity": {"@id": f"{SITE_URL}/#org"},
+        }
+    elif slug == "what-we-do":
+        services = [
+            ("Field research", "/field-research",
+             "Site visits, interviews, observation. Primary evidence from where the technology actually meets its users."),
+            ("Impact measurement", "/impact-measurement",
+             "Baseline, midline, endline. Attribution-aware measurement for commissioned projects and consortia."),
+            ("Entering a new context", "/entering-a-new-context",
+             "Rapid context assessment for a country, market or region before a programme is designed."),
+            ("Measuring change", "/measuring-change",
+             "Monitoring and evaluation of complex change across energy, mobility, water, agriculture, industry, AI and finance."),
+            ("Reporting to funders", "/reporting-to-funders",
+             "Evidence-first reports for European Commission, foundation and development-bank partners."),
+        ]
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Services offered by Transitions Lab",
+            "itemListElement": [
+                {"@type":"ListItem","position":i+1,
+                 "item":{"@type":"Service","name":s_name,"url": f"{SITE_URL}{s_url}",
+                         "description": s_desc, "provider": org_ref, "areaServed":"Worldwide",
+                         "serviceType":"Research & evaluation"}}
+                for i, (s_name, s_url, s_desc) in enumerate(services)
+            ],
+        })
+        page = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+        }
+    elif slug == "how-it-works":
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "HowTo",
+            "name": "How Transitions Lab works with a client",
+            "description": "From a short brief to a published study, in six concrete steps.",
+            "totalTime": "P12W",
+            "step": [
+                {"@type":"HowToStep","position":1,"name":"Brief","text":"Tell the Lab what decision you are facing."},
+                {"@type":"HowToStep","position":2,"name":"Shape","text":"The Lab writes a short study design and timeline."},
+                {"@type":"HowToStep","position":3,"name":"Agree","text":"You sign off on scope, budget and the evidence the study will produce."},
+                {"@type":"HowToStep","position":4,"name":"Field","text":"The Lab runs the fieldwork, the interviews and the data analysis."},
+                {"@type":"HowToStep","position":5,"name":"Review","text":"Draft findings are checked with you and the partners who gave evidence."},
+                {"@type":"HowToStep","position":6,"name":"Publish","text":"The study ships. Confidential sections stay private; open sections publish under CC BY 4.0."},
+            ],
+        })
+        page = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+        }
+    elif slug in ("brw", "readiness-levels"):
+        page = {
+            "@context": "https://schema.org",
+            "@type": ["WebPage", "TechArticle"],
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+            "proficiencyLevel":"Expert",
+            "dependencies":"Research methodology",
+            "about": {"@type":"Thing","name":"Transitions research methodology"},
         }
     elif slug == "reports":
         # Reports hub: CollectionPage + CreativeWorkSeries tying the six
@@ -1821,6 +2009,70 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
             "license": "https://creativecommons.org/licenses/by/4.0/",
             "isAccessibleForFree": True,
             "hasPart": series_parts,
+        })
+        # Dataset schema so Google Dataset Search (datasetsearch.research.google.com)
+        # discovers the 2026 figures and data as a single named dataset.
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "Dataset",
+            "@id": f"{SITE_URL}/#dataset-2026",
+            "name": "Transitions Lab 2026 Report Series · Data and Figures",
+            "alternateName": "Transitions Lab 2026 Data",
+            "description": "Every figure in the six 2026 reports: manufacturing value added, R&D spend, FDI, battery-swap density, clean cooking, energy & water access, soil-carbon verification costs, digital access, mobile-money account ownership, non-performing loans and private credit. Sourced to World Bank, IEA, IRENA, FAO, WHO, ITU and Global Findex.",
+            "url": f"{SITE_URL}/reports",
+            "sameAs": f"{SITE_URL}/reports",
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": True,
+            "keywords": [
+                "transitions research", "energy transition", "water and sanitation",
+                "e-mobility", "agriculture", "ecosystems", "artificial intelligence",
+                "digital inclusion", "industrial policy", "critical raw materials",
+                "financial inclusion", "mobile money", "field evidence",
+                "Africa", "Asia", "Europe", "Latin America",
+            ],
+            "temporalCoverage": "2024/2026",
+            "spatialCoverage": [
+                {"@type":"Place","name":"Worldwide"},
+                {"@type":"Place","name":"Africa"},
+                {"@type":"Place","name":"Asia"},
+                {"@type":"Place","name":"Europe"},
+            ],
+            "creator": org_ref,
+            "publisher": org_ref,
+            "distribution": [
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-01-industry.pdf",     "encodingFormat":"application/pdf","name":"Report 01 · Industry & Materials"},
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-02-e-mobility.pdf",   "encodingFormat":"application/pdf","name":"Report 02 · E-Mobility & Transport"},
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-03-energy-water.pdf", "encodingFormat":"application/pdf","name":"Report 03 · Energy & Water Systems"},
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-04-agriculture.pdf",  "encodingFormat":"application/pdf","name":"Report 04 · Agriculture & Ecosystems"},
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-05-ai-digital.pdf",   "encodingFormat":"application/pdf","name":"Report 05 · AI & Digital Systems"},
+                {"@type":"DataDownload","contentUrl": f"{SITE_URL}/assets/papers/transitions-lab-2026-report-06-finance.pdf",      "encodingFormat":"application/pdf","name":"Report 06 · Financial Inclusion"},
+            ],
+            "citation": "Transitions Lab (2026). 2026 Report Series. Delft, The Netherlands. Open access, CC BY 4.0.",
+            "datePublished":"2026-12-01",
+            "dateModified":"2026-12-22",
+            "inLanguage":"en-GB",
+            "variableMeasured": [
+                "Manufacturing value added",
+                "R&D spend as share of GDP",
+                "Foreign direct investment",
+                "Battery-swap station density",
+                "Clean cooking access",
+                "Mini-grid credit per capita",
+                "Wind + solar generation share",
+                "Soil-carbon verification cost",
+                "Internet usage share",
+                "Account ownership share",
+                "Non-performing loan ratios",
+                "Private credit to GDP",
+            ],
+        })
+        # Add a ReadAction on the WebSite so the "Read" verb is discoverable
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "ReadAction",
+            "target": [f"{SITE_URL}/reports"],
+            "object": {"@id": f"{SITE_URL}/#report-series-2026"},
+            "agent": {"@type":"Audience","audienceType":"researchers, funders, operators, journalists, policymakers"},
         })
         page = {
             "@context": "https://schema.org",
@@ -1949,7 +2201,20 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <link rel="alternate" hreflang="x-default" href="{canonical}">
 <link rel="alternate" type="application/rss+xml" title="Transitions Lab" href="{SITE_URL}/feed.xml">
 <link rel="alternate" type="application/atom+xml" title="Transitions Lab" href="{SITE_URL}/feed.xml">
-<!-- Preconnect to the font CDN so first paint is faster (Core Web Vitals / SEO) -->
+<link rel="alternate" type="application/feed+json" title="Transitions Lab (JSON Feed)" href="{SITE_URL}/feed.json">
+<link rel="search" type="application/opensearchdescription+xml" title="Transitions Lab" href="{SITE_URL}/opensearch.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="{SITE_URL}/sitemap-index.xml">
+<!-- IndieWeb webmention + me-links so other sites that interact with ours get picked up -->
+<link rel="webmention" href="https://webmention.io/transitionslab.org/webmention">
+<link rel="pingback" href="https://webmention.io/transitionslab.org/xmlrpc">
+<link rel="me" href="https://www.linkedin.com/company/transitions-lab-org/">
+<link rel="me" href="https://github.com/marcelkempers96/transitions-lab">
+<link rel="me" href="mailto:marcel@transitionslab.org">
+<link rel="author" href="/about">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<!-- Preconnect + DNS-prefetch to the font CDN so first paint is faster (Core Web Vitals / SEO) -->
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
+<link rel="dns-prefetch" href="https://fonts.gstatic.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
@@ -1972,11 +2237,23 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="{htmllib.escape(full_title, quote=True)}">
 <meta property="og:locale" content="en_GB">
+<meta property="og:image:secure_url" content="{og_image}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@transitionslab">
+<meta name="twitter:creator" content="@transitionslab">
 <meta name="twitter:title" content="{htmllib.escape(full_title, quote=True)}">
 <meta name="twitter:description" content="{htmllib.escape(description, quote=True)}">
 <meta name="twitter:image" content="{og_image}">
 <meta name="twitter:image:alt" content="{htmllib.escape(full_title, quote=True)}">
+<meta name="twitter:domain" content="transitionslab.org">
+<meta name="twitter:url" content="{canonical}">
+<meta property="fb:pages" content="">
+<meta property="fb:app_id" content="">
+<meta property="og:see_also" content="{SITE_URL}/reports">
+<meta property="og:see_also" content="{SITE_URL}/articles">
+<meta name="pinterest-rich-pin" content="true">
+<meta name="pinterest:description" content="{htmllib.escape(description, quote=True)}">
+<meta name="pinterest:url" content="{canonical}">
 {FONT_LINKS}
 <link rel="stylesheet" href="/assets/theme.css?v={ASSET_CSS_V}">
 {_page_jsonld(slug, title, description, canonical)}
@@ -3422,7 +3699,71 @@ def build_security_txt() -> str:
         f"Expires: {exp}T23:59:59Z\n"
         f"Preferred-Languages: en, nl\n"
         f"Canonical: {SITE_URL}/.well-known/security.txt\n"
+        f"Policy: {SITE_URL}/privacy\n"
+        f"Acknowledgments: {SITE_URL}/about\n"
+        f"Hiring: {SITE_URL}/join\n"
     )
+
+
+def build_json_feed(all_slugs: list[str]) -> str:
+    """JSON Feed (jsonfeed.org v1.1) — a modern alternative to RSS that
+    many readers and aggregators (Feedly, Inoreader, NetNewsWire,
+    Tiny Tiny RSS) prefer. Discovered via <link rel="alternate" type="application/feed+json">
+    which is injected in the head block alongside the RSS link."""
+    items = []
+    for slug in all_slugs:
+        if not (slug.startswith("insight-") or slug.startswith("case-")):
+            continue
+        if slug in HIDDEN_SLUGS:
+            continue
+        m = META.get(slug) or {}
+        title = m.get("title", slug)
+        desc  = m.get("description", "")
+        url   = f"{SITE_URL}/{slug}"
+        iso   = None
+        try:
+            md = _read_md(slug)
+            iso, _, _ = extract_pub_date(md)
+        except Exception:
+            pass
+        item = {
+            "id": url,
+            "url": url,
+            "title": title,
+            "summary": desc,
+            "content_text": desc,
+            "image": f"{SITE_URL}/assets/og/{slug}.png",
+            "authors": [{"name": "Transitions Lab", "url": SITE_URL + "/about"}],
+            "language": "en-GB",
+        }
+        if iso:
+            item["date_published"] = iso + "T00:00:00Z"
+        items.append(item)
+    feed = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": "Transitions Lab",
+        "home_page_url": SITE_URL + "/",
+        "feed_url": SITE_URL + "/feed.json",
+        "description": "Independent research on how technology meets real people. Articles, case studies and reports.",
+        "icon": SITE_URL + "/assets/icon-512.png",
+        "favicon": SITE_URL + "/assets/favicon.ico",
+        "language": "en-GB",
+        "authors": [{"name": "Transitions Lab", "url": SITE_URL + "/about"}],
+        "items": items,
+    }
+    return json.dumps(feed, separators=(",", ":"), ensure_ascii=False)
+
+
+def build_h_feed_json() -> str:
+    """Microformats2 h-feed JSON representation (IndieWeb discovery)."""
+    return json.dumps({
+        "type": ["h-feed"],
+        "properties": {
+            "name": ["Transitions Lab"],
+            "url":  [SITE_URL + "/articles"],
+            "author": [{"type":["h-card"],"properties":{"name":["Transitions Lab"],"url":[SITE_URL + "/"]}}],
+        }
+    }, separators=(",", ":"))
 
 
 # ────────────────────────────────────────────────────────────────────────────
@@ -3606,7 +3947,8 @@ def main() -> None:
     #     Slugs from META keep order; filter is inside each builder.
     all_slugs = list(META.keys())
     (ROOT / "feed.xml").write_text(build_rss_feed(all_slugs), encoding="utf-8")
-    print("[feed]  feed.xml")
+    (ROOT / "feed.json").write_text(build_json_feed(all_slugs), encoding="utf-8")
+    print("[feed]  feed.xml + feed.json")
     (ROOT / "llms.txt").write_text(build_llms_txt(all_slugs), encoding="utf-8")
     print("[llms]  llms.txt")
     (ROOT / "humans.txt").write_text(build_humans_txt(), encoding="utf-8")
