@@ -1,0 +1,18 @@
+# humanstxt.org
+
+/* TEAM */
+Transitions Lab · a small independent research team.
+Site: https://transitionslab.org
+Contact: marcel@transitionslab.org
+Location: Delft, The Netherlands
+
+/* THANKS */
+Every operator, interviewee, partner organisation and funder who gave
+the 2026 Report Series its evidence.
+
+/* SITE */
+Standards: HTML5, CSS3, progressive enhancement, open web.
+Components: Static site generator (Python), Cloudflare Pages.
+Licence: CC BY 4.0 for content. All code open at
+https://github.com/marcelkempers96/transitions-lab
+Last update: 2026-12-25

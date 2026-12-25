@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XRD xmlns="http://docs.oasis-open.org/ns/xri/xrd-1.0">
+  <Subject>https://transitionslab.org</Subject>
+  <Link rel="lrdd" type="application/xrd+xml" template="https://transitionslab.org/.well-known/webfinger?resource={uri}"/>
+  <Link rel="http://webfinger.net/rel/profile-page" href="https://transitionslab.org/about"/>
+  <Link rel="author" href="https://transitionslab.org/about"/>
+  <Link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/>
+  <Link rel="alternate" type="application/rss+xml" href="https://transitionslab.org/feed.xml"/>
+  <Link rel="alternate" type="application/feed+json" href="https://transitionslab.org/feed.json"/>
+  <Link rel="search" type="application/opensearchdescription+xml" href="https://transitionslab.org/opensearch.xml"/>
+  <Link rel="sitemap" type="application/xml" href="https://transitionslab.org/sitemap-index.xml"/>
+</XRD>
