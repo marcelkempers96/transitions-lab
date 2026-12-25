@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: >-
+  If you use the Transitions Lab 2026 Report Series in your work, please cite
+  it using the metadata below. Every figure and dataset in the series is
+  released under Creative Commons CC BY 4.0.
+title: Transitions Lab 2026 Report Series
+abstract: >-
+  Six open-access research reports on how technology meets real people in
+  2026, covering Industry & Materials, E-Mobility & Transport, Energy &
+  Water Systems, Agriculture & Ecosystems, AI & Digital Systems, and
+  Financial Inclusion. Every figure is sourced to the underlying dataset
+  from the World Bank, IEA, IRENA, FAO, WHO, ITU, Global Findex and
+  operator-level primary evidence.
+authors:
+  - name: Transitions Lab
+    affiliation: Transitions Lab B.V., Delft, The Netherlands
+    website: "https://transitionslab.org"
+    email: marcel@transitionslab.org
+repository-code: "https://github.com/marcelkempers96/transitions-lab"
+url: "https://transitionslab.org"
+type: software
+license: CC-BY-4.0
+version: "2026.12.0"
+date-released: "2026-12-22"
+keywords:
+  - transitions research
+  - open access
+  - industrial policy
+  - e-mobility
+  - energy transition
+  - water and sanitation
+  - agriculture
+  - artificial intelligence
+  - financial inclusion
+  - field evidence
+  - Africa
+  - Asia
+  - Europe
+  - CC BY 4.0
+identifiers:
+  - type: url
+    value: "https://transitionslab.org/reports"
+    description: 2026 Report Series landing page
+  - type: url
+    value: "https://transitionslab.org/report-industry"
+    description: Report 01 · Industry & Materials Transitions
+  - type: url
+    value: "https://transitionslab.org/report-e-mobility"
+    description: Report 02 · E-Mobility and Transport Transitions
+  - type: url
+    value: "https://transitionslab.org/report-energy-water"
+    description: Report 03 · Energy and Water Transitions
+  - type: url
+    value: "https://transitionslab.org/report-agriculture"
+    description: Report 04 · Agriculture and Ecosystems Transitions
+  - type: url
+    value: "https://transitionslab.org/report-ai-digital"
+    description: Report 05 · AI and Digital Transitions
+  - type: url
+    value: "https://transitionslab.org/report-finance"
+    description: Report 06 · Finance Transitions
+preferred-citation:
+  type: report
+  title: Transitions Lab 2026 Report Series
+  authors:
+    - name: Transitions Lab
+      affiliation: Transitions Lab B.V., Delft, The Netherlands
+  year: 2026
+  month: 12
+  publisher:
+    name: Transitions Lab B.V.
+    city: Delft
+    country: NL
+  url: "https://transitionslab.org/reports"
+  license: CC-BY-4.0
+  abstract: >-
+    The year's scoreboard across six programmes.

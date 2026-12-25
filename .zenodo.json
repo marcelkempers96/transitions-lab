@@ -1,0 +1,42 @@
+{
+  "title": "Transitions Lab 2026 Report Series",
+  "description": "Six open-access research reports on how technology meets real people in 2026, covering Industry & Materials, E-Mobility & Transport, Energy & Water Systems, Agriculture & Ecosystems, AI & Digital Systems, and Financial Inclusion. Every figure sourced from the underlying dataset. Released by Transitions Lab B.V., Delft, The Netherlands.",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "creators": [
+    {"name": "Transitions Lab", "affiliation": "Transitions Lab B.V., Delft, The Netherlands"}
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "transitions research",
+    "open access",
+    "industrial policy",
+    "e-mobility",
+    "energy transition",
+    "water and sanitation",
+    "agriculture",
+    "artificial intelligence",
+    "financial inclusion",
+    "field evidence",
+    "Africa",
+    "Asia",
+    "Europe"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://transitionslab.org",            "relation": "isDerivedFrom",    "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/reports",    "relation": "isPartOf",         "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-industry",     "relation": "hasPart", "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-e-mobility",   "relation": "hasPart", "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-energy-water", "relation": "hasPart", "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-agriculture",  "relation": "hasPart", "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-ai-digital",   "relation": "hasPart", "resource_type": "publication"},
+    {"identifier": "https://transitionslab.org/report-finance",      "relation": "hasPart", "resource_type": "publication"}
+  ],
+  "communities": [{"identifier": "open-access"}],
+  "language": "eng",
+  "subjects": [
+    {"term":"Transitions research","identifier":"https://transitionslab.org"},
+    {"term":"Open-access report series","identifier":"https://transitionslab.org/reports"}
+  ]
+}
