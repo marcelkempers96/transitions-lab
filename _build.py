@@ -1706,6 +1706,12 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
         ],
     }
     # Page-type schema
+    org_ref = {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"}
+    publisher_full = {
+        "@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab",
+        "logo":{"@type":"ImageObject","url":f"{SITE_URL}/assets/logo-dark.png"},
+    }
+    extra_payloads: list[dict] = []
     if slug.startswith("insight-"):
         iso_date = None
         try:
@@ -1715,16 +1721,20 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
             pass
         page = {
             "@context": "https://schema.org",
-            "@type": "Article",
+            "@type": ["Article", "NewsArticle", "BlogPosting"],
             "headline": title,
             "description": description,
             "url": canonical,
             "mainEntityOfPage": canonical,
             "inLanguage": "en-GB",
-            "author": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
-            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab","logo":{"@type":"ImageObject","url":f"{SITE_URL}/assets/logo-dark.png"}},
+            "author": org_ref,
+            "publisher": publisher_full,
             "image": f"{SITE_URL}/assets/og/{slug}.png",
             "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "copyrightHolder": org_ref,
+            "copyrightYear": 2026,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": True,
         }
         if iso_date:
             page["datePublished"] = iso_date
@@ -1732,14 +1742,102 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
     elif slug.startswith("case-"):
         page = {
             "@context": "https://schema.org",
-            "@type": "Report",
+            "@type": ["Report", "CreativeWork"],
             "name": title,
             "description": description,
             "url": canonical,
             "inLanguage": "en-GB",
-            "author": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
-            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+            "author": org_ref,
+            "publisher": org_ref,
             "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "copyrightHolder": org_ref,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": True,
+        }
+    elif slug == "articles":
+        # ItemList/CollectionPage so Google can treat /articles as a hub
+        # and surface individual insight URLs as sitelinks from it.
+        page = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+            "about": {"@type":"Thing","name":"Transitions research insights"},
+        }
+    elif slug == "case-studies":
+        page = {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+            "about": {"@type":"Thing","name":"Transitions Lab case studies"},
+        }
+    elif slug == "reports":
+        # Reports hub: CollectionPage + CreativeWorkSeries tying the six
+        # 2026 reports together. Each Report page carries its own Book /
+        # Report schema; the series here binds them so Google can show
+        # the set together in search.
+        series_parts = []
+        for no, rslug, rtitle in [
+            ("01","report-industry",     "Industry & Materials Transitions · 2026 Report"),
+            ("02","report-e-mobility",   "E-Mobility and Transport Transitions · 2026 Report"),
+            ("03","report-energy-water", "Energy and Water Transitions · 2026 Report"),
+            ("04","report-agriculture",  "Agriculture and Ecosystems Transitions · 2026 Report"),
+            ("05","report-ai-digital",   "AI and Digital Transitions · 2026 Report"),
+            ("06","report-finance",      "Finance Transitions · 2026 Report"),
+        ]:
+            series_parts.append({
+                "@type": ["Report","Book"],
+                "name": rtitle,
+                "url": f"{SITE_URL}/{rslug}",
+                "position": int(no),
+                "isPartOf": {"@id": f"{SITE_URL}/#report-series-2026"},
+                "publisher": org_ref,
+                "author": org_ref,
+                "inLanguage": "en-GB",
+                "license": "https://creativecommons.org/licenses/by/4.0/",
+                "isAccessibleForFree": True,
+            })
+        extra_payloads.append({
+            "@context": "https://schema.org",
+            "@type": "CreativeWorkSeries",
+            "@id": f"{SITE_URL}/#report-series-2026",
+            "name": "Transitions Lab 2026 Report Series",
+            "alternateName": "2026 Reports",
+            "description": "Six open-access research reports across Industry & Materials, E-Mobility & Transport, Energy & Water, Agriculture & Ecosystems, AI & Digital, and Finance.",
+            "url": f"{SITE_URL}/reports",
+            "inLanguage": "en-GB",
+            "numberOfItems": 6,
+            "publisher": org_ref,
+            "author": org_ref,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": True,
+            "hasPart": series_parts,
+        })
+        page = {
+            "@context": "https://schema.org",
+            "@type": ["CollectionPage","ItemList"],
+            "name": title,
+            "description": description,
+            "url": canonical,
+            "inLanguage": "en-GB",
+            "isPartOf": {"@id": f"{SITE_URL}/#website"},
+            "publisher": org_ref,
+            "mainEntity": {"@id": f"{SITE_URL}/#report-series-2026"},
+            "numberOfItems": 6,
+            "itemListElement": [
+                {"@type":"ListItem","position": p["position"],
+                 "url": p["url"], "name": p["name"]}
+                for p in series_parts
+            ],
         }
     else:
         page = {
@@ -1750,12 +1848,15 @@ def _page_jsonld(slug: str, title: str, description: str, canonical: str) -> str
             "url": canonical,
             "inLanguage": "en-GB",
             "isPartOf": {"@id": f"{SITE_URL}/#website"},
-            "publisher": {"@type":"Organization","@id":f"{SITE_URL}/#org","name":"Transitions Lab"},
+            "publisher": org_ref,
         }
-    return (
+    out = (
         '<script type="application/ld+json">' + json.dumps(breadcrumb, separators=(',',':')) + '</script>'
         '<script type="application/ld+json">' + json.dumps(page,       separators=(',',':')) + '</script>'
     )
+    for extra in extra_payloads:
+        out += '<script type="application/ld+json">' + json.dumps(extra, separators=(',',':')) + '</script>'
+    return out
 
 
 def _article_og_tags(slug: str, body: str) -> str:
@@ -1814,15 +1915,43 @@ def page_shell(*, slug: str, title: str, description: str, body: str,
 <title>{htmllib.escape(full_title)}</title>
 <meta name="description" content="{htmllib.escape(description, quote=True)}">
 <meta name="author" content="Transitions Lab">
+<meta name="publisher" content="Transitions Lab B.V., Delft, The Netherlands">
+<meta name="copyright" content="© Transitions Lab B.V. · CC BY 4.0 where marked">
+<meta name="rating" content="general">
 <meta name="robots" content="{robots}">
 <meta name="googlebot" content="{robots}, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="bingbot" content="{robots}, max-snippet:-1, max-image-preview:large">
 <meta name="google-site-verification" content="REPLACE_WITH_GSC_TOKEN">
 <meta name="theme-color" content="#F5EDDD">
+<meta name="format-detection" content="telephone=no, email=no, address=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- Dublin Core (used by academic indexers, library discovery, Zotero, Mendeley) -->
+<meta name="DC.title" content="{htmllib.escape(full_title, quote=True)}">
+<meta name="DC.creator" content="Transitions Lab">
+<meta name="DC.publisher" content="Transitions Lab B.V.">
+<meta name="DC.language" scheme="ISO639-1" content="en">
+<meta name="DC.rights" content="© Transitions Lab · CC BY 4.0 where marked">
+<meta name="DC.type" content="Text">
+<meta name="DC.format" content="text/html">
+<meta name="DC.identifier" scheme="URI" content="{canonical}">
+<!-- Geo tags for local search and Google Business discovery -->
+<meta name="geo.region" content="NL-ZH">
+<meta name="geo.placename" content="Delft">
+<meta name="geo.position" content="52.0116;4.3571">
+<meta name="ICBM" content="52.0116, 4.3571">
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 {FLASH_INIT}
 <link rel="canonical" href="{canonical}">
+<!-- Explicit hreflang self-link + x-default so Google treats this as the single canonical language variant -->
+<link rel="alternate" hreflang="en-gb" href="{canonical}">
+<link rel="alternate" hreflang="en" href="{canonical}">
+<link rel="alternate" hreflang="x-default" href="{canonical}">
 <link rel="alternate" type="application/rss+xml" title="Transitions Lab" href="{SITE_URL}/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="Transitions Lab" href="{SITE_URL}/feed.xml">
+<!-- Preconnect to the font CDN so first paint is faster (Core Web Vitals / SEO) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -2919,13 +3048,19 @@ def build_home() -> str:
         '"@id":"' + SITE_URL + '/#org",'
         '"name":"Transitions Lab",'
         '"legalName":"Transitions Lab B.V.",'
+        '"alternateName":"transitionslab.org",'
         '"url":"' + SITE_URL + '/",'
-        '"logo":"' + SITE_URL + '/assets/logo-dark.png",'
-        '"foundingLocation":"Delft, The Netherlands",'
+        '"logo":{"@type":"ImageObject","@id":"' + SITE_URL + '/#logo","url":"' + SITE_URL + '/assets/logo-dark.png","contentUrl":"' + SITE_URL + '/assets/logo-dark.png","width":1024,"height":1024,"caption":"Transitions Lab"},'
+        '"image":{"@id":"' + SITE_URL + '/#logo"},'
+        '"foundingDate":"2024",'
+        '"foundingLocation":{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Delft","addressCountry":"NL"}},'
         '"vatID":"","taxID":"42170233",'
-        '"identifier":{"@type":"PropertyValue","propertyID":"KVK","value":"42170233"},'
-        '"address":{"@type":"PostalAddress","streetAddress":"Stieltjesweg 302 A","postalCode":"2628 CK","addressLocality":"Delft","addressCountry":"NL"},'
-        '"sameAs":["https://www.linkedin.com/company/transitions-lab-org/"]'
+        '"identifier":[{"@type":"PropertyValue","propertyID":"KVK","value":"42170233"}],'
+        '"address":{"@type":"PostalAddress","streetAddress":"Stieltjesweg 302 A","postalCode":"2628 CK","addressLocality":"Delft","addressRegion":"Zuid-Holland","addressCountry":"NL"},'
+        '"areaServed":["Africa","Asia","Europe","Latin America","Worldwide"],'
+        '"knowsAbout":["energy transition","water and sanitation","e-mobility","agriculture and ecosystems","industrial policy","financial inclusion","artificial intelligence","healthcare transitions","field research","impact measurement","monitoring and evaluation"],'
+        '"contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"marcel@transitionslab.org","areaServed":"Worldwide","availableLanguage":["en","nl"]}],'
+        '"sameAs":["https://www.linkedin.com/company/transitions-lab-org/","https://github.com/marcelkempers96/transitions-lab"]'
         '}'
         ']'
         '}'
@@ -2983,12 +3118,145 @@ def build_404() -> str:
 # Sitemap
 # ────────────────────────────────────────────────────────────────────────────
 
+def _path_lastmod(path: str) -> str:
+    """Return a UTC ISO date for the HTML file backing a site path,
+    falling back to today's date if the file is missing or unreadable."""
+    import datetime as _dt
+    fname = (path.strip("/") or "index") + ".html"
+    f = ROOT / fname
+    try:
+        mtime = f.stat().st_mtime
+        return _dt.datetime.utcfromtimestamp(mtime).strftime("%Y-%m-%d")
+    except Exception:
+        return _dt.datetime.utcnow().strftime("%Y-%m-%d")
+
+
+def _sitemap_url(path: str, changefreq: str = "monthly", priority: float | None = None,
+                  images: list[tuple[str, str]] | None = None) -> str:
+    """One <url> entry. If `images` is a list of (loc, title) tuples, emit the
+    image: namespace so Google Image Search can tie each hero image to the page."""
+    prio = SITEMAP_PRIORITY.get(path, 0.7) if priority is None else priority
+    lastmod = _path_lastmod(path)
+    entry = [f"  <url>"]
+    entry.append(f"<loc>{SITE_URL}{path}</loc>")
+    entry.append(f"<lastmod>{lastmod}</lastmod>")
+    entry.append(f"<changefreq>{changefreq}</changefreq>")
+    entry.append(f"<priority>{prio}</priority>")
+    for img_loc, img_title in (images or []):
+        entry.append(
+            "<image:image>"
+            f"<image:loc>{img_loc}</image:loc>"
+            f"<image:title>{htmllib.escape(img_title, quote=True)}</image:title>"
+            "</image:image>"
+        )
+    entry.append("</url>")
+    return "".join(entry)
+
+
 def build_sitemap(paths: list[str]) -> str:
+    # Main sitemap: every indexable page, with lastmod, changefreq, priority
+    # and (where the page is a report cover) an inline image entry so Google
+    # Image Search picks up each report cover alongside the page.
+    report_covers = {
+        "/report-industry":     ("01-industry",     "Industry & Materials Transitions · 2026 Report"),
+        "/report-e-mobility":   ("02-e-mobility",   "E-Mobility and Transport Transitions · 2026 Report"),
+        "/report-energy-water": ("03-energy-water", "Energy and Water Transitions · 2026 Report"),
+        "/report-agriculture":  ("04-agriculture",  "Agriculture and Ecosystems Transitions · 2026 Report"),
+        "/report-ai-digital":   ("05-ai-digital",   "AI and Digital Transitions · 2026 Report"),
+        "/report-finance":      ("06-finance",      "Finance Transitions · 2026 Report"),
+    }
     urls = []
     for p in paths:
-        prio = SITEMAP_PRIORITY.get(p, 0.7)
-        urls.append(f"  <url><loc>{SITE_URL}{p}</loc><changefreq>monthly</changefreq><priority>{prio}</priority></url>")
-    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n"
+        images = None
+        if p in report_covers:
+            slug, title = report_covers[p]
+            images = [(f"{SITE_URL}/assets/papers/previews/transitions-lab-2026-report-{slug}.png", title)]
+        urls.append(_sitemap_url(p, images=images))
+    xmlns = (
+        'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemaps/image/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemaps/news/0.9"'
+    )
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset ' + xmlns + '>\n' + "\n".join(urls) + "\n</urlset>\n"
+
+
+def build_sitemap_index() -> str:
+    """Sitemap index pointing at the main sitemap, the news/articles sitemap
+    and the image sitemap. Search Console reports each sub-sitemap
+    separately so individual sections show up in index coverage.
+    """
+    import datetime as _dt
+    today = _dt.datetime.utcnow().strftime("%Y-%m-%d")
+    entries = []
+    for name in ("sitemap.xml", "sitemap-articles.xml", "sitemap-reports.xml",
+                 "sitemap-case-studies.xml", "sitemap-images.xml"):
+        entries.append(
+            f"  <sitemap><loc>{SITE_URL}/{name}</loc><lastmod>{today}</lastmod></sitemap>"
+        )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(entries) + "\n</sitemapindex>\n"
+    )
+
+
+def build_section_sitemap(paths: list[str], prefix: str) -> str:
+    """Emit a section-scoped sitemap (e.g. only /insight-*, only /report-*)."""
+    xmlns = (
+        'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemaps/image/0.9"'
+    )
+    urls = [_sitemap_url(p) for p in paths if p.startswith(prefix)]
+    if not urls:
+        urls = [_sitemap_url("/")]  # avoid an empty file 404
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset ' + xmlns + '>\n' + "\n".join(urls) + "\n</urlset>\n"
+
+
+def build_image_sitemap() -> str:
+    """Dedicated image sitemap: every report cover, every hero image Google
+    should know about. Images listed here are more likely to appear in
+    Google Images and to anchor the page they belong to."""
+    imgs = []
+    reports = [
+        ("industry",     "Industry & Materials Transitions · 2026 Report cover"),
+        ("e-mobility",   "E-Mobility and Transport Transitions · 2026 Report cover"),
+        ("energy-water", "Energy and Water Transitions · 2026 Report cover"),
+        ("agriculture",  "Agriculture and Ecosystems Transitions · 2026 Report cover"),
+        ("ai-digital",   "AI and Digital Transitions · 2026 Report cover"),
+        ("finance",      "Finance Transitions · 2026 Report cover"),
+    ]
+    rows = []
+    for i, (slug, title) in enumerate(reports, start=1):
+        num = f"{i:02d}"
+        rows.append(
+            "  <url>"
+            f"<loc>{SITE_URL}/report-{slug}</loc>"
+            "<image:image>"
+            f"<image:loc>{SITE_URL}/assets/papers/previews/transitions-lab-2026-report-{num}-{slug}.png</image:loc>"
+            f"<image:title>{htmllib.escape(title, quote=True)}</image:title>"
+            f"<image:caption>Transitions Lab 2026 Report No. {num}, open access, CC BY 4.0.</image:caption>"
+            "</image:image>"
+            "</url>"
+        )
+    # Reports index page carries all six as a gallery
+    rows.append(
+        "  <url>"
+        f"<loc>{SITE_URL}/reports</loc>"
+        + "".join(
+            "<image:image>"
+            f"<image:loc>{SITE_URL}/assets/papers/previews/transitions-lab-2026-report-{i:02d}-{slug}.png</image:loc>"
+            f"<image:title>Transitions Lab 2026 Report No. {i:02d} · {htmllib.escape(title, quote=True)}</image:title>"
+            "</image:image>"
+            for i, (slug, title) in enumerate(reports, start=1)
+        )
+        + "</url>"
+    )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemaps/image/0.9">\n'
+        + "\n".join(rows) + "\n</urlset>\n"
+    )
 
 
 # ────────────────────────────────────────────────────────────────────────────
@@ -3325,9 +3593,14 @@ def main() -> None:
     except Exception as _e:  # noqa: BLE001
         print(f"[overlay failed] {_e}")
 
-    # 6. Sitemap
+    # 6. Sitemap + split sub-sitemaps + sitemap index + image sitemap
     (ROOT / "sitemap.xml").write_text(build_sitemap(written), encoding="utf-8")
-    print(f"[map]   sitemap.xml ({len(written)} urls)")
+    (ROOT / "sitemap-articles.xml").write_text(build_section_sitemap(written, "/insight-"), encoding="utf-8")
+    (ROOT / "sitemap-reports.xml").write_text(build_section_sitemap(written, "/report"), encoding="utf-8")
+    (ROOT / "sitemap-case-studies.xml").write_text(build_section_sitemap(written, "/case-"), encoding="utf-8")
+    (ROOT / "sitemap-images.xml").write_text(build_image_sitemap(), encoding="utf-8")
+    (ROOT / "sitemap-index.xml").write_text(build_sitemap_index(), encoding="utf-8")
+    print(f"[map]   sitemap.xml ({len(written)} urls) + 5 sub-sitemaps")
 
     # 6b. RSS feed, llms.txt, humans.txt, security.txt, IndexNow key.
     #     Slugs from META keep order; filter is inside each builder.
